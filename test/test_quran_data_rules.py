@@ -43,7 +43,7 @@ def test_rule_counts_are_stable():
         "ikhfa_shafawi": 487,
         "iqlab": 656,
         "lam_shamsiyyah": 2957,
-        "madd_2": 49887,
+        "madd_2": 52703,
         "madd_6": 149,
         "madd_munfasil": 3054,
         "madd_muttasil": 2000,
@@ -63,7 +63,7 @@ def test_rule_counts_are_stable():
         1 for e in data for a in e["annotations"] if a.get("continued")
     )
     assert (continues, continued) == (1112, 1100)
-    assert sum(counts.values()) == 102239
+    assert sum(counts.values()) == 105055
 
 
 def test_secondary_rule_counts_are_stable(emb):
@@ -83,7 +83,7 @@ def test_secondary_rule_counts_are_stable(emb):
         "ghunnah": 1857,
         "idghaam_no_ghunnah": 1,
         "madd_2": 7886,
-        "madd_246": 21961,
+        "madd_246": 24772,
         "madd_6": 23,
         "madd_muttasil": 925,
         "qalqalah": 4098,
@@ -93,6 +93,6 @@ def test_secondary_rule_counts_are_stable(emb):
         "madd_2": 16,
     }
 
-    assert (len(stop_vectors), len(start_vectors)) == (82027, 18528)
+    assert (len(stop_vectors), len(start_vectors)) == (84838, 18528)
     assert _rule_counts(emb, stop_vectors) == expected_stop
     assert _rule_counts(emb, start_vectors) == expected_start

@@ -12,6 +12,7 @@ except ImportError:  # pragma: no cover - fallback for minimal environments
             return iterable
     tqdm = _TqdmFallback()
 import os
+import re
 import sys
 import unicodedata
 import argparse
@@ -475,6 +476,55 @@ def run_tree(tree, exemplar):
     return tree.label
 
 
+def allah_madd_annotations(text):
+    """Return madd_2 spans for the second lām of لفظ الجلالة (الله).
+
+    The alif after the second lām is omitted in the Uthmani rasm (ٱللَّهِ,
+    لِلَّهِ), so the rule trees never see a madd letter even though the long
+    ā is a natural madd. It is carried by the shadda'd lām. Words whose
+    doubled lām is not the Divine Name (ٱللَّهَبِ, ٱللَّهْوِ, لِلَّذِينَ) are
+    excluded by requiring the hāʾ to end the word (or to be followed only
+    by the shadda'd mīm of ٱللَّهُمَّ).
+    """
+    annotations = []
+    for match in re.finditer(r"\S+", text):
+        token = match.group(0)
+        # Split the token into clusters: base codepoint plus its marks
+        # (the dagger alif counts as its own letter in the embeddings).
+        clusters = []
+        idx = 0
+        while idx < len(token):
+            ch = token[idx]
+            if unicodedata.category(ch) == "Mn" and ch != "ٰ":
+                idx += 1
+                continue
+            start = idx
+            idx += 1
+            marks = ""
+            while (
+                idx < len(token)
+                and unicodedata.category(token[idx]) == "Mn"
+                and token[idx] != "ٰ"
+            ):
+                marks += token[idx]
+                idx += 1
+            clusters.append((start, ch, marks))
+        for k in range(1, len(clusters) - 1):
+            lam_start, lam, marks = clusters[k]
+            if lam != "ل" or "ّ" not in marks or "َ" not in marks:
+                continue
+            if clusters[k - 1][1] != "ل" or clusters[k + 1][1] != "ه":
+                continue
+            tail = clusters[k + 2:]
+            if tail and not (
+                len(tail) == 1 and tail[0][1] == "م" and "ّ" in tail[0][2]
+            ):
+                continue
+            pos = match.start() + lam_start
+            annotations.append({"rule": "madd_2", "start": pos, "end": pos + 1})
+    return annotations
+
+
 def label_ayah(params):
     # Support older 4/5-tuple call signatures (no waṣl continuation).
     next_text = None
@@ -720,6 +770,11 @@ def label_ayah(params):
                 "continues": True,
             })
     text = ayah_text
+
+    # Natural madd of لفظ الجلالة: its alif is unwritten in the Uthmani rasm,
+    # so mark madd_2 on the second lām. Stop variants promote it to madd
+    # ʿāriḍ (madd_246) when the final hāʾ becomes sākin.
+    annotations.extend(allah_madd_annotations(ayah_text))
 
     json = {
         "surah": surah,

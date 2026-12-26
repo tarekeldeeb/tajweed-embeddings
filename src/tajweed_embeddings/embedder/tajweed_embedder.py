@@ -35,8 +35,9 @@ class TajweedEmbedder:
     # Bump whenever rules_gen output changes so stale generated rule files
     # are rebuilt. "wasl-1": spans labeled in continuous recitation across
     # āyah boundaries (no stop forced at āyah ends). "wasl-2": silent tanwīn
-    # seats, trigger-letter filters, muttaṣil relabeling.
-    RULES_DATA_VERSION = "wasl-2"
+    # seats, trigger-letter filters, muttaṣil relabeling. "wasl-3": natural
+    # madd (madd_2) on the second lām of لفظ الجلالة.
+    RULES_DATA_VERSION = "wasl-3"
 
     # ------------------------------------------------------------------
     # CONSTRUCTOR & DATA LOADING

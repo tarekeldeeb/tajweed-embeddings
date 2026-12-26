@@ -73,6 +73,64 @@ def test_madd_arid_lil_sukun(emb):
     assert flipped, "expected madd ʿāriḍ promotions in 2:2"
 
 
+def test_allah_natural_madd_and_arid(emb):
+    """1:2 لِلَّهِ: madd_2 on the second lām (unwritten alif), madd_246 at stop."""
+    out = emb.text_to_embedding(1, 2)
+    first, _ = out.words[1]
+    lam = first + 1
+    assert _letter(emb, out[lam]) == "ل"
+    assert _haraka(emb, out[lam]) == "fatha_shadda"
+    assert "madd_2" in _rules(emb, out[lam])
+    assert "madd_246" not in _rules(emb, out[lam])
+    var = out.stop_variants[lam]
+    assert "madd_246" in _rules(emb, var)
+    assert "madd_2" not in _rules(emb, var)
+
+
+def test_allah_madd_across_word_forms(emb):
+    """Allah madd is marked for prefixed forms and the interrogative."""
+    for sura, ayah, word_i in ((1, 1, 1), (2, 115, 0), (10, 59, 13)):
+        out = emb.text_to_embedding(sura, ayah)
+        first, last = out.words[word_i]
+        rows = [
+            i
+            for i in range(first, last + 1)
+            if _letter(emb, out[i]) == "ل" and _haraka(emb, out[i]) == "fatha_shadda"
+        ]
+        assert rows, f"{sura}:{ayah} word {word_i}"
+        lam = rows[-1]
+        assert "madd_2" in _rules(emb, out[lam]), f"{sura}:{ayah}"
+
+
+def test_allahumma_has_natural_madd(emb):
+    """3:26 ٱللَّهُمَّ: second lām carries madd_2; kept (not ʿāriḍ) at stop."""
+    out = emb.text_to_embedding(3, 26)
+    first, last = out.words[1]
+    assert "".join(_letter(emb, out[i]) for i in range(first, last + 1)) == "ٱللهم"
+    lam = first + 2
+    assert _haraka(emb, out[lam]) == "fatha_shadda"
+    assert "madd_2" in _rules(emb, out[lam])
+    # Final مّ takes sukūn+madda at stop; the madd is two letters away from it.
+    stopped = out.realize(stop_words=[1])
+    assert "madd_2" in _rules(emb, stopped[lam])
+    assert "madd_246" not in _rules(emb, stopped[lam])
+
+
+def test_allah_madd_excludes_other_doubled_lam(emb):
+    """ٱللَّهَبِ (77:31), ٱللَّهْوِ (62:11), لِلَّذِينَ (2:79) are not Allah."""
+    for sura, ayah, word_i in ((77, 31, 5), (62, 11, 15), (2, 79, 1)):
+        out = emb.text_to_embedding(sura, ayah)
+        first, last = out.words[word_i]
+        rows = [
+            i
+            for i in range(first, last + 1)
+            if _letter(emb, out[i]) == "ل" and _haraka(emb, out[i]) == "fatha_shadda"
+        ]
+        assert rows, f"{sura}:{ayah} word {word_i}"
+        for i in rows:
+            assert "madd_2" not in _rules(emb, out[i]), f"{sura}:{ayah} idx {i}"
+
+
 def test_madd_iwad_with_seat(emb):
     """هُدًى in 2:2: fathatan → fatha and the ى voiced as madd_2."""
     out = emb.text_to_embedding(2, 2)
