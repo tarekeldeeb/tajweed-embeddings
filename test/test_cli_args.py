@@ -23,6 +23,32 @@ def test_banner_sifat_symbols_match_rows(monkeypatch, capsys):
         assert legend in out
 
 
+def test_fatiha_infitah_rows_use_infitah_symbol(monkeypatch, capsys, emb):
+    """Issue #1: Al-Fatiha 1:2 has infitah only, never itbaq."""
+    labels = SifatEmbedder().short_label_map
+    spos = emb.idx_sifat_start
+    for vec in emb.text_to_embedding(1, 2):
+        decoded = emb.sifat_embedder.decode(vec[spos : spos + emb.n_sifat])
+        assert "infitah" in decoded
+        assert "itbaq" not in decoded
+
+    monkeypatch.setattr(
+        sys, "argv", ["tajweed-embeddings", "--sura", "1", "--aya", "2"]
+    )
+    main()
+    out = capsys.readouterr().out
+    assert f"Infitah {labels['infitah']} , Itbaq {labels['itbaq']}" in out
+    cells = [line.split("|")[3] for line in out.splitlines() if "|" in line]
+    assert cells
+    for cell in cells:
+        assert labels["infitah"] in cell
+        assert labels["itbaq"] not in cell
+
+    # Letters carrying itbaq (ص/ض/ط/ظ) render the itbaq symbol instead.
+    out7 = emb.encoding_to_string(emb.text_to_embedding(1, 7))
+    assert labels["itbaq"] in out7
+
+
 def test_cli_accepts_count_argument(monkeypatch):
     """Ensure --count is parsed and passed through without errors."""
     args = parse_args(
