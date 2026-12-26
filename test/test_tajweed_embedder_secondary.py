@@ -131,6 +131,52 @@ def test_allah_madd_excludes_other_doubled_lam(emb):
             assert "madd_2" not in _rules(emb, out[i]), f"{sura}:{ayah} idx {i}"
 
 
+def test_stop_final_small_ya_becomes_madd(emb):
+    """27:36 ءَاتَىٰنِۦَ: stopping proves the small yāʾ sākin, a 2-count madd."""
+    out = emb.text_to_embedding(27, 36)
+    first, last = out.words[7]
+    assert _letter(emb, out[last]) == "ۦ"
+    assert _haraka(emb, out[last]) == "fatha"
+    assert "madd_2" not in _rules(emb, out[last])
+    var = out.stop_variants[last]
+    assert _haraka(emb, var) == "madd"
+    assert "madd_2" in _rules(emb, var)
+
+    # The yāʾ is proved (not dropped): the nūn keeps its kasra and the
+    # preceding alif is not promoted to madd ʿāriḍ.
+    nun = last - 1
+    assert _letter(emb, out[nun]) == "ن"
+    assert _haraka(emb, out[nun]) == "kasra"
+    assert nun - 2 not in out.stop_variants
+
+
+def test_stop_final_ya_or_waw_becomes_madd(emb):
+    """Final yāʾ after kasra / wāw after ḍamma becomes a madd carrier at stop."""
+    for sura, ayah, word_i in ((2, 29, 0), (2, 68, 7), (2, 258, 17)):
+        out = emb.text_to_embedding(sura, ayah)
+        last = out.words[word_i][1]
+        var = out.stop_variants[last]
+        assert _haraka(emb, var) == "madd", f"{sura}:{ayah}"
+        assert "madd_2" in _rules(emb, var), f"{sura}:{ayah}"
+
+
+def test_stop_final_ya_or_waw_without_matching_vowel(emb):
+    """ٱلْعَفْوَ (2:219) and mushaddad tanween words stay plain sukūn."""
+    # ٱلْعَفْوَ: wāw after sākin fāʾ (no matching ḍamma) → no madd.
+    out = emb.text_to_embedding(2, 219)
+    last = out.words[20][1]
+    var = out.stop_variants[last]
+    assert _haraka(emb, var) == "sukun"
+    assert "madd_2" not in _rules(emb, var)
+    # غَنِىٌّ (2:263) and عَدُوٌّ (2:36): tanween hides the shadda; not madd.
+    for sura, ayah, word_i in ((2, 263, 9), (2, 36, 11)):
+        out = emb.text_to_embedding(sura, ayah)
+        last = out.words[word_i][1]
+        var = out.stop_variants[last]
+        assert _haraka(emb, var) == "sukun", f"{sura}:{ayah}"
+        assert "madd_2" not in _rules(emb, var), f"{sura}:{ayah}"
+
+
 def test_madd_iwad_with_seat(emb):
     """هُدًى in 2:2: fathatan → fatha and the ى voiced as madd_2."""
     out = emb.text_to_embedding(2, 2)

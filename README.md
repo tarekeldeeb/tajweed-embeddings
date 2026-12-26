@@ -276,6 +276,8 @@ prints them beneath the phoneme they replace. Only phonemes that actually change
 
 - `[⏹]` **stop (waqf)** variant, used when the reciter stops on that word:
   - sukūn ʿāriḍ on the final letter (shadda + vowel → `sukun_shadda`);
+  - a final yāʾ (ي/ى/ۦ) after kasra or wāw (و/ۥ) after ḍamma loses its vowel and becomes a
+    natural-madd letter (`haraka=madd` + `madd_2`): هُوَ → هُوْ, هِيَ → هِيْ, ءَاتَىٰنِۦَ → ءَاتَىٰنِي;
   - madd ʿāriḍ lil-sukūn: `madd_2` → `madd_246` on the madd (or līn) letter before the stopped final;
   - madd al-ʿiwaḍ: a final fatḥatān becomes fatḥa and its seat ا/ى is voiced as `madd_2`. With no
     seat (سَمَآءً), the final letter itself carries the madd;
@@ -293,7 +295,9 @@ prints them beneath the phoneme they replace. Only phonemes that actually change
   - rule flags from spans that began in the previous word are cleared, and a written idghām shadda
     on the first letter is dropped (هُدًى لِّلْمُتَّقِينَ → لِلْمُتَّقِينَ).
 
-Not modeled: the rawm and ishmām stop styles. Stop variants assume the default sukūn ʿāriḍ.
+Not modeled: the rawm and ishmām stop styles. Stop variants assume the default sukūn ʿāriḍ. For
+ياءات الزوائد such as ءَاتَىٰنِۦَ the stop variant proves the yāʾ sākin (`madd_2`); the alternative
+حذف face (ءَاتَىٰنْ, with madd ʿāriḍ on the preceding alif) is not modeled.
 
 <details>
 <summary>tajweed-embeddings --sura 1 --aya 1 --secondary</summary>

@@ -6,7 +6,9 @@ runtime aligner can accept a pause/resume at any word boundary.
 
 Stop (waqf) rules implemented:
   1. Sukūn ʿāriḍ — final short vowel / kasratan / dammatan → sukūn;
-     shadda+vowel → sukūn+shadda.
+     shadda+vowel → sukūn+shadda. A final yāʾ (ي/ى/ۦ) after kasra or wāw
+     (و/ۥ) after damma becomes a natural-madd letter instead (haraka=madd +
+     madd_2: هُوَ → hū, هِيَ → hī, ءَاتَىٰنِۦَ → ātānī).
   2. Madd al-ʿiwaḍ — final fathatan → fatha with the seat alif/ʾalif maqṣūra
      voiced as madd_2; with no seat (e.g. سَمَآءً) the final letter itself
      carries the 2-count madd (haraka=madd + madd_2).
@@ -333,7 +335,30 @@ class SecondaryPhonemeEmbedder:
             ended_sakin = False
         # (1) Sukūn ʿāriḍ.
         elif state in {"fatha", "kasra", "damma", "kasratan", "dammatan"}:
-            self._set_haraka(mut(last), "sukun")
+            prev_state = (
+                self._haraka_state(cur(idxs[-2])) if len(idxs) >= 2 else None
+            )
+            if (
+                state in {"fatha", "kasra", "damma"}
+                and (
+                    (
+                        letter_last in {"ي", "ى", "ۦ"}
+                        and prev_state in {"kasra", "kasra_shadda"}
+                    )
+                    or (
+                        letter_last in {"و", "ۥ"}
+                        and prev_state in {"damma", "damma_shadda"}
+                    )
+                )
+            ):
+                # The final yāʾ/wāw loses its vowel and becomes a madd letter
+                # preceded by its matching vowel (هُوَ → hū, هِيَ → hī,
+                # ءَاتَىٰنِۦَ → ātānī).
+                vec = mut(last)
+                self._set_haraka(vec, "madd")
+                self._set_flag(vec, "madd_2", True)
+            else:
+                self._set_haraka(mut(last), "sukun")
             ended_sakin = True
         elif state in {"fatha_shadda", "kasra_shadda", "damma_shadda"}:
             self._set_haraka(mut(last), "sukun_shadda")

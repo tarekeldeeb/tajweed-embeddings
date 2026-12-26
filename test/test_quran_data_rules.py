@@ -82,7 +82,7 @@ def test_secondary_rule_counts_are_stable(emb):
     expected_stop = {
         "ghunnah": 1857,
         "idghaam_no_ghunnah": 1,
-        "madd_2": 7886,
+        "madd_2": 8650,
         "madd_246": 24772,
         "madd_6": 23,
         "madd_muttasil": 925,
