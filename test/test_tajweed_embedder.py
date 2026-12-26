@@ -267,6 +267,40 @@ def test_madd_6_present_in_muqattaat(emb):
         )
 
 
+def test_muqattaat_madd_types(emb):
+    """Muqatta'at: ح ي ط ه ر carry madd_2, ا none, the rest madd_6."""
+    natural_madd = set("حيطهر")
+    lazim_madd = set("نقصعسلكم")
+    targets = [
+        (2, 1), (3, 1), (7, 1), (10, 1), (11, 1), (12, 1), (13, 1),
+        (14, 1), (15, 1), (19, 1), (20, 1), (26, 1), (27, 1), (28, 1),
+        (29, 1), (30, 1), (31, 1), (32, 1), (36, 1), (38, 1), (40, 1),
+        (41, 1), (42, 1), (42, 2), (43, 1), (44, 1), (45, 1), (46, 1),
+        (50, 1), (68, 1),
+    ]
+    for sura, ayah in targets:
+        out = emb.text_to_embedding(sura, ayah)
+        first, last = out.words[0 if (sura, ayah) == (42, 2) else 4]
+        for i in range(first, last + 1):
+            vec = out[i]
+            letter = emb.index_to_letter[int(np.argmax(vec[: emb.n_letters]))]
+            rules = {
+                emb.rule_names[j]
+                for j in (vec[emb.idx_rule_start :] > 0).nonzero()[0]
+            }
+            if letter == "ا":
+                assert "madd_2" not in rules and "madd_6" not in rules, (
+                    f"{sura}:{ayah} {letter}"
+                )
+            elif letter in natural_madd:
+                assert "madd_2" in rules, f"{sura}:{ayah} {letter}"
+                assert "madd_6" not in rules, f"{sura}:{ayah} {letter}"
+            else:
+                assert letter in lazim_madd, f"{sura}:{ayah} {letter}"
+                assert "madd_6" in rules, f"{sura}:{ayah} {letter}"
+                assert "madd_2" not in rules, f"{sura}:{ayah} {letter}"
+
+
 def test_ikhfa_span_across_pause(emb):
     """Ikhfa on tanween should persist across pause marks/spaces (10:68 “وَلَدًا ۗ”)."""
     embeddings = emb.text_to_embedding(10, 68)

@@ -36,8 +36,9 @@ class TajweedEmbedder:
     # are rebuilt. "wasl-1": spans labeled in continuous recitation across
     # āyah boundaries (no stop forced at āyah ends). "wasl-2": silent tanwīn
     # seats, trigger-letter filters, muttaṣil relabeling. "wasl-3": natural
-    # madd (madd_2) on the second lām of لفظ الجلالة.
-    RULES_DATA_VERSION = "wasl-3"
+    # madd (madd_2) on the second lām of لفظ الجلالة. "wasl-4": natural madd
+    # (madd_2) on the muqatta'at letters ح ي ط ه ر.
+    RULES_DATA_VERSION = "wasl-4"
 
     # ------------------------------------------------------------------
     # CONSTRUCTOR & DATA LOADING

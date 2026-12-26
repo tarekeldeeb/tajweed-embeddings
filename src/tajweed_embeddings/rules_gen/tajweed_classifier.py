@@ -62,6 +62,16 @@ except Exception:  # pragma: no cover - avoid heavy imports in minimal envs
 
 RangeAttributes = namedtuple("Attributes", "start end attributes")
 
+# Muqatta'at (opening) letter words. Their letters carry no vowel marks; only
+# the letters read with madd lazim (6 counts) carry a maddah mark (ٓ).
+MUQATTAAT_WORDS = {
+    "الم", "المص", "الر", "المر", "كهيعص", "طه", "طسم", "طس",
+    "يس", "ص", "حم", "عسق", "ق", "ن",
+}
+# Muqatta'at letters whose names end in a long vowel (حا، يا، طا، ها، را):
+# natural madd (madd_2, 2 counts).
+MUQATTAAT_NATURAL_MADD = frozenset("حيطهر")
+
 RULE2E = {
     'ghunnah'               : 'g',
     'hamzat_wasl'           : 'h',
@@ -525,6 +535,30 @@ def allah_madd_annotations(text):
     return annotations
 
 
+def muqattaat_letters(text):
+    """Yield (letter, codepoint index) for each letter of a muqattaat word."""
+    for match in re.finditer(r"\S+", text):
+        token = match.group(0)
+        if any(unicodedata.category(ch) == "Mn" and ch != "ٓ" for ch in token):
+            continue
+        if "".join(
+            ch for ch in token if unicodedata.category(ch) != "Mn"
+        ) not in MUQATTAAT_WORDS:
+            continue
+        for idx, ch in enumerate(token):
+            if unicodedata.category(ch) != "Mn":
+                yield ch, match.start() + idx
+
+
+def muqattaat_madd_annotations(text):
+    """Return madd_2 spans for muqattaat letters ح ي ط ه ر (2 counts)."""
+    return [
+        {"rule": "madd_2", "start": pos, "end": pos + 1}
+        for letter, pos in muqattaat_letters(text)
+        if letter in MUQATTAAT_NATURAL_MADD
+    ]
+
+
 def label_ayah(params):
     # Support older 4/5-tuple call signatures (no waṣl continuation).
     next_text = None
@@ -775,6 +809,20 @@ def label_ayah(params):
     # so mark madd_2 on the second lām. Stop variants promote it to madd
     # ʿāriḍ (madd_246) when the final hāʾ becomes sākin.
     annotations.extend(allah_madd_annotations(ayah_text))
+
+    # Muqatta'at opening letters: ح ي ط ه ر are named with a final long vowel
+    # (حا، يا، طا، ها، را) and so carry natural madd (2 counts). The other
+    # letters keep madd_6, and the alif is not lengthened.
+    existing_madd2 = [
+        (ann["start"], ann["end"])
+        for ann in annotations
+        if ann["rule"] == "madd_2"
+    ]
+    annotations.extend(
+        ann
+        for ann in muqattaat_madd_annotations(ayah_text)
+        if not any(start <= ann["start"] < end for start, end in existing_madd2)
+    )
 
     json = {
         "surah": surah,

@@ -43,7 +43,7 @@ def test_rule_counts_are_stable():
         "ikhfa_shafawi": 487,
         "iqlab": 656,
         "lam_shamsiyyah": 2957,
-        "madd_2": 52703,
+        "madd_2": 52723,
         "madd_6": 149,
         "madd_munfasil": 3054,
         "madd_muttasil": 2000,
@@ -63,7 +63,7 @@ def test_rule_counts_are_stable():
         1 for e in data for a in e["annotations"] if a.get("continued")
     )
     assert (continues, continued) == (1112, 1100)
-    assert sum(counts.values()) == 105055
+    assert sum(counts.values()) == 105075
 
 
 def test_secondary_rule_counts_are_stable(emb):
