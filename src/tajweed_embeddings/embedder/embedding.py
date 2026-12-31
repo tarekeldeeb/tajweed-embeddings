@@ -1,7 +1,7 @@
 """Embedding result container carrying secondary (waqf/ibtidāʾ) variants."""
 from __future__ import annotations
 
-from typing import Dict, Iterable, List, Optional, Tuple
+from typing import Any, Dict, Iterable, List, Optional, Tuple
 
 import numpy as np
 
@@ -28,6 +28,13 @@ class TajweedEmbedding(list):
     Indices absent from a variant map are pronounced identically in both
     realizations. Variant vectors share the primary embedding dimension.
 
+    Additive riwayah metadata:
+    - ``riwayah``        : canonical riwayah id (default ``"hafs"``).
+    - ``layout_version`` : layout id (``None`` when unset).
+    - ``madd_policy``    : per-rule allowed counts/default metadata.
+    - ``optional_faces`` : ``{filtered_idx: [face-entry, ...]}``.
+    - ``rule_metadata``  : ``{filtered_idx: {key: value}}``.
+
     Out of scope (documented limitation): rawm and ishmām stop styles are not
     modeled; stop variants encode the default sukūn-ʿāriḍ realization only.
     """
@@ -38,11 +45,25 @@ class TajweedEmbedding(list):
         words: Optional[Iterable[Tuple[int, int]]] = None,
         stop_variants: Optional[Dict[int, np.ndarray]] = None,
         start_variants: Optional[Dict[int, np.ndarray]] = None,
+        riwayah: Optional[str] = None,
+        layout_version: Optional[str] = None,
+        madd_policy: Optional[Dict[str, Any]] = None,
+        optional_faces: Optional[Dict[int, List[dict]]] = None,
+        rule_metadata: Optional[Dict[int, Dict[str, Any]]] = None,
     ):
         super().__init__(vectors)
         self.words: List[Tuple[int, int]] = list(words or [])
         self.stop_variants: Dict[int, np.ndarray] = dict(stop_variants or {})
         self.start_variants: Dict[int, np.ndarray] = dict(start_variants or {})
+        self.riwayah: str = riwayah or "hafs"
+        self.layout_version: Optional[str] = layout_version
+        self.madd_policy: Dict[str, Any] = dict(madd_policy or {})
+        self.optional_faces: Dict[int, List[dict]] = {
+            int(k): list(v) for k, v in (optional_faces or {}).items()
+        }
+        self.rule_metadata: Dict[int, Dict[str, Any]] = {
+            int(k): dict(v) for k, v in (rule_metadata or {}).items()
+        }
 
     @property
     def vectors(self) -> List[np.ndarray]:
@@ -52,6 +73,15 @@ class TajweedEmbedding(list):
     def extend_segment(self, other: "TajweedEmbedding") -> None:
         """Append another embedding segment, offsetting its indices."""
         offset = len(self)
+        if offset == 0 and self.layout_version is None and other.layout_version is not None:
+            self.riwayah = other.riwayah
+            self.layout_version = other.layout_version
+            if not self.madd_policy and other.madd_policy:
+                self.madd_policy = dict(other.madd_policy)
+        elif self.layout_version is None and other.layout_version:
+            self.layout_version = other.layout_version
+        if not self.madd_policy and other.madd_policy:
+            self.madd_policy = dict(other.madd_policy)
         self.words.extend((a + offset, b + offset) for a, b in other.words)
         self.stop_variants.update(
             {i + offset: v for i, v in other.stop_variants.items()}
@@ -59,6 +89,10 @@ class TajweedEmbedding(list):
         self.start_variants.update(
             {i + offset: v for i, v in other.start_variants.items()}
         )
+        for k, faces in other.optional_faces.items():
+            self.optional_faces[k + offset] = list(faces)
+        for k, meta in other.rule_metadata.items():
+            self.rule_metadata[k + offset] = dict(meta)
         super().extend(other)
 
     def word_index_of(self, index: int) -> Optional[int]:

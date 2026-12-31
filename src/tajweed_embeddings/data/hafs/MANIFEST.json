@@ -1,0 +1,25 @@
+{
+  "counts": {
+    "annotations": 105075,
+    "ayahs": 6236,
+    "rule_entries": 6236,
+    "surahs": 114
+  },
+  "format": "tajweed-hafs-pack-1",
+  "layout_version": "hafs-legacy-1",
+  "quran": {
+    "gz_bytes": 284066,
+    "gz_sha256": "63c57bd74fa44814d8872ed4445ecabb923a02cbb90e46ba342a8766ead38b94",
+    "json_sha256": "98986631e8072e79085d00398c36c251fc554798ede668b9e0110d55af1ed592",
+    "plain_bytes": 1429392,
+    "plain_sha256": "98986631e8072e79085d00398c36c251fc554798ede668b9e0110d55af1ed592"
+  },
+  "rules": {
+    "gz_bytes": 493117,
+    "gz_sha256": "4ef9b279f22fc3b28a42a751e430bc7a3ed3a8863fbad12cece29b342dc2d831",
+    "json_sha256": "15c6ba7fe8298fe5ff91c772319aa1028b9da74de5a8fd7783c7171a5fed74af",
+    "plain_bytes": 9363697,
+    "plain_sha256": "15c6ba7fe8298fe5ff91c772319aa1028b9da74de5a8fd7783c7171a5fed74af"
+  },
+  "rules_data_version": "wasl-4"
+}

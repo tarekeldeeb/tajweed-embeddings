@@ -64,3 +64,8 @@ This data file is licensed under a [Creative Commons Attribution 4.0 Internation
 ## Using the decision trees
 
 `tajweed_classifier.py` is a script that takes [Tanzil.net](http://tanzil.net/download) "Text (with aya numbers)"-style input via STDIN, and produces the tajweed JSON file (as described above) via STDOUT. It reads the decision trees from `rule_trees/*.json`. Note that the trees have been built to function best with the Madani text; they rely on the prescence of pronunciation markers (e.g. maddah) that may not be present in other texts.
+
+
+## Riwayat note (v2.3.0)
+
+This directory's Hafs classifier, rule trees and generated Hafs span data are frozen for legacy Hafs (`hafs-legacy-1`, 86 dims / 23 rules). The 20-riwayah update does not modify this directory: non-Hafs riwayat use the profile-driven rule engine in `tajweed_embeddings.riwayat.engine` with the extended `riwayat-extended-20` layout (97 dims / 34 rules). Hafs remains the default and is bit-identical to v2.2.1. See `README.md` and `docs/riwayat/` for the 8 full packs + 12 overlay support model.

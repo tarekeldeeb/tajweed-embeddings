@@ -20,7 +20,10 @@ def parse_args(argv: Optional[list[str]] = None) -> argparse.Namespace:
         description="Render tajweed embeddings for a given sura/ayah."
     )
     parser.add_argument(
-        "--sura", type=int, required=True, help="Sura number (1-114)."
+        "--sura",
+        type=int,
+        default=None,
+        help="Sura number (1-114). Required unless --list-riwayat is used.",
     )
     parser.add_argument(
         "--aya",
@@ -47,6 +50,20 @@ def parse_args(argv: Optional[list[str]] = None) -> argparse.Namespace:
         help="Optional custom text instead of the ayah from quran.json.",
     )
     parser.add_argument(
+        "--riwayah",
+        type=str,
+        default="hafs",
+        help="Riwayah id, alias or Arabic name (default: hafs). "
+        "All 20 canonical riwayat of the 10 qira'at are supported: 8 full "
+        "text packs and 12 rule-profile/farsh-overlay riwayat.",
+    )
+    parser.add_argument(
+        "--list-riwayat",
+        action="store_true",
+        help="List all 20 supported riwayat (id, qira'ah, support level, "
+        "ayah count, text source) and exit.",
+    )
+    parser.add_argument(
         "-s",
         "--secondary",
         action="store_true",
@@ -65,7 +82,37 @@ def parse_args(argv: Optional[list[str]] = None) -> argparse.Namespace:
 def main() -> None:
     """Entry point for CLI execution."""
     args = parse_args()
-    emb = TajweedEmbedder()
+    from tajweed_embeddings.riwayat.registry import (
+        AmbiguousRiwayahError,
+        UnknownRiwayahError,
+        available_riwayat,
+        resolve_riwayah,
+    )
+    from tajweed_embeddings.riwayat.data import get_riwayah_info
+
+    if args.list_riwayat:
+        for rid in available_riwayat():
+            info = get_riwayah_info(rid)
+            print(
+                f"{rid}\t{info['qiraah']}\t{info['support_level']}\t"
+                f"{info['ayah_count']}\t{info['text_source']}"
+            )
+        return
+
+    if args.sura is None:
+        print(
+            "error: --sura is required unless --list-riwayat is used",
+            file=sys.stderr,
+        )
+        raise SystemExit(2)
+
+    try:
+        canonical = resolve_riwayah(args.riwayah)
+    except (UnknownRiwayahError, AmbiguousRiwayahError) as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        raise SystemExit(2)
+
+    emb = TajweedEmbedder(riwayah=canonical)
     embeddings = emb.text_to_embedding(args.sura, args.aya, args.subtext, count=args.count)
 
     if not args.quiet:

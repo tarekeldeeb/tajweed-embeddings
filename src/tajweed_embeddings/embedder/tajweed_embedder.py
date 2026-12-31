@@ -2,15 +2,12 @@
 # pylint: disable=too-many-instance-attributes,too-many-statements,too-many-branches,too-many-locals,duplicate-code
 
 import json
-import subprocess
-import sys
 import unicodedata
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
 import numpy as np
 
-from tajweed_embeddings.util import download_quran_txt
 from tajweed_embeddings.util.normalization import normalize_superscript_alef
 
 from .embedding import TajweedEmbedding
@@ -26,10 +23,16 @@ class TajweedEmbedder:
     """
     Tajwīd-aware text embedder for Qur'ān Uthmānī script.
 
-    Data files (auto-loaded from ./data/ by default):
+    Supports all 20 canonical riwayat of the 10 qira'at: 8 full Uthmani text
+    packs (hafs legacy + 7 extended) and 12 rule-profile/farsh-overlay
+    riwayat (not 20 full texts). Hafs (default) output is bit-identical to
+    v2.2.1: 86 dimensions, 23 rules, ``hafs-legacy-1`` layout.
+
+    Data files (offline, package data or ``data_dir`` override):
       - sifat.json           : per-letter ṣifāt
-      - tajweed.rules.json   : list of {sura, ayah, annotations[{start,end,rule}]}
-      - quran.json           : {"1": {"1": "...", "2": "...", ...}, "2": {...}, ...}
+      - quran.json or hafs/quran.json.gz   : Hafs base text
+      - tajweed.rules.json or hafs/tajweed.rules.json.gz : Hafs spans
+      - riwayat/...          : profiles, packs, overlays, manifest
     """
 
     # Bump whenever rules_gen output changes so stale generated rule files
@@ -43,15 +46,40 @@ class TajweedEmbedder:
     # ------------------------------------------------------------------
     # CONSTRUCTOR & DATA LOADING
     # ------------------------------------------------------------------
-    def __init__(self):
+    def __init__(self, riwayah: str = "hafs", data_dir: Optional[str | Path] = None):
+        from tajweed_embeddings.riwayat.registry import resolve_riwayah
 
-        # Auto-bootstrap missing data files if possible.
+        self.riwayah = resolve_riwayah(riwayah)
+        self._data_dir_override = Path(data_dir) if data_dir is not None else None
+        self._quran_cache: Optional[dict] = None
+        self._store = None
+        self._profile = None
+        self._engine = None
+        self._is_legacy_hafs = self.riwayah == "hafs"
+
+        if self._is_legacy_hafs:
+            self._init_legacy_hafs()
+        else:
+            self._init_riwayah()
+
+    # ------------------------------------------------------------------
+    # LEGACY HAFS INITIALIZATION (v2.2.1 behaviour, frozen layout)
+    # ------------------------------------------------------------------
+    def _init_legacy_hafs(self) -> None:
+        from tajweed_embeddings.riwayat.data import (
+            get_riwayah_info,
+            load_hafs_data,
+            load_sifat,
+        )
+        from tajweed_embeddings.riwayat.layout import LEGACY_LAYOUT
+
+        # Offline availability check; performs no writes/network/subprocess.
         self._ensure_data_ready()
 
-        # Load raw JSONs
-        self.quran = self._load_json("quran.json")
-        self.sifat = self._load_json("sifat.json")
-        self.rules = self._load_json("tajweed.rules.json")
+        quran, rules, _version = load_hafs_data(self._data_dir_override)
+        self.quran = quran
+        self.sifat = load_sifat(self._data_dir_override)
+        self.rules = rules
 
         if not isinstance(self.sifat, dict):
             raise ValueError("Invalid sifat.json format (expected dict)")
@@ -169,103 +197,238 @@ class TajweedEmbedder:
             n_rules=self.n_rules,
         )
 
+        # Additive riwayah metadata (does not affect legacy vectors)
+        self.qiraah = "asim"
+        self.layout = LEGACY_LAYOUT
+        self.layout_version = LEGACY_LAYOUT.version
+        self.ayah_numbering = "hafs"
+        self.riwayah_info = get_riwayah_info("hafs", self._data_dir_override)
+        self.madd_policy = dict(
+            self.riwayah_info.get(
+                "madd_policy",
+                {
+                    "madd_munfasil": {"counts": [4, 5], "default": 4},
+                    "madd_muttasil": {"counts": [4, 5], "default": 4},
+                    "madd_badal": {"counts": [2], "default": 2},
+                    "madd_6": {"counts": [6], "default": 6},
+                    "madd_246": {"counts": [2, 4, 6], "default": 2},
+                    "silat": {"counts": [0], "default": 0},
+                },
+            )
+        )
+        self._secondary_base = self.secondary
+
+    # ------------------------------------------------------------------
+    # NON-HAFS INITIALIZATION (extended layout)
+    # ------------------------------------------------------------------
+    def _init_riwayah(self) -> None:
+        from tajweed_embeddings.riwayat.data import (
+            OverlayStore,
+            PackStore,
+            get_riwayah_info,
+            load_hafs_data,
+            load_profile,
+            load_sifat,
+        )
+        from tajweed_embeddings.riwayat.engine import (
+            RiwayahRuleEngine,
+            RiwayahRulesProvider,
+        )
+        from tajweed_embeddings.riwayat.secondary import RiwayahSecondaryEmbedder
+        from tajweed_embeddings.riwayat.sifat import RiwayahSifatEditor
+        from tajweed_embeddings.riwayat.layout import layout_for
+
+        self.riwayah_info = get_riwayah_info(self.riwayah, self._data_dir_override)
+        self._profile = load_profile(self.riwayah, self._data_dir_override)
+        self.layout = layout_for(self.riwayah)
+        self.layout_version = self.layout.version
+        self.qiraah = self.riwayah_info["qiraah"]
+        self.ayah_numbering = self.riwayah_info["ayah_numbering"]
+        self.madd_policy = dict(self._profile["madd_policy"])
+
+        self.sifat = load_sifat(self._data_dir_override)
+        self.pause_chars = {"ۖ", "ۗ", "ۘ", "ۚ", "ۛ", "ۜ", "ۙ"}
+        self.marker_rule_map = {
+            "ۢ": "iqlab",
+            "۬": "tas_heel",
+            "۪": "imala",
+            "۫": "ishmam",
+            "ۣ": "optional_seen",
+        }
+        self.marker_chars = set(self.marker_rule_map.keys())
+        self.char_aliases = {"ۨ": "ن", "ۧ": "ۦ", "ۭ": "ۢ"}
+
+        self.haraka_helper = HarakatEmbedder()
+        diacritic_like = self.haraka_helper.diacritic_chars | self.marker_chars
+        self.letters_helper = LettersEmbedder(
+            self.sifat, self.pause_chars, diacritic_like
+        )
+        self.sifat_embedder = SifatEmbedder()
+        self.isti_la_letters = {
+            ch
+            for ch, entry in self.sifat.items()
+            if isinstance(entry, dict)
+            and entry.get("sifat", {}).get("isti'la", 0)
+        }
+        base_sifat_editor = SifatEditor(self.haraka_helper, self.isti_la_letters)
+        self.sifat_editor = RiwayahSifatEditor(
+            base_sifat_editor,
+            self.haraka_helper,
+            self.isti_la_letters,
+            self._profile,
+        )
+
+        self.letters = self.letters_helper.letters
+        self.letter_to_index = self.letters_helper.letter_to_index
+        self.index_to_letter = self.letters_helper.index_to_letter
+        self.n_letters = self.letters_helper.n_letters
+        self.harakat_states = self.haraka_helper.harakat_states
+        self.harakat_state_labels = self.haraka_helper.harakat_state_labels
+        self.n_harakat = self.haraka_helper.n_harakat
+        self.harakat_vectors = self.haraka_helper.harakat_vectors
+        self.index_to_haraka_state = self.haraka_helper.index_to_haraka_state
+        self.default_haraka = self.haraka_helper.default_haraka
+        self.shadda_char = self.haraka_helper.shadda_char
+        self.alt_sukun_char = self.haraka_helper.alt_sukun_char
+        self.haraka_base_map = self.haraka_helper.haraka_base_map
+        self.diacritic_chars = self.haraka_helper.diacritic_chars
+        self.haraka_state_to_chars = self.haraka_helper.haraka_state_to_chars
+        self.harakat_chars = self.haraka_helper.harakat_chars
+        self.harakat = self.haraka_helper.harakat
+        self.long_vowel_defaults = self.haraka_helper.long_vowel_defaults
+        self.haraka_symbol = self.haraka_helper.haraka_symbol
+
+        self.rule_names = list(self.layout.rule_names)
+        self.n_rules = self.layout.n_rules
+        self.rule_to_index = {name: i for i, name in enumerate(self.rule_names)}
+        self.rules_index = {}
+        self.n_sifat = self.sifat_embedder.n_sifat
+
+        self.idx_haraka_start = self.layout.idx_haraka_start
+        self.idx_pause_start = self.layout.idx_pause_start
+        self.idx_sifat_start = self.layout.idx_sifat_start
+        self.idx_rule_start = self.layout.idx_rule_start
+        self.embedding_dim = self.layout.embedding_dim
+
+        self._engine = RiwayahRuleEngine(
+            self._profile,
+            self.layout,
+            self.letters,
+            self.haraka_helper,
+            self.sifat,
+            self.isti_la_letters,
+        )
+
+        # Load Hafs base reference once for overlay stores / secondary helpers.
+        hafs_quran = None
+        if self.riwayah_info["support_level"] == "overlay":
+            hafs_quran, _hafs_rules, _v = load_hafs_data(self._data_dir_override)
+
+        self.tajweed_rules = RiwayahRulesProvider(
+            self.rule_names,
+            self.rule_to_index,
+            self.pause_chars,
+        )
+        self.rules = self.tajweed_rules
+        self.n_pause = self.tajweed_rules.n_pause
+        self.pause_default = self.tajweed_rules.pause_default
+        self.pause_categories = self.tajweed_rules.pause_categories
+        self.pause_category_symbol = self.tajweed_rules.pause_category_symbol
+        self.pause_char_category = self.tajweed_rules.pause_char_category
+
+        if self.riwayah_info["support_level"] == "overlay":
+            self._store = OverlayStore(
+                self.riwayah, hafs_quran, self._data_dir_override
+            )
+        else:
+            self._store = PackStore(self.riwayah, self._data_dir_override)
+
+        base_secondary = SecondaryPhonemeEmbedder(
+            haraka_helper=self.haraka_helper,
+            sifat_embedder=self.sifat_embedder,
+            sifat_editor=self.sifat_editor,
+            sifat_data=self.sifat,
+            letter_to_index=self.letter_to_index,
+            rule_to_index=self.rule_to_index,
+            rule_names=self.rule_names,
+            n_letters=self.n_letters,
+            idx_haraka_start=self.idx_haraka_start,
+            n_harakat=self.n_harakat,
+            idx_sifat_start=self.idx_sifat_start,
+            n_sifat=self.n_sifat,
+            idx_rule_start=self.idx_rule_start,
+            n_rules=self.n_rules,
+        )
+        self._secondary_base = base_secondary
+        self.secondary = RiwayahSecondaryEmbedder(
+            base_secondary, self._profile, self._store
+        )
+
+    @property
+    def quran(self) -> dict:
+        if self._quran_cache is None:
+            if self._store is None:
+                from tajweed_embeddings.riwayat.data import load_hafs_data
+
+                self._quran_cache = load_hafs_data(self._data_dir_override)[0]
+            elif hasattr(self._store, "effective_quran"):
+                self._quran_cache = self._store.effective_quran()
+            else:
+                self._quran_cache = self._store.quran_dict()
+        return self._quran_cache
+
+    @quran.setter
+    def quran(self, value: dict) -> None:
+        self._quran_cache = value
+
     # ------------------------------------------------------------------
     # INTERNAL HELPERS
     # ------------------------------------------------------------------
     def _load_json(self, name: str):
-        """
-        Load JSON directly from the on-disk data directory. This avoids stale
-        package caches and ensures freshly generated files are picked up.
-        """
+        """Load JSON from the data root (plain or compressed Hafs pack)."""
+        from tajweed_embeddings.riwayat.data import (
+            load_hafs_data,
+            load_sifat,
+        )
+
+        if name == "sifat.json":
+            return load_sifat(self._data_dir_override)
+        if name == "quran.json":
+            return load_hafs_data(self._data_dir_override)[0]
+        if name == "tajweed.rules.json":
+            return load_hafs_data(self._data_dir_override)[1]
+        if name == "tajweed.rules.version":
+            return load_hafs_data(self._data_dir_override)[2]
         path = self._data_dir() / name
         return json.loads(path.read_text(encoding="utf-8"))
 
     def _ensure_data_ready(self) -> None:
-        """
-        Ensure packaged data files exist. If missing, regenerate from the Tanzil
-        text and classifier outputs on-the-fly.
-        """
-        # Resolve repo root and key paths.
-        data_dir = self._data_dir()
-        data_dir.mkdir(parents=True, exist_ok=True)
-        package_root = data_dir.parent  # .../tajweed_embeddings
-        rules_gen_dir = package_root / "rules_gen"
-        rules_gen_output = rules_gen_dir / "output"
-        quran_txt = rules_gen_output / "quran-uthmani.txt"
-        quran_json = data_dir / "quran.json"
-        rules_json = data_dir / "tajweed.rules.json"
-        rules_version = data_dir / "tajweed.rules.version"
+        """Offline compatibility check: never writes, downloads, or runs subprocesses."""
+        if self._is_legacy_hafs:
+            from tajweed_embeddings.riwayat.data import load_hafs_data
 
-        # Rebuild rules JSON or source text if missing, invalid or stale.
-        need_rules = (
-            (not rules_json.exists())
-            or rules_json.stat().st_size == 0
-            or not self._json_type_matches(rules_json, list)
-            or not rules_version.exists()
-            or rules_version.read_text(encoding="utf-8").strip()
-            != self.RULES_DATA_VERSION
-        )
-        need_quran_txt = (not quran_txt.exists()) or quran_txt.stat().st_size == 0
-
-        if need_rules or need_quran_txt:
-            if not quran_txt.exists() or quran_txt.stat().st_size == 0:
-                rules_gen_output.mkdir(parents=True, exist_ok=True)
-                download_quran_txt(quran_txt)
-            if not quran_txt.exists() or quran_txt.stat().st_size == 0:
-                raise FileNotFoundError(
-                    f"Missing Quran text at {quran_txt}. "
-                "Run src/tajweed_embeddings/rules_gen/tajweed_classifier.py after installing its "
-                "dependencies (pip install -r src/tajweed_embeddings/rules_gen/requirements.txt)."
-            )
-            cmd = [
-                sys.executable,
-                str(rules_gen_dir / "tajweed_classifier.py"),
-                "--json",
-                "--output",
-                str(rules_json),
-            ]
             try:
-                # Feed the existing text via stdin.
-                with quran_txt.open("rb") as fh:
-                    subprocess.run(cmd, cwd=package_root, check=True, stdin=fh)
-            except Exception as exc:  # pylint: disable=broad-exception-caught
-                raise RuntimeError(
-                    "Failed to generate tajweed.rules.json; ensure rules_gen dependencies "
-                    "are installed (pip install -r src/tajweed_embeddings/rules_gen/requirements.txt)."
-                ) from exc
-            rules_version.write_text(self.RULES_DATA_VERSION, encoding="utf-8")
-
-        # Build quran.json if missing or invalid.
-        need_quran_json = (
-            (not quran_json.exists())
-            or quran_json.stat().st_size == 0
-            or not self._json_type_matches(quran_json, dict)
-        )
-        if need_quran_json:
-            if not quran_txt.exists():
+                load_hafs_data(self._data_dir_override)
+            except FileNotFoundError as exc:
                 raise FileNotFoundError(
-                    f"Missing Quran text at {quran_txt}; cannot build quran.json."
-                )
-            cmd = [
-                sys.executable,
-                str(package_root / "util" / "tanzil_to_json.py"),
-                "--input",
-                str(quran_txt),
-                "--output-dir",
-                str(data_dir),
-                "--output-filename",
-                "quran.json",
-            ]
-            subprocess.run(cmd, cwd=package_root, check=True)
+                    "Missing Hafs data (plain files or data/hafs/*.json.gz). "
+                    "Run scripts/build_hafs_packs.py or restore data/hafs/*.json.gz"
+                ) from exc
+            return
+        from tajweed_embeddings.riwayat.data import load_manifest, load_profile
 
-        # Final sanity: raise if still missing/invalid so failures are explicit.
-        if not self._json_type_matches(rules_json, list):
-            raise FileNotFoundError(f"Could not prepare tajweed rules JSON at {rules_json}")
-        if not self._json_type_matches(quran_json, dict):
-            raise FileNotFoundError(f"Could not prepare Quran JSON at {quran_json}")
+        try:
+            load_profile(self.riwayah, self._data_dir_override)
+            load_manifest(self._data_dir_override)
+        except FileNotFoundError as exc:
+            raise FileNotFoundError(
+                f"Missing riwayat data for {self.riwayah}; restore data/riwayat/ package data"
+            ) from exc
 
     def _data_dir(self) -> Path:
-        """Return path to the local data directory."""
+        """Return path to the data directory (override if configured)."""
+        if self._data_dir_override is not None:
+            return self._data_dir_override
         return Path(__file__).resolve().parent.parent / "data"
 
     @staticmethod
@@ -401,8 +564,196 @@ class TajweedEmbedder:
         return self._normalize_text("".join(ordered_texts))
 
     # ------------------------------------------------------------------
+    # RIWAYAH PUBLIC HELPERS
+    # ------------------------------------------------------------------
+    @staticmethod
+    def available_riwayat() -> List[str]:
+        from tajweed_embeddings.riwayat.registry import available_riwayat
+
+        return available_riwayat()
+
+    def madd_count(self, rule: str, wajh: Optional[int] = None) -> int:
+        """Return the default (or validated) madd count for a madd rule."""
+        key_map = {
+            "madd_munfasil": "madd_munfasil",
+            "madd_muttasil": "madd_muttasil",
+            "madd_badal": "madd_badal",
+            "madd_6": "madd_6",
+            "madd_246": "madd_246",
+            "silat": "silat",
+            "silat_mim_jam": "silat",
+        }
+        if rule not in key_map:
+            raise ValueError(f"Unknown madd rule: {rule!r}")
+        policy = self.madd_policy.get(key_map[rule])
+        if not policy:
+            raise ValueError(f"No madd policy for rule {rule!r}")
+        counts = list(policy.get("counts", []))
+        if wajh is not None:
+            if int(wajh) not in counts:
+                raise ValueError(
+                    f"Invalid wajh {wajh} for {rule}; allowed: {counts}"
+                )
+            return int(wajh)
+        return int(policy["default"])
+
+    def riwayah_ayahs_for_hafs(self, sura, hafs_ayah) -> List[int]:
+        """Return local ayah numbers corresponding to a Hafs/Kufi ayah."""
+        if self._is_legacy_hafs or self._store is None:
+            from tajweed_embeddings.riwayat.data import riwayah_ayahs_for_hafs
+
+            return riwayah_ayahs_for_hafs(
+                self.riwayah, sura, hafs_ayah, self._data_dir_override
+            )
+        return self._store.riwayah_ayahs_for_hafs(sura, hafs_ayah)
+
+    def hafs_ayahs_for(self, sura, ayah) -> List[int]:
+        """Return stored Hafs/Kufi ayah numbers for a local ayah."""
+        if self._is_legacy_hafs or self._store is None:
+            from tajweed_embeddings.riwayat.data import hafs_ayahs_for
+
+            return hafs_ayahs_for(self.riwayah, sura, ayah, self._data_dir_override)
+        if hasattr(self._store, "get_ayah"):
+            try:
+                return self._store.hafs_ayahs(sura, ayah)
+            except ValueError:
+                return []
+        return self._store.hafs_ayahs_for(sura, ayah)
+
+    def optional_faces(self, sura, ayah) -> Dict[int, List[dict]]:
+        """Return optional/khulf face entries keyed by filtered letter index."""
+        if self._is_legacy_hafs:
+            return {}
+        rr = self._rule_result_for_ayah(sura, ayah)
+        return dict(rr.optional_faces)
+
+    # ------------------------------------------------------------------
     # RULE FLAGS
     # ------------------------------------------------------------------
+    def _rule_result_for_ayah(
+        self,
+        sura,
+        ayah,
+        text: Optional[str] = None,
+        extra_cross_start=None,
+        extra_haraka_overrides=None,
+    ):
+        """Compute a RuleResult for a non-Hafs ayah (with prev/next context)."""
+        if self._is_legacy_hafs:
+            return None
+        if text is None:
+            text = self.get_text(sura, ayah)
+        sk = str(sura)
+        q = self.quran
+        ayat = q.get(sk, {})
+        nums = sorted((int(k) for k in ayat.keys()))
+        num = int(ayah)
+        prev_text = ayat.get(str(num - 1)) if num - 1 in nums else None
+        next_text = ayat.get(str(num + 1)) if num + 1 in nums else None
+        context = {
+            "prev_text": prev_text,
+            "next_text": next_text,
+            "has_prev": prev_text is not None,
+            "has_next": next_text is not None,
+        }
+        hints = {}
+        overlay_rule_ops = None
+        overlay_optional_faces = None
+        hafs_ayahs = None
+        is_overlay = self.riwayah_info.get("support_level") == "overlay"
+        if is_overlay:
+            overlay_rule_ops = self._store.rule_ops_with_effective_index(sura, ayah)
+            overlay_optional_faces = []
+            for face in self._store.optional_faces(sura, ayah):
+                f = dict(face)
+                if (
+                    f.get("effective_word_index") is None
+                    and not f.get("word")
+                    and f.get("word_index") is not None
+                ):
+                    eff = self._store.base_token_to_effective(
+                        sura, ayah, int(f["word_index"])
+                    )
+                    if eff is not None:
+                        f["effective_word_index"] = eff
+                overlay_optional_faces.append(f)
+            hafs_ayahs = [int(ayah)]
+        elif hasattr(self._store, "get_hints"):
+            hints = self._store.get_hints(sura, ayah)
+            if hasattr(self._store, "hafs_ayahs"):
+                hafs_ayahs = self._store.hafs_ayahs(sura, ayah)
+        rr = self._engine.apply(
+            int(sura),
+            int(ayah),
+            text,
+            hints,
+            context,
+            is_overlay=is_overlay,
+            overlay_rule_ops=overlay_rule_ops,
+            overlay_optional_faces=overlay_optional_faces,
+            hafs_ayahs=hafs_ayahs,
+        )
+        if extra_cross_start:
+            rr.cross_start.setdefault(0, set()).update(extra_cross_start)
+        if extra_haraka_overrides:
+            for k, v in extra_haraka_overrides.items():
+                rr.haraka_overrides.setdefault(int(k), v)
+        return rr
+
+    def _slice_rule_result(self, rule_result, sub_filtered_indices: List[int]):
+        """Slice a RuleResult to a matched subtext's filtered letter indices."""
+        from tajweed_embeddings.riwayat.engine import RuleResult
+
+        remap = {old: new for new, old in enumerate(sub_filtered_indices)}
+        flags = [rule_result.flags[i] for i in sub_filtered_indices if i < len(rule_result.flags)]
+        while len(flags) < len(sub_filtered_indices):
+            flags.append(np.zeros(self.n_rules, dtype=float))
+        return RuleResult(
+            flags=flags,
+            haraka_overrides={
+                remap[i]: v
+                for i, v in rule_result.haraka_overrides.items()
+                if i in remap
+            },
+            cross_stop={
+                remap[i]: set(v)
+                for i, v in rule_result.cross_stop.items()
+                if i in remap
+            },
+            cross_start={
+                remap[i]: set(v)
+                for i, v in rule_result.cross_start.items()
+                if i in remap
+            },
+            stop_restore_haraka={
+                remap[i]: v
+                for i, v in rule_result.stop_restore_haraka.items()
+                if i in remap
+            },
+            start_restore_haraka={
+                remap[i]: v
+                for i, v in rule_result.start_restore_haraka.items()
+                if i in remap
+            },
+            optional_faces={
+                remap[i]: v
+                for i, v in rule_result.optional_faces.items()
+                if i in remap
+            },
+            rule_metadata={
+                remap[i]: v
+                for i, v in rule_result.rule_metadata.items()
+                if i in remap
+            },
+            letter_identity=[
+                rule_result.letter_identity[i]
+                for i in sub_filtered_indices
+                if i < len(rule_result.letter_identity)
+            ],
+            next_cross_start=set(),
+            next_haraka_overrides={},
+        )
+
     def _apply_rule_spans(self, sura, ayah, chars: List[str]) -> List[np.ndarray]:
         """
         Returns rule flags aligned to the filtered character sequence (letters only).
@@ -504,6 +855,7 @@ class TajweedEmbedder:
             add_end_pause: bool,
             rule_flags_override: Optional[List[np.ndarray]] = None,
             cross_override: Optional[Tuple[Dict, Dict]] = None,
+            rule_result=None,
         ) -> TajweedEmbedding:
             original_text = text
             text = self._normalize_text(text)
@@ -555,6 +907,38 @@ class TajweedEmbedder:
                     )
                 if cross_override is not None:
                     cross_stop, cross_start = cross_override
+                if rule_result is not None:
+                    for i, names in rule_result.cross_stop.items():
+                        cross_stop.setdefault(i, set()).update(
+                            self.rule_to_index[r]
+                            for r in names
+                            if r in self.rule_to_index
+                        )
+                    for i, names in rule_result.cross_start.items():
+                        cross_start.setdefault(i, set()).update(
+                            self.rule_to_index[r]
+                            for r in names
+                            if r in self.rule_to_index
+                        )
+            elif rule_result is not None:
+                rule_flags = rule_result.flags
+                if len(rule_flags) != filtered_len:
+                    raise ValueError(
+                        "Rule flags length does not match filtered text length "
+                        f"({len(rule_flags)} != {filtered_len})."
+                    )
+                for i, names in rule_result.cross_stop.items():
+                    cross_stop.setdefault(i, set()).update(
+                        self.rule_to_index[r]
+                        for r in names
+                        if r in self.rule_to_index
+                    )
+                for i, names in rule_result.cross_start.items():
+                    cross_start.setdefault(i, set()).update(
+                        self.rule_to_index[r]
+                        for r in names
+                        if r in self.rule_to_index
+                    )
             elif apply_rules and ayah_val is not None:
                 rule_flags, cross_stop, cross_start = (
                     self.tajweed_rules.apply_rule_spans_ex(sura_val, ayah_val, chars)
@@ -676,6 +1060,21 @@ class TajweedEmbedder:
                 filtered_letters.append(ch)
                 filtered_idx += 1
 
+            # Apply engine haraka overrides before contextual sifat re-evaluation.
+            if rule_result is not None:
+                for oi, state in rule_result.haraka_overrides.items():
+                    if 0 <= oi < len(embeddings):
+                        if state is None:
+                            embeddings[oi][
+                                self.idx_haraka_start : self.idx_haraka_start
+                                + self.n_harakat
+                            ] = 0.0
+                        elif state in self.harakat_vectors:
+                            embeddings[oi][
+                                self.idx_haraka_start : self.idx_haraka_start
+                                + self.n_harakat
+                            ] = self.harakat_vectors[state]
+
             self.sifat_editor.apply(
                 embeddings,
                 filtered_letters,
@@ -713,18 +1112,37 @@ class TajweedEmbedder:
                     last_vec[self.idx_rule_start + ri] = 1.0
 
             # Secondary phonemes: pre-calculate waqf/ibtidāʾ variants per word.
-            stop_variants, start_variants = self.secondary.compute(
-                embeddings,
-                filtered_letters,
-                words_idx,
-                cross_stop,
-                cross_start,
-            )
+            if rule_result is not None:
+                stop_variants, start_variants = self.secondary.compute(
+                    embeddings,
+                    filtered_letters,
+                    words_idx,
+                    cross_stop,
+                    cross_start,
+                    rule_result=rule_result,
+                    profile=self._profile,
+                    hints=None,
+                    sura=sura_val,
+                    ayah=ayah_val,
+                )
+            else:
+                stop_variants, start_variants = self.secondary.compute(
+                    embeddings,
+                    filtered_letters,
+                    words_idx,
+                    cross_stop,
+                    cross_start,
+                )
             return TajweedEmbedding(
                 embeddings,
                 words=[(w[0], w[-1]) for w in words_idx],
                 stop_variants=stop_variants,
                 start_variants=start_variants,
+                riwayah=self.riwayah,
+                layout_version=self.layout_version,
+                madd_policy=self.madd_policy,
+                optional_faces=rule_result.optional_faces if rule_result is not None else {},
+                rule_metadata=rule_result.rule_metadata if rule_result is not None else {},
             )
 
         # Determine control path
@@ -733,11 +1151,31 @@ class TajweedEmbedder:
             if sura_key not in self.quran:
                 raise ValueError(f"Sura {sura_key} not found in quran.json")
             ayat_map = self.quran[sura_key]
-            result = TajweedEmbedding()
+            result = TajweedEmbedding(
+                riwayah=self.riwayah,
+                layout_version=self.layout_version,
+                madd_policy=self.madd_policy,
+            )
+            pending_cross_start = None
+            pending_haraka_overrides = None
             for a_num in sorted(ayat_map.keys(), key=int):
                 text = ayat_map[a_num]
+                rr = (
+                    self._rule_result_for_ayah(
+                        sura,
+                        int(a_num),
+                        text,
+                        extra_cross_start=pending_cross_start,
+                        extra_haraka_overrides=pending_haraka_overrides,
+                    )
+                    if not self._is_legacy_hafs
+                    else None
+                )
+                if rr is not None:
+                    pending_cross_start = set(rr.next_cross_start or ())
+                    pending_haraka_overrides = dict(rr.next_haraka_overrides or {})
                 result.extend_segment(
-                    _embed_segment(text, sura, int(a_num), True, True)
+                    _embed_segment(text, sura, int(a_num), True, True, rule_result=rr)
                 )
             return result
 
@@ -782,9 +1220,19 @@ class TajweedEmbedder:
                     add_end_pause=False,
                 )
             raw_to_filtered, _ = self._raw_to_filtered_map(full_chars)
-            rule_flags_full, cross_stop_full, cross_start_full = (
-                self.tajweed_rules.apply_rule_spans_ex(sura, ayah, full_chars)
+            full_rr = (
+                self._rule_result_for_ayah(sura, ayah, full_text)
+                if not self._is_legacy_hafs
+                else None
             )
+            if full_rr is not None:
+                rule_flags_full = full_rr.flags
+                cross_stop_full = {}
+                cross_start_full = {}
+            else:
+                rule_flags_full, cross_stop_full, cross_start_full = (
+                    self.tajweed_rules.apply_rule_spans_ex(sura, ayah, full_chars)
+                )
             sub_filtered_indices: List[int] = []
             last_idx = None
             for raw_idx in range(start_raw, end_raw):
@@ -797,6 +1245,16 @@ class TajweedEmbedder:
                     if f_idx >= 0 and f_idx != last_idx:
                         sub_filtered_indices.append(f_idx)
                         last_idx = f_idx
+            if full_rr is not None:
+                rule_result_sub = self._slice_rule_result(full_rr, sub_filtered_indices)
+                return _embed_segment(
+                    self.get_text(sura, ayah, subtext),
+                    sura,
+                    ayah,
+                    apply_rules=False,
+                    add_end_pause=False,
+                    rule_result=rule_result_sub,
+                )
             rule_flags_sub = [rule_flags_full[i] for i in sub_filtered_indices]
             remap = {old: new for new, old in enumerate(sub_filtered_indices)}
             cross_stop_sub = {
@@ -829,9 +1287,29 @@ class TajweedEmbedder:
             if str(a_num) not in ayat_map:
                 raise ValueError(f"Ayah {sura}:{a_num} not found in quran.json")
 
-        result = TajweedEmbedding()
+        result = TajweedEmbedding(
+            riwayah=self.riwayah,
+            layout_version=self.layout_version,
+            madd_policy=self.madd_policy,
+        )
+        pending_cross_start = None
+        pending_haraka_overrides = None
         for a_num in range(start, end + 1):
             current_text = self.get_text(sura, a_num, subtext if a_num == start else None)
+            rr = (
+                self._rule_result_for_ayah(
+                    sura,
+                    a_num,
+                    current_text,
+                    extra_cross_start=pending_cross_start,
+                    extra_haraka_overrides=pending_haraka_overrides,
+                )
+                if (not self._is_legacy_hafs and subtext is None)
+                else None
+            )
+            if rr is not None:
+                pending_cross_start = set(rr.next_cross_start or ())
+                pending_haraka_overrides = dict(rr.next_haraka_overrides or {})
             result.extend_segment(
                 _embed_segment(
                     current_text,
@@ -839,6 +1317,7 @@ class TajweedEmbedder:
                     a_num,
                     apply_rules=True,
                     add_end_pause=(subtext is None),
+                    rule_result=rr,
                 )
             )
             if subtext is not None:

@@ -10,17 +10,15 @@ letter/rule alignment outranks new features.
 
 ## Near-term (v2.1.x)
 
-### P0 — Packaging & data integrity (quick win, S–M)
-- `quran.json` (1.4 MB) and `tajweed.rules.json` (8.9 MB) are gitignored and excluded from
-  `[tool.setuptools.package-data]`; every fresh install triggers
-  `TajweedEmbedder._ensure_data_ready()` → tanzil.net download + `subprocess.run()` of
-  `rules_gen/tajweed_classifier.py`, writing into the installed package dir (breaks on
-  read-only site-packages, offline CI, and is a supply-chain risk).
-- Fix: commit the generated JSONs (or ship as wheel data), record sha256 in a
-  `data/MANIFEST.json`, verify in `_load_json()`. Remove network + subprocess from the
-  constructor entirely; keep regeneration as an explicit command
-  (`python -m tajweed_embeddings.rules_gen`) that imports the classifier instead of
-  shelling out. Add `TajweedEmbedder(data_dir=...)` for overrides (also unlocks riwāyah packs).
+### P0 — Packaging & data integrity (completed in v2.2/v2.3)
+- Packaged data now ships inside the package: `quran.json`, `tajweed.rules.json`, `data/hafs/`
+  and `data/riwayat/` (packs, overlays, profiles, manifest, sources) are read-only at runtime.
+  `TajweedEmbedder()` performs no network access, subprocess execution, or writes during
+  construction or embedding, and works from read-only site-packages and offline CI.
+- Regeneration is explicit developer/build tooling run before release
+  (`rules_gen/tajweed_classifier.py`, `scripts/build_hafs_packs.py`,
+  `scripts/build_riwayat_packs.py`, `scripts/build_riwayat_overlays.py`, plus the `--check`
+  verifiers). `TajweedEmbedder(data_dir=...)` supports data overrides.
 
 ### P0 — Rule-span validation vs. authoritative sources (deep work, M)
 - Fold in TODO.md's known doubts (Sūrah 2 first ~50 indices): clustered `madd_6` at ~20–24,
@@ -109,11 +107,13 @@ letter/rule alignment outranks new features.
 
 ## Long-term (v3+)
 
-### P2 — Riwāyāt beyond Ḥafṣ ʿan ʿĀṣim (L, multi-month)
-- `TajweedEmbedder(riwayah="hafs")` with pluggable data packs: per-riwāyah muṣḥaf text
-  (Warsh/Qālūn from Tanzil or QUL), re-derived rule trees (`rules_gen/rule_trees/*.json` are
-  Ḥafṣ-specific), rulings overlays (imāla, taqlīl, naql, ṣilat mīm al-jamʿ, madd policy).
-  Depends on: data-driven rulings, madd policy, packaging rework. Start with Warsh.
+### P2 — Riwāyāt beyond Ḥafṣ ʿan ʿĀṣim (v2.3 bounded support shipped)
+- v2.3.0 ships all 20 canonical riwayat: 8 full Uthmani text packs (Hafs legacy + 7 extended
+  packs: Shubah, Warsh, Qalun, Bazzi, Qunbul, Duri Abu Amr, Susi) and 12 rule-profile /
+  farsh overlays on the Hafs base, all packaged offline with profiles, sources and manifest.
+- Still deferred: independent full Uthmani texts with full farsh parity for the 12 overlay
+  riwayat (requires properly licensed source texts and re-derived rule trees), full waqf-on-hamza,
+  full farsh/idghām/imala/yāʾāt catalogs, and scholarly sign-off.
 
 ### P2 — Scholarly validation program (L, ongoing)
 - Review of generated spans + secondary variants by ijāzah holders; sample-based sign-off per
@@ -138,3 +138,14 @@ letter/rule alignment outranks new features.
 | 3 | Golden snapshots + property tests | Locks correctness before feature work |
 | 4 | CI/typing/semver | Cheap now, expensive after v2 adoption |
 | 5 | Rawm/ishmām + data-driven rulings | Completes waqf model; unblocks riwāyāt |
+
+
+---
+
+## v2.3.0 — 20 canonical riwayat of the 10 qira'at (shipped)
+
+- Hafs legacy default remains bit-identical (86 dims / 23 rules, `hafs-legacy-1`).
+- Extended `riwayat-extended-20` layout (97 dims / 34 rules) and profile-driven rule engine for all 20 riwayat.
+- 8 full packs (`hafs` + 7 extended normalized Uthmani packs) and 12 rule-profile/farsh overlays (Hafs/Kufi numbering, materialized word ops, curated rule ops, optional khulf faces).
+- Offline/read-only data loading (`data/hafs/*.json.gz`, `data/riwayat/...`), `data_dir` override, manifest/hash verification, `scripts/verify_riwayat_packs.py`.
+- Open/deferred: full Hamza/Hisham waqf on hamza, rawm/ishmam stop styles, full farsh/idgham/imala/muqattaat-length/ya'at catalogs, ha al-sakt and Kisa'i ha al-ta'nith stop rules, scholarly/legal review.

@@ -3,7 +3,9 @@
 <!-- GitHub Actions Tests -->
 [![Test Status](https://github.com/tarekeldeeb/tajweed-embeddings/actions/workflows/tests.yml/badge.svg)](https://github.com/tarekeldeeb/tajweed-embeddings/actions/workflows/tests.yml)
 
-Tajwīd-aware embedding engine for the Qur'ān (Uthmānī script, riwāyat Ḥafṣ). Every letter becomes an 86-dimensional vector encoding the letter, its haraka, pause mark, ṣifāt and tajwīd rules. Primary vectors describe continuous recitation (waṣl), and every word also carries pre-computed stop (waqf) and start (ibtidāʾ) variants. Includes a CLI for inspection and a pytest suite.
+Tajwīd-aware embedding engine for the Qur'ān (Uthmānī script). The default riwāyah is Ḥafṣ ʿan ʿĀṣim, whose v2.2.1 output is frozen bit-for-bit at 86 dimensions / 23 rules. Version 2.3.0 adds all **20 canonical riwayat of the 10 qira'at**: 8 full Uthmani text packs (Hafs legacy + 7 extended packs: Shubah, Warsh, Qalun, al-Bazzi, Qunbul, al-Duri ʿan Abi Amr, al-Susi) and **12 rule-profile / farsh-overlay riwayat** (Hisham, Ibn Dhakwan, Khalaf ʿan Hamza, Khallad, Abu al-Harith, al-Duri ʿan al-Kisa'i, Ibn Wardan, Ibn Jammaz, Ruways, Rawh, Ishaq, Idris). The 12 overlays are not full Uthmani texts: they are built on the Hafs base text with curated/Tier-B farsh word ops, rule profiles and optional faces, using Hafs/Kufi ayah numbering. Extended-layout vectors are 97-dimensional with 34 rules (the legacy 23 + 10 new rules + `ha_kinaya_damma`).
+
+Every letter becomes a vector encoding the letter, its haraka, pause mark, ṣifāt and tajwīd rules. Primary vectors describe continuous recitation (waṣl), and every word also carries pre-computed stop (waqf) and start (ibtidāʾ) variants. Includes a CLI for inspection and a pytest suite.
 
 ---
 
@@ -15,8 +17,31 @@ Tajwīd-aware embedding engine for the Qur'ān (Uthmānī script, riwāyat Ḥaf
 - Compact 6-bit ṣifāt with contextual tafkhīm/tarqīq for rāʾ and the lām of the Divine Name, and explicit haraka states (tanwīn, shadda combos, madd, alternate sukūn).
 - Human-readable views via `encoding_to_string(style="short"|"long", secondary=...)` and approximate text reconstruction via `embedding_to_text`.
 - Similarity helpers (`compare`, `score`) for alignment/scoring workflows.
-- Self-bootstrapping data: downloads the Tanzil text and (re)generates the rule spans when they are missing or stale.
+- Offline, packaged data: the Hafs text/rules and riwayat packs/overlays ship inside the package and are loaded read-only (no network access, subprocesses, or writes at runtime).
 - CLI (`tajweed-embeddings`) and a pytest suite.
+
+## Riwayat (20 canonical riwayat of the 10 qira'at)
+
+```python
+from tajweed_embeddings import TajweedEmbedder, available_riwayat, get_riwayah_info
+
+print(available_riwayat())                  # 20 canonical ids
+emb = TajweedEmbedder()                      # default Hafs legacy: 86-dim / 23 rules
+warsh = TajweedEmbedder("warsh")             # extended layout: 97-dim / 34 rules
+emb2 = TajweedEmbedder("hafs", data_dir="/path/to/data")  # offline data override
+emb2.available_riwayat()                      # classmethod
+emb2.madd_count("madd_munfasil", 4)           # validated policy count
+warsh.riwayah_ayahs_for_hafs(2, 13)           # full-pack local ayah mapping
+info = get_riwayah_info("warsh")              # profile + manifest metadata
+```
+
+* **Full text packs (8):** `hafs` (legacy frozen layout), `shubah`, `warsh`, `qalun`, `bazzi`, `qunbul`, `duri_abu_amr`, `susi`. Full packs store normalized Uthmani text, local ayah numbering and hints, and expose `riwayah_ayahs_for_hafs` / `hafs_ayahs_for`.
+* **Rule-profile / farsh overlays (12):** `hisham`, `ibn_dhakwan`, `khalaf_an_hamza`, `khallad`, `abu_al_harith`, `duri_kisai`, `ibn_wardan`, `ibn_jammaz`, `ruways`, `rawh`, `ishaq`, `idris`. Overlays use Hafs/Kufi ayah references (`ayah_numbering="hafs"`), materialized word operations for farsh, curated rule ops, optional/khulf faces metadata, and the same profile-driven rule engine.
+* **Layouts:** Hafs keeps `hafs-legacy-1` (86 dims, 23 rules, sorted names, frozen output). All non-Hafs riwayat use `riwayat-extended-20` (97 dims, 34 rules): legacy 23 in the same order + `madd_badal`, `silat_mim_jam`, `naql`, `hamza_ibdal`, `idghaam_kabeer`, `taqlil`, `lam_taghliz`, `sakt`, `ha_kinaya_sukun`, `idkhal`, `ha_kinaya_damma`. `embedding.optional_faces` and `embedding.rule_metadata` carry khulf/base-face metadata; no optional face is asserted mandatory.
+* **CLI:** `tajweed-embeddings --list-riwayat` lists the 20 ids with qira'ah, support level, ayah count and text source; `--riwayah` selects a riwayah/alias/Arabic name; `--sura` is required unless listing.
+* **Data & licensing:** packaged data is offline/read-only friendly (Hafs gz packs with sha256 verification; lazy packs/overlays), with `data/riwayat/MANIFEST.json`, `NOTICE.md`, `sources.json`, `profiles.json` and `curated_ops.json`. Quranpedia derived normalized texts and the Qiraat Dataset (CC BY 4.0, modified representation) are credited in `NOTICE.md`; no raw dumps, unlicensed texts, or external APIs are bundled. Legal and scholarly review have not been completed.
+* **Limitations / deferred:** full Hamza/Hisham waqf-on-hamza wajh, general rawm/ishmām stop styles, full farsh/idgham/imala/muqattaat-length catalogs, full yāʾāt/iḍāfa catalogs, hāʾ al-sakt stop additions, Kisa'i hāʾ al-taʾnīth stop rules, and scholarly sign-off remain deferred (see profiles' `deferred_rules`/`limitations`). Each profile's `supported_rules` lists the rules emitted by the implemented engine/profile features; deferred features are documented separately and are not claimed as supported. Overlays are not full Uthmani texts.
+* **Frozen Hafs legacy observations:** the default Hafs path is kept bit-identical to v2.2.1, so a few legacy limitations are intentionally frozen rather than changed: (a) tatweel `ـ` splits words in the legacy Hafs tokenization (e.g. 2:62 `وٱلصٰب` + `ٔين`, 2:86 `بٱل` + `ٔاخرة`, 10:51 `ءال` + `ٰٔن`; 811 tokens/812 tatweel chars), while extended riwayat use single-word segmentation; (b) Hafs primary vectors omit madd flags on hāʾ al-kināya ṣila glyphs (1,840 sughra `ۥ`/`ۦ` without `madd_2`, 77 kubra without `madd_munfasil`; stop silencing is correct), while extended riwayat emit them; (c) Hafs omits the `hamzat_wasl` rule bit on 220/220 ayah-initial `ٱ` primary vectors (start variants are correct), while extended riwayat flag them; (d) Hafs 2:86 `أُو۟لَٰٓئِكَ` silent wāw also carries `madd_2` (low legacy observation). Extended 19 riwayat start variants re-evaluate contextual ṣifāt after hamzat-waṣl vocalization (e.g. `ٱرْ...` with kasra gives tarqīq rāʾ). Madd farq (10:51) remains out-of-MVP/known limitation: Hafs legacy has its data-backed `madd_6` on the first alif, while the 19 extended riwayat use `madd_2`/`madd_badal` there.
 
 ## Embedding Layout (dim 86)
 
@@ -55,7 +80,7 @@ Offsets are exposed as `emb.idx_haraka_start`, `emb.idx_pause_start`, `emb.idx_s
 
 ## Install
 
-Requires Python ≥ 3.10. The only runtime dependency is `numpy`. `requests`/`tqdm` are used for data regeneration when installed, but are optional.
+Requires Python ≥ 3.10. The only runtime dependency is `numpy`; all data is packaged and loaded offline. Optional build/developer tooling (not needed at runtime) may use `requests`/`tqdm`.
 
 ```bash
 pip install tajweed-embeddings
@@ -70,7 +95,7 @@ python3 -m pip install "git+https://github.com/tarekeldeeb/tajweed-embeddings.gi
 ```python
 from tajweed_embeddings import TajweedEmbedder
 
-emb = TajweedEmbedder()          # first run downloads/generates data (see "Data + Regeneration")
+emb = TajweedEmbedder()          # uses packaged data offline (see "Data + Regeneration")
 
 vecs = emb.text_to_embedding(1, 1)              # sūrah 1, āyah 1 → TajweedEmbedding
 whole = emb.text_to_embedding(112)              # a whole sūrah
@@ -378,14 +403,16 @@ print(vecs.word_index_of(10))           # 2: vector 10 belongs to word 2
 |---|---|
 | `data/sifat.json` | Packaged. Per-letter ṣifāt; its keys also define the letter slice. |
 | `rules_gen/rule_trees/*.json` | Packaged. Start/end decision trees, one pair per span rule. |
-| `rules_gen/output/quran-uthmani.txt` | Downloaded from Tanzil (Uthmānī text with marks). |
-| `data/quran.json` | Generated from the Tanzil text (`util/tanzil_to_json.py`). |
-| `data/tajweed.rules.json`, `data/tajweed.rules.version` | Generated by `rules_gen/tajweed_classifier.py`. |
+| `rules_gen/output/quran-uthmani.txt` | Build-time source snapshot from Tanzil (Uthmānī text with marks); not fetched at runtime. |
+| `data/quran.json` | Generated at build time from the Tanzil text (`util/tanzil_to_json.py`) and packaged. |
+| `data/tajweed.rules.json`, `data/tajweed.rules.version` | Generated at build time by `rules_gen/tajweed_classifier.py` and packaged. |
+| `data/hafs/` | Packaged Hafs gzip data (Qur'ān and rule spans) with sha256 verification. |
+| `data/riwayat/` | Packaged full riwayat packs, overlay profiles/word-ops, manifest, sources and notices (offline, read-only). |
 
-`TajweedEmbedder()` prepares its data on construction. It regenerates `tajweed.rules.json` when the file is missing or invalid, when its `.version` stamp differs from `TajweedEmbedder.RULES_DATA_VERSION` (currently `wasl-4`), or when the cached Tanzil text is missing (the text is downloaded first). It rebuilds `quran.json` from the cached text when that file is missing or invalid. Upgrading to a release with new rule logic therefore rebuilds stale spans automatically. To force a rebuild, delete `data/tajweed.rules.json` or its `.version` stamp.
+`TajweedEmbedder()` verifies that the packaged data files exist and loads them read-only. It performs no network access, subprocess execution, or writes during construction or embedding. Build-time regeneration (Tanzil → `quran.json`, rule spans, Hafs/riwayat packs and overlays) is explicit developer tooling run before a release: `rules_gen/tajweed_classifier.py`, `scripts/build_hafs_packs.py`, `scripts/build_riwayat_packs.py`, `scripts/build_riwayat_overlays.py`, and the `--check` verifiers.
 
-- All of these files live inside the installed package, so that directory must be writable. Network access is only needed when the Tanzil text has to be downloaded (normally the first run). The classifier then runs over all āyāt, using every CPU core.
-- `requests` and `tqdm` are used when installed. Without them, the download falls back to `urllib` and the classifier runs without a progress bar.
+- All data files live inside the installed package and are read-only at runtime; the installed package directory does not need to be writable. No network access is required.
+- `requests`/`tqdm` are optional developer/build-time tools; the runtime only needs `numpy`.
 - Spans are labeled in continuous recitation. Each āyah is classified with the next āyah appended (across sūrah boundaries, and the last āyah wraps to the first), and the result is clipped to the āyah. A span that crosses into the next āyah is marked `"continues": true`, and its carried-over tail in the next āyah is marked `"continued": true`. The embedder uses these flags to build cross-āyah stop/start variants.
 - After classification, spans are post-processed: madd is removed from muqaṭṭaʿāt, munfaṣil → muttaṣil when the hamza is in the same word, competing madd rules on the same letters are resolved by priority, tanwīn-fatḥ seats are marked silent, ikhfāʾ / ghunnah_tafkheem / ikhfāʾ shafawī are filtered by their trigger letter, the natural madd of لفظ الجلالة (الله and its prefixed forms, including ٱللَّهُمَّ) is marked `madd_2` on the second lām because its alif is unwritten in the Uthmani rasm, and among the muqaṭṭaʿāt letters ح ي ط ه ر carry `madd_2` (2 counts) while the rest keep `madd_6` and the alif is not lengthened.
 - Schema: `[{"surah": 2, "ayah": 8, "annotations": [{"rule": "idghaam_ghunnah", "start": 0, "end": 2, "continued": true}, ...]}, ...]`. `start`/`end` are codepoint offsets into the āyah text.
@@ -399,7 +426,7 @@ python3 -m pip install -e ".[test]"
 pytest -q
 ```
 
-The suite runs against the generated data, so the first run downloads and generates it. CI (GitHub Actions) runs Pylint (`--fail-under=8.5`) and pytest on Python 3.10–3.12.
+The suite runs fully offline against the packaged data; no first-run download or generation is performed. CI (GitHub Actions) runs Pylint (`--fail-under=8.5`) and pytest on Python 3.10–3.12.
 
 ## Project Layout
 
@@ -407,8 +434,8 @@ The suite runs against the generated data, so the first run downloads and genera
 src/tajweed_embeddings/
   embedder/    TajweedEmbedder, TajweedEmbedding, the CLI, and the letter/haraka/ṣifāt/rule/secondary helpers
   rules_gen/   tajweed_classifier.py and rule_trees/ (rule-span generator)
-  util/        Tanzil download, text normalization, Tanzil → quran.json
-  data/        sifat.json (+ generated quran.json, tajweed.rules.json)
+  util/        build-time Tanzil helpers, text normalization, Tanzil → quran.json
+  data/        sifat.json, packaged quran/rules, hafs/ and riwayat/ packs
 scripts/ctc_train_sketch.py   CTC training sketch (Whisper encoder + CTC head; needs torch, transformers, torchaudio)
 test/                         pytest suite
 ROADMAP.md                    planned work

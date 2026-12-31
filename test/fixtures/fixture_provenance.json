@@ -1,0 +1,997 @@
+{
+  "schema": "tajweed-riwayat-fixture-provenance-1",
+  "generated_at": "2026-12-31",
+  "notes": "M-series/S-series acceptance fixture provenance; local ayah mappings computed from packaged full-pack mapping; overlays use Hafs identity; verify_from_data marks Medium/conflict-adjusted items.",
+  "fixtures": [
+    {
+      "id": "M1",
+      "sura": 2,
+      "hafs_ayah": 9,
+      "local_ayah": {
+        "warsh": [
+          8
+        ],
+        "qalun": [
+          8
+        ],
+        "bazzi": [
+          8
+        ],
+        "qunbul": [
+          8
+        ],
+        "duri_abu_amr": [
+          8
+        ],
+        "susi": [
+          8
+        ]
+      },
+      "overlay_ayah": 9,
+      "locator": "warsh: ءَامَنُوا۟ word, alif after hamza",
+      "expected": "madd_badal+madd_2 on alif; other 19 none; 2:184 ٱلْقُرْءَانُ exception no badal",
+      "confidence": "high",
+      "source": "Q2 2:9/2:185; QD1; raw pack markers",
+      "verify_from_data": false
+    },
+    {
+      "id": "M2",
+      "sura": 2,
+      "hafs_ayah": 13,
+      "local_ayah": {
+        "warsh": [
+          12
+        ],
+        "qalun": [
+          12
+        ],
+        "bazzi": [
+          12
+        ],
+        "qunbul": [
+          12
+        ],
+        "duri_abu_amr": [
+          12
+        ],
+        "susi": [
+          12
+        ]
+      },
+      "overlay_ayah": 13,
+      "locator": "all 20: كَمَآ final alif",
+      "expected": "madd_munfasil on final alif; Warsh local 2:12 stop reverts to madd_2",
+      "confidence": "high",
+      "source": "Q2 2:13; QD1; architecture §3.3",
+      "verify_from_data": false
+    },
+    {
+      "id": "M2b",
+      "sura": 2,
+      "hafs_ayah": 5,
+      "local_ayah": {
+        "warsh": [
+          4
+        ],
+        "qalun": [
+          4
+        ],
+        "bazzi": [
+          4
+        ],
+        "qunbul": [
+          4
+        ],
+        "duri_abu_amr": [
+          4
+        ],
+        "susi": [
+          4
+        ]
+      },
+      "overlay_ayah": 5,
+      "locator": "all 20: أُو۟لَـٰٓئِكَ carrier",
+      "expected": "madd_muttasil on long-ā carrier; no munfasil",
+      "confidence": "high",
+      "source": "Q2 2:5",
+      "verify_from_data": false
+    },
+    {
+      "id": "M3",
+      "sura": 1,
+      "hafs_ayah": 7,
+      "local_ayah": {
+        "warsh": [
+          6,
+          7
+        ],
+        "qalun": [
+          6,
+          7
+        ],
+        "duri_abu_amr": [
+          6,
+          7
+        ],
+        "susi": [
+          6,
+          7
+        ]
+      },
+      "overlay_ayah": 7,
+      "locator": "1:7 first عَلَيْهِمْ / 2:6 عَلَيْهِمْ",
+      "expected": "Bazzi/Qunbul & Abu Ja'far overlays silat_mim_jam + madd_2 on mim; Warsh 2:6 madd_munfasil; Qalun optional faces; 2:216 none",
+      "confidence": "high",
+      "source": "Q2 1:7/2:6; raw packs",
+      "verify_from_data": false
+    },
+    {
+      "id": "M4",
+      "sura": 23,
+      "hafs_ayah": 1,
+      "local_ayah": {},
+      "overlay_ayah": 1,
+      "locator": "warsh: قَدَ د fatha; أَفْلَحَ hamza zero+silent; both naql",
+      "expected": "naql only Warsh; stop/start restores d sukun / hamza fatha",
+      "confidence": "high",
+      "source": "Q2 23:1; Q1 raw naql hint",
+      "verify_from_data": false
+    },
+    {
+      "id": "M5",
+      "sura": 2,
+      "hafs_ayah": 3,
+      "local_ayah": {
+        "warsh": [
+          2
+        ],
+        "qalun": [
+          2
+        ],
+        "bazzi": [
+          2
+        ],
+        "qunbul": [
+          2
+        ],
+        "duri_abu_amr": [
+          2
+        ],
+        "susi": [
+          2
+        ]
+      },
+      "overlay_ayah": 3,
+      "locator": "warsh/susi: يُومِنُونَ letter و; Abu Ja'far overlay materialized",
+      "expected": "hamza_ibdal + madd_2 on waw carrier; Warsh 79:41 exception keeps hamza; Susi 79:41 ibdal+taqlil",
+      "confidence": "high",
+      "source": "Q2 2:3; raw packs 2:3/79:41",
+      "verify_from_data": false
+    },
+    {
+      "id": "M6",
+      "sura": 2,
+      "hafs_ayah": 6,
+      "local_ayah": {
+        "warsh": [
+          5
+        ],
+        "qalun": [
+          5
+        ],
+        "bazzi": [
+          5
+        ],
+        "qunbul": [
+          5
+        ],
+        "duri_abu_amr": [
+          5
+        ],
+        "susi": [
+          5
+        ]
+      },
+      "overlay_ayah": 6,
+      "locator": "2:6 second hamza; 41:44 second hamza; 3:81; 1:1 negative",
+      "expected": "Qalun/Duri/Susi/Abu Jafar tashil+idkhal; Bazzi/Qunbul/Ruways tashil; Warsh base ibdal_single+madd_6; Hisham base idkhal + faces; tahqiq others",
+      "confidence": "high",
+      "source": "Q2 2:6/41:44; QD1; raw hints",
+      "verify_from_data": false
+    },
+    {
+      "id": "M7",
+      "sura": 18,
+      "hafs_ayah": 1,
+      "local_ayah": {},
+      "overlay_ayah": 1,
+      "locator": "18:1 عِوَجًا before قَيِّمًا; 83:14 بَلْ رَانَ; 75:27 مَنْ رَاقٍ; 36:52",
+      "expected": "non-Hafs: ikhfa at 18:1, idghaam_no_ghunnah on ل 83:14 and ن 75:27; no sakt/pause6 at four places; Hafs pause6 frozen",
+      "confidence": "high",
+      "source": "Q2 18:1/36:52/75:27/83:14",
+      "verify_from_data": false
+    },
+    {
+      "id": "M8",
+      "sura": 1,
+      "hafs_ayah": 3,
+      "local_ayah": {
+        "warsh": [
+          2
+        ],
+        "qalun": [
+          2
+        ],
+        "duri_abu_amr": [
+          2
+        ],
+        "susi": [
+          2
+        ]
+      },
+      "overlay_ayah": 3,
+      "locator": "susi: ٱلرَّحِيمِ مَّلِكِ across 1:3→1:4 (local 1:2→1:3); 2:77 يَعْلَمُ مَا; 2:2 فِيهِ هُدًى",
+      "expected": "idghaam_kabeer on source final letter with haraka zero; target shadda; stop/start undo",
+      "confidence": "high",
+      "source": "Q2; raw Susi pack hints",
+      "verify_from_data": false
+    },
+    {
+      "id": "M9",
+      "sura": 11,
+      "hafs_ayah": 41,
+      "local_ayah": {},
+      "overlay_ayah": 41,
+      "locator": "11:41 مَجْرَىٰهَا carrier; 2:2 هُدًى; 114:1 ٱلنَّاسِ; 17:72 أَعْمَىٰ; 83:14 رَانَ; 33:53 إِنَاهُ",
+      "expected": "Warsh taqlil; Hamza/Kisai/Khalaf imala; Duri imala; Susi base taqlil conflict; 114:1 Duri only imala; 83:14 seven imala",
+      "confidence": "high",
+      "source": "Q2 §2.8.2; raw hints; conflict register",
+      "verify_from_data": true
+    },
+    {
+      "id": "M10",
+      "sura": 4,
+      "hafs_ayah": 35,
+      "local_ayah": {},
+      "overlay_ayah": 35,
+      "locator": "warsh 4:35 خَبِيرًا rā; 2:124 إِبْرَٰهِيمَ; 2:2 ٱلصَّلَوٰةَ; 2:125 مُصَلًّى; 108:2 فَصَلِّ; 52:37 ٱلْمُصَيْطِرُونَ",
+      "expected": "Warsh rā tarqiq bit0 on خبيرًا/مصيطرون vs Hafs bit1; Ibrahim bit1 exception; lam_taghliz+bit1 on 2:3/2:125; none 108:2; non-Warsh none",
+      "confidence": "high",
+      "source": "Q2 4:35/2:125/52:37; sifat.json; raw 52:37",
+      "verify_from_data": true
+    },
+    {
+      "id": "M11",
+      "sura": 3,
+      "hafs_ayah": 75,
+      "local_ayah": {
+        "warsh": [
+          74
+        ],
+        "qalun": [
+          74
+        ],
+        "bazzi": [
+          74
+        ],
+        "qunbul": [
+          74
+        ],
+        "duri_abu_amr": [
+          74
+        ],
+        "susi": [
+          74
+        ]
+      },
+      "overlay_ayah": 75,
+      "locator": "3:75/4:115/25:69/39:7/7:111/24:52/20:75/99:7 ha kinaya words",
+      "expected": "curated word forms + ha_kinaya_sukun/damma flags; silah glyphs; Hafs legacy 3:75 silah4-5 and 25:69 silah2",
+      "confidence": "high",
+      "source": "Q2 §2.9; QD1; curated ops",
+      "verify_from_data": true
+    },
+    {
+      "id": "M12",
+      "sura": 3,
+      "hafs_ayah": 81,
+      "local_ayah": {
+        "warsh": [
+          80
+        ],
+        "qalun": [
+          80
+        ],
+        "bazzi": [
+          80
+        ],
+        "qunbul": [
+          80
+        ],
+        "duri_abu_amr": [
+          80
+        ],
+        "susi": [
+          80
+        ]
+      },
+      "overlay_ayah": 81,
+      "locator": "3:81 وَأَخَذْتُمْ; 68:1 ن; 67:3 هَلْ تَرَىٰ; 36:1 يس; 2:125 وَإِذْ جَعَلْنَا",
+      "expected": "3:81 idghaam_mutajanisayn 16/20 except Hafs/Ruways/Bazzi/Qunbul; 68:1 idghaam_ghunnah groups; 67:3 lam→ta + imala groups; 36:1 sin→waw groups; 2:125 dhal→jim Duri/Susi/Hisham",
+      "confidence": "high",
+      "source": "Q2 3:81/68:1/67:3/36:1/2:125; eshia",
+      "verify_from_data": true
+    },
+    {
+      "id": "M13",
+      "sura": 1,
+      "hafs_ayah": 4,
+      "local_ayah": {
+        "warsh": [
+          3
+        ],
+        "qalun": [
+          3
+        ],
+        "duri_abu_amr": [
+          3
+        ],
+        "susi": [
+          3
+        ]
+      },
+      "overlay_ayah": 4,
+      "locator": "1:4 مَٰلِكِ/مَلِكِ; 2:125 وَٱتَّخِذُوا۟/إِبْرَٰهَامَ/بَيْتِى",
+      "expected": "8 readers mālik, 12 malik; 2:125 kha fatha 4, kasra 16; Ibrahim Ibn Amir both; bayti splits",
+      "confidence": "high",
+      "source": "Q2 1:4/2:125; full pack text; QD1",
+      "verify_from_data": false
+    },
+    {
+      "id": "M15",
+      "sura": 2,
+      "hafs_ayah": 13,
+      "local_ayah": {
+        "warsh": [
+          12
+        ],
+        "qalun": [
+          12
+        ],
+        "bazzi": [
+          12
+        ],
+        "qunbul": [
+          12
+        ],
+        "duri_abu_amr": [
+          12
+        ],
+        "susi": [
+          12
+        ]
+      },
+      "overlay_ayah": 13,
+      "locator": "all 20: madd policy table & carrier flags",
+      "expected": "policies per table; madd_count validates wajh; 2:5 not munfasil, 2:13 not muttasil",
+      "confidence": "high",
+      "source": "research §2.2.1; architecture §1.4",
+      "verify_from_data": false
+    },
+    {
+      "id": "M16",
+      "sura": 1,
+      "hafs_ayah": 7,
+      "local_ayah": {
+        "warsh": [
+          6,
+          7
+        ],
+        "qalun": [
+          6,
+          7
+        ],
+        "duri_abu_amr": [
+          6,
+          7
+        ],
+        "susi": [
+          6,
+          7
+        ]
+      },
+      "overlay_ayah": 7,
+      "locator": "Abu Ja'far overlays 1:7/2:6/2:216",
+      "expected": "silat_mim_jam+madd_2 on mim 1:7/2:6; none 2:216",
+      "confidence": "high",
+      "source": "Q2; profile features",
+      "verify_from_data": false
+    },
+    {
+      "id": "M17",
+      "sura": 10,
+      "hafs_ayah": 15,
+      "local_ayah": {},
+      "overlay_ayah": 15,
+      "locator": "Abu Ja'far 10:15 بِقُرْءَانٍ غَيْرِ; 11:103 لِمَنْ خَافَ; 20:100/101 وِزْرًا خَالِدِينَ",
+      "expected": "ikhfa on source before ghayn/kha with ikhfa_target metadata; other 19 izhar; exceptions 4:135/17:51/5:3",
+      "confidence": "high",
+      "source": "Q2 10:15/11:103; research §2.14",
+      "verify_from_data": false
+    },
+    {
+      "id": "M18",
+      "sura": 2,
+      "hafs_ayah": 1,
+      "local_ayah": {},
+      "overlay_ayah": 1,
+      "locator": "Abu Ja'far 2:1/10:1/19:1/20:1/36:1/68:1 muqattaat",
+      "expected": "sakt on each muqattaat letter + sakt_kind=muqattaat; no sakt at 4 Hafs positions",
+      "confidence": "high",
+      "source": "Q2; eshia p.963",
+      "verify_from_data": false
+    },
+    {
+      "id": "M19",
+      "sura": 2,
+      "hafs_ayah": 3,
+      "local_ayah": {
+        "warsh": [
+          2
+        ],
+        "qalun": [
+          2
+        ],
+        "bazzi": [
+          2
+        ],
+        "qunbul": [
+          2
+        ],
+        "duri_abu_amr": [
+          2
+        ],
+        "susi": [
+          2
+        ]
+      },
+      "overlay_ayah": 3,
+      "locator": "Abu Ja'far overlays 2:3 يُومِنُونَ, 2:14 مُسْتَهْزُونَ, 7:44 مُوَذِّنٌ; Warsh/Susi 2:3",
+      "expected": "hamza_ibdal + madd_2 for sakin; moving ibdal flag no madd; exceptions 2:33/54:28 keep hamza; Warsh 79:41 negative",
+      "confidence": "high",
+      "source": "Q2; QD1; research C20",
+      "verify_from_data": true
+    },
+    {
+      "id": "M20",
+      "sura": 3,
+      "hafs_ayah": 75,
+      "local_ayah": {
+        "warsh": [
+          74
+        ],
+        "qalun": [
+          74
+        ],
+        "bazzi": [
+          74
+        ],
+        "qunbul": [
+          74
+        ],
+        "duri_abu_amr": [
+          74
+        ],
+        "susi": [
+          74
+        ]
+      },
+      "overlay_ayah": 75,
+      "locator": "Abu Ja'far overlays ha kinaya words 3:75/4:115/24:52/39:7/7:111/20:75/25:69",
+      "expected": "rawi splits sukun/silah; 20:75 ibdal+kasra+silah2; 25:69 no silah",
+      "confidence": "medium",
+      "source": "Q2; QD1; curated ops",
+      "verify_from_data": true
+    },
+    {
+      "id": "M21",
+      "sura": 2,
+      "hafs_ayah": 6,
+      "local_ayah": {
+        "warsh": [
+          5
+        ],
+        "qalun": [
+          5
+        ],
+        "bazzi": [
+          5
+        ],
+        "qunbul": [
+          5
+        ],
+        "duri_abu_amr": [
+          5
+        ],
+        "susi": [
+          5
+        ]
+      },
+      "overlay_ayah": 6,
+      "locator": "Khalaf 2:6/10:50/10:51/12:51 shay; Khallad optional",
+      "expected": "Khalaf sakt on word-final consonant before hamza, lām al with sakt_kind=al; shay sakt_kind=shay; Khallad base no sakin_before_hamza + optional faces",
+      "confidence": "high",
+      "source": "Q2; eshia; research §2.10",
+      "verify_from_data": true
+    },
+    {
+      "id": "M22",
+      "sura": 2,
+      "hafs_ayah": 125,
+      "local_ayah": {
+        "warsh": [
+          124
+        ],
+        "qalun": [
+          124
+        ],
+        "bazzi": [
+          124
+        ],
+        "qunbul": [
+          124
+        ],
+        "duri_abu_amr": [
+          124
+        ],
+        "susi": [
+          124
+        ]
+      },
+      "overlay_ayah": 125,
+      "locator": "Khalaf 2:125 مُصَلًّى وَعَهِدْنَا; 3:75 بِقِنطَارٍ يُؤَدِّهِ; 14:19 إِن يَشَأْ",
+      "expected": "no-ghunnah idghaam before waw/ya only Khalaf; others idghaam_ghunnah; negatives",
+      "confidence": "high",
+      "source": "Q2 2:125/3:75/14:19",
+      "verify_from_data": false
+    },
+    {
+      "id": "M23",
+      "sura": 19,
+      "hafs_ayah": 1,
+      "local_ayah": {},
+      "overlay_ayah": 1,
+      "locator": "muqattaat 10:1/19:1/20:1/36:1 imala/taqlil groups",
+      "expected": "carrier imala/taqlil per §3.8/§2.2.6; Abu Ja'far fatḥ+sakt; Hafs legacy unchanged",
+      "confidence": "medium",
+      "source": "Q2 §2.2.6; raw hints",
+      "verify_from_data": true
+    },
+    {
+      "id": "M24",
+      "sura": 10,
+      "hafs_ayah": 50,
+      "local_ayah": {},
+      "overlay_ayah": 50,
+      "locator": "Kisa'i 10:50 أَرَيْتُمْ deletion; 2:85 يَفْعَلْ ذَٰلِكَ; 2:24 لِلْكَافِرِينَ; 7:44 نَعِمْ; 52:37; 67:3; 68:1; 83:14",
+      "expected": "both Kisa'i delete second hamza; Abu al-Harith lam→dhal idgham (Duri izhar); Duri-only imala 2:24/7:44; 7:44 نعم kasra; 52:37 sad+tafkhim; 67:3 idgham+imala; 83:14 idgham+imala",
+      "confidence": "high",
+      "source": "Q2 10:50/2:85/2:24/7:44/67:3/52:37; eshia p.969",
+      "verify_from_data": true
+    },
+    {
+      "id": "M25",
+      "sura": 1,
+      "hafs_ayah": 4,
+      "local_ayah": {
+        "warsh": [
+          3
+        ],
+        "qalun": [
+          3
+        ],
+        "duri_abu_amr": [
+          3
+        ],
+        "susi": [
+          3
+        ]
+      },
+      "overlay_ayah": 4,
+      "locator": "Khalaf Ashir Ishaq/Idris 1:4; imala core; 52:37; 2:6/41:44; 68:1/3:81/83:14; 67:3; 3:75; 7:138/8:59/22:39/24:57",
+      "expected": "same core as Hamza/Kisa'i; Ishaq fixed optional face vs Idris khulf faces at four farsh sites; no default sakt 2:6",
+      "confidence": "medium",
+      "source": "Q2/QD1; eshia p.966-967",
+      "verify_from_data": true
+    },
+    {
+      "id": "M26",
+      "sura": 1,
+      "hafs_ayah": 7,
+      "local_ayah": {
+        "warsh": [
+          6,
+          7
+        ],
+        "qalun": [
+          6,
+          7
+        ],
+        "duri_abu_amr": [
+          6,
+          7
+        ],
+        "susi": [
+          6,
+          7
+        ]
+      },
+      "overlay_ayah": 7,
+      "locator": "Yaqub Ruways/Rawh 1:7; 2:6; 2:13; 75:27; 3:81; 68:1; 83:14; ha kinaya; 90:7; 99:7; 27:36/43:68",
+      "expected": "Ruways sin 1:7 / Rawh sad; ha_kinaya_damma; 2:6 Ruways tashil only; 2:13 Ruways ibdal; 75:27 ishmam Ruways only; 3:81 Rawh idgham; 68:1/83:14 idgham; 90:7 kasra; 43:68 Ruways yā retained / Rawh deleted",
+      "confidence": "high",
+      "source": "Q2; QD1; W3/W6",
+      "verify_from_data": true
+    },
+    {
+      "id": "M29",
+      "sura": 2,
+      "hafs_ayah": 1,
+      "local_ayah": {},
+      "overlay_ayah": 1,
+      "locator": "muqattaat sakt/imala groups",
+      "expected": "Abu Ja'far sakt all letters + fath; imala sets per §3.8; Hafs legacy حيطهر not applied",
+      "confidence": "high",
+      "source": "Q2 2:1/10:1/19:1/20:1/36:1; eshia p.963",
+      "verify_from_data": true
+    },
+    {
+      "id": "M30",
+      "sura": 3,
+      "hafs_ayah": 91,
+      "local_ayah": {
+        "warsh": [
+          90
+        ],
+        "qalun": [
+          90
+        ],
+        "bazzi": [
+          90
+        ],
+        "qunbul": [
+          90
+        ],
+        "duri_abu_amr": [
+          90
+        ],
+        "susi": [
+          90
+        ]
+      },
+      "overlay_ayah": 91,
+      "locator": "overlays 3:91/4:18/5:53/7:138/8:59/22:39/24:57/33:53/9:109/2:184-185/10:50/25:69/90:7/99:7",
+      "expected": "farsh batch via Tier B + curated ops; rawi splits; optional khulf faces; every overlay differs from Hafs on at least one fixture",
+      "confidence": "medium",
+      "source": "QD1 Tier B; Q2; curated_ops.json",
+      "verify_from_data": true
+    },
+    {
+      "id": "S-01",
+      "sura": 2,
+      "hafs_ayah": 13,
+      "local_ayah": {
+        "warsh": [
+          12
+        ],
+        "qalun": [
+          12
+        ],
+        "bazzi": [
+          12
+        ],
+        "qunbul": [
+          12
+        ],
+        "duri_abu_amr": [
+          12
+        ],
+        "susi": [
+          12
+        ]
+      },
+      "overlay_ayah": 13,
+      "locator": "Warsh 2:13 local 2:12 كَمَا stop",
+      "expected": "madd_munfasil removed -> madd_2 at stop",
+      "confidence": "high",
+      "source": "Q2 2:13; architecture §4",
+      "verify_from_data": false
+    },
+    {
+      "id": "S-02",
+      "sura": 23,
+      "hafs_ayah": 1,
+      "local_ayah": {},
+      "overlay_ayah": 1,
+      "locator": "Warsh 23:1 stop قَدَ / start أَفْلَحَ",
+      "expected": "stop restores d sukun and clears naql; start restores hamza fatha and clears silent/naql",
+      "confidence": "high",
+      "source": "Q2 23:1",
+      "verify_from_data": false
+    },
+    {
+      "id": "S-03",
+      "sura": 1,
+      "hafs_ayah": 3,
+      "local_ayah": {
+        "warsh": [
+          2
+        ],
+        "qalun": [
+          2
+        ],
+        "duri_abu_amr": [
+          2
+        ],
+        "susi": [
+          2
+        ]
+      },
+      "overlay_ayah": 3,
+      "locator": "Susi local 1:2→1:3 stop/start; 2:77",
+      "expected": "stop clears idghaam_kabeer and restores source vowel; start drops target shadda",
+      "confidence": "high",
+      "source": "Q2; raw Susi pack",
+      "verify_from_data": false
+    },
+    {
+      "id": "S-04",
+      "sura": 2,
+      "hafs_ayah": 2,
+      "local_ayah": {
+        "warsh": [
+          1
+        ],
+        "qalun": [
+          1
+        ],
+        "bazzi": [
+          1
+        ],
+        "qunbul": [
+          1
+        ],
+        "duri_abu_amr": [
+          1
+        ],
+        "susi": [
+          1
+        ]
+      },
+      "overlay_ayah": 2,
+      "locator": "2:2/25:69 stop hā silah/silah mim; Susi 2:2 kabeer",
+      "expected": "hā silah glyph silenced, madd flags cleared, Susi kabeer flag cleared",
+      "confidence": "high",
+      "source": "Q2; raw packs",
+      "verify_from_data": false
+    },
+    {
+      "id": "S-05",
+      "sura": 11,
+      "hafs_ayah": 41,
+      "local_ayah": {},
+      "overlay_ayah": 41,
+      "locator": "Warsh 2:2/11:41 taqlil at stop",
+      "expected": "taqlil preserved at stop; no fath conversion",
+      "confidence": "high",
+      "source": "Q2; Warsh profile",
+      "verify_from_data": false
+    },
+    {
+      "id": "S-06",
+      "sura": 4,
+      "hafs_ayah": 35,
+      "local_ayah": {},
+      "overlay_ayah": 35,
+      "locator": "Warsh 4:35 خَبِيرًا; 2:3 ٱلصَّلَوٰةَ; 108:2 فَصَلِّ stop",
+      "expected": "4:35 rā bit0 remains tarqiq; 2:3 lam_taghliz+bit1 preserved; 108:2 no taghliz",
+      "confidence": "high",
+      "source": "Q2; sifat; research §2.7",
+      "verify_from_data": false
+    },
+    {
+      "id": "S-07",
+      "sura": 1,
+      "hafs_ayah": 7,
+      "local_ayah": {
+        "warsh": [
+          6,
+          7
+        ],
+        "qalun": [
+          6,
+          7
+        ],
+        "duri_abu_amr": [
+          6,
+          7
+        ],
+        "susi": [
+          6,
+          7
+        ]
+      },
+      "overlay_ayah": 7,
+      "locator": "1:7/2:6 silat mim stop",
+      "expected": "stop clears silat_mim_jam/madd flags and silences trailing silah glyph; 2:216 negative",
+      "confidence": "high",
+      "source": "Q2 1:7/2:6; raw packs",
+      "verify_from_data": false
+    },
+    {
+      "id": "S-08",
+      "sura": 2,
+      "hafs_ayah": 6,
+      "local_ayah": {
+        "warsh": [
+          5
+        ],
+        "qalun": [
+          5
+        ],
+        "bazzi": [
+          5
+        ],
+        "qunbul": [
+          5
+        ],
+        "duri_abu_amr": [
+          5
+        ],
+        "susi": [
+          5
+        ]
+      },
+      "overlay_ayah": 6,
+      "locator": "Khalaf/Khallad sakt stop/start; four Hafs positions",
+      "expected": "no sakt at stop; no start-created sakt; four positions no non-Hafs sakt",
+      "confidence": "high",
+      "source": "Q2; research §2.10",
+      "verify_from_data": false
+    },
+    {
+      "id": "S-09",
+      "sura": 17,
+      "hafs_ayah": 72,
+      "local_ayah": {},
+      "overlay_ayah": 72,
+      "locator": "17:72/83:14/33:53/11:41 stop imala/taqlil",
+      "expected": "imala/taqlil preserved at stop; r_imala metadata preserved",
+      "confidence": "high",
+      "source": "Q2 §2.8",
+      "verify_from_data": false
+    },
+    {
+      "id": "S-12",
+      "sura": 43,
+      "hafs_ayah": 68,
+      "local_ayah": {},
+      "overlay_ayah": 68,
+      "locator": "Yaqub 43:68 يَٰعِبَادِ stop; 27:36",
+      "expected": "Ruways retains yāʾ, Rawh deletes; stop preserves letters; Hafs 27:36 unchanged",
+      "confidence": "medium",
+      "source": "Q2 43:68; QD1",
+      "verify_from_data": false
+    },
+    {
+      "id": "S-16",
+      "sura": 3,
+      "hafs_ayah": 75,
+      "local_ayah": {
+        "warsh": [
+          74
+        ],
+        "qalun": [
+          74
+        ],
+        "bazzi": [
+          74
+        ],
+        "qunbul": [
+          74
+        ],
+        "duri_abu_amr": [
+          74
+        ],
+        "susi": [
+          74
+        ]
+      },
+      "overlay_ayah": 75,
+      "locator": "Hisham/Ibn Dhakwan 3:75/39:7/24:52/7:111 stop silah; optional faces",
+      "expected": "silah glyph silenced at stop; optional faces metadata; Hisham waqf hamza deferred",
+      "confidence": "medium",
+      "source": "Q2; QD1",
+      "verify_from_data": true
+    },
+    {
+      "id": "S-17",
+      "sura": 83,
+      "hafs_ayah": 14,
+      "local_ayah": {},
+      "overlay_ayah": 14,
+      "locator": "75:27/83:14/36:52/18:1 stop/start",
+      "expected": "Hafs pause6 stays; non-Hafs no sakt; stop clears cross-word idgham and restores source haraka/sukun",
+      "confidence": "high",
+      "source": "Q2; architecture §4",
+      "verify_from_data": false
+    },
+    {
+      "id": "S-18",
+      "sura": 114,
+      "hafs_ayah": 1,
+      "local_ayah": {},
+      "overlay_ayah": 1,
+      "locator": "all 20 shared stop/start invariants",
+      "expected": "hā silah/silat mim/madd arid invariants hold; no crashes on overlay words",
+      "confidence": "high",
+      "source": "Q2; architecture §4",
+      "verify_from_data": false
+    },
+    {
+      "id": "M14",
+      "sura": 1,
+      "hafs_ayah": 1,
+      "local_ayah": {
+        "warsh": [
+          1
+        ],
+        "qalun": [
+          1
+        ],
+        "bazzi": [
+          1
+        ],
+        "qunbul": [
+          1
+        ],
+        "duri_abu_amr": [
+          1
+        ],
+        "susi": [
+          1
+        ]
+      },
+      "overlay_ayah": 1,
+      "locator": "Hafs legacy golden 86-dim/23-rule path and 184 original tests",
+      "expected": "bit-identical Hafs legacy output; golden snapshots unchanged",
+      "confidence": "high",
+      "source": "test/golden/hafs_golden.json; architecture.md M14",
+      "verify_from_data": false
+    },
+    {
+      "id": "M27",
+      "sura": 1,
+      "hafs_ayah": 1,
+      "local_ayah": {},
+      "overlay_ayah": 1,
+      "locator": "Hamza/Hisham waqf-on-hamza wajh (deferred)",
+      "expected": "documented deferred; not claimed in supported_rules; no full waqf-on-hamza implementation",
+      "confidence": "medium",
+      "source": "research §2.16/M27; architecture.md M27",
+      "verify_from_data": false
+    },
+    {
+      "id": "M28",
+      "sura": 1,
+      "hafs_ayah": 7,
+      "local_ayah": {},
+      "overlay_ayah": 7,
+      "locator": "profile basmala_policy/juncture_mode metadata; 8→9 faces enumerated",
+      "expected": "basmala/three_faces/wasl_no_basmala_sakt_zahra groups; 8→9 faces waqf/sakt/wasl; no single mandatory face where three exist",
+      "confidence": "medium",
+      "source": "research §2.13/M28; eshia p.965-967; W8",
+      "verify_from_data": false
+    }
+  ]
+}

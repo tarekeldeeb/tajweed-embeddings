@@ -1,0 +1,1322 @@
+{
+  "description": "Small QD1 farsh diff sample with provenance for offline tests",
+  "not_full_snapshot": true,
+  "provenance": {
+    "repo": "https://github.com/mohcineelharras/qiraat-dataset",
+    "license": "CC BY 4.0 for dataset structure/derived JSON; MIT for scripts; verbatim Quranic text subject to upstream KFGQPC and Tanzil terms",
+    "modification_statement": "Overlays are normalized, aligned and derived from qiraat-dataset Tier B farsh data and curated/modified operations; this is a modified representation and is not endorsed by the upstream authors.",
+    "snapshot_sha256": {
+      "diff_index.json": "9f671f5874bfd20a0b2398a105bcea40f9545cf41cb2160bab5d9d899a5c3cc1",
+      "ayah_alignment.json": "a74967929cd6cdac4b0cc395cc3864134a9d8ae180c31089dbe6f5d513a0a5ec",
+      "taxonomy.json": "a37747c0212b5197aa432596f6fc052fafa57f8299d1b0577f3bccabc08e2126",
+      "verse_systems.json": "f04f1cf08b54d14c430e8f08e01a9d12809ffd553b331f633b621ca996dccbeb",
+      "surah_counts.json": "553560b4e8f72cfcb5e93b0ec431e806eca27b8d9752c2cdc4936d2e2cecd0fb",
+      "surahs_concat_sorted": "e62d0c21d0737339436eaad67bb0d5adc90888ce7adbbf4ff95bdf560f414f88",
+      "SOURCES_AND_LICENSES.md": "ee52b1a631440e7956adc94357e9f907e3a98f69a10c4f6dfee82f83482b1672"
+    },
+    "source_file": "surahs/001..114.json (differences[type=farsh])"
+  },
+  "samples": [
+    {
+      "id": "s001_a004_farsh_001",
+      "surah": 1,
+      "ayah_kufi": 4,
+      "ayah_by_system": {
+        "kufi": [
+          4
+        ],
+        "madani_first": [
+          3
+        ],
+        "madani_last": [
+          3
+        ],
+        "makki": [
+          4
+        ],
+        "basri": [
+          3
+        ],
+        "dimashqi": [
+          3
+        ]
+      },
+      "word_index": 0,
+      "hafs_text": "مَـٰلِكِ",
+      "context_ayah_hafs": "مَٰلِكِ يَوۡمِ ٱلدِّينِ",
+      "type": "farsh",
+      "subtypes": [
+        "diacritic_vowel",
+        "particle_addition_omission"
+      ],
+      "readings": [
+        {
+          "text_ar": "مَـٰلِكِ",
+          "text_plain": "ملك",
+          "riwayat": [
+            "shubah",
+            "hafs",
+            "abu_harith",
+            "duri_kisai",
+            "ruways",
+            "rawh",
+            "ishaq",
+            "idris"
+          ],
+          "khulf_riwayat": [],
+          "imams": [
+            "asim",
+            "al_kisai",
+            "yaqub",
+            "khalaf_al_ashir"
+          ],
+          "note_ar": "بالألف مدًّا",
+          "source_tier": "tier_b_ten_qiraat_nashr",
+          "source_id": "qiraat_table_nashr_farsh"
+        },
+        {
+          "text_ar": "مَلِكِ",
+          "text_plain": "ملك",
+          "riwayat": [
+            "qalun",
+            "warsh",
+            "bazzi",
+            "qunbul",
+            "duri_abu_amr",
+            "susi",
+            "hisham",
+            "ibn_dhakwan",
+            "khalaf_hamzah",
+            "khallad",
+            "ibn_wardan",
+            "ibn_jammaz"
+          ],
+          "khulf_riwayat": [],
+          "imams": [
+            "nafi",
+            "ibn_kathir",
+            "abu_amr",
+            "ibn_amir",
+            "hamzah",
+            "abu_jafar"
+          ],
+          "note_ar": "بغير ألف قصرًا",
+          "source_tier": "tier_b_ten_qiraat_nashr",
+          "source_id": "qiraat_table_nashr_farsh"
+        }
+      ],
+      "agreement_count": 8,
+      "is_majority_hafs": false,
+      "nashr_ref": "النشر ١/٢٧١",
+      "tahqiq_status": "b",
+      "kfgqpc_mushaf_forms": {
+        "hafs": "مَٰلِكِ",
+        "shubah": "مَٰلِكِ",
+        "qalun": "مَلِكِ",
+        "warsh": "مَلِكِ",
+        "bazzi": "مَلِكِ",
+        "qunbul": "مَلِكِ",
+        "duri_abu_amr": "مَلِكِ",
+        "susi": "مَّلِكِ"
+      },
+      "source_tier": "tier_a_and_b_cross_verified",
+      "source_id": "qiraat_table_nashr_farsh"
+    },
+    {
+      "id": "s003_a081_farsh_036",
+      "surah": 3,
+      "ayah_kufi": 81,
+      "ayah_by_system": {
+        "kufi": [
+          81
+        ],
+        "madani_first": [
+          80
+        ],
+        "madani_last": [
+          80
+        ],
+        "makki": [
+          80
+        ],
+        "basri": [
+          81
+        ],
+        "dimashqi": [
+          79
+        ]
+      },
+      "word_index": 5,
+      "hafs_text": "لَمَآ",
+      "context_ayah_hafs": "وَإِذۡ أَخَذَ ٱللَّهُ مِيثَٰقَ ٱلنَّبِيِّـۧنَ لَمَآ ءَاتَيۡتُكُم مِّن كِتَٰبٖ وَحِكۡمَةٖ ثُمَّ جَآءَكُمۡ رَسُولٞ مُّصَدِّقٞ لِّمَا مَعَكُمۡ لَتُؤۡمِنُنَّ بِهِۦ وَلَتَنصُرُنَّهُۥۚ قَالَ ءَأَقۡرَرۡتُمۡ وَأَخَذۡتُمۡ عَلَىٰ ذَٰلِكُمۡ إِصۡرِيۖ قَالُوٓاْ أَقۡرَرۡنَاۚ قَالَ فَٱشۡهَدُواْ وَأَنَا۠ مَعَكُم مِّنَ ٱلشَّٰهِدِينَ",
+      "type": "farsh",
+      "subtypes": [
+        "dot_diacritic_i_jam"
+      ],
+      "readings": [
+        {
+          "text_ar": "لَمَآ",
+          "text_plain": "لما",
+          "riwayat": [
+            "qalun",
+            "warsh",
+            "bazzi",
+            "qunbul",
+            "duri_abu_amr",
+            "susi",
+            "hisham",
+            "ibn_dhakwan",
+            "shubah",
+            "hafs",
+            "abu_harith",
+            "duri_kisai",
+            "ibn_wardan",
+            "ibn_jammaz",
+            "ruways",
+            "rawh",
+            "ishaq",
+            "idris"
+          ],
+          "khulf_riwayat": [],
+          "imams": [
+            "nafi",
+            "ibn_kathir",
+            "abu_amr",
+            "ibn_amir",
+            "asim",
+            "al_kisai",
+            "abu_jafar",
+            "yaqub",
+            "khalaf_al_ashir"
+          ],
+          "note_ar": null,
+          "source_tier": "tier_b_ten_qiraat_nashr",
+          "source_id": "qiraat_table_nashr_farsh"
+        },
+        {
+          "text_ar": "لِمَآ",
+          "text_plain": "لمآ",
+          "riwayat": [
+            "khalaf_hamzah",
+            "khallad"
+          ],
+          "khulf_riwayat": [],
+          "imams": [
+            "hamzah"
+          ],
+          "note_ar": null,
+          "source_tier": "tier_b_ten_qiraat_nashr",
+          "source_id": "qiraat_table_nashr_farsh"
+        }
+      ],
+      "agreement_count": 18,
+      "is_majority_hafs": true,
+      "nashr_ref": "النشر ٢/٢٤١",
+      "tahqiq_status": "nb",
+      "kfgqpc_mushaf_forms": {
+        "hafs": "لَمَآ",
+        "shubah": "لَمَآ",
+        "qalun": "لَمَا",
+        "warsh": "لَمَآ",
+        "bazzi": "لَمَا",
+        "qunbul": "لَمَا",
+        "duri_abu_amr": "لَمَآ",
+        "susi": "لَمَا"
+      },
+      "source_tier": "tier_a_and_b_cross_verified",
+      "source_id": "qiraat_table_nashr_farsh"
+    },
+    {
+      "id": "s007_a044_farsh_014",
+      "surah": 7,
+      "ayah_kufi": 44,
+      "ayah_by_system": {
+        "kufi": [
+          44
+        ],
+        "madani_first": [
+          43
+        ],
+        "madani_last": [
+          43
+        ],
+        "makki": [
+          43
+        ],
+        "basri": [
+          43
+        ],
+        "dimashqi": [
+          43
+        ]
+      },
+      "word_index": 19,
+      "hafs_text": "نَعَمْ",
+      "context_ayah_hafs": "وَنَادَىٰٓ أَصۡحَٰبُ ٱلۡجَنَّةِ أَصۡحَٰبَ ٱلنَّارِ أَن قَدۡ وَجَدۡنَا مَا وَعَدَنَا رَبُّنَا حَقّٗا فَهَلۡ وَجَدتُّم مَّا وَعَدَ رَبُّكُمۡ حَقّٗاۖ قَالُواْ نَعَمۡۚ فَأَذَّنَ مُؤَذِّنُۢ بَيۡنَهُمۡ أَن لَّعۡنَةُ ٱللَّهِ عَلَى ٱلظَّٰلِمِينَ",
+      "type": "farsh",
+      "subtypes": [
+        "diacritic_vowel"
+      ],
+      "readings": [
+        {
+          "text_ar": "نَعَمْ",
+          "text_plain": "نعم",
+          "riwayat": [
+            "qalun",
+            "warsh",
+            "bazzi",
+            "qunbul",
+            "duri_abu_amr",
+            "susi",
+            "hisham",
+            "ibn_dhakwan",
+            "shubah",
+            "hafs",
+            "khalaf_hamzah",
+            "khallad",
+            "ibn_wardan",
+            "ibn_jammaz",
+            "ruways",
+            "rawh",
+            "ishaq",
+            "idris"
+          ],
+          "khulf_riwayat": [],
+          "imams": [
+            "nafi",
+            "ibn_kathir",
+            "abu_amr",
+            "ibn_amir",
+            "asim",
+            "hamzah",
+            "abu_jafar",
+            "yaqub",
+            "khalaf_al_ashir"
+          ],
+          "note_ar": null,
+          "source_tier": "tier_b_ten_qiraat_nashr",
+          "source_id": "qiraat_table_nashr_farsh"
+        },
+        {
+          "text_ar": "نَعِمْ",
+          "text_plain": "نعم",
+          "riwayat": [
+            "abu_harith",
+            "duri_kisai"
+          ],
+          "khulf_riwayat": [],
+          "imams": [
+            "al_kisai"
+          ],
+          "note_ar": null,
+          "source_tier": "tier_b_ten_qiraat_nashr",
+          "source_id": "qiraat_table_nashr_farsh"
+        }
+      ],
+      "agreement_count": 18,
+      "is_majority_hafs": true,
+      "nashr_ref": "النشر ٢/٢٦٩",
+      "tahqiq_status": "nb",
+      "kfgqpc_mushaf_forms": {
+        "hafs": "نَعَمۡۚ",
+        "shubah": "نَعَمۡۚ",
+        "qalun": "نَعَمْۖ",
+        "warsh": "نَعَمْۖ",
+        "bazzi": "نَعَمۡۚ",
+        "qunbul": "نَعَمۡۚ",
+        "duri_abu_amr": "نَعَمۡۚ",
+        "susi": "نَعَمۡۚ"
+      },
+      "source_tier": "tier_a_and_b_cross_verified",
+      "source_id": "qiraat_table_nashr_farsh"
+    },
+    {
+      "id": "s007_a044_farsh_015",
+      "surah": 7,
+      "ayah_kufi": 44,
+      "ayah_by_system": {
+        "kufi": [
+          44
+        ],
+        "madani_first": [
+          43
+        ],
+        "madani_last": [
+          43
+        ],
+        "makki": [
+          43
+        ],
+        "basri": [
+          43
+        ],
+        "dimashqi": [
+          43
+        ]
+      },
+      "word_index": 23,
+      "hafs_text": "أَن لَّعْنَةُ",
+      "context_ayah_hafs": "وَنَادَىٰٓ أَصۡحَٰبُ ٱلۡجَنَّةِ أَصۡحَٰبَ ٱلنَّارِ أَن قَدۡ وَجَدۡنَا مَا وَعَدَنَا رَبُّنَا حَقّٗا فَهَلۡ وَجَدتُّم مَّا وَعَدَ رَبُّكُمۡ حَقّٗاۖ قَالُواْ نَعَمۡۚ فَأَذَّنَ مُؤَذِّنُۢ بَيۡنَهُمۡ أَن لَّعۡنَةُ ٱللَّهِ عَلَى ٱلظَّٰلِمِينَ",
+      "type": "farsh",
+      "subtypes": [
+        "diacritic_vowel"
+      ],
+      "readings": [
+        {
+          "text_ar": "أَن لَّعْنَةُ",
+          "text_plain": "أن لعنة",
+          "riwayat": [
+            "qalun",
+            "warsh",
+            "duri_abu_amr",
+            "susi",
+            "shubah",
+            "hafs",
+            "ruways",
+            "rawh"
+          ],
+          "khulf_riwayat": [
+            "qunbul"
+          ],
+          "imams": [
+            "nafi",
+            "abu_amr",
+            "asim",
+            "yaqub",
+            "ibn_kathir"
+          ],
+          "note_ar": null,
+          "source_tier": "tier_b_ten_qiraat_nashr",
+          "source_id": "qiraat_table_nashr_farsh"
+        },
+        {
+          "text_ar": "أَنَّ لَعْنَةَ",
+          "text_plain": "أن لعنة",
+          "riwayat": [
+            "bazzi",
+            "hisham",
+            "ibn_dhakwan",
+            "khalaf_hamzah",
+            "khallad",
+            "abu_harith",
+            "duri_kisai",
+            "ibn_wardan",
+            "ibn_jammaz",
+            "ishaq",
+            "idris"
+          ],
+          "khulf_riwayat": [
+            "qunbul"
+          ],
+          "imams": [
+            "ibn_kathir",
+            "ibn_amir",
+            "hamzah",
+            "al_kisai",
+            "abu_jafar",
+            "khalaf_al_ashir"
+          ],
+          "note_ar": null,
+          "source_tier": "tier_b_ten_qiraat_nashr",
+          "source_id": "qiraat_table_nashr_farsh"
+        }
+      ],
+      "agreement_count": 9,
+      "is_majority_hafs": false,
+      "nashr_ref": "النشر ٢/٢٦٩",
+      "tahqiq_status": "nb",
+      "kfgqpc_mushaf_forms": {
+        "hafs": "أَن",
+        "shubah": "أَن",
+        "qalun": "أَن",
+        "warsh": "أَن",
+        "bazzi": "أَنَّ",
+        "qunbul": "أَن",
+        "duri_abu_amr": "أَن",
+        "susi": "أَن"
+      },
+      "source_tier": "tier_a_and_b_cross_verified",
+      "source_id": "qiraat_table_nashr_farsh"
+    },
+    {
+      "id": "s033_a053_farsh_026",
+      "surah": 33,
+      "ayah_kufi": 53,
+      "ayah_by_system": {
+        "kufi": [
+          53
+        ],
+        "madani_first": [
+          53
+        ],
+        "madani_last": [
+          53
+        ],
+        "makki": [
+          53
+        ],
+        "basri": [
+          53
+        ],
+        "dimashqi": [
+          53
+        ]
+      },
+      "word_index": 5,
+      "hafs_text": "بُيُوتَ",
+      "context_ayah_hafs": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تَدۡخُلُواْ بُيُوتَ ٱلنَّبِيِّ إِلَّآ أَن يُؤۡذَنَ لَكُمۡ إِلَىٰ طَعَامٍ غَيۡرَ نَٰظِرِينَ إِنَىٰهُ وَلَٰكِنۡ إِذَا دُعِيتُمۡ فَٱدۡخُلُواْ فَإِذَا طَعِمۡتُمۡ فَٱنتَشِرُواْ وَلَا مُسۡتَـٔۡنِسِينَ لِحَدِيثٍۚ إِنَّ ذَٰلِكُمۡ كَانَ يُؤۡذِي ٱلنَّبِيَّ فَيَسۡتَحۡيِۦ مِنكُمۡۖ وَٱللَّهُ لَا يَسۡتَحۡيِۦ مِنَ ٱلۡحَقِّۚ وَإِذَا سَأَلۡتُمُوهُنَّ مَتَٰعٗا فَسۡـَٔلُوهُنَّ مِن وَرَآءِ حِجَابٖۚ ذَٰلِكُمۡ أَطۡهَرُ لِقُلُوبِكُمۡ وَقُلُوبِهِنَّۚ وَمَا كَانَ لَكُمۡ أَن تُؤۡذُواْ رَسُولَ ٱللَّهِ وَلَآ أَن تَنكِحُوٓاْ أَزۡوَٰجَهُۥ مِنۢ بَعۡدِهِۦٓ أَبَدًاۚ إِنَّ ذَٰلِكُمۡ كَانَ عِندَ ٱللَّهِ عَظِيمًا",
+      "type": "farsh",
+      "subtypes": [
+        "diacritic_vowel"
+      ],
+      "readings": [
+        {
+          "text_ar": "بُيُوتَ",
+          "text_plain": "بيوت",
+          "riwayat": [
+            "warsh",
+            "duri_abu_amr",
+            "susi",
+            "hafs",
+            "ibn_wardan",
+            "ibn_jammaz",
+            "ruways",
+            "rawh"
+          ],
+          "khulf_riwayat": [],
+          "imams": [
+            "nafi",
+            "abu_amr",
+            "asim",
+            "abu_jafar",
+            "yaqub"
+          ],
+          "note_ar": "بضم الباء",
+          "source_tier": "tier_b_ten_qiraat_nashr",
+          "source_id": "qiraat_table_nashr_farsh"
+        },
+        {
+          "text_ar": "بُيُوتَ",
+          "text_plain": "بيوت",
+          "riwayat": [
+            "qalun",
+            "bazzi",
+            "qunbul",
+            "hisham",
+            "ibn_dhakwan",
+            "shubah",
+            "khalaf_hamzah",
+            "khallad",
+            "abu_harith",
+            "duri_kisai",
+            "ishaq",
+            "idris"
+          ],
+          "khulf_riwayat": [],
+          "imams": [
+            "nafi",
+            "ibn_kathir",
+            "ibn_amir",
+            "asim",
+            "hamzah",
+            "al_kisai",
+            "khalaf_al_ashir"
+          ],
+          "note_ar": "بكسر الباء",
+          "source_tier": "tier_b_ten_qiraat_nashr",
+          "source_id": "qiraat_table_nashr_farsh"
+        }
+      ],
+      "agreement_count": 8,
+      "is_majority_hafs": false,
+      "nashr_ref": "النشر ٢/٢٢٦",
+      "tahqiq_status": "b",
+      "kfgqpc_mushaf_forms": {
+        "hafs": "بُيُوتَ",
+        "shubah": "بِيُوتَ",
+        "qalun": "بِيُوتَ",
+        "warsh": "بُيُوتَ",
+        "bazzi": "بِيُوتَ",
+        "qunbul": "بِيُوتَ",
+        "duri_abu_amr": "بُيُوتَ",
+        "susi": "بُيُوتَ"
+      },
+      "source_tier": "tier_a_and_b_cross_verified",
+      "source_id": "qiraat_table_nashr_farsh"
+    },
+    {
+      "id": "s041_a044_farsh_012",
+      "surah": 41,
+      "ayah_kufi": 44,
+      "ayah_by_system": {
+        "kufi": [
+          44
+        ],
+        "madani_first": [
+          43
+        ],
+        "madani_last": [
+          43
+        ],
+        "makki": [
+          43
+        ],
+        "basri": [
+          42
+        ],
+        "dimashqi": [
+          42
+        ]
+      },
+      "word_index": 22,
+      "hafs_text": "وَهُوَ",
+      "context_ayah_hafs": "وَلَوۡ جَعَلۡنَٰهُ قُرۡءَانًا أَعۡجَمِيّٗا لَّقَالُواْ لَوۡلَا فُصِّلَتۡ ءَايَٰتُهُۥٓۖ ءَا۬عۡجَمِيّٞ وَعَرَبِيّٞۗ قُلۡ هُوَ لِلَّذِينَ ءَامَنُواْ هُدٗى وَشِفَآءٞۚ وَٱلَّذِينَ لَا يُؤۡمِنُونَ فِيٓ ءَاذَانِهِمۡ وَقۡرٞ وَهُوَ عَلَيۡهِمۡ عَمًىۚ أُوْلَٰٓئِكَ يُنَادَوۡنَ مِن مَّكَانِۭ بَعِيدٖ",
+      "type": "farsh",
+      "subtypes": [
+        "diacritic_vowel",
+        "phonetic_usul"
+      ],
+      "readings": [
+        {
+          "text_ar": "وَهُوَ",
+          "text_plain": "وهو",
+          "riwayat": [
+            "warsh",
+            "bazzi",
+            "qunbul",
+            "hisham",
+            "ibn_dhakwan",
+            "shubah",
+            "hafs",
+            "khalaf_hamzah",
+            "khallad",
+            "ruways",
+            "rawh",
+            "ishaq",
+            "idris"
+          ],
+          "khulf_riwayat": [],
+          "imams": [
+            "nafi",
+            "ibn_kathir",
+            "ibn_amir",
+            "asim",
+            "hamzah",
+            "yaqub",
+            "khalaf_al_ashir"
+          ],
+          "note_ar": "بضم الهاء أو كسرها",
+          "source_tier": "tier_b_ten_qiraat_nashr",
+          "source_id": "qiraat_table_nashr_farsh"
+        },
+        {
+          "text_ar": "وَهُوَ",
+          "text_plain": "وهو",
+          "riwayat": [
+            "qalun",
+            "duri_abu_amr",
+            "susi",
+            "abu_harith",
+            "duri_kisai",
+            "ibn_wardan",
+            "ibn_jammaz"
+          ],
+          "khulf_riwayat": [],
+          "imams": [
+            "nafi",
+            "abu_amr",
+            "al_kisai",
+            "abu_jafar"
+          ],
+          "note_ar": "بإسكان الهاء",
+          "source_tier": "tier_b_ten_qiraat_nashr",
+          "source_id": "qiraat_table_nashr_farsh"
+        }
+      ],
+      "agreement_count": 13,
+      "is_majority_hafs": true,
+      "nashr_ref": "النشر ٢/٢٠٩",
+      "tahqiq_status": "nb",
+      "kfgqpc_mushaf_forms": {
+        "hafs": "وَهُوَ",
+        "shubah": "وَهُوَ",
+        "qalun": "وَهْوَ",
+        "warsh": "وَهُوَ",
+        "bazzi": "وَهُوَ",
+        "qunbul": "وَهُوَ",
+        "duri_abu_amr": "وَهۡوَ",
+        "susi": "وَهۡوَ"
+      },
+      "source_tier": "tier_a_and_b_cross_verified",
+      "source_id": "qiraat_table_nashr_farsh"
+    },
+    {
+      "id": "s043_a068_farsh_030",
+      "surah": 43,
+      "ayah_kufi": 68,
+      "ayah_by_system": {
+        "kufi": [
+          68
+        ],
+        "madani_first": [
+          68
+        ],
+        "madani_last": [
+          68
+        ],
+        "makki": [
+          68
+        ],
+        "basri": [
+          68
+        ],
+        "dimashqi": [
+          67
+        ]
+      },
+      "word_index": 2,
+      "hafs_text": "خَوْفٌ",
+      "context_ayah_hafs": "يَٰعِبَادِ لَا خَوۡفٌ عَلَيۡكُمُ ٱلۡيَوۡمَ وَلَآ أَنتُمۡ تَحۡزَنُونَ",
+      "type": "farsh",
+      "subtypes": [
+        "diacritic_vowel"
+      ],
+      "readings": [
+        {
+          "text_ar": "خَوْفٌ",
+          "text_plain": "خوف",
+          "riwayat": [
+            "qalun",
+            "warsh",
+            "bazzi",
+            "qunbul",
+            "duri_abu_amr",
+            "susi",
+            "hisham",
+            "ibn_dhakwan",
+            "shubah",
+            "hafs",
+            "khalaf_hamzah",
+            "khallad",
+            "abu_harith",
+            "duri_kisai",
+            "ibn_wardan",
+            "ibn_jammaz",
+            "ishaq",
+            "idris"
+          ],
+          "khulf_riwayat": [],
+          "imams": [
+            "nafi",
+            "ibn_kathir",
+            "abu_amr",
+            "ibn_amir",
+            "asim",
+            "hamzah",
+            "al_kisai",
+            "abu_jafar",
+            "khalaf_al_ashir"
+          ],
+          "note_ar": null,
+          "source_tier": "tier_b_ten_qiraat_nashr",
+          "source_id": "qiraat_table_nashr_farsh"
+        },
+        {
+          "text_ar": "خَوْفَ",
+          "text_plain": "خوف",
+          "riwayat": [
+            "ruways",
+            "rawh"
+          ],
+          "khulf_riwayat": [],
+          "imams": [
+            "yaqub"
+          ],
+          "note_ar": null,
+          "source_tier": "tier_b_ten_qiraat_nashr",
+          "source_id": "qiraat_table_nashr_farsh"
+        }
+      ],
+      "agreement_count": 18,
+      "is_majority_hafs": true,
+      "nashr_ref": "النشر ٢/٢١١",
+      "tahqiq_status": "nb",
+      "kfgqpc_mushaf_forms": {
+        "hafs": "خَوۡفٌ",
+        "shubah": "خَوۡفٌ",
+        "qalun": "خَوْفٌ",
+        "warsh": "خَوْفٌ",
+        "bazzi": "خَوۡفٌ",
+        "qunbul": "خَوۡفٌ",
+        "duri_abu_amr": "خَوۡفٌ",
+        "susi": "خَوۡفٌ"
+      },
+      "source_tier": "tier_a_and_b_cross_verified",
+      "source_id": "qiraat_table_nashr_farsh"
+    },
+    {
+      "id": "s001_a006_farsh_002",
+      "surah": 1,
+      "ayah_kufi": 6,
+      "ayah_by_system": {
+        "kufi": [
+          6
+        ],
+        "madani_first": [
+          5
+        ],
+        "madani_last": [
+          5
+        ],
+        "makki": [
+          6
+        ],
+        "basri": [
+          5
+        ],
+        "dimashqi": [
+          5
+        ]
+      },
+      "word_index": 1,
+      "hafs_text": "ٱلصِّرَٰطَ",
+      "context_ayah_hafs": "ٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ",
+      "type": "farsh",
+      "subtypes": [
+        "phonetic_usul",
+        "rasm_consonant"
+      ],
+      "readings": [
+        {
+          "text_ar": "ٱلصِّرَٰطَ",
+          "text_plain": "الصرط",
+          "riwayat": [
+            "qalun",
+            "warsh",
+            "bazzi",
+            "duri_abu_amr",
+            "susi",
+            "hisham",
+            "ibn_dhakwan",
+            "shubah",
+            "hafs",
+            "abu_harith",
+            "duri_kisai",
+            "ibn_wardan",
+            "ibn_jammaz",
+            "rawh",
+            "ishaq",
+            "idris"
+          ],
+          "khulf_riwayat": [
+            "qunbul",
+            "khallad"
+          ],
+          "imams": [
+            "nafi",
+            "ibn_kathir",
+            "abu_amr",
+            "ibn_amir",
+            "asim",
+            "al_kisai",
+            "abu_jafar",
+            "yaqub",
+            "khalaf_al_ashir",
+            "hamzah"
+          ],
+          "note_ar": "بالصاد",
+          "source_tier": "tier_b_ten_qiraat_nashr",
+          "source_id": "qiraat_table_nashr_farsh"
+        },
+        {
+          "text_ar": "ٱلسِّرَٰطَ",
+          "text_plain": "السرط",
+          "riwayat": [
+            "ruways"
+          ],
+          "khulf_riwayat": [
+            "qunbul"
+          ],
+          "imams": [
+            "yaqub",
+            "ibn_kathir"
+          ],
+          "note_ar": "بالسين",
+          "source_tier": "tier_b_ten_qiraat_nashr",
+          "source_id": "qiraat_table_nashr_farsh"
+        },
+        {
+          "text_ar": "ٱلصِّرَٰطَ",
+          "text_plain": "الصرط",
+          "riwayat": [
+            "khalaf_hamzah"
+          ],
+          "khulf_riwayat": [
+            "khallad"
+          ],
+          "imams": [
+            "hamzah"
+          ],
+          "note_ar": "بإشمام الصاد الزاي",
+          "source_tier": "tier_b_ten_qiraat_nashr",
+          "source_id": "qiraat_table_nashr_farsh"
+        }
+      ],
+      "agreement_count": 18,
+      "is_majority_hafs": true,
+      "nashr_ref": "النشر ١/٢٧١–٢٧٢",
+      "tahqiq_status": "m",
+      "kfgqpc_mushaf_forms": {
+        "hafs": "ٱلصِّرَٰطَ",
+        "shubah": "ٱلصِّرَٰطَ",
+        "qalun": "اَ۬لصِّرَٰطَ",
+        "warsh": "اَ۬لصِّرَٰطَ",
+        "bazzi": "ٱلصِّرَٰطَ",
+        "qunbul": "ٱلصِّۜرَٰطَ",
+        "duri_abu_amr": "اَ۬لصِّرَٰطَ",
+        "susi": "اَ۬لصِّرَٰطَ"
+      },
+      "source_tier": "tier_a_and_b_cross_verified",
+      "source_id": "qiraat_table_nashr_farsh"
+    },
+    {
+      "id": "s001_a007_farsh_003",
+      "surah": 1,
+      "ayah_kufi": 7,
+      "ayah_by_system": {
+        "kufi": [
+          7
+        ],
+        "madani_first": [
+          6,
+          7
+        ],
+        "madani_last": [
+          6,
+          7
+        ],
+        "makki": [
+          7
+        ],
+        "basri": [
+          6,
+          7
+        ],
+        "dimashqi": [
+          6,
+          7
+        ]
+      },
+      "word_index": 0,
+      "hafs_text": "صِرَٰطَ",
+      "context_ayah_hafs": "صِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ",
+      "type": "farsh",
+      "subtypes": [
+        "phonetic_usul",
+        "rasm_consonant"
+      ],
+      "readings": [
+        {
+          "text_ar": "صِرَٰطَ",
+          "text_plain": "صرط",
+          "riwayat": [
+            "qalun",
+            "warsh",
+            "bazzi",
+            "duri_abu_amr",
+            "susi",
+            "hisham",
+            "ibn_dhakwan",
+            "shubah",
+            "hafs",
+            "abu_harith",
+            "duri_kisai",
+            "ibn_wardan",
+            "ibn_jammaz",
+            "rawh",
+            "ishaq",
+            "idris"
+          ],
+          "khulf_riwayat": [
+            "qunbul",
+            "khallad"
+          ],
+          "imams": [
+            "nafi",
+            "ibn_kathir",
+            "abu_amr",
+            "ibn_amir",
+            "asim",
+            "al_kisai",
+            "abu_jafar",
+            "yaqub",
+            "khalaf_al_ashir",
+            "hamzah"
+          ],
+          "note_ar": "بالصاد",
+          "source_tier": "tier_b_ten_qiraat_nashr",
+          "source_id": "qiraat_table_nashr_farsh"
+        },
+        {
+          "text_ar": "سِرَٰطَ",
+          "text_plain": "سرط",
+          "riwayat": [
+            "ruways"
+          ],
+          "khulf_riwayat": [
+            "qunbul"
+          ],
+          "imams": [
+            "yaqub",
+            "ibn_kathir"
+          ],
+          "note_ar": "بالسين",
+          "source_tier": "tier_b_ten_qiraat_nashr",
+          "source_id": "qiraat_table_nashr_farsh"
+        },
+        {
+          "text_ar": "صِرَٰطَ",
+          "text_plain": "صرط",
+          "riwayat": [
+            "khalaf_hamzah"
+          ],
+          "khulf_riwayat": [
+            "khallad"
+          ],
+          "imams": [
+            "hamzah"
+          ],
+          "note_ar": "بإشمام الصاد الزاي",
+          "source_tier": "tier_b_ten_qiraat_nashr",
+          "source_id": "qiraat_table_nashr_farsh"
+        }
+      ],
+      "agreement_count": 18,
+      "is_majority_hafs": true,
+      "nashr_ref": "النشر ١/٢٧١–٢٧٢",
+      "tahqiq_status": "m",
+      "kfgqpc_mushaf_forms": {
+        "hafs": "صِرَٰطَ",
+        "shubah": "صِرَٰطَ",
+        "bazzi": "صِرَٰطَ",
+        "qunbul": "صِۜرَٰطَ"
+      },
+      "source_tier": "tier_b_ten_qiraat_nashr",
+      "source_id": "qiraat_table_nashr_farsh"
+    },
+    {
+      "id": "s001_a007_farsh_004",
+      "surah": 1,
+      "ayah_kufi": 7,
+      "ayah_by_system": {
+        "kufi": [
+          7
+        ],
+        "madani_first": [
+          6,
+          7
+        ],
+        "madani_last": [
+          6,
+          7
+        ],
+        "makki": [
+          7
+        ],
+        "basri": [
+          6,
+          7
+        ],
+        "dimashqi": [
+          6,
+          7
+        ]
+      },
+      "word_index": 3,
+      "hafs_text": "عَلَيْهِمْ",
+      "context_ayah_hafs": "صِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ",
+      "type": "farsh",
+      "subtypes": [
+        "diacritic_vowel",
+        "phonetic_usul"
+      ],
+      "readings": [
+        {
+          "text_ar": "عَلَيْهِمْ",
+          "text_plain": "عليهم",
+          "riwayat": [
+            "qalun",
+            "warsh",
+            "bazzi",
+            "qunbul",
+            "duri_abu_amr",
+            "susi",
+            "hisham",
+            "ibn_dhakwan",
+            "shubah",
+            "hafs",
+            "abu_harith",
+            "duri_kisai",
+            "ibn_wardan",
+            "ibn_jammaz",
+            "ishaq",
+            "idris"
+          ],
+          "khulf_riwayat": [],
+          "imams": [
+            "nafi",
+            "ibn_kathir",
+            "abu_amr",
+            "ibn_amir",
+            "asim",
+            "al_kisai",
+            "abu_jafar",
+            "khalaf_al_ashir"
+          ],
+          "note_ar": "بكسر الهاء",
+          "source_tier": "tier_b_ten_qiraat_nashr",
+          "source_id": "qiraat_table_nashr_farsh"
+        },
+        {
+          "text_ar": "عَلَيْهُمْ",
+          "text_plain": "عليهم",
+          "riwayat": [
+            "khalaf_hamzah",
+            "khallad",
+            "ruways",
+            "rawh"
+          ],
+          "khulf_riwayat": [],
+          "imams": [
+            "hamzah",
+            "yaqub"
+          ],
+          "note_ar": "بضم الهاء",
+          "source_tier": "tier_b_ten_qiraat_nashr",
+          "source_id": "qiraat_table_nashr_farsh"
+        }
+      ],
+      "agreement_count": 16,
+      "is_majority_hafs": true,
+      "nashr_ref": "النشر ١/٢٧٢",
+      "tahqiq_status": "nb",
+      "kfgqpc_mushaf_forms": {
+        "hafs": "عَلَيۡهِمۡ",
+        "shubah": "عَلَيۡهِمۡ",
+        "bazzi": "عَلَيۡهِمُۥ",
+        "qunbul": "عَلَيۡهِمُۥ"
+      },
+      "source_tier": "tier_b_ten_qiraat_nashr",
+      "source_id": "qiraat_table_nashr_farsh"
+    },
+    {
+      "id": "s001_a007_farsh_005",
+      "surah": 1,
+      "ayah_kufi": 7,
+      "ayah_by_system": {
+        "kufi": [
+          7
+        ],
+        "madani_first": [
+          6,
+          7
+        ],
+        "madani_last": [
+          6,
+          7
+        ],
+        "makki": [
+          7
+        ],
+        "basri": [
+          6,
+          7
+        ],
+        "dimashqi": [
+          6,
+          7
+        ]
+      },
+      "word_index": 6,
+      "hafs_text": "عَلَيْهِمْ",
+      "context_ayah_hafs": "صِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ",
+      "type": "farsh",
+      "subtypes": [
+        "diacritic_vowel",
+        "phonetic_usul"
+      ],
+      "readings": [
+        {
+          "text_ar": "عَلَيْهِمْ",
+          "text_plain": "عليهم",
+          "riwayat": [
+            "qalun",
+            "warsh",
+            "bazzi",
+            "qunbul",
+            "duri_abu_amr",
+            "susi",
+            "hisham",
+            "ibn_dhakwan",
+            "shubah",
+            "hafs",
+            "abu_harith",
+            "duri_kisai",
+            "ibn_wardan",
+            "ibn_jammaz",
+            "ishaq",
+            "idris"
+          ],
+          "khulf_riwayat": [],
+          "imams": [
+            "nafi",
+            "ibn_kathir",
+            "abu_amr",
+            "ibn_amir",
+            "asim",
+            "al_kisai",
+            "abu_jafar",
+            "khalaf_al_ashir"
+          ],
+          "note_ar": "بكسر الهاء",
+          "source_tier": "tier_b_ten_qiraat_nashr",
+          "source_id": "qiraat_table_nashr_farsh"
+        },
+        {
+          "text_ar": "عَلَيْهُمْ",
+          "text_plain": "عليهم",
+          "riwayat": [
+            "khalaf_hamzah",
+            "khallad",
+            "ruways",
+            "rawh"
+          ],
+          "khulf_riwayat": [],
+          "imams": [
+            "hamzah",
+            "yaqub"
+          ],
+          "note_ar": "بضم الهاء",
+          "source_tier": "tier_b_ten_qiraat_nashr",
+          "source_id": "qiraat_table_nashr_farsh"
+        }
+      ],
+      "agreement_count": 16,
+      "is_majority_hafs": true,
+      "nashr_ref": "النشر ١/٢٧٢",
+      "tahqiq_status": "nb",
+      "kfgqpc_mushaf_forms": {
+        "hafs": "عَلَيۡهِمۡ",
+        "shubah": "عَلَيۡهِمۡ",
+        "bazzi": "عَلَيۡهِمُۥ",
+        "qunbul": "عَلَيۡهِمُۥ"
+      },
+      "source_tier": "tier_b_ten_qiraat_nashr",
+      "source_id": "qiraat_table_nashr_farsh"
+    },
+    {
+      "id": "s002_a009_farsh_001",
+      "surah": 2,
+      "ayah_kufi": 9,
+      "ayah_by_system": {
+        "kufi": [
+          9
+        ],
+        "madani_first": [
+          8
+        ],
+        "madani_last": [
+          8
+        ],
+        "makki": [
+          8
+        ],
+        "basri": [
+          8
+        ],
+        "dimashqi": [
+          8
+        ]
+      },
+      "word_index": 5,
+      "hafs_text": "يَخْدَعُونَ",
+      "context_ayah_hafs": "يُخَٰدِعُونَ ٱللَّهَ وَٱلَّذِينَ ءَامَنُواْ وَمَا يَخۡدَعُونَ إِلَّآ أَنفُسَهُمۡ وَمَا يَشۡعُرُونَ",
+      "type": "farsh",
+      "subtypes": [
+        "diacritic_vowel"
+      ],
+      "readings": [
+        {
+          "text_ar": "يُخَٰدِعُونَ",
+          "text_plain": "يخدعون",
+          "riwayat": [
+            "qalun",
+            "warsh",
+            "bazzi",
+            "qunbul",
+            "duri_abu_amr",
+            "susi"
+          ],
+          "khulf_riwayat": [],
+          "imams": [
+            "nafi",
+            "ibn_kathir",
+            "abu_amr"
+          ],
+          "note_ar": null,
+          "source_tier": "tier_b_ten_qiraat_nashr",
+          "source_id": "qiraat_table_nashr_farsh"
+        },
+        {
+          "text_ar": "يَخْدَعُونَ",
+          "text_plain": "يخدعون",
+          "riwayat": [
+            "hisham",
+            "ibn_dhakwan",
+            "shubah",
+            "hafs",
+            "khalaf_hamzah",
+            "khallad",
+            "abu_harith",
+            "duri_kisai",
+            "ibn_wardan",
+            "ibn_jammaz",
+            "ruways",
+            "rawh",
+            "ishaq",
+            "idris"
+          ],
+          "khulf_riwayat": [],
+          "imams": [
+            "ibn_amir",
+            "asim",
+            "hamzah",
+            "al_kisai",
+            "abu_jafar",
+            "yaqub",
+            "khalaf_al_ashir"
+          ],
+          "note_ar": null,
+          "source_tier": "tier_b_ten_qiraat_nashr",
+          "source_id": "qiraat_table_nashr_farsh"
+        }
+      ],
+      "agreement_count": 14,
+      "is_majority_hafs": true,
+      "nashr_ref": "النشر ٢/٢٠٧",
+      "tahqiq_status": "nb",
+      "kfgqpc_mushaf_forms": {
+        "hafs": "يَخۡدَعُونَ",
+        "shubah": "يَخۡدَعُونَ",
+        "qalun": "يُخَٰدِعُونَ",
+        "warsh": "يُخَٰدِعُونَ",
+        "bazzi": "يُخَٰدِعُونَ",
+        "qunbul": "يُخَٰدِعُونَ",
+        "duri_abu_amr": "يُخَٰدِعُونَ",
+        "susi": "يُخَٰدِعُونَ"
+      },
+      "source_tier": "tier_a_and_b_cross_verified",
+      "source_id": "qiraat_table_nashr_farsh"
+    }
+  ]
+}
