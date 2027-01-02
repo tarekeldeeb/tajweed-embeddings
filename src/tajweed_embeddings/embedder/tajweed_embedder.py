@@ -434,6 +434,56 @@ class TajweedEmbedder:
                 embeddings[i][self.idx_rule_start + madd2] = 0.0
 
     # ------------------------------------------------------------------
+    # H-09 / H-16: intra-word small-seen (ۜ) is not a pause and not silent
+    # ------------------------------------------------------------------
+    def _intra_word_sakin_indices(self, chars: Sequence[str]) -> Set[int]:
+        """Indices of ۜ inside a whitespace token that contains a letter."""
+        out: Set[int] = set()
+        i = 0
+        n = len(chars)
+        while i < n:
+            if chars[i].isspace():
+                i += 1
+                continue
+            j = i
+            has_letter = False
+            while j < n and not chars[j].isspace():
+                c = self.char_aliases.get(chars[j], chars[j])
+                if c == "آ":
+                    c = "ا"
+                if c in self.letters:
+                    has_letter = True
+                j += 1
+            if has_letter:
+                for k in range(i, j):
+                    if chars[k] == "ۜ":
+                        out.add(k)
+            i = j
+        return out
+
+    def _apply_hafs_small_seen_fix(
+        self,
+        embeddings: List[np.ndarray],
+        raw_to_filtered: Sequence[int],
+        intra_word_sakin: Set[int],
+    ) -> None:
+        opt = self.rule_to_index.get("optional_seen")
+        sil = self.rule_to_index.get("silent")
+        for idx_char in sorted(intra_word_sakin):
+            j = idx_char - 1
+            while j >= 0 and raw_to_filtered[j] < 0:
+                j -= 1
+            if j < 0:
+                continue
+            f_idx = raw_to_filtered[j]
+            if not (0 <= f_idx < len(embeddings)):
+                continue
+            if opt is not None:
+                embeddings[f_idx][self.idx_rule_start + opt] = 1.0
+            if sil is not None:
+                embeddings[f_idx][self.idx_rule_start + sil] = 0.0
+
+    # ------------------------------------------------------------------
     # HARAKA HELPERS
     # ------------------------------------------------------------------
     def _decode_haraka(self, vec: np.ndarray) -> Tuple[Optional[str], bool]:
@@ -612,6 +662,11 @@ class TajweedEmbedder:
             # Collapse decomposed alif+maddah into precomposed glyph to avoid extra vector.
             text = text.replace("آ", "آ")
             chars = list(text)
+            intra_word_sakin = (
+                self._intra_word_sakin_indices(chars)
+                if self._is_legacy_hafs
+                else set()
+            )
             filtered_len = 0
             word_last_indices: set[int] = set()
             current_word: List[int] = []
@@ -734,6 +789,8 @@ class TajweedEmbedder:
                                 state, self.default_haraka
                             )
                         elif ch in self.pause_chars:
+                            if ch == "ۜ" and idx_char in intra_word_sakin:
+                                continue
                             pause_vec = self._pause_vector(ch)
                             last_vec[
                                 self.idx_pause_start : self.idx_pause_start
@@ -843,6 +900,12 @@ class TajweedEmbedder:
                 self._apply_hafs_silent_circle_fix(
                     embeddings, silent_circle_indices
                 )
+                # H-09/H-16: intra-word small-seen ۜ is not a pause and the
+                # small-seen ṣād is pronounced (optional_seen, never silent).
+                if intra_word_sakin:
+                    self._apply_hafs_small_seen_fix(
+                        embeddings, raw_to_filtered, intra_word_sakin
+                    )
 
             # Secondary phonemes: pre-calculate waqf/ibtidāʾ variants per word.
             stop_variants, start_variants = self.secondary.compute(

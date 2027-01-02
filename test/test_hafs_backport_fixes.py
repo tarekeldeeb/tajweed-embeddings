@@ -239,3 +239,44 @@ def test_h13_silent_scope_extended(h):
     assert "silent" in _flags_from_vec(flags_next, h, 0)
     flags_next_no = _legacy_flags_for_chars(h, ["ى"], next_ayah_first_letter="ب")
     assert "silent" not in _flags_from_vec(flags_next_no, h, 0)
+
+
+# ---------------------------------------------------------------------------
+# H-09 / H-16 — intra-word small-seen ۜ: no pause 6, no silent, optional_seen
+# ---------------------------------------------------------------------------
+def test_h09_small_seen_no_pause_no_silent(h):
+    for sura, ayah, word_chars in ((2, 245, "ويبصط"), (7, 69, "بصطة")):
+        emb = h.text_to_embedding(sura, ayah)
+        w = next(w for w in words_dec(h, emb) if w["chars"] == word_chars)
+        sad = next(x for x in w["seg"] if x[1] == "ص")
+        idx = sad[0]
+        assert "optional_seen" in sad[4], (sura, ayah, sad)
+        assert "silent" not in sad[4], (sura, ayah, sad)
+        vec = emb.vectors[idx]
+        assert list(vec[h.idx_pause_start : h.idx_pause_start + h.n_pause]) == [
+            0.0,
+            0.0,
+            0.0,
+        ], (sura, ayah, "intra-word ۜ became a pause")
+    # 52:37 keeps optional_seen from its marker (no silent).
+    emb = h.text_to_embedding(52, 37)
+    w = next(w for w in words_dec(h, emb) if w["chars"] == "ٱلمصيطرون")
+    sad = next(x for x in w["seg"] if x[1] == "ص")
+    assert "optional_seen" in sad[4] and "silent" not in sad[4], sad
+    # Word-final/standalone ۜ remains a sakt pause: 75:27 مَن ۜ → code 6.
+    emb = h.text_to_embedding(75, 27)
+    w = next(w for w in words_dec(h, emb) if w["chars"] == "من")
+    nun = w["seg"][-1]
+    pause_bits = list(emb.vectors[nun[0]][h.idx_pause_start : h.idx_pause_start + h.n_pause])
+    assert pause_bits == [0.0, 1.0, 1.0], pause_bits  # 6 = 0b110 LSB-first
+
+
+def test_h16_small_seen_not_silent(h):
+    emb = h.text_to_embedding(2, 245)
+    w = next(w for w in words_dec(h, emb) if w["chars"] == "ويبصط")
+    sad = next(x for x in w["seg"] if x[1] == "ص")
+    assert "silent" not in sad[4]
+    emb = h.text_to_embedding(7, 69)
+    w = next(w for w in words_dec(h, emb) if w["chars"] == "بصطة")
+    sad = next(x for x in w["seg"] if x[1] == "ص")
+    assert "silent" not in sad[4]
