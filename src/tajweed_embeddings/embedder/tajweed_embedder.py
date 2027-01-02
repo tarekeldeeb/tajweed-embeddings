@@ -661,7 +661,13 @@ class TajweedEmbedder:
             elif apply_rules and ayah_val is not None:
                 rule_flags, cross_stop, cross_start = (
                     self.tajweed_rules.apply_rule_spans_ex(
-                        sura_val, ayah_val, chars, source_text=original_text
+                        sura_val,
+                        ayah_val,
+                        chars,
+                        source_text=original_text,
+                        next_ayah_first_letter=self._first_letter_of_next_ayah(
+                            sura_val, ayah_val
+                        ),
                     )
                 )
                 used_legacy_spans = True
@@ -914,7 +920,13 @@ class TajweedEmbedder:
             raw_to_filtered, _ = self._raw_to_filtered_map(full_chars)
             rule_flags_full, cross_stop_full, cross_start_full = (
                 self.tajweed_rules.apply_rule_spans_ex(
-                    sura, ayah, full_chars, source_text=full_text
+                    sura,
+                    ayah,
+                    full_chars,
+                    source_text=full_text,
+                    next_ayah_first_letter=self._first_letter_of_next_ayah(
+                        sura, ayah
+                    ),
                 )
             )
             sub_filtered_indices: List[int] = []

@@ -132,7 +132,12 @@ class TajweedRulesEmbedder:
         return flags
 
     def apply_rule_spans_ex(
-        self, sura, ayah, chars: List[str], source_text: Optional[str] = None
+        self,
+        sura,
+        ayah,
+        chars: List[str],
+        source_text: Optional[str] = None,
+        next_ayah_first_letter: Optional[str] = None,
     ) -> Tuple[List[np.ndarray], Dict[int, set], Dict[int, set]]:
         """
         Returns rule flags aligned to the filtered character sequence (letters only),
@@ -274,16 +279,33 @@ class TajweedRulesEmbedder:
                         if word_ids[f_idx] > wmin:
                             cross_start.setdefault(f_idx, set()).add(idx_rule)
 
-        # Fallback: mark silent when an alif/ya is followed (optionally via spaces) by hamzat wasl.
+        # H-13: fallback silent for a bare long vowel (ا/ى/ي/ٰ) whose next
+        # pronounced letter is hamzat wasl, across spaces, pause glyphs and
+        # the ayah boundary (next_ayah_first_letter).
         silent_idx = self.rule_to_index.get("silent")
         if silent_idx is not None:
             for i, ch in enumerate(chars):
-                if ch not in {"ا", "ى"}:
+                if ch not in {"ا", "ى", "ي", "ٰ"}:
                     continue
                 j = i + 1
-                while j < norm_len and chars[j].isspace():
+                bare = True
+                while j < norm_len and chars[j] in self.diacritic_chars:
+                    bare = False
                     j += 1
-                if j < norm_len and chars[j] == "ٱ":
+                if not bare:
+                    continue
+                while j < norm_len and (
+                    chars[j].isspace()
+                    or chars[j] in self.pause_chars
+                    or chars[j] in self.marker_chars
+                ):
+                    j += 1
+                is_wasl = False
+                if j < norm_len:
+                    is_wasl = chars[j] == "ٱ"
+                elif next_ayah_first_letter == "ٱ":
+                    is_wasl = True
+                if is_wasl:
                     f_idx_norm = norm_to_filtered[i]
                     if 0 <= f_idx_norm < filtered_len:
                         flags[f_idx_norm][silent_idx] = 1.0

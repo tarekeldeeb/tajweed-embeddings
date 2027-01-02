@@ -174,3 +174,68 @@ def test_h05_silent_circle_no_madd_2(h):
     # Non-circle letters keep their madd_2 (2:2 هُدًى seat is silent only).
     emb = h.text_to_embedding(2, 2)
     assert any("madd_2" in dec(h, v)[3] for v in emb.vectors)
+
+
+# ---------------------------------------------------------------------------
+# H-13 — unified silent scope for bare long vowels before hamzat waṣl
+# ---------------------------------------------------------------------------
+def _flags_from_vec(vec, e, idx):
+    return {e.rule_names[j] for j in range(e.n_rules) if vec[idx][j] > 0}
+
+
+def _legacy_flags_for_chars(e, chars, next_ayah_first_letter=None):
+    from tajweed_embeddings.embedder.tajweed_rules_embedder import TajweedRulesEmbedder
+
+    helper = TajweedRulesEmbedder(
+        [],
+        e.marker_rule_map,
+        e.char_aliases,
+        e.letters,
+        e.diacritic_chars,
+        set(e.marker_rule_map.keys()) | {"ۭ", "ۧ", "ۨ"},
+        e.pause_chars,
+    )
+    flags, _, _ = helper.apply_rule_spans_ex(
+        999,
+        999,
+        list(chars),
+        source_text="".join(chars),
+        next_ayah_first_letter=next_ayah_first_letter,
+    )
+    return flags
+
+
+def test_h13_silent_scope_extended(h):
+    # Existing cases: 2:11 فِى ٱلْأَرْضِ, 1:6 ٱهْدِنَا ٱلصِّرَٰطَ.
+    for sura, ayah, word_chars in ((2, 11, "فى"), (1, 6, "ٱهدنا")):
+        emb = h.text_to_embedding(sura, ayah)
+        w = next(w for w in words_dec(h, emb) if w["chars"] == word_chars)
+        last = w["seg"][-1]
+        assert "silent" in last[4] and "madd_2" in last[4], (sura, ayah, last)
+    # Pause glyph between long vowel and ٱ is skipped (bare ا before ۚ ٱ).
+    emb = h.text_to_embedding(7, 92)
+    flagged = [
+        x
+        for w in words_dec(h, emb)
+        for _i, *rest in w["seg"]
+        for x in [(_i,) + tuple(rest)]
+        if x[1] in ("ا", "ى", "ي", "ٰ") and "silent" in x[4]
+    ]
+    assert flagged, "7:92 has silent bare long vowel before pause + ٱ"
+    # Cross-āyah context: 20:4 ٱلْعُلَى → 20:5 ٱلرَّحْمَٰنُ.
+    emb = h.text_to_embedding(20, 4)
+    last = dec(h, emb.vectors[-1])
+    assert last[0] == "ى" and "silent" in last[3], last
+    # Direct fallback coverage for ي and ٰ (bare long-vowel scope), bare-only
+    # and next-āyah aware.
+    for ch in ("ي", "ٰ"):
+        flags_y = _legacy_flags_for_chars(h, [ch, " ", "ٱ"])
+        assert "silent" in _flags_from_vec(flags_y, h, 0), ch
+    # A moving ي (fatha attached) is not bare → no silent fallback.
+    flags_moving = _legacy_flags_for_chars(h, ["ي", "َ", " ", "ٱ"])
+    assert "silent" not in _flags_from_vec(flags_moving, h, 0)
+    # Next-ayah context flags a final bare long vowel before next ٱ.
+    flags_next = _legacy_flags_for_chars(h, ["ى"], next_ayah_first_letter="ٱ")
+    assert "silent" in _flags_from_vec(flags_next, h, 0)
+    flags_next_no = _legacy_flags_for_chars(h, ["ى"], next_ayah_first_letter="ب")
+    assert "silent" not in _flags_from_vec(flags_next_no, h, 0)
