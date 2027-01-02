@@ -127,3 +127,26 @@ def test_h02_sila_kubra(h):
     emb = h.text_to_embedding(2, 124)
     hit = _sila_tokens(h, emb, "برٰه")[0]
     assert not ({"madd_2", "madd_munfasil"} & hit[3]), hit
+
+
+# ---------------------------------------------------------------------------
+# H-03 — āyah-initial hamzat waṣl flag (KI-04)
+# ---------------------------------------------------------------------------
+def test_h03_ayah_initial_hamzat_wasl(h):
+    # 1:2 ٱلْحَمْدُ, 1:6 ٱهْدِنَا / ٱلصِّرَٰطَ / ٱلْمُسْتَقِيمَ.
+    for sura, ayah in ((1, 2), (1, 3), (1, 6), (2, 3)):
+        emb = h.text_to_embedding(sura, ayah)
+        first_letter = dec(h, emb.vectors[0])[0]
+        if first_letter == "ٱ":
+            assert "hamzat_wasl" in dec(h, emb.vectors[0])[3], (sura, ayah)
+    emb = h.text_to_embedding(1, 6)
+    assert [dec(h, v)[0] for v in emb.vectors[:12]].count("ٱ") == 3
+    for i, v in enumerate(emb.vectors):
+        letter = dec(h, v)[0]
+        if letter == "ٱ":
+            assert "hamzat_wasl" in dec(h, v)[3], i
+    # Start variant still vocalizes āyah-initial ٱ → أ and clears the flag.
+    emb = h.text_to_embedding(1, 2)
+    sv = emb.start_variants.get(0, emb.vectors[0])
+    assert dec(h, sv)[0] == "أ"
+    assert "hamzat_wasl" not in dec(h, sv)[3]

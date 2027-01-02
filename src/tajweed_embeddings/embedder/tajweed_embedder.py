@@ -404,6 +404,21 @@ class TajweedEmbedder:
             embeddings[i][self.idx_rule_start + rule_idx] = 1.0
 
     # ------------------------------------------------------------------
+    # H-03: flag every hamzat waṣl, including āyah-initial (KI-04)
+    # ------------------------------------------------------------------
+    def _apply_hafs_wasl_flags(
+        self,
+        embeddings: List[np.ndarray],
+        filtered_letters: Sequence[str],
+    ) -> None:
+        wasl_idx = self.rule_to_index.get("hamzat_wasl")
+        if wasl_idx is None:
+            return
+        for i, letter in enumerate(filtered_letters):
+            if letter == "ٱ":
+                embeddings[i][self.idx_rule_start + wasl_idx] = 1.0
+
+    # ------------------------------------------------------------------
     # HARAKA HELPERS
     # ------------------------------------------------------------------
     def _decode_haraka(self, vec: np.ndarray) -> Tuple[Optional[str], bool]:
@@ -789,8 +804,8 @@ class TajweedEmbedder:
                 for ri in pending_rule_indices:
                     last_vec[self.idx_rule_start + ri] = 1.0
 
-            # H-02: Hafs hāʾ-ṣila madd flags (legacy span path only).
             if used_legacy_spans and self._is_legacy_hafs:
+                # H-02: Hafs hāʾ-ṣila madd flags.
                 self._apply_hafs_sila_flags(
                     embeddings,
                     filtered_letters,
@@ -798,6 +813,8 @@ class TajweedEmbedder:
                     sura_val,
                     ayah_val,
                 )
+                # H-03: every hamzat waṣl (incl. āyah-initial) is flagged.
+                self._apply_hafs_wasl_flags(embeddings, filtered_letters)
 
             # Secondary phonemes: pre-calculate waqf/ibtidāʾ variants per word.
             stop_variants, start_variants = self.secondary.compute(
