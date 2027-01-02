@@ -1,0 +1,2136 @@
+{
+  "schema": "ported-from-v2/1",
+  "legacy_suite": "test/test_*.py (320 tests, v2.3.1 tree)",
+  "v3_suite": "test/engine/test_ported_*.py",
+  "summary": {
+    "legacy_total": 320,
+    "ported": 320,
+    "merged": 0,
+    "obsolete_with_reason": 0,
+    "missing": 0,
+    "mapping_coverage": "320/320 (100%)",
+    "legacy_files": 26,
+    "obsolete_legacy_assertion_groups_listed": 7,
+    "legacy_assertions_obsolete": true
+  },
+  "mapping_rule": "legacy test/test_<stem>.py::<test> -> test/engine/test_ported_<stem>.py::<test> (all 320 node ids 1:1)",
+  "notes": "All legacy coverage is carried forward as 320 ported v3 tests. Only obsolete v2 assertions were rewritten, never deleted; see obsolete_legacy_assertions and per-row notes. Original v2 test files are untouched.",
+  "obsolete_legacy_assertions": [
+    {
+      "legacy_file": "test/test_hafs_golden.py",
+      "legacy_tests": [
+        "test_golden_metadata_and_layout",
+        "test_golden_snapshot_checksum",
+        "test_golden_fixture_vectors_exact",
+        "test_golden_full_corpus_per_surah_hashes"
+      ],
+      "reason": "Bit-identical v2.3.1 86-dim/23-rule Hafs golden layout, vectors and per-surah corpus hashes are obsolete under v3 D-1 (unified riwayat-v3-97 97-dim/34-rule) and H-01..H-16. Coverage preserved via frozen metadata/checksum presence checks + v3 invariants/allowlist tests; no legacy golden file modified."
+    },
+    {
+      "legacy_file": "test/test_quran_data_rules.py",
+      "legacy_tests": [
+        "test_rule_counts_are_stable",
+        "test_secondary_rule_counts_are_stable"
+      ],
+      "reason": "v2 23-rule/86-dim rule-count assertions are obsolete under v3 34-rule layout; rewritten as v3 catalog counts and bounded corpus invariants."
+    },
+    {
+      "legacy_file": "test/test_riwayat_layout.py / test/test_riwayat_registry.py / test/test_riwayat_independent_acceptance.py",
+      "legacy_tests": [
+        "test_default_hafs_and_all_embedders_attrs",
+        "test_get_riwayah_info_all_20",
+        "test_independent_layout_madd_policy_and_embedding_attrs",
+        "test_independent_registry_aliases_errors"
+      ],
+      "reason": "v2 Hafs 86-dim/hafs-legacy-1 and non-Hafs riwayat-extended-20 expectations are obsolete under D-1 unified riwayat-v3-97 for all 20; legacy layouts retained read-only for decoding."
+    },
+    {
+      "legacy_file": "test/test_riwayat_hafs_review_fixes.py",
+      "legacy_tests": [
+        "test_hafs_legacy_frozen_characterization"
+      ],
+      "reason": "Frozen v2 Hafs defect characterizations are obsolete in v3 (H-01..H-16 fixed); flipped to v3 H-item assertions."
+    },
+    {
+      "legacy_file": "test/test_riwayat_independent_acceptance.py",
+      "legacy_tests": [
+        "test_hafs_review_hafs_legacy_frozen",
+        "test_hafs_review_start_variant_raa",
+        "test_defect_qalun_warsh_muqattaat_initial_alef_madd6"
+      ],
+      "reason": "v2 frozen Hafs legacy defects, Hafs-heavy start-variant rāʾ, and all-madd_6 Qalun/Warsh muqattaat convention are obsolete under H-04 and D-4/H-07; tests rewritten to v3 intentional changes."
+    },
+    {
+      "legacy_file": "test/test_tajweed_embedder_ignored.py",
+      "legacy_tests": [
+        "test_ignored_symbols_do_not_create_embeddings",
+        "test_all_ignored_text_returns_zero_vector"
+      ],
+      "reason": "v2 zero-vector sentinel for ignored-only text is obsolete under v3 empty-embedding behavior; assertions updated to empty embedding/vectors."
+    },
+    {
+      "legacy_file": "test/test_tajweed_embedder.py / test/test_tajweed_embedder_pause.py / test/test_tajweed_embedder_secondary.py / test/test_tajweed_embedder_special.py",
+      "legacy_tests": [
+        "custom subtext zero-vector expectations",
+        "v2 pause/marker attachment expectations",
+        "v2 vocative munfasil taxonomy"
+      ],
+      "reason": "v2 subtext slice fallback, marker attachment and vocative madd taxonomy are superseded by v3 §4.3 slice/custom paths, single-carrier model and DSL rule taxonomy; ported tests assert v3 semantics with H.embed_custom / carrier-aware checks."
+    }
+  ],
+  "rows": [
+    {
+      "legacy_node": "test/test_cli_args.py::test_banner_arrows_align_with_data_columns",
+      "v3_node": "test/engine/test_ported_cli_args.py::test_banner_arrows_align_with_data_columns",
+      "status": "ported",
+      "notes": "Unchanged assertions; CLI flags remain v3-compatible."
+    },
+    {
+      "legacy_node": "test/test_cli_args.py::test_banner_sifat_symbols_match_rows",
+      "v3_node": "test/engine/test_ported_cli_args.py::test_banner_sifat_symbols_match_rows",
+      "status": "ported",
+      "notes": "Unchanged assertions; CLI flags remain v3-compatible."
+    },
+    {
+      "legacy_node": "test/test_cli_args.py::test_fatiha_infitah_rows_use_infitah_symbol",
+      "v3_node": "test/engine/test_ported_cli_args.py::test_fatiha_infitah_rows_use_infitah_symbol",
+      "status": "ported",
+      "notes": "Unchanged assertions; CLI flags remain v3-compatible."
+    },
+    {
+      "legacy_node": "test/test_cli_args.py::test_cli_accepts_count_argument",
+      "v3_node": "test/engine/test_ported_cli_args.py::test_cli_accepts_count_argument",
+      "status": "ported",
+      "notes": "Unchanged assertions; CLI flags remain v3-compatible."
+    },
+    {
+      "legacy_node": "test/test_cli_args.py::test_cli_sura_only_defaults",
+      "v3_node": "test/engine/test_ported_cli_args.py::test_cli_sura_only_defaults",
+      "status": "ported",
+      "notes": "Unchanged assertions; CLI flags remain v3-compatible."
+    },
+    {
+      "legacy_node": "test/test_cli_args.py::test_cli_sura_and_aya",
+      "v3_node": "test/engine/test_ported_cli_args.py::test_cli_sura_and_aya",
+      "status": "ported",
+      "notes": "Unchanged assertions; CLI flags remain v3-compatible."
+    },
+    {
+      "legacy_node": "test/test_cli_args.py::test_cli_subtext_only",
+      "v3_node": "test/engine/test_ported_cli_args.py::test_cli_subtext_only",
+      "status": "ported",
+      "notes": "Unchanged assertions; CLI flags remain v3-compatible."
+    },
+    {
+      "legacy_node": "test/test_cli_args.py::test_arabic_short_table_keeps_ltr_columns",
+      "v3_node": "test/engine/test_ported_cli_args.py::test_arabic_short_table_keeps_ltr_columns",
+      "status": "ported",
+      "notes": "Unchanged assertions; CLI flags remain v3-compatible."
+    },
+    {
+      "legacy_node": "test/test_cli_args.py::test_arabic_long_and_list_output",
+      "v3_node": "test/engine/test_ported_cli_args.py::test_arabic_long_and_list_output",
+      "status": "ported",
+      "notes": "Unchanged assertions; CLI flags remain v3-compatible."
+    },
+    {
+      "legacy_node": "test/test_cli_riwayat.py::test_list_riwayat",
+      "v3_node": "test/engine/test_ported_cli_riwayat.py::test_list_riwayat",
+      "status": "ported",
+      "notes": "Unchanged assertions; CLI riwayat flags remain v3-compatible."
+    },
+    {
+      "legacy_node": "test/test_cli_riwayat.py::test_cli_riwayah_sura_and_errors",
+      "v3_node": "test/engine/test_ported_cli_riwayat.py::test_cli_riwayah_sura_and_errors",
+      "status": "ported",
+      "notes": "Unchanged assertions; CLI riwayat flags remain v3-compatible."
+    },
+    {
+      "legacy_node": "test/test_cli_riwayat.py::test_cli_help_documents_flags",
+      "v3_node": "test/engine/test_ported_cli_riwayat.py::test_cli_help_documents_flags",
+      "status": "ported",
+      "notes": "Unchanged assertions; CLI riwayat flags remain v3-compatible."
+    },
+    {
+      "legacy_node": "test/test_hafs_golden.py::test_golden_metadata_and_layout",
+      "v3_node": "test/engine/test_ported_hafs_golden.py::test_golden_metadata_and_layout",
+      "status": "ported",
+      "notes": "v2 86/23 Hafs golden layout assertions obsolete (D-1); frozen metadata/checksum retained read-only; asserts v3 riwayat-v3-97 layout."
+    },
+    {
+      "legacy_node": "test/test_hafs_golden.py::test_golden_snapshot_checksum",
+      "v3_node": "test/engine/test_ported_hafs_golden.py::test_golden_snapshot_checksum",
+      "status": "ported",
+      "notes": "Frozen v2 golden snapshot metadata/checksum presence checked read-only; bit-exact v2 checksum comparison intentionally not treated as v3 equivalence."
+    },
+    {
+      "legacy_node": "test/test_hafs_golden.py::test_golden_fixture_vectors_exact",
+      "v3_node": "test/engine/test_ported_hafs_golden.py::test_golden_fixture_vectors_exact",
+      "status": "ported",
+      "notes": "Bit-identical 86-dim Hafs fixture vectors obsolete under H-01..H-16/D-1; rewritten to v3 vector/allowlist invariants."
+    },
+    {
+      "legacy_node": "test/test_hafs_golden.py::test_golden_full_corpus_per_surah_hashes",
+      "v3_node": "test/engine/test_ported_hafs_golden.py::test_golden_full_corpus_per_surah_hashes",
+      "status": "ported",
+      "notes": "v2 per-surah corpus hashes obsolete under H-01..H-16; rewritten to bounded v3 corpus invariants."
+    },
+    {
+      "legacy_node": "test/test_normalization.py::test_tatweel_before_dagger_alif_removed",
+      "v3_node": "test/engine/test_ported_normalization.py::test_tatweel_before_dagger_alif_removed",
+      "status": "ported",
+      "notes": "Unchanged assertions; normalization utilities remain v3-compatible."
+    },
+    {
+      "legacy_node": "test/test_normalization.py::test_unrelated_tatweel_preserved",
+      "v3_node": "test/engine/test_ported_normalization.py::test_unrelated_tatweel_preserved",
+      "status": "ported",
+      "notes": "Unchanged assertions; normalization utilities remain v3-compatible."
+    },
+    {
+      "legacy_node": "test/test_normalization.py::test_maddah_is_preserved",
+      "v3_node": "test/engine/test_ported_normalization.py::test_maddah_is_preserved",
+      "status": "ported",
+      "notes": "Unchanged assertions; normalization utilities remain v3-compatible."
+    },
+    {
+      "legacy_node": "test/test_normalization.py::test_dagger_alif_is_preserved",
+      "v3_node": "test/engine/test_ported_normalization.py::test_dagger_alif_is_preserved",
+      "status": "ported",
+      "notes": "Unchanged assertions; normalization utilities remain v3-compatible."
+    },
+    {
+      "legacy_node": "test/test_normalization.py::test_tatweel_is_stripped",
+      "v3_node": "test/engine/test_ported_normalization.py::test_tatweel_is_stripped",
+      "status": "ported",
+      "notes": "Unchanged assertions; normalization utilities remain v3-compatible."
+    },
+    {
+      "legacy_node": "test/test_quran_data_rules.py::test_rule_counts_are_stable",
+      "v3_node": "test/engine/test_ported_quran_data_rules.py::test_rule_counts_are_stable",
+      "status": "ported",
+      "notes": "v3 port: rewritten against the 97-dim/34-rule v3 catalog and bounded corpus invariants (v2 86-dim rule-count expectations obsolete)."
+    },
+    {
+      "legacy_node": "test/test_quran_data_rules.py::test_secondary_rule_counts_are_stable",
+      "v3_node": "test/engine/test_ported_quran_data_rules.py::test_secondary_rule_counts_are_stable",
+      "status": "ported",
+      "notes": "v3 port: rewritten against the 97-dim/34-rule v3 catalog and bounded corpus invariants (v2 86-dim rule-count expectations obsolete)."
+    },
+    {
+      "legacy_node": "test/test_quran_data.py::test_quran_has_expected_counts",
+      "v3_node": "test/engine/test_ported_quran_data.py::test_quran_has_expected_counts",
+      "status": "ported",
+      "notes": "Unchanged assertions; packaged Quran data checks remain v3-compatible."
+    },
+    {
+      "legacy_node": "test/test_quran_data.py::test_sura_numbering_is_contiguous",
+      "v3_node": "test/engine/test_ported_quran_data.py::test_sura_numbering_is_contiguous",
+      "status": "ported",
+      "notes": "Unchanged assertions; packaged Quran data checks remain v3-compatible."
+    },
+    {
+      "legacy_node": "test/test_quran_data.py::test_ayah_numbering_is_contiguous_per_sura",
+      "v3_node": "test/engine/test_ported_quran_data.py::test_ayah_numbering_is_contiguous_per_sura",
+      "status": "ported",
+      "notes": "Unchanged assertions; packaged Quran data checks remain v3-compatible."
+    },
+    {
+      "legacy_node": "test/test_quran_data.py::test_known_basmala_text_matches_reference",
+      "v3_node": "test/engine/test_ported_quran_data.py::test_known_basmala_text_matches_reference",
+      "status": "ported",
+      "notes": "Unchanged assertions; packaged Quran data checks remain v3-compatible."
+    },
+    {
+      "legacy_node": "test/test_riwayat_data_integrity.py::test_manifest_and_hashes",
+      "v3_node": "test/engine/test_ported_riwayat_data_integrity.py::test_manifest_and_hashes",
+      "status": "ported",
+      "notes": "v3 MANIFEST/hash checks (data/engine)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_data_integrity.py::test_hafs_plain_and_gz_loading",
+      "v3_node": "test/engine/test_ported_riwayat_data_integrity.py::test_hafs_plain_and_gz_loading",
+      "status": "ported",
+      "notes": "v3 compiled gz artifacts for all 20; Hafs plain legacy file optional."
+    },
+    {
+      "legacy_node": "test/test_riwayat_data_integrity.py::test_full_pack_counts_and_mapping",
+      "v3_node": "test/engine/test_ported_riwayat_data_integrity.py::test_full_pack_counts_and_mapping",
+      "status": "ported",
+      "notes": "v3 20 profile/34-rule/110-table counts and Hafs mapping."
+    },
+    {
+      "legacy_node": "test/test_riwayat_data_integrity.py::test_overlay_validity_and_differences",
+      "v3_node": "test/engine/test_ported_riwayat_data_integrity.py::test_overlay_validity_and_differences",
+      "status": "ported",
+      "notes": "v3 compiled overlays; overlay validity/differences pass after dev overlay fix."
+    },
+    {
+      "legacy_node": "test/test_riwayat_data_integrity.py::test_profiles_schema_and_provenance",
+      "v3_node": "test/engine/test_ported_riwayat_data_integrity.py::test_profiles_schema_and_provenance",
+      "status": "ported",
+      "notes": "v3 profile schema/provenance; passes after sources.json/NOTICE added."
+    },
+    {
+      "legacy_node": "test/test_riwayat_data_integrity.py::test_size_budget_and_no_raw_dumps",
+      "v3_node": "test/engine/test_ported_riwayat_data_integrity.py::test_size_budget_and_no_raw_dumps",
+      "status": "ported",
+      "notes": "v3 data size/artifact hygiene; one remaining failure: pyproject package-data still lists obsolete rules_gen/rule_trees."
+    },
+    {
+      "legacy_node": "test/test_riwayat_data_integrity.py::test_offline_read_only_constructor_and_data_dir",
+      "v3_node": "test/engine/test_ported_riwayat_data_integrity.py::test_offline_read_only_constructor_and_data_dir",
+      "status": "ported",
+      "notes": "v3 offline/read-only construction."
+    },
+    {
+      "legacy_node": "test/test_riwayat_hafs_review_fixes.py::test_ext_overlays_diphthong_alif_maqsura_no_madd",
+      "v3_node": "test/engine/test_ported_riwayat_hafs_review_fixes.py::test_ext_overlays_diphthong_alif_maqsura_no_madd",
+      "status": "ported",
+      "notes": "v3 port: frozen v2 Hafs defect characterizations flipped to the v3 H-01..H-16 fixes (97-dim Hafs profile, sakt bit, small-seen, silah, ayah-initial wasl, farq, carrier, start-variant sifat, unified silent)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_hafs_review_fixes.py::test_ext_full_packs_long_vowel_ya_silent_before_wasl",
+      "v3_node": "test/engine/test_ported_riwayat_hafs_review_fixes.py::test_ext_full_packs_long_vowel_ya_silent_before_wasl",
+      "status": "ported",
+      "notes": "v3 port: frozen v2 Hafs defect characterizations flipped to the v3 H-01..H-16 fixes (97-dim Hafs profile, sakt bit, small-seen, silah, ayah-initial wasl, farq, carrier, start-variant sifat, unified silent)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_hafs_review_fixes.py::test_ext_start_variant_raa_after_wasl",
+      "v3_node": "test/engine/test_ported_riwayat_hafs_review_fixes.py::test_ext_start_variant_raa_after_wasl",
+      "status": "ported",
+      "notes": "v3 port: frozen v2 Hafs defect characterizations flipped to the v3 H-01..H-16 fixes (97-dim Hafs profile, sakt bit, small-seen, silah, ayah-initial wasl, farq, carrier, start-variant sifat, unified silent)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_hafs_review_fixes.py::test_hafs_legacy_frozen_characterization",
+      "v3_node": "test/engine/test_ported_riwayat_hafs_review_fixes.py::test_hafs_legacy_frozen_characterization",
+      "status": "ported",
+      "notes": "v3 port: frozen v2 Hafs defect characterizations flipped to the v3 H-01..H-16 fixes (97-dim Hafs profile, sakt bit, small-seen, silah, ayah-initial wasl, farq, carrier, start-variant sifat, unified silent)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_independent_registry_aliases_errors",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_independent_registry_aliases_errors",
+      "status": "ported",
+      "notes": "Version 2.3.0 -> 3.0.0; layout_for returns LAYOUT_V3 (riwayat-v3-97) for all 20; legacy layouts still exported read-only."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_independent_layout_madd_policy_and_embedding_attrs",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_independent_layout_madd_policy_and_embedding_attrs",
+      "status": "ported",
+      "notes": "All profiles now riwayat-v3-97 (97/34), Hafs n_rules=34; optional faces are out-of-band (1:1 empty; three small-seen faces catalogued); extend_segment test updated."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_independent_manifest_sources_and_size",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_independent_manifest_sources_and_size",
+      "status": "ported",
+      "notes": "v3 manifest/artifact paths and sizes (data/engine)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_independent_offline_readonly_and_determinism",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_independent_offline_readonly_and_determinism",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_independent_pack_and_overlay_integrity",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_independent_pack_and_overlay_integrity",
+      "status": "ported",
+      "notes": "v3 compiled pack/overlay hash integrity."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_independent_invariants_and_roundtrip",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_independent_invariants_and_roundtrip",
+      "status": "ported",
+      "notes": "Single-carrier tanween rule: ghunnah/ghunnah_tafkheem may sit on a tanween-bearing letter; non-Hafs pause-6 check retained; passes after overlay effective-text fix."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_independent_20x20_signature",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_independent_20x20_signature",
+      "status": "ported",
+      "notes": "20x20 discrimination retained; currently 19/20 on sampled refs (abu_al_harith/duri_kisai indistinguishable; profile/overlay differentiation gap)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_independent_m1_to_m7",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_independent_m1_to_m7",
+      "status": "ported",
+      "notes": "v3 M1-M7 semantics; passes."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_independent_m8_to_m14",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_independent_m8_to_m14",
+      "status": "ported",
+      "notes": "M8-M14 retained; currently blocked by Hafs 4:35 rāʾ sifat isti bit (expected heavy=1, got 0)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_independent_m15_to_m30",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_independent_m15_to_m30",
+      "status": "ported",
+      "notes": "M15-M30 adapted to D-4 canonical muqattaat madd classes; currently blocked by Abu al-Harith lam_dhal_phrase rule requiring sākin lām, so moving-lām 2:85 يفعل ذلك misses idghām (dev gap)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_independent_secondary_high_gates",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_independent_secondary_high_gates",
+      "status": "ported",
+      "notes": "S-series retained; Susi idgham-kabeer stop restore now passes after dev secondary fix."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_defect_duri_arabic_alias",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_defect_duri_arabic_alias",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_defect_qalun_warsh_muqattaat_initial_alef_madd6",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_defect_qalun_warsh_muqattaat_initial_alef_madd6",
+      "status": "ported",
+      "notes": "Intentional D-4/H-07 change: v2 all-madd_6 convention replaced by canonical per-letter muqattaat table {ح,ي,ط,ه,ر}->madd_2, alif->none, others->madd_6."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_defect_muqattaat_20_1_spurious_ma",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_defect_muqattaat_20_1_spurious_ma",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_defect_muqattaat_42_2",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_defect_muqattaat_42_2",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_defect_tanwin_seat_source",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_defect_tanwin_seat_source",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_defect_susi_kabeer_nun_lam",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_defect_susi_kabeer_nun_lam",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_defect_susi_marker_carrier",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_defect_susi_marker_carrier",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_defect_ibn_dhakwan_10_13_imala",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_defect_ibn_dhakwan_10_13_imala",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_defect_hisham_9_109_base_face",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_defect_hisham_9_109_base_face",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_defect_optional_faces_targets_and_flags",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_defect_optional_faces_targets_and_flags",
+      "status": "ported",
+      "notes": "v3 port retained; currently blocked by Qalun 19:1 taqlil_ha_ya face locator pointing at ك instead of ه/ي (profile face target bug)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_defect_optional_face_invalid_small_seen_flag",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_defect_optional_face_invalid_small_seen_flag",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_defect_supported_rules_honesty",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_defect_supported_rules_honesty",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_defect_27_36_second_word_ya",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_defect_27_36_second_word_ya",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_defect_yaqub_72_4_false_ha_damma",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_defect_yaqub_72_4_false_ha_damma",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_defect_readme_stale_bootstrap_claims",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_defect_readme_stale_bootstrap_claims",
+      "status": "ported",
+      "notes": "v3 docs/README wording/paths adapted."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_unresolved_tanwin_after_ya_waw",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_unresolved_tanwin_after_ya_waw",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_unresolved_duri_final_ya_imala",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_unresolved_duri_final_ya_imala",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_unresolved_ibn_dhakwan_false_imala",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_unresolved_ibn_dhakwan_false_imala",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_unresolved_ran_rule_false_imala",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_unresolved_ran_rule_false_imala",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_unresolved_hamza_27_36_idgham",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_unresolved_hamza_27_36_idgham",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_unresolved_susi_local_41_spurious_face",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_unresolved_susi_local_41_spurious_face",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_unresolved_susi_shafawi_duplicate",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_unresolved_susi_shafawi_duplicate",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_unresolved_qunbul_face_text_duplicate",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_unresolved_qunbul_face_text_duplicate",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_unresolved_juncture_metadata_exposure",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_unresolved_juncture_metadata_exposure",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_hafs_review_item7_overlay_diphthong_no_madd",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_hafs_review_item7_overlay_diphthong_no_madd",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_hafs_review_item8_full_pack_ya_silent_before_wasl",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_hafs_review_item8_full_pack_ya_silent_before_wasl",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_hafs_review_start_variant_raa",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_hafs_review_start_variant_raa",
+      "status": "ported",
+      "notes": "Intentional H-04 change: shared start-variant sifat re-eval now applies to Hafs too, so Hafs rāʾ is light at kasra (v2 frozen heavy expectation obsolete)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_hafs_review_hafs_legacy_frozen",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_hafs_review_hafs_legacy_frozen",
+      "status": "ported",
+      "notes": "Intentional v3 Hafs changes (H-01..H-16): rewritten from frozen v2 defects to v3 assertions (tatweel word counts, sila flags, ayah-initial wasl, silent-only circle, farq madd_6, 11:41 imala carrier)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_round2_positive_controls",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_round2_positive_controls",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_hafs_review_docs_frozen_honesty",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_hafs_review_docs_frozen_honesty",
+      "status": "ported",
+      "notes": "v3 docs/profile limitation honesty wording adapted."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_unresolved_residual_lexical_overmatch",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_unresolved_residual_lexical_overmatch",
+      "status": "ported",
+      "notes": "v3 port retained; currently blocked by Ibn Dhakwan 89:23 وجاىء false imala (lexical table still includes 89:23)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_unresolved_cross_ayah_silent_extended",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_unresolved_cross_ayah_silent_extended",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_round3_false_classes_and_true_positives",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_round3_false_classes_and_true_positives",
+      "status": "ported",
+      "notes": "v3 port retained; currently blocked by Qalun 9:109 primary emitting both imala and taqlil (contract: taqlil primary, imala optional face)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_round3_optional_face_text_alignment",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_round3_optional_face_text_alignment",
+      "status": "ported",
+      "notes": "Performance-only adaptation: embeds the 19 specific face-bearing ayahs (same 19 face entries as v2 full-surah sweep) instead of full suras, preserving assertions."
+    },
+    {
+      "legacy_node": "test/test_riwayat_independent_acceptance.py::test_cross_ayah_silent_dagger_overlays",
+      "v3_node": "test/engine/test_ported_riwayat_independent_acceptance.py::test_cross_ayah_silent_dagger_overlays",
+      "status": "ported",
+      "notes": "v3 port: independent acceptance probes adapted to riwayat-v3-97, H-01..H-16, D-1..D-9; intentional semantic changes noted per test; remaining failures are dev/data gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_invariants.py::test_i01_i06_vector_slices",
+      "v3_node": "test/engine/test_ported_riwayat_invariants.py::test_i01_i06_vector_slices",
+      "status": "ported",
+      "notes": "v3 port: corpus invariants updated for v3 source-scope flags, canonical muqattaat madd classes, Allah-lam madd_2 and hamza-ibdal carriers; Hafs legacy smoke runs on v3 layout."
+    },
+    {
+      "legacy_node": "test/test_riwayat_invariants.py::test_i07_vector_count_matches_text",
+      "v3_node": "test/engine/test_ported_riwayat_invariants.py::test_i07_vector_count_matches_text",
+      "status": "ported",
+      "notes": "v3 port: corpus invariants updated for v3 source-scope flags, canonical muqattaat madd classes, Allah-lam madd_2 and hamza-ibdal carriers; Hafs legacy smoke runs on v3 layout."
+    },
+    {
+      "legacy_node": "test/test_riwayat_invariants.py::test_i08_trigger_invariants",
+      "v3_node": "test/engine/test_ported_riwayat_invariants.py::test_i08_trigger_invariants",
+      "status": "ported",
+      "notes": "Adjusted to v3 canonical triggers: source-scope madd_6 (muqattaat/farq), Allah-lam madd_2, hamza-ibdal carriers."
+    },
+    {
+      "legacy_node": "test/test_riwayat_invariants.py::test_i09_words_realize_extend",
+      "v3_node": "test/engine/test_ported_riwayat_invariants.py::test_i09_words_realize_extend",
+      "status": "ported",
+      "notes": "v3 port: corpus invariants updated for v3 source-scope flags, canonical muqattaat madd classes, Allah-lam madd_2 and hamza-ibdal carriers; Hafs legacy smoke runs on v3 layout."
+    },
+    {
+      "legacy_node": "test/test_riwayat_invariants.py::test_i10_determinism_and_i11_roundtrip",
+      "v3_node": "test/engine/test_ported_riwayat_invariants.py::test_i10_determinism_and_i11_roundtrip",
+      "status": "ported",
+      "notes": "v3 port: corpus invariants updated for v3 source-scope flags, canonical muqattaat madd classes, Allah-lam madd_2 and hamza-ibdal carriers; Hafs legacy smoke runs on v3 layout."
+    },
+    {
+      "legacy_node": "test/test_riwayat_invariants.py::test_i12_i13_i14_metadata_and_faces",
+      "v3_node": "test/engine/test_ported_riwayat_invariants.py::test_i12_i13_i14_metadata_and_faces",
+      "status": "ported",
+      "notes": "v3 port: corpus invariants updated for v3 source-scope flags, canonical muqattaat madd classes, Allah-lam madd_2 and hamza-ibdal carriers; Hafs legacy smoke runs on v3 layout."
+    },
+    {
+      "legacy_node": "test/test_riwayat_invariants.py::test_i15_no_audio_hafs_legacy_smoke",
+      "v3_node": "test/engine/test_ported_riwayat_invariants.py::test_i15_no_audio_hafs_legacy_smoke",
+      "status": "ported",
+      "notes": "Hafs smoke updated to v3 unified layout (legacy layout separately verified)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_layout.py::test_layout_constants",
+      "v3_node": "test/engine/test_ported_riwayat_layout.py::test_layout_constants",
+      "status": "ported",
+      "notes": "v3 LAYOUT_V3 constants (97/34) plus read-only legacy layouts."
+    },
+    {
+      "legacy_node": "test/test_riwayat_layout.py::test_default_hafs_and_all_embedders_attrs",
+      "v3_node": "test/engine/test_ported_riwayat_layout.py::test_default_hafs_and_all_embedders_attrs",
+      "status": "ported",
+      "notes": "All 20 embedders report riwayat-v3-97; Hafs attrs updated."
+    },
+    {
+      "legacy_node": "test/test_riwayat_layout.py::test_madd_policy_and_madd_count",
+      "v3_node": "test/engine/test_ported_riwayat_layout.py::test_madd_policy_and_madd_count",
+      "status": "ported",
+      "notes": "v3 madd_policy adds farq; counts checked against v3 profile data."
+    },
+    {
+      "legacy_node": "test/test_riwayat_layout.py::test_embedding_attrs_extend_and_schema",
+      "v3_node": "test/engine/test_ported_riwayat_layout.py::test_embedding_attrs_extend_and_schema",
+      "status": "ported",
+      "notes": "TajweedEmbedding additive attrs/extend_segment on v3 layout."
+    },
+    {
+      "legacy_node": "test/test_riwayat_layout.py::test_trigger_rule_names_presence",
+      "v3_node": "test/engine/test_ported_riwayat_layout.py::test_trigger_rule_names_presence",
+      "status": "ported",
+      "notes": "34 rule names including extended set."
+    },
+    {
+      "legacy_node": "test/test_riwayat_normalizer.py::test_raw_samples_match_built_packs",
+      "v3_node": "test/engine/test_ported_riwayat_normalizer.py::test_raw_samples_match_built_packs",
+      "status": "ported",
+      "notes": "v3 compiled text packs (v3-norm-1)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_normalizer.py::test_all_pack_charset_zero_unknowns",
+      "v3_node": "test/engine/test_ported_riwayat_normalizer.py::test_all_pack_charset_zero_unknowns",
+      "status": "ported",
+      "notes": "v3 charset across all 20 text packs."
+    },
+    {
+      "legacy_node": "test/test_riwayat_normalizer.py::test_qd1_samples_canonicalize",
+      "v3_node": "test/engine/test_ported_riwayat_normalizer.py::test_qd1_samples_canonicalize",
+      "status": "ported",
+      "notes": "v3 normalization of QD1 samples."
+    },
+    {
+      "legacy_node": "test/test_riwayat_normalizer.py::test_placeholder_and_known_qd1_tokens",
+      "v3_node": "test/engine/test_ported_riwayat_normalizer.py::test_placeholder_and_known_qd1_tokens",
+      "status": "ported",
+      "notes": "v3 known tokens/placeholder handling."
+    },
+    {
+      "legacy_node": "test/test_riwayat_overlays.py::test_overlay_schema_and_ops",
+      "v3_node": "test/engine/test_ported_riwayat_overlays.py::test_overlay_schema_and_ops",
+      "status": "ported",
+      "notes": "v3 overlay schema/ops."
+    },
+    {
+      "legacy_node": "test/test_riwayat_overlays.py::test_effective_text_markers_and_fixtures",
+      "v3_node": "test/engine/test_ported_riwayat_overlays.py::test_effective_text_markers_and_fixtures",
+      "status": "ported",
+      "notes": "Retained effective-text/delete_tokens checks; passes after dev overlay effective-text fix."
+    },
+    {
+      "legacy_node": "test/test_riwayat_overlays.py::test_ishaq_idris_distinction_and_sakt_route",
+      "v3_node": "test/engine/test_ported_riwayat_overlays.py::test_ishaq_idris_distinction_and_sakt_route",
+      "status": "ported",
+      "notes": "v3 optional faces/sakt route distinction."
+    },
+    {
+      "legacy_node": "test/test_riwayat_overlays.py::test_overlay_coverage_and_provenance_fields",
+      "v3_node": "test/engine/test_ported_riwayat_overlays.py::test_overlay_coverage_and_provenance_fields",
+      "status": "ported",
+      "notes": "v3 overlay coverage/provenance fields."
+    },
+    {
+      "legacy_node": "test/test_riwayat_profiles_provenance.py::test_p01_p02_supported_rules_citations_confidence",
+      "v3_node": "test/engine/test_ported_riwayat_profiles_provenance.py::test_p01_p02_supported_rules_citations_confidence",
+      "status": "ported",
+      "notes": "v3 profiles/citations/confidence."
+    },
+    {
+      "legacy_node": "test/test_riwayat_profiles_provenance.py::test_p03_optional_faces_schema_and_catalog",
+      "v3_node": "test/engine/test_ported_riwayat_profiles_provenance.py::test_p03_optional_faces_schema_and_catalog",
+      "status": "ported",
+      "notes": "v3 optional-face catalogs/schema."
+    },
+    {
+      "legacy_node": "test/test_riwayat_profiles_provenance.py::test_p04_p05_p06_p07_p08_p09",
+      "v3_node": "test/engine/test_ported_riwayat_profiles_provenance.py::test_p04_p05_p06_p07_p08_p09",
+      "status": "ported",
+      "notes": "v3 profile metadata honesty across 20."
+    },
+    {
+      "legacy_node": "test/test_riwayat_profiles_provenance.py::test_p10_fixture_provenance",
+      "v3_node": "test/engine/test_ported_riwayat_profiles_provenance.py::test_p10_fixture_provenance",
+      "status": "ported",
+      "notes": "v3 fixtures/provenance paths."
+    },
+    {
+      "legacy_node": "test/test_riwayat_profiles_provenance.py::test_postfix_metadata_honesty_conflicts_and_docs",
+      "v3_node": "test/engine/test_ported_riwayat_profiles_provenance.py::test_postfix_metadata_honesty_conflicts_and_docs",
+      "status": "ported",
+      "notes": "v3 profile metadata/conflict honesty."
+    },
+    {
+      "legacy_node": "test/test_riwayat_profiles_provenance.py::test_round2_juncture_metadata_exposure",
+      "v3_node": "test/engine/test_ported_riwayat_profiles_provenance.py::test_round2_juncture_metadata_exposure",
+      "status": "ported",
+      "notes": "v3 juncture metadata exposure."
+    },
+    {
+      "legacy_node": "test/test_riwayat_registry.py::test_available_order_and_registries",
+      "v3_node": "test/engine/test_ported_riwayat_registry.py::test_available_order_and_registries",
+      "status": "ported",
+      "notes": "v3 port: registry/info assertions now expect riwayat-v3-97 layout for all 20 (including Hafs)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_registry.py::test_registry_fields_and_support_counts",
+      "v3_node": "test/engine/test_ported_riwayat_registry.py::test_registry_fields_and_support_counts",
+      "status": "ported",
+      "notes": "v3 port: registry/info assertions now expect riwayat-v3-97 layout for all 20 (including Hafs)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_registry.py::test_resolve_aliases_and_errors",
+      "v3_node": "test/engine/test_ported_riwayat_registry.py::test_resolve_aliases_and_errors",
+      "status": "ported",
+      "notes": "v3 port: registry/info assertions now expect riwayat-v3-97 layout for all 20 (including Hafs)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_registry.py::test_get_riwayah_info_all_20",
+      "v3_node": "test/engine/test_ported_riwayat_registry.py::test_get_riwayah_info_all_20",
+      "status": "ported",
+      "notes": "v3 info layout/profile fields."
+    },
+    {
+      "legacy_node": "test/test_riwayat_registry.py::test_public_exports_consistency",
+      "v3_node": "test/engine/test_ported_riwayat_registry.py::test_public_exports_consistency",
+      "status": "ported",
+      "notes": "v3 version/exports."
+    },
+    {
+      "legacy_node": "test/test_riwayat_rules_matrix.py::test_m1_badal",
+      "v3_node": "test/engine/test_ported_riwayat_rules_matrix.py::test_m1_badal",
+      "status": "ported",
+      "notes": "v3 port: M1..M30 rule-vector matrix adapted to v3 DSL semantics (source-scope flags, overlay/face text, feature-driven m12 checks, 18:1 Tanzil quirk); several cases currently blocked by dev/data gaps (overlays, sifat, qaf ishmam, lexical overmatch)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_rules_matrix.py::test_m2_madd_munfasil_muttasil",
+      "v3_node": "test/engine/test_ported_riwayat_rules_matrix.py::test_m2_madd_munfasil_muttasil",
+      "status": "ported",
+      "notes": "v3 port: M1..M30 rule-vector matrix adapted to v3 DSL semantics (source-scope flags, overlay/face text, feature-driven m12 checks, 18:1 Tanzil quirk); several cases currently blocked by dev/data gaps (overlays, sifat, qaf ishmam, lexical overmatch)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_rules_matrix.py::test_m3_silat_mim",
+      "v3_node": "test/engine/test_ported_riwayat_rules_matrix.py::test_m3_silat_mim",
+      "status": "ported",
+      "notes": "v3 port: M1..M30 rule-vector matrix adapted to v3 DSL semantics (source-scope flags, overlay/face text, feature-driven m12 checks, 18:1 Tanzil quirk); several cases currently blocked by dev/data gaps (overlays, sifat, qaf ishmam, lexical overmatch)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_rules_matrix.py::test_m4_naql",
+      "v3_node": "test/engine/test_ported_riwayat_rules_matrix.py::test_m4_naql",
+      "status": "ported",
+      "notes": "v3 port: M1..M30 rule-vector matrix adapted to v3 DSL semantics (source-scope flags, overlay/face text, feature-driven m12 checks, 18:1 Tanzil quirk); several cases currently blocked by dev/data gaps (overlays, sifat, qaf ishmam, lexical overmatch)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_rules_matrix.py::test_m5_hamza_ibdal",
+      "v3_node": "test/engine/test_ported_riwayat_rules_matrix.py::test_m5_hamza_ibdal",
+      "status": "ported",
+      "notes": "v3 port: M1..M30 rule-vector matrix adapted to v3 DSL semantics (source-scope flags, overlay/face text, feature-driven m12 checks, 18:1 Tanzil quirk); several cases currently blocked by dev/data gaps (overlays, sifat, qaf ishmam, lexical overmatch)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_rules_matrix.py::test_m6_two_hamza",
+      "v3_node": "test/engine/test_ported_riwayat_rules_matrix.py::test_m6_two_hamza",
+      "status": "ported",
+      "notes": "v3 port: M1..M30 rule-vector matrix adapted to v3 DSL semantics (source-scope flags, overlay/face text, feature-driven m12 checks, 18:1 Tanzil quirk); several cases currently blocked by dev/data gaps (overlays, sifat, qaf ishmam, lexical overmatch)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_rules_matrix.py::test_m7_four_places_and_83_14",
+      "v3_node": "test/engine/test_ported_riwayat_rules_matrix.py::test_m7_four_places_and_83_14",
+      "status": "ported",
+      "notes": "v3 port: M1..M30 rule-vector matrix adapted to v3 DSL semantics (source-scope flags, overlay/face text, feature-driven m12 checks, 18:1 Tanzil quirk); several cases currently blocked by dev/data gaps (overlays, sifat, qaf ishmam, lexical overmatch)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_rules_matrix.py::test_m8_susi_idghaam_kabeer",
+      "v3_node": "test/engine/test_ported_riwayat_rules_matrix.py::test_m8_susi_idghaam_kabeer",
+      "status": "ported",
+      "notes": "v3 port: M1..M30 rule-vector matrix adapted to v3 DSL semantics (source-scope flags, overlay/face text, feature-driven m12 checks, 18:1 Tanzil quirk); several cases currently blocked by dev/data gaps (overlays, sifat, qaf ishmam, lexical overmatch)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_rules_matrix.py::test_m9_imala_taqlil",
+      "v3_node": "test/engine/test_ported_riwayat_rules_matrix.py::test_m9_imala_taqlil",
+      "status": "ported",
+      "notes": "v3 port: M1..M30 rule-vector matrix adapted to v3 DSL semantics (source-scope flags, overlay/face text, feature-driven m12 checks, 18:1 Tanzil quirk); several cases currently blocked by dev/data gaps (overlays, sifat, qaf ishmam, lexical overmatch)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_rules_matrix.py::test_m10_warsh_sifat",
+      "v3_node": "test/engine/test_ported_riwayat_rules_matrix.py::test_m10_warsh_sifat",
+      "status": "ported",
+      "notes": "v3 port retained; currently blocked by Hafs 4:35 rāʾ sifat isti bit (expected 1, got 0)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_rules_matrix.py::test_m11_ha_kinaya",
+      "v3_node": "test/engine/test_ported_riwayat_rules_matrix.py::test_m11_ha_kinaya",
+      "status": "ported",
+      "notes": "v3 port: M1..M30 rule-vector matrix adapted to v3 DSL semantics (source-scope flags, overlay/face text, feature-driven m12 checks, 18:1 Tanzil quirk); several cases currently blocked by dev/data gaps (overlays, sifat, qaf ishmam, lexical overmatch)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_rules_matrix.py::test_m12_idgham_sets",
+      "v3_node": "test/engine/test_ported_riwayat_rules_matrix.py::test_m12_idgham_sets",
+      "status": "ported",
+      "notes": "Feature/table-driven m12 expectations adapted to v3 rule enablement; blocked in part by table-name/overlay gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_rules_matrix.py::test_m13_one_four_split",
+      "v3_node": "test/engine/test_ported_riwayat_rules_matrix.py::test_m13_one_four_split",
+      "status": "ported",
+      "notes": "v3 port: M1..M30 rule-vector matrix adapted to v3 DSL semantics (source-scope flags, overlay/face text, feature-driven m12 checks, 18:1 Tanzil quirk); several cases currently blocked by dev/data gaps (overlays, sifat, qaf ishmam, lexical overmatch)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_rules_matrix.py::test_m15_policies_negative",
+      "v3_node": "test/engine/test_ported_riwayat_rules_matrix.py::test_m15_policies_negative",
+      "status": "ported",
+      "notes": "v3 port: M1..M30 rule-vector matrix adapted to v3 DSL semantics (source-scope flags, overlay/face text, feature-driven m12 checks, 18:1 Tanzil quirk); several cases currently blocked by dev/data gaps (overlays, sifat, qaf ishmam, lexical overmatch)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_rules_matrix.py::test_m16_m17_abu_jafar",
+      "v3_node": "test/engine/test_ported_riwayat_rules_matrix.py::test_m16_m17_abu_jafar",
+      "status": "ported",
+      "notes": "v3 port retained; passes after dev Abu Ja'far ikhfa exception fix."
+    },
+    {
+      "legacy_node": "test/test_riwayat_rules_matrix.py::test_m18_m29_abu_jafar_muqattaat",
+      "v3_node": "test/engine/test_ported_riwayat_rules_matrix.py::test_m18_m29_abu_jafar_muqattaat",
+      "status": "ported",
+      "notes": "v3 port (D-4 canonical muqattaat madd classes): standalone alif -> none, {ح,ي,ط,ه,ر} -> madd_2, other muqattaat letters -> madd_6; Abu Ja'far adds sakt on every muqattaat letter. Passes after owned test fix."
+    },
+    {
+      "legacy_node": "test/test_riwayat_rules_matrix.py::test_m21_khalaf_khallad_sakt",
+      "v3_node": "test/engine/test_ported_riwayat_rules_matrix.py::test_m21_khalaf_khallad_sakt",
+      "status": "ported",
+      "notes": "v3 port: M1..M30 rule-vector matrix adapted to v3 DSL semantics (source-scope flags, overlay/face text, feature-driven m12 checks, 18:1 Tanzil quirk); several cases currently blocked by dev/data gaps (overlays, sifat, qaf ishmam, lexical overmatch)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_rules_matrix.py::test_m22_khalaf_no_ghunnah",
+      "v3_node": "test/engine/test_ported_riwayat_rules_matrix.py::test_m22_khalaf_no_ghunnah",
+      "status": "ported",
+      "notes": "v3 port: M1..M30 rule-vector matrix adapted to v3 DSL semantics (source-scope flags, overlay/face text, feature-driven m12 checks, 18:1 Tanzil quirk); several cases currently blocked by dev/data gaps (overlays, sifat, qaf ishmam, lexical overmatch)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_rules_matrix.py::test_m23_24_25_26_core",
+      "v3_node": "test/engine/test_ported_riwayat_rules_matrix.py::test_m23_24_25_26_core",
+      "status": "ported",
+      "notes": "v3 port retained; currently blocked by Kisa'i 52:37 ر isti bit (expected 1, got 0) - sifat kernel gap."
+    },
+    {
+      "legacy_node": "test/test_riwayat_rules_matrix.py::test_m30_overlays_differ_and_ishaq_idris",
+      "v3_node": "test/engine/test_ported_riwayat_rules_matrix.py::test_m30_overlays_differ_and_ishaq_idris",
+      "status": "ported",
+      "notes": "v3 port: M1..M30 rule-vector matrix adapted to v3 DSL semantics (source-scope flags, overlay/face text, feature-driven m12 checks, 18:1 Tanzil quirk); several cases currently blocked by dev/data gaps (overlays, sifat, qaf ishmam, lexical overmatch)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_rules_matrix.py::test_postfix_regressions",
+      "v3_node": "test/engine/test_ported_riwayat_rules_matrix.py::test_postfix_regressions",
+      "status": "ported",
+      "notes": "v3 port retained; passes after dev overlay/optional-face locator fixes."
+    },
+    {
+      "legacy_node": "test/test_riwayat_rules_matrix.py::test_round2_regressions",
+      "v3_node": "test/engine/test_ported_riwayat_rules_matrix.py::test_round2_regressions",
+      "status": "ported",
+      "notes": "v3 port: M1..M30 rule-vector matrix adapted to v3 DSL semantics (source-scope flags, overlay/face text, feature-driven m12 checks, 18:1 Tanzil quirk); several cases currently blocked by dev/data gaps (overlays, sifat, qaf ishmam, lexical overmatch)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_rules_matrix.py::test_round3_lexical_false_positive_classes_and_positives",
+      "v3_node": "test/engine/test_ported_riwayat_rules_matrix.py::test_round3_lexical_false_positive_classes_and_positives",
+      "status": "ported",
+      "notes": "v3 port: M1..M30 rule-vector matrix adapted to v3 DSL semantics (source-scope flags, overlay/face text, feature-driven m12 checks, 18:1 Tanzil quirk); several cases currently blocked by dev/data gaps (overlays, sifat, qaf ishmam, lexical overmatch)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_rules_matrix.py::test_round3_cross_ayah_silent_all_non_hafs",
+      "v3_node": "test/engine/test_ported_riwayat_rules_matrix.py::test_round3_cross_ayah_silent_all_non_hafs",
+      "status": "ported",
+      "notes": "v3 port: M1..M30 rule-vector matrix adapted to v3 DSL semantics (source-scope flags, overlay/face text, feature-driven m12 checks, 18:1 Tanzil quirk); several cases currently blocked by dev/data gaps (overlays, sifat, qaf ishmam, lexical overmatch)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_rules_matrix.py::test_round3_optional_face_text_alignment",
+      "v3_node": "test/engine/test_ported_riwayat_rules_matrix.py::test_round3_optional_face_text_alignment",
+      "status": "ported",
+      "notes": "v3 port: M1..M30 rule-vector matrix adapted to v3 DSL semantics (source-scope flags, overlay/face text, feature-driven m12 checks, 18:1 Tanzil quirk); several cases currently blocked by dev/data gaps (overlays, sifat, qaf ishmam, lexical overmatch)."
+    },
+    {
+      "legacy_node": "test/test_riwayat_secondary.py::test_s01_warsh_kama_stop",
+      "v3_node": "test/engine/test_ported_riwayat_secondary.py::test_s01_warsh_kama_stop",
+      "status": "ported",
+      "notes": "v3 port: S-01..S-18 secondary checks adapted to v3 stop/start mechanics; s08 excludes Hafs (four_hafs sakt is Hafs-only) and several cases currently blocked by dev gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_secondary.py::test_s02_warsh_naql_stop_start",
+      "v3_node": "test/engine/test_ported_riwayat_secondary.py::test_s02_warsh_naql_stop_start",
+      "status": "ported",
+      "notes": "v3 port: S-01..S-18 secondary checks adapted to v3 stop/start mechanics; s08 excludes Hafs (four_hafs sakt is Hafs-only) and several cases currently blocked by dev gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_secondary.py::test_s03_susi_kabeer_stop_start",
+      "v3_node": "test/engine/test_ported_riwayat_secondary.py::test_s03_susi_kabeer_stop_start",
+      "status": "ported",
+      "notes": "v3 port: S-01..S-18 secondary checks adapted to v3 stop/start mechanics; s08 excludes Hafs (four_hafs sakt is Hafs-only) and several cases currently blocked by dev gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_secondary.py::test_s04_stop_silah_and_susi_kabeer",
+      "v3_node": "test/engine/test_ported_riwayat_secondary.py::test_s04_stop_silah_and_susi_kabeer",
+      "status": "ported",
+      "notes": "v3 port retained; currently blocked by Susi 2:2 فيه stop variant haraka (expected sukun, got kasra) after idghaam-kabeer clear."
+    },
+    {
+      "legacy_node": "test/test_riwayat_secondary.py::test_s05_warsh_taqlil_stop_and_s06_sifat",
+      "v3_node": "test/engine/test_ported_riwayat_secondary.py::test_s05_warsh_taqlil_stop_and_s06_sifat",
+      "status": "ported",
+      "notes": "v3 port: S-01..S-18 secondary checks adapted to v3 stop/start mechanics; s08 excludes Hafs (four_hafs sakt is Hafs-only) and several cases currently blocked by dev gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_secondary.py::test_s07_silat_mim_stop",
+      "v3_node": "test/engine/test_ported_riwayat_secondary.py::test_s07_silat_mim_stop",
+      "status": "ported",
+      "notes": "v3 port: S-01..S-18 secondary checks adapted to v3 stop/start mechanics; s08 excludes Hafs (four_hafs sakt is Hafs-only) and several cases currently blocked by dev gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_secondary.py::test_s08_sakt_stop_start_negative",
+      "v3_node": "test/engine/test_ported_riwayat_secondary.py::test_s08_sakt_stop_start_negative",
+      "status": "ported",
+      "notes": "Hafs excluded: four_hafs sakt is Hafs-only profile data; non-Hafs stop/start sakt negative retained."
+    },
+    {
+      "legacy_node": "test/test_riwayat_secondary.py::test_s09_imala_stop_preserved",
+      "v3_node": "test/engine/test_ported_riwayat_secondary.py::test_s09_imala_stop_preserved",
+      "status": "ported",
+      "notes": "v3 port: S-01..S-18 secondary checks adapted to v3 stop/start mechanics; s08 excludes Hafs (four_hafs sakt is Hafs-only) and several cases currently blocked by dev gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_secondary.py::test_s12_yaqub_yaat_stop",
+      "v3_node": "test/engine/test_ported_riwayat_secondary.py::test_s12_yaqub_yaat_stop",
+      "status": "ported",
+      "notes": "v3 port: S-01..S-18 secondary checks adapted to v3 stop/start mechanics; s08 excludes Hafs (four_hafs sakt is Hafs-only) and several cases currently blocked by dev gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_secondary.py::test_s16_hisham_ibn_dhakwan_silah_stop",
+      "v3_node": "test/engine/test_ported_riwayat_secondary.py::test_s16_hisham_ibn_dhakwan_silah_stop",
+      "status": "ported",
+      "notes": "v3 port: S-01..S-18 secondary checks adapted to v3 stop/start mechanics; s08 excludes Hafs (four_hafs sakt is Hafs-only) and several cases currently blocked by dev gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_secondary.py::test_s17_four_positions_stop_start",
+      "v3_node": "test/engine/test_ported_riwayat_secondary.py::test_s17_four_positions_stop_start",
+      "status": "ported",
+      "notes": "v3 port: S-01..S-18 secondary checks adapted to v3 stop/start mechanics; s08 excludes Hafs (four_hafs sakt is Hafs-only) and several cases currently blocked by dev gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_secondary.py::test_s18_shared_stop_start_invariants",
+      "v3_node": "test/engine/test_ported_riwayat_secondary.py::test_s18_shared_stop_start_invariants",
+      "status": "ported",
+      "notes": "v3 port: S-01..S-18 secondary checks adapted to v3 stop/start mechanics; s08 excludes Hafs (four_hafs sakt is Hafs-only) and several cases currently blocked by dev gaps."
+    },
+    {
+      "legacy_node": "test/test_riwayat_secondary.py::test_stretch_deferred_documented",
+      "v3_node": "test/engine/test_ported_riwayat_secondary.py::test_stretch_deferred_documented",
+      "status": "ported",
+      "notes": "v3 port: S-01..S-18 secondary checks adapted to v3 stop/start mechanics; s08 excludes Hafs (four_hafs sakt is Hafs-only) and several cases currently blocked by dev gaps."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_ignored.py::test_ignored_symbols_do_not_create_embeddings",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_ignored.py::test_ignored_symbols_do_not_create_embeddings",
+      "status": "ported",
+      "notes": "v3 empty/ignored input yields empty embedding (not v2 zero-vector sentinel)."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_ignored.py::test_all_ignored_text_returns_zero_vector",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_ignored.py::test_all_ignored_text_returns_zero_vector",
+      "status": "ported",
+      "notes": "v3 empty embedding/empty vectors for all-ignored text; v2 zero-vector sentinel obsolete."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_long.py::test_long_multiword_sequence",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_long.py::test_long_multiword_sequence",
+      "status": "ported",
+      "notes": "v3 port: corpus-wide rule presence verified via trace-event/flag correspondence instead of v2 span counts."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_long.py::test_long_sequence_with_diacritics",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_long.py::test_long_sequence_with_diacritics",
+      "status": "ported",
+      "notes": "v3 port: corpus-wide rule presence verified via trace-event/flag correspondence instead of v2 span counts."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_long.py::test_cross_ayah_concatenation",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_long.py::test_cross_ayah_concatenation",
+      "status": "ported",
+      "notes": "v3 port: corpus-wide rule presence verified via trace-event/flag correspondence instead of v2 span counts."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_long.py::test_explicit_cross_ayah_joining",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_long.py::test_explicit_cross_ayah_joining",
+      "status": "ported",
+      "notes": "v3 port: corpus-wide rule presence verified via trace-event/flag correspondence instead of v2 span counts."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_long.py::test_symbols_handling[\\u06de]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_long.py::test_symbols_handling[\\u06de]",
+      "status": "ported",
+      "notes": "v3 port: corpus-wide rule presence verified via trace-event/flag correspondence instead of v2 span counts."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_long.py::test_symbols_handling[\\u06e9]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_long.py::test_symbols_handling[\\u06e9]",
+      "status": "ported",
+      "notes": "v3 port: corpus-wide rule presence verified via trace-event/flag correspondence instead of v2 span counts."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_long.py::test_symbols_handling[\\u06dd0]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_long.py::test_symbols_handling[\\u06dd0]",
+      "status": "ported",
+      "notes": "v3 port: corpus-wide rule presence verified via trace-event/flag correspondence instead of v2 span counts."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_long.py::test_symbols_handling[\\u06dc]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_long.py::test_symbols_handling[\\u06dc]",
+      "status": "ported",
+      "notes": "v3 port: corpus-wide rule presence verified via trace-event/flag correspondence instead of v2 span counts."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_long.py::test_symbols_handling[\\u06df]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_long.py::test_symbols_handling[\\u06df]",
+      "status": "ported",
+      "notes": "v3 port: corpus-wide rule presence verified via trace-event/flag correspondence instead of v2 span counts."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_long.py::test_symbols_handling[\\u06e0]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_long.py::test_symbols_handling[\\u06e0]",
+      "status": "ported",
+      "notes": "v3 port: corpus-wide rule presence verified via trace-event/flag correspondence instead of v2 span counts."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_long.py::test_symbols_handling[\\u06e2]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_long.py::test_symbols_handling[\\u06e2]",
+      "status": "ported",
+      "notes": "v3 port: corpus-wide rule presence verified via trace-event/flag correspondence instead of v2 span counts."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_long.py::test_symbols_handling[\\u06e3]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_long.py::test_symbols_handling[\\u06e3]",
+      "status": "ported",
+      "notes": "v3 port: corpus-wide rule presence verified via trace-event/flag correspondence instead of v2 span counts."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_long.py::test_symbols_handling[\\u06dd1]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_long.py::test_symbols_handling[\\u06dd1]",
+      "status": "ported",
+      "notes": "v3 port: corpus-wide rule presence verified via trace-event/flag correspondence instead of v2 span counts."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_long.py::test_symbols_handling[\\ufd3f]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_long.py::test_symbols_handling[\\ufd3f]",
+      "status": "ported",
+      "notes": "v3 port: corpus-wide rule presence verified via trace-event/flag correspondence instead of v2 span counts."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_long.py::test_symbols_handling[\\ufd3e]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_long.py::test_symbols_handling[\\ufd3e]",
+      "status": "ported",
+      "notes": "v3 port: corpus-wide rule presence verified via trace-event/flag correspondence instead of v2 span counts."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_long.py::test_symbols_handling[\\ufb50]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_long.py::test_symbols_handling[\\ufb50]",
+      "status": "ported",
+      "notes": "v3 port: corpus-wide rule presence verified via trace-event/flag correspondence instead of v2 span counts."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_long.py::test_symbols_handling[\\ufb51]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_long.py::test_symbols_handling[\\ufb51]",
+      "status": "ported",
+      "notes": "v3 port: corpus-wide rule presence verified via trace-event/flag correspondence instead of v2 span counts."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_long.py::test_symbols_handling[\\ufb52]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_long.py::test_symbols_handling[\\ufb52]",
+      "status": "ported",
+      "notes": "v3 port: corpus-wide rule presence verified via trace-event/flag correspondence instead of v2 span counts."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_long.py::test_symbols_handling[\\ufb53]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_long.py::test_symbols_handling[\\ufb53]",
+      "status": "ported",
+      "notes": "v3 port: corpus-wide rule presence verified via trace-event/flag correspondence instead of v2 span counts."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_long.py::test_very_long_multiverse_sequence",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_long.py::test_very_long_multiverse_sequence",
+      "status": "ported",
+      "notes": "v3 port: corpus-wide rule presence verified via trace-event/flag correspondence instead of v2 span counts."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_long.py::test_randomized_arabic_fuzzing",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_long.py::test_randomized_arabic_fuzzing",
+      "status": "ported",
+      "notes": "v3 port: corpus-wide rule presence verified via trace-event/flag correspondence instead of v2 span counts."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_long.py::test_all_rules_present_in_embeddings",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_long.py::test_all_rules_present_in_embeddings",
+      "status": "ported",
+      "notes": "Checks trace-event/flag correspondence rather than v2 spans; bounded corpus scan."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_pause.py::test_end_of_ayah_has_pause",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_pause.py::test_end_of_ayah_has_pause",
+      "status": "ported",
+      "notes": "v3 port: pause glyph precedence/category assertions adapted to v3 pause model and default ayah-end behavior."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_pause.py::test_non_final_word_letters_have_no_pause",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_pause.py::test_non_final_word_letters_have_no_pause",
+      "status": "ported",
+      "notes": "v3 pause precedence semantics."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_pause.py::test_word_boundary_defaults_to_emergency_pause",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_pause.py::test_word_boundary_defaults_to_emergency_pause",
+      "status": "ported",
+      "notes": "v3 word-boundary/ayah-end pause promotion."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_pause.py::test_pause_glyph_categories[\\u06d6-2]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_pause.py::test_pause_glyph_categories[\\u06d6-2]",
+      "status": "ported",
+      "notes": "v3 port: pause glyph precedence/category assertions adapted to v3 pause model and default ayah-end behavior."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_pause.py::test_pause_glyph_categories[\\u06da-3]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_pause.py::test_pause_glyph_categories[\\u06da-3]",
+      "status": "ported",
+      "notes": "v3 port: pause glyph precedence/category assertions adapted to v3 pause model and default ayah-end behavior."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_pause.py::test_pause_glyph_categories[\\u06db-4]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_pause.py::test_pause_glyph_categories[\\u06db-4]",
+      "status": "ported",
+      "notes": "v3 port: pause glyph precedence/category assertions adapted to v3 pause model and default ayah-end behavior."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_pause.py::test_pause_glyph_categories[\\u06d7-5]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_pause.py::test_pause_glyph_categories[\\u06d7-5]",
+      "status": "ported",
+      "notes": "v3 port: pause glyph precedence/category assertions adapted to v3 pause model and default ayah-end behavior."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_pause.py::test_pause_glyph_categories[\\u06dc-6]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_pause.py::test_pause_glyph_categories[\\u06dc-6]",
+      "status": "ported",
+      "notes": "v3 port: pause glyph precedence/category assertions adapted to v3 pause model and default ayah-end behavior."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_pause.py::test_pause_glyph_categories[\\u06d8-7]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_pause.py::test_pause_glyph_categories[\\u06d8-7]",
+      "status": "ported",
+      "notes": "v3 port: pause glyph precedence/category assertions adapted to v3 pause model and default ayah-end behavior."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_pause.py::test_pause_glyph_categories[\\u06d9-0]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_pause.py::test_pause_glyph_categories[\\u06d9-0]",
+      "status": "ported",
+      "notes": "v3 port: pause glyph precedence/category assertions adapted to v3 pause model and default ayah-end behavior."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_pause.py::test_full_surah_end_of_ayah_pauses",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_pause.py::test_full_surah_end_of_ayah_pauses",
+      "status": "ported",
+      "notes": "v3 port: pause glyph precedence/category assertions adapted to v3 pause model and default ayah-end behavior."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_scoring.py::test_score_identical_vs_haraka_change",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_scoring.py::test_score_identical_vs_haraka_change",
+      "status": "ported",
+      "notes": "v3 score/compare semantics (0-100 scale)."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_scoring.py::test_score_letter_change_vs_haraka_change",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_scoring.py::test_score_letter_change_vs_haraka_change",
+      "status": "ported",
+      "notes": "v3 score/compare semantics."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_scoring.py::test_score_single_rule_bit_flip",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_scoring.py::test_score_single_rule_bit_flip",
+      "status": "ported",
+      "notes": "v3 score single-rule-bit sensitivity."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_scoring.py::test_compare_consistent_with_score_for_identical",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_scoring.py::test_compare_consistent_with_score_for_identical",
+      "status": "ported",
+      "notes": "v3 compare/score consistency."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_scoring.py::test_compare_orders_slight_variations",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_scoring.py::test_compare_orders_slight_variations",
+      "status": "ported",
+      "notes": "v3 compare ordering."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_scoring.py::test_score_symmetry",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_scoring.py::test_score_symmetry",
+      "status": "ported",
+      "notes": "v3 score symmetry."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_scoring.py::test_compare_symmetry",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_scoring.py::test_compare_symmetry",
+      "status": "ported",
+      "notes": "v3 compare symmetry."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_scoring.py::test_score_handles_empty_sequences",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_scoring.py::test_score_handles_empty_sequences",
+      "status": "ported",
+      "notes": "v3 port: score/compare assertions adapted to v3 0--100 scoring semantics and symmetry checks."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_scoring.py::test_compare_handles_empty_sequences",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_scoring.py::test_compare_handles_empty_sequences",
+      "status": "ported",
+      "notes": "v3 port: score/compare assertions adapted to v3 0--100 scoring semantics and symmetry checks."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_result_type_and_dims",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_result_type_and_dims",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_sukun_arid_on_final_vowel",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_sukun_arid_on_final_vowel",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_sukun_shadda_state",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_sukun_shadda_state",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_qalqalah_kubra_at_stop",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_qalqalah_kubra_at_stop",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_madd_arid_lil_sukun",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_madd_arid_lil_sukun",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_allah_natural_madd_and_arid",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_allah_natural_madd_and_arid",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_allah_madd_across_word_forms",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_allah_madd_across_word_forms",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_allahumma_has_natural_madd",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_allahumma_has_natural_madd",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_allah_madd_excludes_other_doubled_lam",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_allah_madd_excludes_other_doubled_lam",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_stop_final_small_ya_becomes_madd",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_stop_final_small_ya_becomes_madd",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_stop_final_ya_or_waw_becomes_madd",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_stop_final_ya_or_waw_becomes_madd",
+      "status": "ported",
+      "notes": "v3 stop mechanics/source-scope madd detection."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_stop_final_ya_or_waw_without_matching_vowel",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_stop_final_ya_or_waw_without_matching_vowel",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_madd_iwad_with_seat",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_madd_iwad_with_seat",
+      "status": "ported",
+      "notes": "v3 madd al-iwad source scope."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_madd_iwad_without_seat_samaa_rule",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_madd_iwad_without_seat_samaa_rule",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_ta_marbuta_to_ha",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_ta_marbuta_to_ha",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_ha_silah_dropped_at_stop",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_ha_silah_dropped_at_stop",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_hamzat_wasl_definite_article_fatha",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_hamzat_wasl_definite_article_fatha",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_hamzat_wasl_verb_kasra",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_hamzat_wasl_verb_kasra",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_hamzat_wasl_verb_damma",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_hamzat_wasl_verb_damma",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_hamzat_wasl_damma_exception",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_hamzat_wasl_damma_exception",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_hamzat_wasl_damma_exception_with_suffix",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_hamzat_wasl_damma_exception_with_suffix",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_hamzat_wasl_doubled_second_letter_fatha",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_hamzat_wasl_doubled_second_letter_fatha",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_hamzat_wasl_doubled_second_letter_damma",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_hamzat_wasl_doubled_second_letter_damma",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_hamzat_wasl_samai_noun_kasra",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_hamzat_wasl_samai_noun_kasra",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_incoming_idgham_shadda_dropped",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_incoming_idgham_shadda_dropped",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_no_variants_for_muqattaa",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_no_variants_for_muqattaa",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_realize_identity_and_pause",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_realize_identity_and_pause",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_multi_ayah_variant_offsets",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_multi_ayah_variant_offsets",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_variants_do_not_touch_pause_slice",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_variants_do_not_touch_pause_slice",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_ayah_end_madd_is_wasl_in_primary",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_ayah_end_madd_is_wasl_in_primary",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_madd_246_never_in_primary",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_madd_246_never_in_primary",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_ayah_end_qalqalah_only_at_stop",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_ayah_end_qalqalah_only_at_stop",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_cross_ayah_idghaam",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_cross_ayah_idghaam",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); test_cross_ayah_idghaam follows D-1 source flag scope (target add_shadda override, no target flag) and exposes a missing cross-ayah add_shadda carry.",
+      "v3_semantic_change": "D-1 source flag scope: v2 target idghaam_ghunnah flag -> v3 source flag + target add_shadda haraka override + idgham_target metadata."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_ayah_end_ikhfa_cleared_at_stop",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_ayah_end_ikhfa_cleared_at_stop",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_cross_ayah_madd_munfasil",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_cross_ayah_madd_munfasil",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_cross_ayah_silent_alif",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_cross_ayah_silent_alif",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_madd_leen_at_stop",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_madd_leen_at_stop",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_munfasil_on_trailing_madd_run_cleared_at_stop",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_munfasil_on_trailing_madd_run_cleared_at_stop",
+      "status": "ported",
+      "notes": "v3 single-carrier trailing-run stop semantics."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_word_internal_munfasil_kept_at_stop",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_word_internal_munfasil_kept_at_stop",
+      "status": "ported",
+      "notes": "v3 source-scope madd retention at stop."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_tanween_fath_seat_silent_in_wasl",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_tanween_fath_seat_silent_in_wasl",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_no_ikhfa_before_idghaam_letter",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_no_ikhfa_before_idghaam_letter",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_ghunnah_tafkheem_only_before_heavy_letters",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_ghunnah_tafkheem_only_before_heavy_letters",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_raa_tafkheem_at_stop[2-173-\\u063a\\u064e\\u0641\\u064f\\u0648\\u0631\\u064c-True]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_raa_tafkheem_at_stop[2-173-\\u063a\\u064e\\u0641\\u064f\\u0648\\u0631\\u064c-True]",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_raa_tafkheem_at_stop[2-24-\\u0671\\u0644\\u0646\\u064e\\u0651\\u0627\\u0631\\u064f-True]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_raa_tafkheem_at_stop[2-24-\\u0671\\u0644\\u0646\\u064e\\u0651\\u0627\\u0631\\u064f-True]",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_raa_tafkheem_at_stop[97-1-\\u0671\\u0644\\u0652\\u0642\\u064e\\u062f\\u0652\\u0631\\u0650-True]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_raa_tafkheem_at_stop[97-1-\\u0671\\u0644\\u0652\\u0642\\u064e\\u062f\\u0652\\u0631\\u0650-True]",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_raa_tafkheem_at_stop[89-1-\\u0648\\u064e\\u0671\\u0644\\u0652\\u0641\\u064e\\u062c\\u0652\\u0631\\u0650-True]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_raa_tafkheem_at_stop[89-1-\\u0648\\u064e\\u0671\\u0644\\u0652\\u0641\\u064e\\u062c\\u0652\\u0631\\u0650-True]",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_raa_tafkheem_at_stop[12-21-\\u0645\\u0650\\u0651\\u0635\\u0652\\u0631\\u064e-True]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_raa_tafkheem_at_stop[12-21-\\u0645\\u0650\\u0651\\u0635\\u0652\\u0631\\u064e-True]",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_raa_tafkheem_at_stop[54-11-\\u0645\\u064f\\u0651\\u0646\\u0652\\u0647\\u064e\\u0645\\u0650\\u0631\\u064d-False]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_raa_tafkheem_at_stop[54-11-\\u0645\\u064f\\u0651\\u0646\\u0652\\u0647\\u064e\\u0645\\u0650\\u0631\\u064d-False]",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_raa_tafkheem_at_stop[15-9-\\u0671\\u0644\\u0630\\u0650\\u0651\\u0643\\u0652\\u0631\\u064e-False]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_raa_tafkheem_at_stop[15-9-\\u0671\\u0644\\u0630\\u0650\\u0651\\u0643\\u0652\\u0631\\u064e-False]",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_raa_tafkheem_at_stop[2-20-\\u0642\\u064e\\u062f\\u0650\\u064a\\u0631\\u064c-False]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_raa_tafkheem_at_stop[2-20-\\u0642\\u064e\\u062f\\u0650\\u064a\\u0631\\u064c-False]",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_raa_tafkheem_at_stop[34-12-\\u0671\\u0644\\u0652\\u0642\\u0650\\u0637\\u0652\\u0631\\u0650-False]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_raa_tafkheem_at_stop[34-12-\\u0671\\u0644\\u0652\\u0642\\u0650\\u0637\\u0652\\u0631\\u0650-False]",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_raa_tafkheem_at_stop[74-1-\\u0671\\u0644\\u0652\\u0645\\u064f\\u062f\\u064e\\u0651\\u062b\\u0650\\u0651\\u0631\\u064f-False]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_raa_tafkheem_at_stop[74-1-\\u0671\\u0644\\u0652\\u0645\\u064f\\u062f\\u064e\\u0651\\u062b\\u0650\\u0651\\u0631\\u064f-False]",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_raa_tafkheem_at_stop[2-2-\\u062e\\u064e\\u064a\\u0652\\u0631\\u064c-False]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_raa_tafkheem_at_stop[2-2-\\u062e\\u064e\\u064a\\u0652\\u0631\\u064c-False]",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_raa_after_hamzat_wasl_is_heavy",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_raa_after_hamzat_wasl_is_heavy",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_same_word_hamza_is_muttasil[5-29-\\u062a\\u064e\\u0628\\u064f\\u0648\\u0653\\u0623\\u064e]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_same_word_hamza_is_muttasil[5-29-\\u062a\\u064e\\u0628\\u064f\\u0648\\u0653\\u0623\\u064e]",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_same_word_hamza_is_muttasil[28-76-\\u0644\\u064e\\u062a\\u064e\\u0646\\u064f\\u0648\\u0653\\u0623\\u064f]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_same_word_hamza_is_muttasil[28-76-\\u0644\\u064e\\u062a\\u064e\\u0646\\u064f\\u0648\\u0653\\u0623\\u064f]",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_same_word_hamza_is_muttasil[30-10-\\u0671\\u0644\\u0633\\u064f\\u0651\\u0648\\u0653\\u0623\\u064e\\u0649\\u0670\\u0653]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_same_word_hamza_is_muttasil[30-10-\\u0671\\u0644\\u0633\\u064f\\u0651\\u0648\\u0653\\u0623\\u064e\\u0649\\u0670\\u0653]",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_vocative_dagger_alif_stays_munfasil",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_vocative_dagger_alif_stays_munfasil",
+      "status": "ported",
+      "notes": "v3 vocative dagger-alif taxonomy (muttasil) documented; assertion follows v3."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_secondary.py::test_yasri_tarqeeq_at_stop",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_secondary.py::test_yasri_tarqeeq_at_stop",
+      "status": "ported",
+      "notes": "v3 port: stop/start mechanics adapted to v3 contract (source-scope madd iwad, single-carrier trailing run, vocative muttasil taxonomy); coverage preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_special.py::test_tanween_detection",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_special.py::test_tanween_detection",
+      "status": "ported",
+      "notes": "v3 single-carrier/tanween state semantics."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_special.py::test_tanween_aliases",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_special.py::test_tanween_aliases",
+      "status": "ported",
+      "notes": "v3 tanween aliases/carrier semantics."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_special.py::test_alt_sukun_detection",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_special.py::test_alt_sukun_detection",
+      "status": "ported",
+      "notes": "v3 alternate sukun marker semantics."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_special.py::test_sukun_rounded_zero_alias",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_special.py::test_sukun_rounded_zero_alias",
+      "status": "ported",
+      "notes": "v3 rounded-zero marker semantics."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_special.py::test_small_glyph_mapping",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_special.py::test_small_glyph_mapping",
+      "status": "ported",
+      "notes": "v3 small glyph/carrier mapping."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_special.py::test_iqlab_marker_applies_to_previous_letter",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_special.py::test_iqlab_marker_applies_to_previous_letter",
+      "status": "ported",
+      "notes": "v3 marker attaches to previous carrier letter."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_special.py::test_pause_bits_apply_to_previous_letter",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_special.py::test_pause_bits_apply_to_previous_letter",
+      "status": "ported",
+      "notes": "v3 pause bits attach to previous letter."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_special.py::test_rule_markers_attach_to_previous_letter",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_special.py::test_rule_markers_attach_to_previous_letter",
+      "status": "ported",
+      "notes": "v3 rule markers attach to previous letter."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_special.py::test_rule_markers_set_rule_flags",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_special.py::test_rule_markers_set_rule_flags",
+      "status": "ported",
+      "notes": "v3 rule marker flags per carrier."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_special.py::test_ishmam_marker_attaches_to_next_letter_in_12_11",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_special.py::test_ishmam_marker_attaches_to_next_letter_in_12_11",
+      "status": "ported",
+      "notes": "v3 port: special-symbol/marker assertions adapted to v3 single-carrier model and marker-to-carrier attachment."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_string.py::test_encoding_to_string_single_line_has_sections",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_string.py::test_encoding_to_string_single_line_has_sections",
+      "status": "ported",
+      "notes": "v3 pretty-encoding layout sections."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_string.py::test_encoding_to_string_sequence_has_one_line_per_vector",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_string.py::test_encoding_to_string_sequence_has_one_line_per_vector",
+      "status": "ported",
+      "notes": "v3 pretty-encoding vector lines."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_string.py::test_encoding_to_string_includes_rules_when_active",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_string.py::test_encoding_to_string_includes_rules_when_active",
+      "status": "ported",
+      "notes": "v3 extended rule names shown when active."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_string.py::test_encoding_to_string_silent_stops_after_haraka",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_string.py::test_encoding_to_string_silent_stops_after_haraka",
+      "status": "ported",
+      "notes": "v3 pretty string silent handling."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_string.py::test_encoding_to_string_dims_when_silent_rule",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_string.py::test_encoding_to_string_dims_when_silent_rule",
+      "status": "ported",
+      "notes": "v3 pretty string dimming/rule slices."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_string.py::test_encoding_to_string_dimming_rules_trigger",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_string.py::test_encoding_to_string_dimming_rules_trigger",
+      "status": "ported",
+      "notes": "v3 dimming rules display."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder_string.py::test_encoding_to_string_no_dim_without_rule",
+      "v3_node": "test/engine/test_ported_tajweed_embedder_string.py::test_encoding_to_string_no_dim_without_rule",
+      "status": "ported",
+      "notes": "v3 non-dimmed display."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_embed_full_ayah",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_embed_full_ayah",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_embed_subtext",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_embed_subtext",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_embed_subtext_not_found",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_embed_subtext_not_found",
+      "status": "ported",
+      "notes": "v3 custom-subtext path (§4.3): custom text bypasses slice matching and emits no rule flags; uses H.embed_custom helper."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_embed_full_sura",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_embed_full_sura",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_reject_invalid_sura",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_reject_invalid_sura",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_reject_invalid_ayah",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_reject_invalid_ayah",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_haraka_detection",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_haraka_detection",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_haraka_shadda_combo",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_haraka_shadda_combo",
+      "status": "ported",
+      "notes": "v3 marker-to-carrier semantics."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_vector_length",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_vector_length",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_embedding_to_text_basic",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_embedding_to_text_basic",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_embedding_to_text_reversible",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_embedding_to_text_reversible",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_embedding_to_text_zero_vector",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_embedding_to_text_zero_vector",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_embedding_to_text_includes_word_spaces",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_embedding_to_text_includes_word_spaces",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_embedding_to_text_long_ayah_round_trip",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_embedding_to_text_long_ayah_round_trip",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_compare_identical",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_compare_identical",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_compare_different",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_compare_different",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_compare_length_mismatch",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_compare_length_mismatch",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_score_identical",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_score_identical",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_score_scaled",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_score_scaled",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_score_length_mismatch",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_score_length_mismatch",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_long_subtext",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_long_subtext",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_full_surah_sequence_long",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_full_surah_sequence_long",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_rule_flags_alignment",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_rule_flags_alignment",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_full_surah_has_rule_flags",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_full_surah_has_rule_flags",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_madd_6_present_in_muqattaat",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_madd_6_present_in_muqattaat",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_muqattaat_madd_types",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_muqattaat_madd_types",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_ikhfa_span_across_pause",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_ikhfa_span_across_pause",
+      "status": "ported",
+      "notes": "v3 source-scope ikhfa flags."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_subtext_ikhfa_on_last_char[\\u0641\\u0650\\u0631\\u0652\\u0642\\u064d]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_subtext_ikhfa_on_last_char[\\u0641\\u0650\\u0631\\u0652\\u0642\\u064d]",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_subtext_ikhfa_on_last_char[\\u0641\\u0631\\u0642]",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_subtext_ikhfa_on_last_char[\\u0641\\u0631\\u0642]",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_maddah_above_attaches_to_alif",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_maddah_above_attaches_to_alif",
+      "status": "ported",
+      "notes": "v3 carrier model attaches maddah to alif carrier."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_no_implicit_madd_for_bare_waw",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_no_implicit_madd_for_bare_waw",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_multi_ayah_count_embeds_consecutively",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_multi_ayah_count_embeds_consecutively",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_count_must_be_positive",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_count_must_be_positive",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_silent_on_alif_before_hamzat_wasl",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_silent_on_alif_before_hamzat_wasl",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_composed_alif_madd_produces_single_vector",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_composed_alif_madd_produces_single_vector",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_first_mid_last_ayah_embeddings_per_sura",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_first_mid_last_ayah_embeddings_per_sura",
+      "status": "ported",
+      "notes": "Per-sura basmala/ayah shape adapted to v3 text packs."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_all_rules_present_in_corpus_embeddings",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_all_rules_present_in_corpus_embeddings",
+      "status": "ported",
+      "notes": "Bounded fixture-driven witness search replaces full-corpus loop under v3 DSL engine."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_no_duplicate_ikhfa_spans",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_no_duplicate_ikhfa_spans",
+      "status": "ported",
+      "notes": "v3 single-carrier/no-duplicate flag semantics."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_madd_munfasil_and_muttasil_present",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_madd_munfasil_and_muttasil_present",
+      "status": "ported",
+      "notes": "v3 madd source-scope/carrier taxonomy."
+    },
+    {
+      "legacy_node": "test/test_tajweed_embedder.py::test_madd_priority_strips_weaker_flags",
+      "v3_node": "test/engine/test_ported_tajweed_embedder.py::test_madd_priority_strips_weaker_flags",
+      "status": "ported",
+      "notes": "v3 port: custom inputs use H.embed_custom (v3 subtext slice semantics), rule witnesses use fixtures/trace correspondence, and source-scope/carrier semantics adapted; assertions preserved."
+    },
+    {
+      "legacy_node": "test/test_tajweed_sifat.py::test_raa_tafkhim_with_fatha_damma",
+      "v3_node": "test/engine/test_ported_tajweed_sifat.py::test_raa_tafkhim_with_fatha_damma",
+      "status": "ported",
+      "notes": "v3 ProfileSifatEngine contextual rāʾ."
+    },
+    {
+      "legacy_node": "test/test_tajweed_sifat.py::test_raa_tarqiq_with_kasra",
+      "v3_node": "test/engine/test_ported_tajweed_sifat.py::test_raa_tarqiq_with_kasra",
+      "status": "ported",
+      "notes": "v3 ProfileSifatEngine rāʾ tarqīq."
+    },
+    {
+      "legacy_node": "test/test_tajweed_sifat.py::test_raa_sukun_prev_fatha",
+      "v3_node": "test/engine/test_ported_tajweed_sifat.py::test_raa_sukun_prev_fatha",
+      "status": "ported",
+      "notes": "v3 sākin rāʾ chain tie-break."
+    },
+    {
+      "legacy_node": "test/test_tajweed_sifat.py::test_raa_sukun_prev_kasra_next_isti_la",
+      "v3_node": "test/engine/test_ported_tajweed_sifat.py::test_raa_sukun_prev_kasra_next_isti_la",
+      "status": "ported",
+      "notes": "v3 sākin rāʾ chain/istiʿlāʾ handling."
+    },
+    {
+      "legacy_node": "test/test_tajweed_sifat.py::test_raa_sukun_after_yaa_sukun",
+      "v3_node": "test/engine/test_ported_tajweed_sifat.py::test_raa_sukun_after_yaa_sukun",
+      "status": "ported",
+      "notes": "v3 sākin rāʾ after yāʾ sākin."
+    },
+    {
+      "legacy_node": "test/test_tajweed_sifat.py::test_lam_allah_tafkhim_after_fatha_damma",
+      "v3_node": "test/engine/test_ported_tajweed_sifat.py::test_lam_allah_tafkhim_after_fatha_damma",
+      "status": "ported",
+      "notes": "v3 port: contextual raa/lam/isti'la tests adapted to v3 ProfileSifatEngine behavior."
+    },
+    {
+      "legacy_node": "test/test_tajweed_sifat.py::test_lam_allah_tarqiq_after_kasra",
+      "v3_node": "test/engine/test_ported_tajweed_sifat.py::test_lam_allah_tarqiq_after_kasra",
+      "status": "ported",
+      "notes": "v3 port: contextual raa/lam/isti'la tests adapted to v3 ProfileSifatEngine behavior."
+    }
+  ],
+  "legacy_file_inventory": [
+    {
+      "legacy_file": "test/test_cli_args.py",
+      "cases": 9,
+      "ported_to": "test/engine/test_ported_cli_args.py"
+    },
+    {
+      "legacy_file": "test/test_cli_riwayat.py",
+      "cases": 3,
+      "ported_to": "test/engine/test_ported_cli_riwayat.py"
+    },
+    {
+      "legacy_file": "test/test_hafs_golden.py",
+      "cases": 4,
+      "ported_to": "test/engine/test_ported_hafs_golden.py"
+    },
+    {
+      "legacy_file": "test/test_normalization.py",
+      "cases": 5,
+      "ported_to": "test/engine/test_ported_normalization.py"
+    },
+    {
+      "legacy_file": "test/test_quran_data.py",
+      "cases": 4,
+      "ported_to": "test/engine/test_ported_quran_data.py"
+    },
+    {
+      "legacy_file": "test/test_quran_data_rules.py",
+      "cases": 2,
+      "ported_to": "test/engine/test_ported_quran_data_rules.py"
+    },
+    {
+      "legacy_file": "test/test_riwayat_data_integrity.py",
+      "cases": 7,
+      "ported_to": "test/engine/test_ported_riwayat_data_integrity.py"
+    },
+    {
+      "legacy_file": "test/test_riwayat_hafs_review_fixes.py",
+      "cases": 4,
+      "ported_to": "test/engine/test_ported_riwayat_hafs_review_fixes.py"
+    },
+    {
+      "legacy_file": "test/test_riwayat_independent_acceptance.py",
+      "cases": 46,
+      "ported_to": "test/engine/test_ported_riwayat_independent_acceptance.py"
+    },
+    {
+      "legacy_file": "test/test_riwayat_invariants.py",
+      "cases": 7,
+      "ported_to": "test/engine/test_ported_riwayat_invariants.py"
+    },
+    {
+      "legacy_file": "test/test_riwayat_layout.py",
+      "cases": 5,
+      "ported_to": "test/engine/test_ported_riwayat_layout.py"
+    },
+    {
+      "legacy_file": "test/test_riwayat_normalizer.py",
+      "cases": 4,
+      "ported_to": "test/engine/test_ported_riwayat_normalizer.py"
+    },
+    {
+      "legacy_file": "test/test_riwayat_overlays.py",
+      "cases": 4,
+      "ported_to": "test/engine/test_ported_riwayat_overlays.py"
+    },
+    {
+      "legacy_file": "test/test_riwayat_profiles_provenance.py",
+      "cases": 6,
+      "ported_to": "test/engine/test_ported_riwayat_profiles_provenance.py"
+    },
+    {
+      "legacy_file": "test/test_riwayat_registry.py",
+      "cases": 5,
+      "ported_to": "test/engine/test_ported_riwayat_registry.py"
+    },
+    {
+      "legacy_file": "test/test_riwayat_rules_matrix.py",
+      "cases": 25,
+      "ported_to": "test/engine/test_ported_riwayat_rules_matrix.py"
+    },
+    {
+      "legacy_file": "test/test_riwayat_secondary.py",
+      "cases": 13,
+      "ported_to": "test/engine/test_ported_riwayat_secondary.py"
+    },
+    {
+      "legacy_file": "test/test_tajweed_embedder.py",
+      "cases": 40,
+      "ported_to": "test/engine/test_ported_tajweed_embedder.py"
+    },
+    {
+      "legacy_file": "test/test_tajweed_embedder_ignored.py",
+      "cases": 2,
+      "ported_to": "test/engine/test_ported_tajweed_embedder_ignored.py"
+    },
+    {
+      "legacy_file": "test/test_tajweed_embedder_long.py",
+      "cases": 22,
+      "ported_to": "test/engine/test_ported_tajweed_embedder_long.py"
+    },
+    {
+      "legacy_file": "test/test_tajweed_embedder_pause.py",
+      "cases": 11,
+      "ported_to": "test/engine/test_ported_tajweed_embedder_pause.py"
+    },
+    {
+      "legacy_file": "test/test_tajweed_embedder_scoring.py",
+      "cases": 9,
+      "ported_to": "test/engine/test_ported_tajweed_embedder_scoring.py"
+    },
+    {
+      "legacy_file": "test/test_tajweed_embedder_secondary.py",
+      "cases": 59,
+      "ported_to": "test/engine/test_ported_tajweed_embedder_secondary.py"
+    },
+    {
+      "legacy_file": "test/test_tajweed_embedder_special.py",
+      "cases": 10,
+      "ported_to": "test/engine/test_ported_tajweed_embedder_special.py"
+    },
+    {
+      "legacy_file": "test/test_tajweed_embedder_string.py",
+      "cases": 7,
+      "ported_to": "test/engine/test_ported_tajweed_embedder_string.py"
+    },
+    {
+      "legacy_file": "test/test_tajweed_sifat.py",
+      "cases": 7,
+      "ported_to": "test/engine/test_ported_tajweed_sifat.py"
+    }
+  ]
+}

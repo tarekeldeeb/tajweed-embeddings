@@ -1,0 +1,29 @@
+# Hafs 41:44 tasheel fixtures.
+---
+schema: tajweed-fixture/1
+id: hafs.tas_heel_41_44.positive
+rule_id: tas_heel.hafs_41_44
+riwayat: [hafs]
+locator: {sura: 41, ayah: 44, word_key: "ءاعجمي", word_occurrence: 0, letter_offset: 1, letter: "ا"}
+expect: {flags: [tas_heel], metadata: {two_hamza_face: tashil}}
+description: "41:44 ءَاعْجَمِىٌّ: second hamza seat gets tas_heel + two_hamza_face=tashil."
+source: "rules/tables/hafs/tas_heel_41_44.yaml"
+---
+schema: tajweed-fixture/1
+id: hafs.tas_heel_41_44.no_idkhal
+rule_id: idkhal.two_hamza
+riwayat: [hafs]
+expect_disabled: true
+locator: {sura: 41, ayah: 44, word_key: "ءاعجمي", word_occurrence: 0, letter_offset: 1, letter: "ا"}
+expect: {no_flags: [idkhal]}
+description: "41:44 is tashīl without idkhāl for Hafs."
+source: "docs/architecture.md §5.2 D-2"
+---
+schema: tajweed-fixture/1
+id: hafs.tas_heel_41_44.negative
+rule_id: tas_heel.hafs_41_44
+riwayat: [hafs]
+locator: {sura: 41, ayah: 44, word_key: "ءاياته", word_occurrence: 0, letter_offset: 1, letter: "ا"}
+expect: {no_flags: [tas_heel]}
+description: "Negative: 41:44 ءَايَٰتُهُۥٓ is not a tasheel locator."
+source: "rules/tables/hafs/tas_heel_41_44.yaml"

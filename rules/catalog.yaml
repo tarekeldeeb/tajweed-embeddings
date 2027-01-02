@@ -1,0 +1,278 @@
+schema: tajweed-catalog/1
+rule_set_version: 3.0.0
+metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+rules:
+  ghunnah:
+    index: 0
+    category: ghunnah
+    description: Ghunnah (nasalization) on shadda nūn/mīm
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [ghunnah.shadda]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  ghunnah_tafkheem:
+    index: 1
+    category: ghunnah
+    description: Heavy ghunnah (heavy ikhfāʾ / shadda before heavy letters)
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [ghunnah_tafkheem.heavy_ikhfa, ghunnah_tafkheem.shadda_heavy]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  hamzat_wasl:
+    index: 2
+    category: hamza
+    description: Hamzat waṣl flag on ٱ
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [hamzat_wasl.every_wasl]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  idghaam_ghunnah:
+    index: 3
+    category: idgham
+    description: Idghām with ghunnah (nūn sākinah/tanwīn before يرملون)
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [idghaam_ghunnah.fixed_68_nun_waw, idghaam_ghunnah.fixed_68_nun_waw_khulf, idghaam_ghunnah.nun_tanwin]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  idghaam_mutajanisayn:
+    index: 4
+    category: idgham
+    description: Idghām mutajānisayn (same-articulation pairs)
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [idghaam_mutajanisayn.dhal_ta]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  idghaam_mutaqaribayn:
+    index: 5
+    category: idgham
+    description: Idghām mutaqāribayn (near-articulation pairs)
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [idghaam_mutaqaribayn.dhal_jim, idghaam_mutaqaribayn.fixed_36_sin_waw, idghaam_mutaqaribayn.lam_dhal_phrase, idghaam_mutaqaribayn.lam_ta]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  idghaam_no_ghunnah:
+    index: 6
+    category: idgham
+    description: Idghām without ghunnah (ل ر and pair table)
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [idghaam_no_ghunnah.khalaf_ya_waw, idghaam_no_ghunnah.lam_ra, idghaam_no_ghunnah.nun_tanwin]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  idghaam_shafawi:
+    index: 7
+    category: idgham
+    description: Idghām shafawī (mīm sākinah before mīm)
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [idghaam_shafawi.mim_sakin]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  ikhfa:
+    index: 8
+    category: ikhfa
+    description: Ikhfāʾ (nūn sākinah/tanwīn before ikhfāʾ letters)
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [ikhfa.abu_jafar_ghayn_kha, ikhfa.nun_tanwin]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  ikhfa_shafawi:
+    index: 9
+    category: ikhfa
+    description: Ikhfāʾ shafawī (mīm sākinah before bāʾ)
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [ikhfa_shafawi.mim_sakin]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  imala:
+    index: 10
+    category: imala
+    description: Imāla (major/minor vowel inclination)
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [imala.carrier_hint, imala.final_kasra_ra, imala.muqattaat, imala.profile_word, imala.taqlil_as_imala]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  iqlab:
+    index: 11
+    category: iqlab
+    description: Iqlāb (nūn sākinah/tanwīn before bāʾ)
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [iqlab.nun_tanwin]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  ishmam:
+    index: 12
+    category: ishmam
+    description: Ishmām (lip rounding / word-specific ishmām)
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [ishmam.qaf_words, ishmam.sad_before_dal, ishmam.sad_zay_words]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  lam_shamsiyyah:
+    index: 13
+    category: sakin
+    description: Lām shamsiyyah (assimilated lām of ال)
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [lam_shamsiyyah.lam_after_wasl]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  madd_2:
+    index: 14
+    category: madd
+    description: Natural madd (2 counts)
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [madd_2.allah_lam, madd_2.muqattaat_2, madd_2.natural, madd_2.silah_sughra]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  madd_246:
+    index: 15
+    category: madd
+    description: Madd ʿāriḍ / līn stop counts (2/4/6, stop-only)
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [madd_246.stop_arid]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  madd_6:
+    index: 16
+    category: madd
+    description: 'Obligatory madd (6 counts: lāzim, muqattaat, farq)'
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [madd_6.farq, madd_6.lazim, madd_6.muqattaat_6, madd_6.two_hamza_ibdal]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  madd_munfasil:
+    index: 17
+    category: madd
+    description: Madd munfaṣil (separated madd before hamza)
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [madd_munfasil.carrier, madd_munfasil.silah_kubra]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  madd_muttasil:
+    index: 18
+    category: madd
+    description: Madd muttaṣil (connected madd before hamza)
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [madd_muttasil.carrier]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  optional_seen:
+    index: 19
+    category: lexical
+    description: Optional small-seen reading
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [optional_seen.small_seen]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  qalqalah:
+    index: 20
+    category: qalqalah
+    description: Qalqalah on sākin ق ط ب ج د
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [qalqalah.primary]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  silent:
+    index: 21
+    category: sakin
+    description: Silent letters/seats (bare long vowel, tanwīn seat, silent circle)
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [silent.bare_long_vowel, silent.silent_circle, silent.tanwin_seat]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  tas_heel:
+    index: 22
+    category: hamza
+    description: Tashīl (two-hamza facilitation)
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [tas_heel.override_tashil, tas_heel.two_hamza_hint, tas_heel.two_hamza_policy]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  madd_badal:
+    index: 23
+    category: madd
+    description: Madd badal (hamza + long vowel)
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [madd_badal.warsh]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  silat_mim_jam:
+    index: 24
+    category: silah
+    description: Ṣilat mīm al-jamʿ
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [silat_mim_jam.always_2, silat_mim_jam.before_hamza, silat_mim_jam.optional]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  naql:
+    index: 25
+    category: hamza
+    description: Naql (transfer of hamza vowel to preceding sākin)
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [naql.acceptor, naql.hamza]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  hamza_ibdal:
+    index: 26
+    category: hamza
+    description: Hamza ibdāl (hamza replacement)
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [hamza_ibdal.moving_hint, hamza_ibdal.overlay, hamza_ibdal.sakin_hint, hamza_ibdal.two_word]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  idghaam_kabeer:
+    index: 27
+    category: idgham
+    description: Idghām kabīr (general/whitelist)
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [idghaam_kabeer.susi_general, idghaam_kabeer.susi_general_hint, idghaam_kabeer.susi_general_hint_sukun, idghaam_kabeer.whitelist_word]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  taqlil:
+    index: 28
+    category: imala
+    description: Taqlīl (minor vowel inclination)
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [taqlil.carrier_hint, taqlil.muqattaat, taqlil.profile_word]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  lam_taghliz:
+    index: 29
+    category: sifat
+    description: Lām taghlīẓ (Warsh)
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [lam_taghliz.warsh]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  sakt:
+    index: 30
+    category: sakt
+    description: Sakt (brief pause)
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [sakt.al, sakt.muqattaat, sakt.sakin_before_hamza, sakt.shay]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  ha_kinaya_sukun:
+    index: 31
+    category: silah
+    description: Hāʾ kināya sukūn
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [ha_kinaya_sukun.group, ha_kinaya_sukun.word]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  idkhal:
+    index: 32
+    category: hamza
+    description: Idkhāl (two-hamza insertion)
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [idkhal.two_hamza, two_hamza.hisham_faces]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+  ha_kinaya_damma:
+    index: 33
+    category: silah
+    description: Hāʾ kināya ḍamma
+    allowed_metadata_keys: [sakt_kind, ishmam_kind, ikhfa_target, iqlab_target, idgham_target, imala_kind, carrier, r_imala, ha_kinaya_kind, idkhal_count, two_hamza_face, two_word_hamza, ibdal_kind, silat_kind, small_seen, rawm_ishmam, qalqalah_kind, madd_kind, naql_role, ha_sakt, ghunnah_kind, farsh_rule, waqf_hamza, stop_imala_ha_tanith]
+    emitted_by: [ha_kinaya_damma.after_sakin_ya, ha_kinaya_damma.three_words]
+    metadata_key_types: {carrier: bool, r_imala: bool, small_seen: bool, ha_sakt: bool, idkhal_count: int, ikhfa_target: str, iqlab_target: str, idgham_target: str, sakt_kind: str, ishmam_kind: str, imala_kind: str, ha_kinaya_kind: str, two_hamza_face: str, two_word_hamza: str, ibdal_kind: str, silat_kind: str, rawm_ishmam: str, qalqalah_kind: str, madd_kind: str, naql_role: str, ghunnah_kind: str, farsh_rule: str, waqf_hamza: str, stop_imala_ha_tanith: str}
+    never_emitted_by_design: false
+notes: 34 vector rules in riwayat-v3-97 layout order; madd_246 is emitted only by secondary stop mechanics (never_emitted_by_design in primary rule docs).

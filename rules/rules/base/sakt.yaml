@@ -1,0 +1,126 @@
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: profile_usul
+id: sakt.sakin_before_hamza
+rule: sakt
+priority: 100
+flag_scope: source
+when:
+  any:
+  - locator_in_table: {table: khalaf_an_hamza/sakt_positions, kind: sakin_before_hamza}
+effects:
+- {set_flag: sakt}
+- metadata: {sakt_kind: sakin_before_hamza}
+- {cross_stop: sakt}
+provenance:
+  citations: ['Khalaf: sakt on word-final sākin before hamza qaṭʿ']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 6, word_key: عليهم, word_occurrence: 0, letter_offset: 4, letter: م}
+    riwayat: [khalaf_an_hamza]
+    expect:
+      flags: [sakt]
+      metadata: {sakt_kind: sakin_before_hamza}
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: khalaf_an_hamza
+    expect:
+      no_flags: [sakt]
+on_stop:
+  clear_flag: [sakt]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: profile_usul
+id: sakt.al
+rule: sakt
+priority: 100
+flag_scope: source
+when:
+  any:
+  - locator_in_table: {table: khalaf_an_hamza/sakt_positions, kind: al}
+  - locator_in_table: {table: khallad/sakt_positions, kind: al}
+effects:
+- {set_flag: sakt}
+- metadata: {sakt_kind: al}
+provenance:
+  citations: ['Khalaf/Khallad: sakt on lām of ال before hamza']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 4, word_key: وبالياخرة, word_occurrence: 0, letter_offset: 3, letter: ل}
+    riwayat: [khalaf_an_hamza]
+    expect:
+      flags: [sakt]
+      metadata: {sakt_kind: al}
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: khalaf_an_hamza
+    expect:
+      no_flags: [sakt]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: profile_usul
+id: sakt.shay
+rule: sakt
+priority: 100
+flag_scope: source
+when:
+  any:
+  - locator_in_table: {table: khalaf_an_hamza/sakt_positions, kind: shay}
+  - locator_in_table: {table: khallad/sakt_positions, kind: shay}
+effects:
+- {set_flag: sakt}
+- metadata: {sakt_kind: shay}
+provenance:
+  citations: ['Khalaf/Khallad: sakt on shayʾ forms (شَيْء) before hamza']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 20, word_key: شاء, word_occurrence: 1, letter_offset: 1, letter: ى}
+    riwayat: [khalaf_an_hamza]
+    expect:
+      flags: [sakt]
+      metadata: {sakt_kind: shay}
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: khalaf_an_hamza
+    expect:
+      no_flags: [sakt]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: profile_usul
+id: sakt.muqattaat
+rule: sakt
+priority: 100
+flag_scope: source
+when:
+  all:
+  - profile_flag: {path: features.sakt.muqattaat, eq: true}
+  - {in_muqattaat_surah: true}
+  - {muqattaat_word: true}
+effects:
+- {set_flag: sakt}
+- metadata: {sakt_kind: muqattaat}
+provenance:
+  citations: ['Abu Ja''far: sakt on muqattaat letters']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 1, word_key: الم, letter_offset: 1, letter: ل}
+    riwayat: ibn_wardan
+    expect:
+      flags: [sakt]
+      metadata: {sakt_kind: muqattaat}
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: ibn_wardan
+    expect:
+      no_flags: [sakt]

@@ -1,0 +1,13 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: base/muqattaat
+kind: madd_table
+letters:
+  '2': [ح, ي, ط, ه, ر]
+  '6': [ل, م, ص, ك, ع, س, ق, ن]
+  '0': [ا]
+words: [الم, المص, المر, الر, كهيعص, طه, طسم, طس, يس, حم, عسق, ص, ق, ن]
+surahs: [2, 3, 7, 10, 11, 12, 13, 14, 15, 19, 20, 26, 27, 28, 29, 30, 31, 32, 36, 38, 40, 41, 42, 43, 44, 45, 46, 50, 68]
+notes: 'Canonical muqattaat convention (D-4/HS-3 default): حي طهر → madd_2; standalone alif → none; others → madd_6.'
+source: docs/architecture.md §3.9 example; legacy classifier muqattaat tables
+confidence: high

@@ -1,0 +1,34 @@
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: core_consonants
+id: idghaam_shafawi.mim_sakin
+rule: idghaam_shafawi
+priority: 100
+flag_scope: source
+when:
+  all:
+  - all:
+    - {letter: م}
+    - {is_sakin: true}
+    - {has_shadda: false}
+  - next_pronounced: {same_word: false, skip_silent_seats: true, skip_tanwin_seats: true, skip_pause: true, allow_next_ayah_context: true, letter: م}
+effects:
+- {set_flag: idghaam_shafawi}
+- add_shadda: {target: next_pronounced}
+- metadata:
+    idgham_target: {from_next_pronounced: letter}
+provenance:
+  citations: [Shatibiyyah/Durrah; classical tajweed catalogue (docs/v3/research.md §2.2)]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 10, word_key: قلوبهم, word_occurrence: 0, letter_offset: 5, letter: م}
+    riwayat: hafs
+    expect:
+      flags: [idghaam_shafawi]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: hafs
+    expect:
+      no_flags: [idghaam_shafawi]

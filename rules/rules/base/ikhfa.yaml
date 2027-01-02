@@ -1,0 +1,85 @@
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: core_consonants
+id: ikhfa.nun_tanwin
+rule: ikhfa
+priority: 100
+flag_scope: source
+when:
+  all:
+  - any:
+    - all:
+      - {letter: ن}
+      - {is_sakin: true}
+      - {has_shadda: false}
+    - {has_tanwin: true}
+  - next_pronounced: {same_word: false, skip_silent_seats: true, skip_tanwin_seats: true, skip_pause: true, allow_next_ayah_context: true, letter_in_table: base/ikhfa_letters}
+  - not:
+      next_pronounced: {same_word: false, skip_silent_seats: true, skip_tanwin_seats: true, skip_pause: true, allow_next_ayah_context: true, letter: ب}
+effects:
+- {set_flag: ikhfa}
+- metadata:
+    ikhfa_target: {from_next_pronounced: letter}
+provenance:
+  citations: [Shatibiyyah/Durrah; classical tajweed catalogue (docs/v3/research.md §2.2)]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+  source_data: [base/ikhfa_letters]
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 3, word_key: ينفقون, word_occurrence: 0, letter_offset: 1, letter: ن}
+    riwayat: hafs
+    expect:
+      flags: [ikhfa]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: hafs
+    expect:
+      no_flags: [ikhfa]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: core_consonants
+id: ikhfa.abu_jafar_ghayn_kha
+rule: ikhfa
+priority: 100
+flag_scope: source
+when:
+  all:
+  - any:
+    - all:
+      - {letter: ن}
+      - {is_sakin: true}
+      - {has_shadda: false}
+    - {has_tanwin: true}
+  - profile_flag: {path: features.idgham.ikhfa_ghayn_kha, eq: true}
+  - next_pronounced:
+      same_word: false
+      skip_silent_seats: true
+      skip_tanwin_seats: true
+      skip_pause: true
+      allow_next_ayah_context: true
+      letter_in: [غ, خ]
+  - not:
+      any:
+      - locator_in_table: {table: ibn_wardan/ikhfa_ghayn_kha_exceptions}
+      - locator_in_table: {table: ibn_jammaz/ikhfa_ghayn_kha_exceptions}
+effects:
+- {set_flag: ikhfa}
+- metadata:
+    ikhfa_target: {from_next_pronounced: letter}
+provenance:
+  citations: ['Abu Ja''far: ikhfāʾ at غ/خ with word exceptions (4:135 يكن, 17:51 فسينغضون, 5:3 المنخنقة)']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 10, ayah: 15, word_key: بقرءان, word_occurrence: 0, letter_offset: 5, letter: ن}
+    riwayat: ibn_wardan
+    expect:
+      flags: [ikhfa]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: ibn_wardan
+    expect:
+      no_flags: [ikhfa]

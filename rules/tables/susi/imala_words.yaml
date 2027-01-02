@@ -1,0 +1,284 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: susi/imala_words
+kind: locator_set
+profiles: [susi]
+notes: susi imala_words locators resolved on the profile effective text (v3-norm-1).
+source: data/riwayat/profiles.json susi features + effective text scan
+confidence: high
+entries:
+- sura: 5
+  ayah: 64
+  word_key: وترا
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 4
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 susi profile table (imala_words)
+  confidence: high
+- sura: 5
+  ayah: 82
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 susi profile table (imala_words)
+  confidence: high
+- sura: 5
+  ayah: 85
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 susi profile table (imala_words)
+  confidence: high
+- sura: 6
+  ayah: 28
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 susi profile table (imala_words)
+  confidence: high
+- sura: 6
+  ayah: 31
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 susi profile table (imala_words)
+  confidence: high
+- sura: 6
+  ayah: 94
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 23
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 susi profile table (imala_words)
+  confidence: high
+- sura: 7
+  ayah: 143
+  word_key: تراني
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 susi profile table (imala_words)
+  confidence: high
+- sura: 7
+  ayah: 143
+  word_key: تراني
+  word_occurrence: 1
+  word_index: 22
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 susi profile table (imala_words)
+  confidence: high
+- sura: 7
+  ayah: 198
+  word_key: وتراهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 4
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 susi profile table (imala_words)
+  confidence: high
+- sura: 8
+  ayah: 51
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 susi profile table (imala_words)
+  confidence: high
+- sura: 11
+  ayah: 41
+  word_key: مجراها
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 4
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 susi profile table (imala_words)
+  confidence: high
+- sura: 20
+  ayah: 104
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 susi profile table (imala_words)
+  confidence: high
+- sura: 32
+  ayah: 12
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 susi profile table (imala_words)
+  confidence: high
+- sura: 34
+  ayah: 31
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 susi profile table (imala_words)
+  confidence: high
+- sura: 34
+  ayah: 51
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 susi profile table (imala_words)
+  confidence: high
+- sura: 37
+  ayah: 102
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 susi profile table (imala_words)
+  confidence: high
+- sura: 39
+  ayah: 20
+  word_key: فتراه
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 4
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 susi profile table (imala_words)
+  confidence: high
+- sura: 42
+  ayah: 42
+  word_key: وتراهم
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 4
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 susi profile table (imala_words)
+  confidence: high
+- sura: 45
+  ayah: 27
+  word_key: وترا
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 4
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 susi profile table (imala_words)
+  confidence: high
+- sura: 46
+  ayah: 24
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 susi profile table (imala_words)
+  confidence: high
+- sura: 48
+  ayah: 29
+  word_key: تراهم
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 susi profile table (imala_words)
+  confidence: high
+- sura: 57
+  ayah: 19
+  word_key: فتراه
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 4
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 susi profile table (imala_words)
+  confidence: high
+- sura: 67
+  ayah: 3
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 susi profile table (imala_words)
+  confidence: high
+- sura: 67
+  ayah: 3
+  word_key: ترا
+  word_occurrence: 1
+  word_index: 15
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 susi profile table (imala_words)
+  confidence: high
+- sura: 69
+  ayah: 7
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 susi profile table (imala_words)
+  confidence: high

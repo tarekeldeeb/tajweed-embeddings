@@ -1,0 +1,29 @@
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: profile_usul
+id: lam_taghliz.warsh
+rule: lam_taghliz
+priority: 100
+flag_scope: source
+when:
+  any:
+  - locator_in_table: {table: warsh/lam_taghliz}
+effects:
+- {set_flag: lam_taghliz}
+- metadata: {carrier: true}
+provenance:
+  citations: [Warsh lām taghlīẓ after ص/ط/ظ with fatḥa (sifat_policy exceptions)]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 2, word_key: الصلواة, word_occurrence: 0, letter_offset: 3, letter: ل}
+    riwayat: [warsh]
+    expect:
+      flags: [lam_taghliz]
+      metadata: {carrier: true}
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: warsh
+    expect:
+      no_flags: [lam_taghliz]

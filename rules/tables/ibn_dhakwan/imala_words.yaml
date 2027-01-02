@@ -1,0 +1,2616 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: ibn_dhakwan/imala_words
+kind: locator_set
+profiles: [ibn_dhakwan]
+notes: ibn_dhakwan imala_words locators resolved on the profile effective text (v3-norm-1).
+source: data/riwayat/profiles.json ibn_dhakwan features + effective text scan
+confidence: high
+entries:
+- sura: 2
+  ayah: 87
+  word_key: جاءكم
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 2
+  ayah: 89
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 2
+  ayah: 89
+  word_key: جاءهم
+  word_occurrence: 1
+  word_index: 17
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 2
+  ayah: 92
+  word_key: جاءكم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 2
+  ayah: 101
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 2
+  ayah: 120
+  word_key: جاءك
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 2
+  ayah: 145
+  word_key: جاءك
+  word_occurrence: 0
+  word_index: 25
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 2
+  ayah: 209
+  word_key: جاءتكم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 2
+  ayah: 211
+  word_key: جاءته
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 2
+  ayah: 213
+  word_key: جاءتهم
+  word_occurrence: 0
+  word_index: 28
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 2
+  ayah: 253
+  word_key: جاءتهم
+  word_occurrence: 0
+  word_index: 32
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 2
+  ayah: 275
+  word_key: جاءه
+  word_occurrence: 0
+  word_index: 26
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 3
+  ayah: 19
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 3
+  ayah: 61
+  word_key: جاءك
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 3
+  ayah: 81
+  word_key: جاءكم
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 3
+  ayah: 86
+  word_key: وجاءهم
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 3
+  ayah: 105
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 3
+  ayah: 183
+  word_key: جاءكم
+  word_occurrence: 0
+  word_index: 16
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 3
+  ayah: 184
+  word_key: جاءو
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 4
+  ayah: 43
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 26
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 4
+  ayah: 62
+  word_key: جاءوك
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 4
+  ayah: 64
+  word_key: جاءوك
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 4
+  ayah: 83
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 4
+  ayah: 90
+  word_key: جاءوكم
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 4
+  ayah: 153
+  word_key: جاءتهم
+  word_occurrence: 0
+  word_index: 28
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 4
+  ayah: 170
+  word_key: جاءكم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 4
+  ayah: 174
+  word_key: جاءكم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 5
+  ayah: 6
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 28
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 5
+  ayah: 15
+  word_key: جاءكم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 5
+  ayah: 15
+  word_key: جاءكم
+  word_occurrence: 1
+  word_index: 17
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 5
+  ayah: 19
+  word_key: جاءكم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 5
+  ayah: 19
+  word_key: جاءنا
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 5
+  ayah: 19
+  word_key: جاءكم
+  word_occurrence: 1
+  word_index: 20
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 5
+  ayah: 32
+  word_key: جاءتهم
+  word_occurrence: 0
+  word_index: 28
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 5
+  ayah: 42
+  word_key: جاءوك
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 5
+  ayah: 48
+  word_key: جاءك
+  word_occurrence: 0
+  word_index: 21
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 5
+  ayah: 61
+  word_key: جاءوكم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 5
+  ayah: 70
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 5
+  ayah: 84
+  word_key: جاءنا
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 6
+  ayah: 5
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 6
+  ayah: 25
+  word_key: جاءوك
+  word_occurrence: 0
+  word_index: 22
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 6
+  ayah: 31
+  word_key: جاءتهم
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 6
+  ayah: 34
+  word_key: جاءك
+  word_occurrence: 0
+  word_index: 18
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 6
+  ayah: 43
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 6
+  ayah: 54
+  word_key: جاءك
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 6
+  ayah: 61
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 6
+  ayah: 91
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 19
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 6
+  ayah: 104
+  word_key: جاءكم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 6
+  ayah: 109
+  word_key: جاءتهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 6
+  ayah: 109
+  word_key: جاءت
+  word_occurrence: 0
+  word_index: 18
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 6
+  ayah: 124
+  word_key: جاءتهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 6
+  ayah: 157
+  word_key: جاءكم
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 6
+  ayah: 160
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 6
+  ayah: 160
+  word_key: جاء
+  word_occurrence: 1
+  word_index: 7
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 7
+  ayah: 4
+  word_key: فجاءها
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 7
+  ayah: 5
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 7
+  ayah: 34
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 7
+  ayah: 37
+  word_key: جاءتهم
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 7
+  ayah: 43
+  word_key: جاءت
+  word_occurrence: 0
+  word_index: 24
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 7
+  ayah: 53
+  word_key: جاءت
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 7
+  ayah: 63
+  word_key: جاءكم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 7
+  ayah: 69
+  word_key: جاءكم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 7
+  ayah: 73
+  word_key: جاءتكم
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 7
+  ayah: 85
+  word_key: جاءتكم
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 7
+  ayah: 101
+  word_key: جاءتهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 7
+  ayah: 113
+  word_key: وجاء
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 7
+  ayah: 116
+  word_key: وجاءو
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 7
+  ayah: 126
+  word_key: جاءتنا
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 7
+  ayah: 131
+  word_key: جاءتهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 7
+  ayah: 143
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 8
+  ayah: 19
+  word_key: جاءكم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 9
+  ayah: 48
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 9
+  ayah: 90
+  word_key: وجاء
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 9
+  ayah: 128
+  word_key: جاءكم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 10
+  ayah: 13
+  word_key: وجاءتهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 10
+  ayah: 22
+  word_key: جاءتها
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 10
+  ayah: 22
+  word_key: وجاءهم
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 10
+  ayah: 47
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 10
+  ayah: 49
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 10
+  ayah: 57
+  word_key: جاءتكم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 10
+  ayah: 74
+  word_key: فجاءوهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 10
+  ayah: 76
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 10
+  ayah: 77
+  word_key: جاءكم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 10
+  ayah: 80
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 10
+  ayah: 93
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 10
+  ayah: 94
+  word_key: جاءك
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 10
+  ayah: 97
+  word_key: جاءتهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 10
+  ayah: 108
+  word_key: جاءكم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 11
+  ayah: 12
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 16
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 11
+  ayah: 40
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 11
+  ayah: 58
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 11
+  ayah: 66
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 11
+  ayah: 69
+  word_key: جاءت
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 11
+  ayah: 69
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 11
+  ayah: 74
+  word_key: وجاءته
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 11
+  ayah: 76
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 11
+  ayah: 77
+  word_key: جاءت
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 11
+  ayah: 78
+  word_key: وجاءه
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 11
+  ayah: 82
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 11
+  ayah: 94
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 11
+  ayah: 101
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 11
+  ayah: 120
+  word_key: وجاءك
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 12
+  ayah: 16
+  word_key: وجاءو
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 12
+  ayah: 18
+  word_key: وجاءو
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 12
+  ayah: 19
+  word_key: وجاءت
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 12
+  ayah: 50
+  word_key: جاءه
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 12
+  ayah: 58
+  word_key: وجاء
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 12
+  ayah: 72
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 12
+  ayah: 96
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 12
+  ayah: 100
+  word_key: وجاء
+  word_occurrence: 0
+  word_index: 25
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 12
+  ayah: 110
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 13
+  ayah: 37
+  word_key: جاءك
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 14
+  ayah: 9
+  word_key: جاءتهم
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 15
+  ayah: 61
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 15
+  ayah: 67
+  word_key: وجاء
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 16
+  ayah: 61
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 16
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 16
+  ayah: 113
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 17
+  ayah: 5
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 17
+  ayah: 7
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 17
+  ayah: 81
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 17
+  ayah: 94
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 17
+  ayah: 101
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 17
+  ayah: 104
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 18
+  ayah: 55
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 18
+  ayah: 98
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 19
+  ayah: 43
+  word_key: جاءني
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 20
+  ayah: 72
+  word_key: جاءنا
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 23
+  ayah: 27
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 23
+  ayah: 44
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 23
+  ayah: 68
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 23
+  ayah: 70
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 23
+  ayah: 99
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 24
+  ayah: 11
+  word_key: جاءو
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 24
+  ayah: 13
+  word_key: جاءو
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 24
+  ayah: 39
+  word_key: جاءه
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 25
+  ayah: 4
+  word_key: جاءو
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 25
+  ayah: 29
+  word_key: جاءني
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 26
+  ayah: 41
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 26
+  ayah: 206
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 27
+  ayah: 8
+  word_key: جاءها
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 27
+  ayah: 13
+  word_key: جاءتهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 27
+  ayah: 36
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 27
+  ayah: 42
+  word_key: جاءت
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 27
+  ayah: 84
+  word_key: جاءو
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 27
+  ayah: 89
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 27
+  ayah: 90
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 28
+  ayah: 20
+  word_key: وجاء
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 28
+  ayah: 25
+  word_key: فجاءته
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 28
+  ayah: 25
+  word_key: جاءه
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 28
+  ayah: 36
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 28
+  ayah: 37
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 28
+  ayah: 48
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 28
+  ayah: 84
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 28
+  ayah: 84
+  word_key: جاء
+  word_occurrence: 1
+  word_index: 7
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 28
+  ayah: 85
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 29
+  ayah: 10
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 16
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 29
+  ayah: 31
+  word_key: جاءت
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 29
+  ayah: 33
+  word_key: جاءت
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 29
+  ayah: 39
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 29
+  ayah: 53
+  word_key: لجاءهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 29
+  ayah: 68
+  word_key: جاءه
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 30
+  ayah: 9
+  word_key: وجاءتهم
+  word_occurrence: 0
+  word_index: 21
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 30
+  ayah: 47
+  word_key: فجاءوهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 33
+  ayah: 9
+  word_key: جاءتكم
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 33
+  ayah: 10
+  word_key: جاءوكم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 33
+  ayah: 19
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 34
+  ayah: 32
+  word_key: جاءكم
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 34
+  ayah: 43
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 28
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 34
+  ayah: 49
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 35
+  ayah: 25
+  word_key: جاءتهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 35
+  ayah: 37
+  word_key: وجاءكم
+  word_occurrence: 0
+  word_index: 18
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 35
+  ayah: 42
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 35
+  ayah: 42
+  word_key: جاءهم
+  word_occurrence: 1
+  word_index: 13
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 35
+  ayah: 45
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 18
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 36
+  ayah: 13
+  word_key: جاءها
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 36
+  ayah: 20
+  word_key: وجاء
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 37
+  ayah: 37
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 37
+  ayah: 84
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 38
+  ayah: 4
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 39
+  ayah: 32
+  word_key: جاءه
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 39
+  ayah: 33
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 39
+  ayah: 59
+  word_key: جاءتك
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 39
+  ayah: 71
+  word_key: جاءوها
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 39
+  ayah: 73
+  word_key: جاءوها
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 40
+  ayah: 25
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 40
+  ayah: 28
+  word_key: جاءكم
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 40
+  ayah: 29
+  word_key: جاءنا
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 40
+  ayah: 34
+  word_key: جاءكم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 40
+  ayah: 34
+  word_key: جاءكم
+  word_occurrence: 1
+  word_index: 11
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 40
+  ayah: 66
+  word_key: جاءني
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 40
+  ayah: 78
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 24
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 40
+  ayah: 83
+  word_key: جاءتهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 41
+  ayah: 14
+  word_key: جاءتهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 41
+  ayah: 20
+  word_key: جاءوها
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 41
+  ayah: 41
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 42
+  ayah: 14
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 43
+  ayah: 29
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 43
+  ayah: 30
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 43
+  ayah: 38
+  word_key: جاءانا
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 43
+  ayah: 47
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 43
+  ayah: 53
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 43
+  ayah: 63
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 44
+  ayah: 13
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 44
+  ayah: 17
+  word_key: وجاءهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 45
+  ayah: 17
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 46
+  ayah: 7
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 47
+  ayah: 18
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 47
+  ayah: 18
+  word_key: جاءتهم
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 49
+  ayah: 6
+  word_key: جاءكم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 50
+  ayah: 2
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 50
+  ayah: 5
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 50
+  ayah: 19
+  word_key: وجاءت
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 50
+  ayah: 21
+  word_key: وجاءت
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 50
+  ayah: 33
+  word_key: وجاء
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 51
+  ayah: 26
+  word_key: فجاء
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 53
+  ayah: 23
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 21
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 54
+  ayah: 4
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 54
+  ayah: 41
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 57
+  ayah: 14
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 58
+  ayah: 8
+  word_key: جاءوك
+  word_occurrence: 0
+  word_index: 18
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 59
+  ayah: 10
+  word_key: جاءو
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 60
+  ayah: 1
+  word_key: جاءكم
+  word_occurrence: 0
+  word_index: 18
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 60
+  ayah: 10
+  word_key: جاءكم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 60
+  ayah: 12
+  word_key: جاءك
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 61
+  ayah: 6
+  word_key: جاءهم
+  word_occurrence: 0
+  word_index: 25
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 63
+  ayah: 1
+  word_key: جاءك
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 63
+  ayah: 11
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 67
+  ayah: 9
+  word_key: جاءنا
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 69
+  ayah: 9
+  word_key: وجاء
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 71
+  ayah: 4
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 79
+  ayah: 34
+  word_key: جاءت
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 80
+  ayah: 2
+  word_key: جاءه
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 80
+  ayah: 8
+  word_key: جاءك
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 80
+  ayah: 33
+  word_key: جاءت
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 89
+  ayah: 22
+  word_key: وجاء
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 98
+  ayah: 4
+  word_key: جاءتهم
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high
+- sura: 110
+  ayah: 1
+  word_key: جاء
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 ibn_dhakwan profile table (imala_words)
+  confidence: high

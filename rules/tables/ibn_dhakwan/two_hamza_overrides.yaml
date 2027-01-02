@@ -1,0 +1,20 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: ibn_dhakwan/two_hamza_overrides
+kind: locator_set
+profiles: [ibn_dhakwan]
+notes: ibn_dhakwan two_hamza_overrides locators resolved on the profile effective text (v3-norm-1).
+source: data/riwayat/profiles.json ibn_dhakwan features + effective text scan
+confidence: high
+entries:
+- sura: 41
+  ayah: 44
+  word_key: ءاعجمي
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 1
+  letter: أ
+  kind: tashil_no_idkhal
+  metadata: {face: tashil_no_idkhal}
+  source: v2.3.1 ibn_dhakwan profile table (two_hamza_overrides)
+  confidence: high

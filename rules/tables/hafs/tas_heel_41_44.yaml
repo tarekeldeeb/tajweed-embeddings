@@ -1,0 +1,20 @@
+schema: tajweed-table/1
+rule_set_version: "3.0.0"
+id: hafs/tas_heel_41_44
+kind: locator_set
+profiles: [hafs]
+notes: >-
+  Hafs tashīl of the second hamza at 41:44 (ءَا۬عْجَمِىٌّ).  The ۬ marker sits
+  after the alif seat (the second hamza) which receives the tas_heel flag and
+  metadata two_hamza_face: tashil (no idkhāl).
+entries:
+  - sura: 41
+    ayah: 44
+    word_key: "ءاعجمي"
+    word_occurrence: 0
+    letter_offset: 1
+    letter: "ا"
+    kind: tas_heel
+    metadata: {two_hamza_face: tashil}
+    source: "Hafs ʿan ʿĀṣim: 41:44 تَسْهِيل second hamza (Shatibiyyah)"
+    confidence: high

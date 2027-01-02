@@ -1,0 +1,11 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: duri_kisai/idgham_fixed_positions
+kind: locator_set
+profiles: [duri_kisai]
+notes: duri_kisai idgham_fixed locators resolved on the profile effective text (v3-norm-1).
+source: data/riwayat/profiles.json duri_kisai features + effective text scan
+confidence: high
+entries:
+- {sura: 36, ayah: 1, word_key: يس, word_occurrence: 0, word_index: 4, letter_offset: 1, letter: س, kind: 36_sin_waw, source: v2.3.1 duri_kisai profile table (idgham_fixed), confidence: high}
+- {sura: 68, ayah: 1, word_key: ن, word_occurrence: 0, word_index: 4, letter_offset: 0, letter: ن, kind: 68_nun_waw, source: v2.3.1 duri_kisai profile table (idgham_fixed), confidence: high}

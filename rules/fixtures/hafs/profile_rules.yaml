@@ -1,0 +1,148 @@
+# Hafs profile/feature fixtures: muqattaat, farq, Allah, ghunnah_tafkheem,
+# disabled rules (architecture §5.1/§5.2; D-2, D-3, D-4, D-5).
+---
+schema: tajweed-fixture/1
+id: hafs.muqattaat.2_1_lam_madd6
+rule_id: madd_6.muqattaat_6
+riwayat: [hafs]
+locator: {sura: 2, ayah: 1, word_key: "الم", word_occurrence: 0, letter_offset: 1, letter: "ل"}
+expect: {flags: [madd_6], no_flags: [madd_2]}
+description: "2:1 الٓمٓ: lām takes madd_6."
+source: "docs/architecture.md §5.2 D-4"
+---
+schema: tajweed-fixture/1
+id: hafs.muqattaat.2_1_mim_madd6
+rule_id: madd_6.muqattaat_6
+riwayat: [hafs]
+locator: {sura: 2, ayah: 1, word_key: "الم", word_occurrence: 0, letter_offset: 2, letter: "م"}
+expect: {flags: [madd_6], no_flags: [madd_2]}
+description: "2:1 الٓمٓ: mīm takes madd_6."
+source: "docs/architecture.md §5.2 D-4"
+---
+schema: tajweed-fixture/1
+id: hafs.muqattaat.2_1_alif_none
+rule_id: madd_2.muqattaat_2
+riwayat: [hafs]
+locator: {sura: 2, ayah: 1, word_key: "الم", word_occurrence: 0, letter_offset: 0, letter: "ا"}
+expect: {no_flags: [madd_6, madd_2]}
+description: "2:1 الٓمٓ: standalone alif gets no madd flag (canonical convention)."
+source: "docs/architecture.md §5.2 D-4"
+---
+schema: tajweed-fixture/1
+id: hafs.muqattaat.19_1_kaf_madd6
+rule_id: madd_6.muqattaat_6
+riwayat: [hafs]
+locator: {sura: 19, ayah: 1, word_key: "كهيعص", word_occurrence: 0, letter_offset: 0, letter: "ك"}
+expect: {flags: [madd_6]}
+description: "19:1 كٓهيعٓصٓ: kāf takes madd_6."
+source: "docs/architecture.md §5.2 D-4"
+---
+schema: tajweed-fixture/1
+id: hafs.muqattaat.19_1_ha_madd2
+rule_id: madd_2.muqattaat_2
+riwayat: [hafs]
+locator: {sura: 19, ayah: 1, word_key: "كهيعص", word_occurrence: 0, letter_offset: 1, letter: "ه"}
+expect: {flags: [madd_2], no_flags: [madd_6]}
+description: "19:1 كٓهيعٓصٓ: hāʾ takes madd_2 (ح ي ط ه ر group)."
+source: "docs/architecture.md §5.2 D-4"
+---
+schema: tajweed-fixture/1
+id: hafs.muqattaat.19_1_ya_madd2
+rule_id: madd_2.muqattaat_2
+riwayat: [hafs]
+locator: {sura: 19, ayah: 1, word_key: "كهيعص", word_occurrence: 0, letter_offset: 2, letter: "ي"}
+expect: {flags: [madd_2], no_flags: [madd_6]}
+description: "19:1 كٓهيعٓصٓ: yāʾ takes madd_2."
+source: "docs/architecture.md §5.2 D-4"
+---
+schema: tajweed-fixture/1
+id: hafs.muqattaat.19_1_ayn_madd6
+rule_id: madd_6.muqattaat_6
+riwayat: [hafs]
+locator: {sura: 19, ayah: 1, word_key: "كهيعص", word_occurrence: 0, letter_offset: 3, letter: "ع"}
+expect: {flags: [madd_6], no_flags: [madd_2]}
+description: "19:1 كٓهيعٓصٓ: ʿayn takes madd_6."
+source: "docs/architecture.md §5.2 D-4"
+---
+schema: tajweed-fixture/1
+id: hafs.muqattaat.19_1_sad_madd6
+rule_id: madd_6.muqattaat_6
+riwayat: [hafs]
+locator: {sura: 19, ayah: 1, word_key: "كهيعص", word_occurrence: 0, letter_offset: 4, letter: "ص"}
+expect: {flags: [madd_6], no_flags: [madd_2]}
+description: "19:1 كٓهيعٓصٓ: ṣād takes madd_6."
+source: "docs/architecture.md §5.2 D-4"
+---
+schema: tajweed-fixture/1
+id: hafs.farq.10_51_positive
+rule_id: madd_6.farq
+riwayat: [hafs]
+locator: {sura: 10, ayah: 51, word_key: "ءاليان", word_occurrence: 0, letter_offset: 1, letter: "ا"}
+expect: {flags: [madd_6], no_flags: [madd_2, madd_badal]}
+description: "10:51 ءَآلَْٰٔنَ: farq first alif takes madd_6 (D-5)."
+source: "docs/architecture.md §5.2 D-5"
+---
+schema: tajweed-fixture/1
+id: hafs.farq.10_51_negative
+rule_id: madd_6.farq
+riwayat: [hafs]
+locator: {sura: 10, ayah: 51, word_key: "ءاليان", word_occurrence: 0, letter_offset: 4, letter: "ٰ"}
+expect: {no_flags: [madd_6]}
+description: "10:51 second long-ā carrier is not farq."
+source: "docs/architecture.md §5.2 D-5"
+---
+schema: tajweed-fixture/1
+id: hafs.allah.1_1_positive
+rule_id: madd_2.allah_lam
+riwayat: [hafs]
+locator: {sura: 1, ayah: 1, word_key: "الله", word_occurrence: 0, letter_offset: 2, letter: "ل"}
+expect: {flags: [madd_2]}
+description: "1:1 ٱللَّهِ: second lām gets Allāh natural madd_2 (Hafs matches v2)."
+source: "docs/architecture.md §5.2 D-3"
+---
+schema: tajweed-fixture/1
+id: hafs.allah.1_1_first_lam_negative
+rule_id: madd_2.allah_lam
+riwayat: [hafs]
+locator: {sura: 1, ayah: 1, word_key: "الله", word_occurrence: 0, letter_offset: 1, letter: "ل"}
+expect: {no_flags: [madd_2]}
+description: "Negative: first lām of ٱللَّهِ is not the Allāh madd target."
+source: "docs/architecture.md §5.2 D-3"
+---
+schema: tajweed-fixture/1
+id: hafs.ghunnah_tafkheem.heavy_ikhfa_2_4
+rule_id: ghunnah_tafkheem.heavy_ikhfa
+riwayat: [hafs]
+locator: {sura: 2, ayah: 4, word_key: "من", word_occurrence: 0, letter_offset: 1, letter: "ن"}
+expect: {flags: [ikhfa, ghunnah_tafkheem]}
+description: "2:4 مِن قَبْلِكَ: heavy ikhfāʾ co-emits ikhfa + ghunnah_tafkheem."
+source: "docs/architecture.md §5.2 D-2"
+---
+schema: tajweed-fixture/1
+id: hafs.ghunnah_tafkheem.heavy_ikhfa_negative
+rule_id: ghunnah_tafkheem.heavy_ikhfa
+riwayat: [hafs]
+locator: {sura: 2, ayah: 25, word_key: "مطهرة", word_occurrence: 0, letter_offset: 0, letter: "م"}
+expect: {no_flags: [ghunnah_tafkheem]}
+description: "Negative: shadda mīm before ط is not the heavy-ikhfāʾ trigger (and shadda_heavy is disabled for Hafs)."
+source: "docs/architecture.md §5.2 D-2"
+---
+schema: tajweed-fixture/1
+id: hafs.disabled.madd_badal
+rule_id: madd_badal.warsh
+riwayat: [hafs]
+expect_disabled: true
+locator: {sura: 1, ayah: 1, word_key: "الله", word_occurrence: 0, letter_offset: 2, letter: "ل"}
+expect: {no_flags: [madd_badal]}
+description: "Hafs has no madd_badal rule emission (disabled profile)."
+source: "rules/profiles/hafs.yaml"
+---
+schema: tajweed-fixture/1
+id: hafs.disabled.taqlil
+rule_id: taqlil.carrier_hint
+riwayat: [hafs]
+expect_disabled: true
+locator: {sura: 11, ayah: 41, word_key: "مجراها", word_occurrence: 0, letter_offset: 4, letter: "ٰ"}
+expect: {no_flags: [taqlil]}
+description: "Hafs emits imala, not taqlil (disabled profile)."
+source: "rules/profiles/hafs.yaml"

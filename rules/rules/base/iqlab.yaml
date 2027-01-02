@@ -1,0 +1,35 @@
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: core_consonants
+id: iqlab.nun_tanwin
+rule: iqlab
+priority: 100
+flag_scope: source
+when:
+  all:
+  - any:
+    - all:
+      - {letter: ن}
+      - {is_sakin: true}
+      - {has_shadda: false}
+    - {has_tanwin: true}
+  - next_pronounced: {same_word: false, skip_silent_seats: true, skip_tanwin_seats: true, skip_pause: true, allow_next_ayah_context: true, letter: ب}
+effects:
+- {set_flag: iqlab}
+- metadata:
+    iqlab_target: {from_next_pronounced: letter}
+provenance:
+  citations: [Shatibiyyah/Durrah; classical tajweed catalogue (docs/v3/research.md §2.2)]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 10, word_key: اليم, word_occurrence: 0, letter_offset: 3, letter: م}
+    riwayat: hafs
+    expect:
+      flags: [iqlab]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: hafs
+    expect:
+      no_flags: [iqlab]

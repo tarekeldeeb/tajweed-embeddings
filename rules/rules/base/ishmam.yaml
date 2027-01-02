@@ -1,0 +1,129 @@
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: profile_usul
+id: ishmam.qaf_words
+rule: ishmam
+priority: 100
+flag_scope: source
+when:
+  any:
+  - locator_in_table: {table: hisham/ishmam_qaf_words, kind: qaf}
+  - locator_in_table: {table: abu_al_harith/ishmam_qaf_words, kind: qaf}
+  - locator_in_table: {table: duri_kisai/ishmam_qaf_words, kind: qaf}
+  - locator_in_table: {table: ruways/ishmam_qaf_words, kind: qaf}
+effects:
+- {set_flag: ishmam}
+- metadata: {ishmam_kind: qaf}
+provenance:
+  citations: [Qaf ishmam words (hisham/abu al-harith/duri kisai/ruways)]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 11, word_key: قيل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: [hisham]
+    expect:
+      flags: [ishmam]
+      metadata: {ishmam_kind: qaf}
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: hisham
+    expect:
+      no_flags: [ishmam]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: profile_usul
+id: ishmam.sad_zay_words
+rule: ishmam
+priority: 100
+flag_scope: source
+when:
+  any:
+  - locator_in_table: {table: khalaf_an_hamza/ishmam_sad_words, kind: sad_zay}
+effects:
+- {set_flag: ishmam}
+- metadata: {ishmam_kind: sad_zay}
+provenance:
+  citations: ['Ṣād/zāy ishmam words (khalaf: صراط/المصيطرون)']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 1, ayah: 6, word_key: الصراط, word_occurrence: 0, letter_offset: 2, letter: ص}
+    riwayat: [khalaf_an_hamza]
+    expect:
+      flags: [ishmam]
+      metadata: {ishmam_kind: sad_zay}
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: khalaf_an_hamza
+    expect:
+      no_flags: [ishmam]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: profile_usul
+id: ishmam.sad_before_dal
+rule: ishmam
+priority: 100
+flag_scope: source
+when:
+  all:
+  - profile_flag: {path: features.ishmam.sad_before_dal, eq: true}
+  - {letter: ص}
+  - {is_sakin: true}
+  - {has_shadda: false}
+  - next: {same_word: true, offset: 1, skip_silent_seats: false, skip_tanwin_seats: false, skip_pause: false, letter: د}
+effects:
+- {set_flag: ishmam}
+- metadata: {ishmam_kind: sad_zay}
+provenance:
+  citations: [Ṣād sākin before dāl → ishmām (khalaf/khallad/abu al-harith/duri kisai/ishaq/idris)]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 4, ayah: 87, word_key: اصدق, word_occurrence: 0, letter_offset: 1, letter: ص}
+    riwayat: khalaf_an_hamza
+    expect:
+      flags: [ishmam]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: khalaf_an_hamza
+    expect:
+      no_flags: [ishmam]
+---
+schema: tajweed-rule/1
+rule_set_version: "3.0.0"
+stage: profile_usul
+id: ishmam.word_12_11
+rule: ishmam
+priority: 100
+flag_scope: source
+when:
+  all:
+    - letter: ن
+    - has_shadda: true
+    - pos_in_word: {min: 3, max: 4}
+    - locator: "12:11"
+    - any:
+        - locator_in_table: {table: hafs/ishmam_12_11, kind: word_12_11}
+        - profile_flag: {path: features.ishmam.word_12_11, eq: true}
+effects:
+  - set_flag: ishmam
+  - metadata: {ishmam_kind: word_12_11, rawm_ishmam: ishmam}
+provenance:
+  citations: ["Hafs ʿan ʿĀṣim: 12:11 ishmām of تَأْمَنَّا on the first nūn (Shatibiyyah; D-7)"]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+  source_data: ["rules/tables/hafs/ishmam_12_11.yaml"]
+fixtures:
+  positive:
+    - locator: {sura: 12, ayah: 11, word_key: "تامنا", letter: "ن"}
+      riwayat: [hafs]
+      expect: {flags: [ishmam], metadata: {ishmam_kind: word_12_11}}
+  negative:
+    - locator: {sura: 12, ayah: 11, word_key: "وانا", letter: "ن"}
+      riwayat: [hafs]
+      expect: {no_flags: [ishmam]}

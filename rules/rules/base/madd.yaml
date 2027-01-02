@@ -1,0 +1,475 @@
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: madd_classification
+id: madd_2.natural
+rule: madd_2
+priority: 10
+exclusive_group: madd_class
+flag_scope: source
+when:
+  all:
+  - {is_madd_carrier: true}
+  - not:
+      all:
+      - {in_muqattaat_surah: true}
+      - {muqattaat_word: true}
+      - letter_in: [ا]
+  - not:
+      all:
+      - letter_in: [ۥ, ۦ]
+      - prev: {same_word: true, offset: 1, skip_silent_seats: false, skip_tanwin_seats: false, skip_pause: false, letter: ه}
+effects:
+- {set_flag: madd_2}
+provenance:
+  citations: ['All 20: natural madd (2 counts) on long-vowel carriers (single-carrier model H-12; muqattaat alif excluded D-4)']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+  source_data: [base/muqattaat_letters_0]
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 30, word_key: قال, letter_offset: 1, letter: ا}
+    riwayat: hafs
+    expect:
+      flags: [madd_2]
+  negative:
+  - locator: {sura: 2, ayah: 1, word_key: الم, letter_offset: 0, letter: ا}
+    riwayat: hafs
+    expect:
+      no_flags: [madd_2]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: madd_classification
+id: madd_2.allah_lam
+rule: madd_2
+priority: 10
+exclusive_group: madd_class
+overrides: [madd_2.natural]
+flag_scope: source
+when:
+  all:
+  - {letter: ل}
+  - any:
+    - {haraka: fatha_shadda}
+    - {is_allah_word: true}
+  - prev: {same_word: true, offset: 1, skip_silent_seats: false, skip_tanwin_seats: false, skip_pause: false, letter: ل}
+  - next: {same_word: true, offset: 1, skip_silent_seats: false, skip_tanwin_seats: false, skip_pause: false, letter: ه}
+  - any:
+    - not:
+        next: {same_word: true, offset: 2, skip_silent_seats: false, skip_tanwin_seats: false, skip_pause: false}
+    - all:
+      - next: {same_word: true, offset: 2, skip_silent_seats: false, skip_tanwin_seats: false, skip_pause: false, letter: م, has_shadda: true}
+      - not:
+          next: {same_word: true, offset: 3, skip_silent_seats: false, skip_tanwin_seats: false, skip_pause: false}
+effects:
+- {set_flag: madd_2}
+- metadata: {madd_kind: allah}
+provenance:
+  citations: ['D-3/HS-7 (E-01): Allāh natural madd on second lām of ٱللَّه/لِلَّه/ٱللَّهُمَّ (all 20)']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+  source_data: [base/allah_words]
+fixtures:
+  positive:
+  - locator: {sura: 1, ayah: 1, word_key: الله, letter_offset: 2, letter: ل}
+    riwayat: hafs
+    expect:
+      flags: [madd_2]
+  negative:
+  - locator: {sura: 1, ayah: 2, word_key: الحمد, letter_offset: 1, letter: ل}
+    riwayat: hafs
+    expect:
+      no_flags: [madd_2]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: madd_classification
+id: madd_2.silah_sughra
+rule: madd_2
+priority: 10
+exclusive_group: madd_class
+overrides: [madd_2.natural, madd_2.allah_lam, madd_2.muqattaat_2]
+flag_scope: source
+when:
+  all:
+  - letter_in: [ۥ, ۦ]
+  - prev: {same_word: true, offset: 1, skip_silent_seats: false, skip_tanwin_seats: false, skip_pause: false, letter: ه}
+  - not:
+      next_pronounced:
+        same_word: false
+        skip_silent_seats: true
+        skip_tanwin_seats: true
+        skip_pause: true
+        allow_next_ayah_context: true
+        letter_in: [ء, أ, إ, ؤ, ئ]
+effects:
+- {set_flag: madd_2}
+- metadata: {ha_kinaya_kind: silah}
+provenance:
+  citations: ['H-02: hāʾ ṣila sughra glyph ۥ/ۦ after ه before non-hamza → madd_2 + metadata ha_kinaya_kind=silah']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 37, word_key: ربه, letter_offset: 3, letter: ۦ}
+    riwayat: hafs
+    expect:
+      flags: [madd_2]
+      metadata: {ha_kinaya_kind: silah}
+  negative:
+  - locator: {sura: 10, ayah: 51, word_key: به, letter_offset: 2, letter: ۦ}
+    riwayat: hafs
+    expect:
+      no_flags: [madd_2]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: madd_classification
+id: madd_2.muqattaat_2
+rule: madd_2
+priority: 10
+exclusive_group: madd_class
+overrides: [madd_2.natural, madd_2.allah_lam]
+flag_scope: source
+when:
+  all:
+  - {in_muqattaat_surah: true}
+  - {muqattaat_word: true}
+  - letter_in: [ح, ي, ط, ه, ر]
+effects:
+- {set_flag: madd_2}
+- metadata: {madd_kind: muqattaat}
+provenance:
+  citations: ['D-4/HS-3: canonical muqattaat per-letter table: حي طهر → madd_2']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+  source_data: [base/muqattaat, base/muqattaat_letters_2]
+fixtures:
+  positive:
+  - locator: {sura: 19, ayah: 1, word_key: كهيعص, letter_offset: 1, letter: ه}
+    riwayat: hafs
+    expect:
+      flags: [madd_2]
+  negative:
+  - locator: {sura: 2, ayah: 1, word_key: الم, letter_offset: 0, letter: ا}
+    riwayat: hafs
+    expect:
+      no_flags: [madd_2]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: madd_classification
+id: madd_6.lazim
+rule: madd_6
+priority: 100
+exclusive_group: madd_class
+flag_scope: source
+when:
+  all:
+  - {is_madd_carrier: true}
+  - next: {same_word: true, offset: 1, skip_silent_seats: false, skip_tanwin_seats: false, skip_pause: false, has_shadda: true}
+effects:
+- {set_flag: madd_6}
+- metadata: {madd_kind: lazim}
+provenance:
+  citations: ['All 20: madd lāzim kalimī muthaqqal — carrier before same-word shadda → madd_6']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 69, ayah: 1, word_key: الحاقه, letter_offset: 3, letter: ا}
+    riwayat: hafs
+    expect:
+      flags: [madd_6]
+  negative:
+  - locator: {sura: 2, ayah: 30, word_key: قال, letter_offset: 1, letter: ا}
+    riwayat: hafs
+    expect:
+      no_flags: [madd_6]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: madd_classification
+id: madd_6.muqattaat_6
+rule: madd_6
+priority: 100
+exclusive_group: madd_class
+overrides: [madd_6.lazim]
+flag_scope: source
+when:
+  all:
+  - {in_muqattaat_surah: true}
+  - {muqattaat_word: true}
+  - letter_in: [ل, م, ص, ك, ع, س, ق, ن]
+effects:
+- {set_flag: madd_6}
+- metadata: {madd_kind: muqattaat}
+provenance:
+  citations: ['D-4/HS-3: canonical muqattaat per-letter table: other muqattaat letters → madd_6']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+  source_data: [base/muqattaat, base/muqattaat_letters_6]
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 1, word_key: الم, letter_offset: 1, letter: ل}
+    riwayat: hafs
+    expect:
+      flags: [madd_6]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: all
+    expect:
+      no_flags: [madd_6]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: madd_classification
+id: madd_6.two_hamza_ibdal
+rule: madd_6
+priority: 100
+exclusive_group: madd_class
+overrides: [madd_6.lazim, madd_6.muqattaat_6, madd_6.farq]
+flag_scope: source
+when:
+  all:
+  - hint: {kind: two_hamza, field: face, eq: ibdal_single}
+  - {is_madd_carrier: true}
+effects:
+- {set_flag: madd_6}
+- metadata: {two_hamza_face: ibdal_single, carrier: true}
+provenance:
+  citations: ['Warsh: two-hamza ibdāl single carrier → madd_6 (6 counts)']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 12, ayah: 39, word_key: ءارباب, letter_offset: 1, letter: ا}
+    riwayat: warsh
+    expect:
+      flags: [madd_6]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: warsh
+    expect:
+      no_flags: [madd_6]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: madd_classification
+id: madd_muttasil.carrier
+rule: madd_muttasil
+priority: 90
+exclusive_group: madd_class
+flag_scope: source
+when:
+  all:
+  - {is_madd_carrier: true}
+  - next:
+      same_word: true
+      offset: 1
+      skip_silent_seats: false
+      skip_tanwin_seats: false
+      skip_pause: false
+      letter_in: [ء, أ, إ, ؤ, ئ]
+effects:
+- {set_flag: madd_muttasil}
+- metadata: {madd_kind: muttasil}
+provenance:
+  citations: ['All 20: madd muttaṣil — carrier before same-word hamza qaṭʿ']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 87, word_key: جاءكم, letter_offset: 1, letter: ا}
+    riwayat: hafs
+    expect:
+      flags: [madd_muttasil]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: hafs
+    expect:
+      no_flags: [madd_muttasil]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: madd_classification
+id: madd_munfasil.carrier
+rule: madd_munfasil
+priority: 80
+exclusive_group: madd_class
+flag_scope: source
+when:
+  all:
+  - {is_madd_carrier: true}
+  - {word_position: last}
+  - next_pronounced:
+      same_word: false
+      skip_silent_seats: true
+      skip_tanwin_seats: true
+      skip_pause: true
+      allow_next_ayah_context: true
+      letter_in: [ء, أ, إ, ؤ, ئ]
+  - not:
+      all:
+      - letter_in: [ۥ, ۦ]
+      - prev: {same_word: true, offset: 1, skip_silent_seats: false, skip_tanwin_seats: false, skip_pause: false, letter: ه}
+effects:
+- {set_flag: madd_munfasil}
+- {cross_stop: madd_munfasil}
+- on_stop:
+    clear_flag: [madd_munfasil]
+    set_flag: [madd_2]
+- metadata: {madd_kind: munfasil}
+provenance:
+  citations: ['All 20: madd munfaṣil — word-final carrier before next-word/āyah hamza qaṭʿ; cleared to madd_2 at stop']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 4, word_key: بما, letter_offset: 2, letter: ا}
+    riwayat: hafs
+    expect:
+      flags: [madd_munfasil]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: all
+    expect:
+      no_flags: [madd_munfasil]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: madd_classification
+id: madd_munfasil.silah_kubra
+rule: madd_munfasil
+priority: 80
+exclusive_group: madd_class
+overrides: [madd_munfasil.carrier]
+flag_scope: source
+when:
+  all:
+  - letter_in: [ۥ, ۦ]
+  - prev: {same_word: true, offset: 1, skip_silent_seats: false, skip_tanwin_seats: false, skip_pause: false, letter: ه}
+  - next_pronounced:
+      same_word: false
+      skip_silent_seats: true
+      skip_tanwin_seats: true
+      skip_pause: true
+      allow_next_ayah_context: true
+      letter_in: [ء, أ, إ, ؤ, ئ]
+effects:
+- {set_flag: madd_munfasil}
+- {cross_stop: madd_munfasil}
+- on_stop:
+    clear_flag: [madd_munfasil]
+    set_flag: [madd_2]
+- metadata: {ha_kinaya_kind: silah}
+provenance:
+  citations: ['H-02: hāʾ ṣila kubra glyph ۥ/ۦ before hamza qaṭʿ → madd_munfasil + metadata ha_kinaya_kind=silah']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 10, ayah: 51, word_key: به, letter_offset: 2, letter: ۦ}
+    riwayat: hafs
+    expect:
+      flags: [madd_munfasil]
+      metadata: {ha_kinaya_kind: silah}
+  negative:
+  - locator: {sura: 2, ayah: 37, word_key: ربه, letter_offset: 3, letter: ۦ}
+    riwayat: hafs
+    expect:
+      no_flags: [madd_munfasil]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: madd_classification
+id: madd_badal.warsh
+rule: madd_badal
+priority: 70
+exclusive_group: madd_class
+flag_scope: source
+when:
+  all:
+  - profile_flag: {path: features.badal.enabled, eq: true}
+  - {is_madd_carrier: true}
+  - prev:
+      same_word: true
+      offset: 1
+      skip_silent_seats: false
+      skip_tanwin_seats: false
+      skip_pause: false
+      letter_in: [ء, أ, إ, ؤ, ئ]
+  - not:
+      all:
+      - prev: {same_word: true, offset: 2, skip_silent_seats: false, skip_tanwin_seats: false, skip_pause: false, is_sakin: true}
+      - not:
+          prev:
+            same_word: true
+            offset: 2
+            skip_silent_seats: false
+            skip_tanwin_seats: false
+            skip_pause: false
+            letter_in: [ا, ى, ٰ, ي, و, ۥ, ۦ]
+  - not:
+      locator_in_table: {table: warsh/badal_exceptions}
+effects:
+- {set_flag: madd_badal}
+- {set_flag: madd_2}
+- metadata: {madd_kind: badal}
+provenance:
+  citations: ['Warsh only: madd badal (hamza + long vowel) with exceptions']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+  source_data: [data/riwayat/profiles.json warsh features.badal]
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 12, word_key: ءامنوا, letter_offset: 1, letter: ا}
+    riwayat: warsh
+    expect:
+      flags: [madd_badal, madd_2]
+  negative:
+  - locator: {sura: 2, ayah: 12, word_key: كما, letter_offset: 2, letter: ا}
+    riwayat: warsh
+    expect:
+      no_flags: [madd_badal]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: madd_classification
+id: madd_246.stop_arid
+rule: madd_246
+priority: 100
+flag_scope: source
+when:
+  any:
+  - all:
+    - {locator: '2:2'}
+    - word_matches: [للمتقين]
+    - {letter: ي}
+    - {haraka: null}
+  - all:
+    - {locator: '1:1'}
+    - word_matches: [الرحيم]
+    - {letter: ي}
+    - {haraka: null}
+effects:
+- {cross_stop: madd_246}
+on_stop:
+  clear_flag: [madd_246]
+  set_flag: [madd_246]
+provenance:
+  citations: ['Architecture §3.7/§4.4: madd_246 (madd ʿāriḍ/līn) is stop-only; declared via on_stop/cross_stop mechanics and never set in primary vectors']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 2, word_key: للمتقين, word_occurrence: 0, letter_offset: 5, letter: ي}
+    riwayat: hafs
+    expect:
+      cross_stop: [madd_246]
+  negative:
+  - locator: {sura: 2, ayah: 2, word_key: لا, word_occurrence: 0, letter_offset: 0, letter: ل}
+    riwayat: hafs
+    expect:
+      no_flags: [madd_246]
+notes: Stop-only madd ʿāriḍ/līn declared through the secondary stop on_stop action table; primary vectors never carry madd_246.

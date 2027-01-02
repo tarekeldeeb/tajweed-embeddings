@@ -1,0 +1,38 @@
+schema: tajweed-rule/1
+rule_set_version: "3.0.0"
+stage: idgham_detectors
+id: idghaam_ghunnah.nun_tanwin
+rule: idghaam_ghunnah
+priority: 100
+exclusive_group: nun_tanwin_target
+flag_scope: source
+when:
+  all:
+    - any:
+        - {letter: ن, is_sakin: true}
+        - {has_tanwin: true}
+    - not: {sakt_between: true}
+    - next_pronounced:
+        same_word: false
+        letter_in: [ي, ن, م, و]
+        skip_silent_seats: true
+effects:
+  - set_flag: idghaam_ghunnah
+  - add_shadda: {target: next_pronounced}
+  - metadata: {idgham_target: {from_next_pronounced: letter}}
+  - cross_stop: idghaam_ghunnah
+  - cross_start: idghaam_ghunnah
+  - on_stop:
+      clear_flag: [idghaam_ghunnah]
+      clear_metadata: [idgham_target]
+  - on_start:
+      clear_flag: [idghaam_ghunnah]
+provenance:
+  citations: ["All 20: nūn sākinah/tanwīn before يرملون with ghunnah; v3 source flag scope"]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+    - {sura: 99, ayah: 7, word_key: "خيرا", letter: "ر", riwayat: [hafs], expect_flags: [idghaam_ghunnah]}
+  negative:
+    - {sura: 2, ayah: 2, word_key: "هدى", letter: "د", riwayat: [hafs], expect_no_flags: [idghaam_ghunnah]}

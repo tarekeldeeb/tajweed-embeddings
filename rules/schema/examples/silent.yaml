@@ -1,0 +1,33 @@
+schema: tajweed-rule/1
+rule_set_version: "3.0.0"
+stage: core_consonants
+id: silent.bare_long_vowel
+rule: silent
+priority: 100
+flag_scope: source
+when:
+  all:
+    - letter_in: [ا, ى, ي, ٰ]
+    - haraka: null
+    - not: {is_tanwin_seat: true}
+    - not: {is_word_seat_before_dagger: true}
+    - next_pronounced:
+        same_word: false
+        letter: ٱ
+        skip_silent_seats: true
+        skip_pause: true
+        allow_next_ayah_context: true
+effects:
+  - set_flag: silent
+  - cross_stop: silent
+  - on_stop: {clear_flag: [silent], set_flag: [madd_2]}
+provenance:
+  citations: ["Hafs/20 riwayat: long vowel before hamzat waṣl is silent in waṣl, natural madd at waqf"]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+    - {sura: 2, ayah: 11, word_index: 5, letter_offset: 1, expect_flags: [silent, madd_2]}
+    - {sura: 2, ayah: 256, word_index: 2, letter_offset: 1, expect_flags: [silent, madd_2]}
+  negative:
+    - {sura: 2, ayah: 2, word_index: 5, letter_offset: 1, expect_no_flags: [silent]}

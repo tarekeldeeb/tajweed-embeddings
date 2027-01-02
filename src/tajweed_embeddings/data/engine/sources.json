@@ -1,0 +1,205 @@
+{
+  "schema": "tajweed-v3-sources/1",
+  "generated_at": "2026-12-31",
+  "quranpedia": {
+    "provider": "Quranpedia.net",
+    "url": "https://quranpedia.net",
+    "dumps_url": "https://quranpedia.net/dumps?lang=en",
+    "manifest_version": "2026-12-29",
+    "manifest_sha256": "4690678bbd9b4f88b082e7e44ee23cb4ca76590bbbad2f10462c694a2cb0e5de",
+    "license_md_sha256": "acf23898046108dc15a21ff61a2e4b11b2d83bd6d453759f014fc366502f802b",
+    "republishing_requirement": "Republishing data in full or in part as a downloadable database/dataset requires crediting Quranpedia.net with a link and stating the dump version.",
+    "upstream_note": "Dumps are KFGQPC-derived editions; King Fahd Complex EULA 'use and unmodified distribution' applies upstream. Normalization/embedding/pip bundling should be legally reviewed.",
+    "dumps": {
+      "1": {
+        "riwayah": "hafs",
+        "url": "https://quranpedia.net/dumps/mushafs-1.json.gz",
+        "internal_version": "2026-12-29",
+        "gz_bytes": 416240,
+        "gz_sha256": "b477f3ac202454e9b6bed84093af69a76d77a0586a091a4c090fceabcaca82de",
+        "json_bytes": 2830512,
+        "json_sha256": "b4c38ad94413de833484c7c79d708bbc7978743f274b57063d3b74c47e082202",
+        "ayah_count": 6236,
+        "note": "reference only; Hafs legacy text stays Tanzil"
+      },
+      "4": {
+        "riwayah": "warsh",
+        "url": "https://quranpedia.net/dumps/mushafs-4.json.gz",
+        "internal_version": "2026-12-30",
+        "gz_bytes": 425362,
+        "gz_sha256": "ef8d15e41ff114b12fb2e40bb9cc0a2b64c799987b35b7698c05cc3269c3f8e4",
+        "json_bytes": 2881174,
+        "json_sha256": "fcb36280be592ffe1074b181e90c2943b4467bb3e8f355d4fea24902a6c2cd67",
+        "ayah_count": 6214
+      },
+      "5": {
+        "riwayah": "bazzi",
+        "url": "https://quranpedia.net/dumps/mushafs-5.json.gz",
+        "internal_version": "2026-12-30",
+        "gz_bytes": 415824,
+        "gz_sha256": "2cf468bcfca22eb5b42af4b850f0c25148a90cfeec87bc954194b7ed391928ef",
+        "json_bytes": 2843157,
+        "json_sha256": "487a40a5e82799d7d2d7d085a609111600b577c0e1a04eee332db176df8440d0",
+        "ayah_count": 6220
+      },
+      "6": {
+        "riwayah": "duri_abu_amr",
+        "url": "https://quranpedia.net/dumps/mushafs-6.json.gz",
+        "internal_version": "2026-12-30",
+        "gz_bytes": 423464,
+        "gz_sha256": "6c4cbc1a038c2a582b0c23bdd348b8df7582315b2defde70107032ef286c3db5",
+        "json_bytes": 2875690,
+        "json_sha256": "02acf7166d4a59daf70df2d5737cb7787f3700e0dce8717d3b99d274925fc045",
+        "ayah_count": 6218
+      },
+      "7": {
+        "riwayah": "qalun",
+        "url": "https://quranpedia.net/dumps/mushafs-7.json.gz",
+        "internal_version": "2026-12-30",
+        "gz_bytes": 420898,
+        "gz_sha256": "a9279fac907082e02d293573eb39de88a4d20b6cec14506117dec3209b42d03c",
+        "json_bytes": 2868016,
+        "json_sha256": "2748f29f1cab66e27d38b90898143ff3b73a0da59dea4789e236ba745503555a",
+        "ayah_count": 6214
+      },
+      "8": {
+        "riwayah": "qunbul",
+        "url": "https://quranpedia.net/dumps/mushafs-8.json.gz",
+        "internal_version": "2026-12-29",
+        "gz_bytes": 414853,
+        "gz_sha256": "521499e32de4cbf2c18c7757600c1b29921b3b000b7ca3cae9f2292d4aecafad",
+        "json_bytes": 2836780,
+        "json_sha256": "54ffaacb67e8d540cea2390e5797e35e84acd8e5684ad3f016652ee8ff33b957",
+        "ayah_count": 6220
+      },
+      "9": {
+        "riwayah": "shubah",
+        "url": "https://quranpedia.net/dumps/mushafs-9.json.gz",
+        "internal_version": "2026-12-30",
+        "gz_bytes": 417055,
+        "gz_sha256": "550ee7335fee70093a9d73a59a65ca79368cb3cdce807a58971c43aabafb4583",
+        "json_bytes": 2837970,
+        "json_sha256": "740b54b36e8e46ef6d5e839686aa938ebd617839c96d91f81b74f5295875827b",
+        "ayah_count": 6236
+      },
+      "10": {
+        "riwayah": "susi",
+        "url": "https://quranpedia.net/dumps/mushafs-10.json.gz",
+        "internal_version": "2026-12-30",
+        "gz_bytes": 423410,
+        "gz_sha256": "23206a4781fb123250b5dad3f0f9d1f6d8bf06593406cdce1a45d653ee2856b7",
+        "json_bytes": 2861228,
+        "json_sha256": "0a24fa22f57a6e0ffa8f454a00d7cfe0995fc25d03ae03ce8a134f53850241bb",
+        "ayah_count": 6218
+      }
+    }
+  },
+  "qiraat_dataset": {
+    "repo": "https://github.com/mohcineelharras/qiraat-dataset",
+    "snapshot_date": "2026-12-31",
+    "license": "CC BY 4.0 for dataset structure/derived JSON; MIT for scripts; verbatim Quranic text subject to upstream KFGQPC and Tanzil terms",
+    "license_text_file": "SOURCES_AND_LICENSES.md",
+    "attribution": "qiraat-dataset by Mohcine El Harras (CC BY 4.0), Tier B farsh data derived from al-Nashr / al-Budur al-Zahirah references",
+    "modification_statement": "Overlays are normalized, aligned and derived from qiraat-dataset Tier B farsh data and curated/modified operations; this is a modified representation and is not endorsed by the upstream authors.",
+    "missing_snapshot_files": [
+      "sources/PROVENANCE.json",
+      "sources/SHA256SUMS",
+      "separate LICENSE file"
+    ],
+    "snapshot_sha256": {
+      "diff_index.json": "9f671f5874bfd20a0b2398a105bcea40f9545cf41cb2160bab5d9d899a5c3cc1",
+      "ayah_alignment.json": "a74967929cd6cdac4b0cc395cc3864134a9d8ae180c31089dbe6f5d513a0a5ec",
+      "taxonomy.json": "a37747c0212b5197aa432596f6fc052fafa57f8299d1b0577f3bccabc08e2126",
+      "verse_systems.json": "f04f1cf08b54d14c430e8f08e01a9d12809ffd553b331f633b621ca996dccbeb",
+      "surah_counts.json": "553560b4e8f72cfcb5e93b0ec431e806eca27b8d9752c2cdc4936d2e2cecd0fb",
+      "surahs_concat_sorted": "e62d0c21d0737339436eaad67bb0d5adc90888ce7adbbf4ff95bdf560f414f88",
+      "SOURCES_AND_LICENSES.md": "ee52b1a631440e7956adc94357e9f907e3a98f69a10c4f6dfee82f83482b1672"
+    },
+    "stats": {
+      "total_differences": 2514,
+      "farsh_positions": 2270,
+      "rasm_orthography_positions": 244,
+      "source_tiers": {
+        "tier_a_and_b_cross_verified": 2233,
+        "tier_b_ten_qiraat_nashr": 37,
+        "tier_a_kfgqpc_unicode": 244
+      },
+      "khulf_difference_positions": 311,
+      "ayah_alignment_kufi_entries": 6236,
+      "numbering_systems": [
+        "kufi",
+        "madani_first",
+        "madani_last",
+        "makki",
+        "basri",
+        "dimashqi"
+      ],
+      "surah_count_totals": {
+        "kufi": 6236,
+        "madani_first": 6217,
+        "madani_last": 6214,
+        "makki": 6219,
+        "makki_kfgqpc_printed": 6220,
+        "basri": 6204,
+        "dimashqi": 6226
+      }
+    }
+  },
+  "qiraat_json": {
+    "source": "Quranpedia qiraat.json.gz",
+    "used_for": "cross-check and citations only; not bundled",
+    "not_bundled": true,
+    "internal_version": "2026-12-26",
+    "gz_sha256": "abf8207e56b13d5b6be6f9dcf236dc85c9a3532b1e8960e41c7c0bc41f0cc90f",
+    "decompressed_json_sha256": "5fb3934e89086e6dbab2eec4b31fd3b38aa8c35bd96b5b796b1e8b4411fe94b6",
+    "decompressed_bytes": 45058058,
+    "ayahs": 3456,
+    "surahs": 111,
+    "rawi_ayah_mentions": 116919,
+    "missing_surahs": [
+      95,
+      103,
+      113
+    ],
+    "rawi_ids": {
+      "1": "Qalun",
+      "2": "Warsh",
+      "3": "Bazzi",
+      "4": "Qunbul",
+      "5": "Duri Abu Amr",
+      "6": "Susi",
+      "7": "Hisham",
+      "8": "Ibn Dhakwan",
+      "9": "Shubah",
+      "10": "Hafs",
+      "11": "Khalaf an Hamza",
+      "12": "Khallad",
+      "13": "Abu al-Harith",
+      "14": "Duri Kisai",
+      "15": "Ibn Wardan",
+      "16": "Ibn Jammaz",
+      "17": "Ruways",
+      "18": "Rawh",
+      "19": "Ishaq",
+      "20": "Idris"
+    }
+  },
+  "hafs": {
+    "plain_quran_sha256": "98986631e8072e79085d00398c36c251fc554798ede668b9e0110d55af1ed592",
+    "plain_rules_sha256": "15c6ba7fe8298fe5ff91c772319aa1028b9da74de5a8fd7783c7171a5fed74af",
+    "sifat_sha256": "aecbb5d22bc4658bc66b599db849b1bb632255be642a83880efaf15eae2933da",
+    "rules_data_version": "wasl-4",
+    "source": "Tanzil Uthmani Hafs text + rules_gen wasl-4 spans (legacy v2.2.1)"
+  },
+  "not_used": {
+    "thetenqiraaat": {
+      "used": false,
+      "reason": "no license shown; not vendored or copied"
+    },
+    "quran_foundation_api": {
+      "used": false,
+      "reason": "OAuth production API, no redistribution licence stated; not bundled"
+    }
+  },
+  "note": "v3 packaged data derived from the same verified sources as v2.3 data/riwayat."
+}

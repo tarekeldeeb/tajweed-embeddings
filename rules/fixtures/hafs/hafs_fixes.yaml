@@ -1,0 +1,426 @@
+# Hafs v3 H-01..H-16 fixtures (architecture §5.4, §8.1).
+# Every fixture is a full tajweed-fixture/1 document (riwayat: [hafs]).
+---
+schema: tajweed-fixture/1
+id: hafs.h01.merged_2_62_sabiyin
+rule_id: hamzat_wasl.every_wasl
+riwayat: [hafs]
+locator: {sura: 2, ayah: 62, word_key: "والصابيين", word_occurrence: 0, letter_offset: 1, letter: "ٱ"}
+expect: {flags: [hamzat_wasl]}
+description: "H-01: tatweel stripped; وَٱلصَّٰبِِٔينَ is one 9-letter word (24 words in 2:62)."
+source: "docs/research.md H-01"
+---
+schema: tajweed-fixture/1
+id: hafs.h01.merged_2_62_madd
+rule_id: madd_2.natural
+riwayat: [hafs]
+locator: {sura: 2, ayah: 62, word_key: "والصابيين", word_occurrence: 0, letter_offset: 4, letter: "ٰ"}
+expect: {flags: [madd_2]}
+description: "H-01: dagger alif inside the tatweel-merged word keeps its natural madd."
+source: "docs/research.md H-01"
+---
+schema: tajweed-fixture/1
+id: hafs.h01.merged_2_86_akhirah
+rule_id: hamzat_wasl.every_wasl
+riwayat: [hafs]
+locator: {sura: 2, ayah: 86, word_key: "بالياخرة", word_occurrence: 0, letter_offset: 1, letter: "ٱ"}
+expect: {flags: [hamzat_wasl]}
+description: "H-01: بِٱلْـَٔاخِرَةِ merges to one word (13 words in 2:86)."
+source: "docs/research.md H-01"
+---
+schema: tajweed-fixture/1
+id: hafs.h01.merged_2_124_ibrahim
+rule_id: madd_2.natural
+riwayat: [hafs]
+locator: {sura: 2, ayah: 124, word_key: "ابراهم", word_occurrence: 0, letter_offset: 3, letter: "ٰ"}
+expect: {flags: [madd_2]}
+description: "H-01: إِبْرَٰهِـۧمَ merges (tatweel + ۧ→ۦ) with the dagger alif intact."
+source: "docs/research.md H-01"
+---
+schema: tajweed-fixture/1
+id: hafs.h01.merged_2_125_ibrahim
+rule_id: madd_2.natural
+riwayat: [hafs]
+locator: {sura: 2, ayah: 125, word_key: "ابراهم", word_occurrence: 0, letter_offset: 3, letter: "ٰ"}
+expect: {flags: [madd_2]}
+description: "H-01: second merged إِبْرَٰهِـۧمَ occurrence."
+source: "docs/research.md H-01"
+---
+schema: tajweed-fixture/1
+id: hafs.h01.merged_3_75_ummiyyin
+rule_id: hamzat_wasl.every_wasl
+riwayat: [hafs]
+locator: {sura: 3, ayah: 75, word_key: "الامين", word_occurrence: 0, letter_offset: 0, letter: "ٱ"}
+expect: {flags: [hamzat_wasl]}
+description: "H-01: ٱلْأُمِّيِّـۧنَ merged into one word."
+source: "docs/research.md H-01"
+---
+schema: tajweed-fixture/1
+id: hafs.h01.merged_3_81_nabiyyin
+rule_id: hamzat_wasl.every_wasl
+riwayat: [hafs]
+locator: {sura: 3, ayah: 81, word_key: "النبين", word_occurrence: 0, letter_offset: 0, letter: "ٱ"}
+expect: {flags: [hamzat_wasl]}
+description: "H-01: ٱلنَّبِيِّـۧنَ merged into one word."
+source: "docs/research.md H-01"
+---
+schema: tajweed-fixture/1
+id: hafs.h01.merged_17_72_akhirah
+rule_id: hamzat_wasl.every_wasl
+riwayat: [hafs]
+locator: {sura: 17, ayah: 72, word_key: "الياخرة", word_occurrence: 0, letter_offset: 0, letter: "ٱ"}
+expect: {flags: [hamzat_wasl]}
+description: "H-01: ٱلْـَٔاخِرَةِ merged into one word."
+source: "docs/research.md H-01"
+---
+schema: tajweed-fixture/1
+id: hafs.h01.merged_17_72_madd
+rule_id: madd_2.natural
+riwayat: [hafs]
+locator: {sura: 17, ayah: 72, word_key: "الياخرة", word_occurrence: 0, letter_offset: 3, letter: "ا"}
+expect: {flags: [madd_2]}
+description: "H-01: long alif after the merged hamza seat keeps natural madd."
+source: "docs/research.md H-01"
+---
+schema: tajweed-fixture/1
+id: hafs.h02.sila_sughra_2_37
+rule_id: madd_2.silah_sughra
+riwayat: [hafs]
+locator: {sura: 2, ayah: 37, word_key: "ربه", word_occurrence: 0, letter_offset: 3, letter: "ۦ"}
+expect: {flags: [madd_2], metadata: {ha_kinaya_kind: silah}}
+description: "H-02: ṣila sughra on ۦ of رَبِّهِۦ (before non-hamza كَلِمَٰتٍ)."
+source: "docs/research.md H-02 / KI-03"
+---
+schema: tajweed-fixture/1
+id: hafs.h02.sila_sughra_11_42
+rule_id: madd_2.silah_sughra
+riwayat: [hafs]
+locator: {sura: 11, ayah: 42, word_key: "ابنه", word_occurrence: 0, letter_offset: 4, letter: "ۥ"}
+expect: {flags: [madd_2], metadata: {ha_kinaya_kind: silah}}
+description: "H-02: ṣila sughra on ۥ of ٱبْنَهُۥ (before وَكَانَ)."
+source: "docs/research.md H-02"
+---
+schema: tajweed-fixture/1
+id: hafs.h02.sila_sughra_25_69
+rule_id: madd_2.silah_sughra
+riwayat: [hafs]
+locator: {sura: 25, ayah: 69, word_key: "فيه", word_occurrence: 0, letter_offset: 3, letter: "ۦ"}
+expect: {flags: [madd_2], metadata: {ha_kinaya_kind: silah}}
+description: "H-02: ṣila sughra on ۦ of فِيهِۦ (golden fixture 25_69)."
+source: "docs/research.md H-02"
+---
+schema: tajweed-fixture/1
+id: hafs.h02.sila_kubra_10_51_first
+rule_id: madd_munfasil.silah_kubra
+riwayat: [hafs]
+locator: {sura: 10, ayah: 51, word_key: "به", word_occurrence: 0, letter_offset: 2, letter: "ۦ"}
+expect: {flags: [madd_munfasil], metadata: {ha_kinaya_kind: silah}}
+description: "H-02: ṣila kubra on ۦ of بِهِۦٓ before ءَآلَْٰٔنَ (across pause ۚ)."
+source: "docs/research.md H-02"
+---
+schema: tajweed-fixture/1
+id: hafs.h02.sila_kubra_2_80
+rule_id: madd_munfasil.silah_kubra
+riwayat: [hafs]
+locator: {sura: 2, ayah: 80, word_key: "عهده", word_occurrence: 0, letter_offset: 4, letter: "ۥ"}
+expect: {flags: [madd_munfasil], metadata: {ha_kinaya_kind: silah}}
+description: "H-02: ṣila kubra on ۥ of عَهْدَهُۥٓ before أَمْ (across pause ۖ)."
+source: "docs/research.md H-02"
+---
+schema: tajweed-fixture/1
+id: hafs.h02.sila_sughra_10_51_second
+rule_id: madd_2.silah_sughra
+riwayat: [hafs]
+locator: {sura: 10, ayah: 51, word_key: "به", word_occurrence: 1, letter_offset: 2, letter: "ۦ"}
+expect: {flags: [madd_2], no_flags: [madd_munfasil], metadata: {ha_kinaya_kind: silah}}
+description: "H-02 negative control: second بِهِۦ before تَسْتَعْجِلُونَ is sughra, not munfaṣil."
+source: "docs/research.md H-02"
+---
+schema: tajweed-fixture/1
+id: hafs.h03.wasl_ayah_initial_1_2
+rule_id: hamzat_wasl.every_wasl
+riwayat: [hafs]
+locator: {sura: 1, ayah: 2, word_key: "الحمد", word_occurrence: 0, letter_offset: 0, letter: "ٱ"}
+expect: {flags: [hamzat_wasl]}
+description: "H-03: āyah-initial ٱ of ٱلْحَمْدُ is flagged (13,599 → 13,819)."
+source: "docs/research.md H-03 / KI-04"
+---
+schema: tajweed-fixture/1
+id: hafs.h03.wasl_ayah_initial_1_6_word0
+rule_id: hamzat_wasl.every_wasl
+riwayat: [hafs]
+locator: {sura: 1, ayah: 6, word_key: "اهدنا", word_occurrence: 0, letter_offset: 0, letter: "ٱ"}
+expect: {flags: [hamzat_wasl]}
+description: "H-03: āyah-initial ٱ of ٱهْدِنَا flagged."
+source: "docs/research.md H-03"
+---
+schema: tajweed-fixture/1
+id: hafs.h03.wasl_1_6_word1
+rule_id: hamzat_wasl.every_wasl
+riwayat: [hafs]
+locator: {sura: 1, ayah: 6, word_key: "الصراط", word_occurrence: 0, letter_offset: 0, letter: "ٱ"}
+expect: {flags: [hamzat_wasl]}
+description: "H-03: word-initial ٱ of ٱلصِّرَٰطَ flagged."
+source: "docs/research.md H-03"
+---
+schema: tajweed-fixture/1
+id: hafs.h03.wasl_negative
+rule_id: hamzat_wasl.every_wasl
+riwayat: [hafs]
+locator: {sura: 2, ayah: 2, word_key: "هدا", word_occurrence: 0, letter_offset: 1, letter: "د"}
+expect: {no_flags: [hamzat_wasl]}
+description: "H-03 negative: non-ٱ token has no hamzat_wasl."
+source: "docs/research.md H-03"
+---
+schema: tajweed-fixture/1
+id: hafs.h05.silent_circle_2_86_waw
+rule_id: silent.silent_circle
+riwayat: [hafs]
+locator: {sura: 2, ayah: 86, word_key: "اولايك", word_occurrence: 0, letter_offset: 1, letter: "و"}
+expect: {flags: [silent], no_flags: [madd_2]}
+description: "H-05: أُو۟لَٰٓئِكَ silent-circle wāw is silent only (no madd_2; 255 و۟ audited)."
+source: "docs/research.md H-05 / KI-06"
+---
+schema: tajweed-fixture/1
+id: hafs.h05.silent_circle_2_86_alif
+rule_id: silent.silent_circle
+riwayat: [hafs]
+locator: {sura: 2, ayah: 86, word_key: "اشترو", word_occurrence: 0, letter_offset: 5, letter: "ا"}
+expect: {flags: [silent], no_flags: [madd_2]}
+description: "H-05: silent-circle alif of ٱشْتَرَوُا۟ is silent only (no madd_2)."
+source: "docs/research.md H-05"
+---
+schema: tajweed-fixture/1
+id: hafs.h05.silent_circle_negative
+rule_id: silent.silent_circle
+riwayat: [hafs]
+locator: {sura: 2, ayah: 2, word_key: "هدا", word_occurrence: 0, letter_offset: 1, letter: "د"}
+expect: {no_flags: [silent]}
+description: "H-05 negative: pronounced consonant without ۟ is not silent-circle."
+source: "docs/research.md H-05"
+---
+schema: tajweed-fixture/1
+id: hafs.h06.imala_carrier_11_41
+rule_id: imala.hafs_11_41
+riwayat: [hafs]
+locator: {sura: 11, ayah: 41, word_key: "مجراها", word_occurrence: 0, letter_offset: 4, letter: "ٰ"}
+expect: {flags: [imala, madd_2], metadata: {imala_kind: kubra, r_imala: true, carrier: true}}
+description: "H-06: 11:41 imāla kubrā is on the dagger-alif carrier ٰ."
+source: "docs/research.md H-06 / KI-07"
+---
+schema: tajweed-fixture/1
+id: hafs.h06.imala_r_fatha_11_41
+rule_id: imala.hafs_11_41
+riwayat: [hafs]
+locator: {sura: 11, ayah: 41, word_key: "مجراها", word_occurrence: 0, letter_offset: 2, letter: "ر"}
+expect: {haraka: fatha, no_flags: [imala]}
+description: "H-06: rāʾ of مَجْرَىٰهَا carries fatha (heavy via sifat) and does not hold the imala bit."
+source: "docs/research.md H-06"
+---
+schema: tajweed-fixture/1
+id: hafs.h12.seat_no_madd_11_41
+rule_id: madd_2.natural
+riwayat: [hafs]
+locator: {sura: 11, ayah: 41, word_key: "مجراها", word_occurrence: 0, letter_offset: 3, letter: "ى"}
+expect: {no_flags: [madd_2, imala]}
+description: "H-12: ى seat before ٰ is not a carrier and gets no madd_2 / imala."
+source: "docs/architecture.md §5.2 D-9"
+---
+schema: tajweed-fixture/1
+id: hafs.h12.seat_no_madd_69_28
+rule_id: madd_2.natural
+riwayat: [hafs]
+locator: {sura: 69, ayah: 28, word_key: "اغنا", word_occurrence: 0, letter_offset: 3, letter: "ى"}
+expect: {no_flags: [madd_2]}
+description: "H-12: ى seat of أَغْنَىٰ gets no madd_2."
+source: "docs/architecture.md §5.2 D-9"
+---
+schema: tajweed-fixture/1
+id: hafs.h12.carrier_madd_69_28
+rule_id: madd_2.natural
+riwayat: [hafs]
+locator: {sura: 69, ayah: 28, word_key: "اغنا", word_occurrence: 0, letter_offset: 4, letter: "ٰ"}
+expect: {flags: [madd_2]}
+description: "H-12: dagger-alif carrier of أَغْنَىٰ keeps natural madd_2."
+source: "docs/architecture.md §5.2 D-9"
+---
+schema: tajweed-fixture/1
+id: hafs.h07.farq_10_51
+rule_id: madd_6.farq
+riwayat: [hafs]
+locator: {sura: 10, ayah: 51, word_key: "ءاليان", word_occurrence: 0, letter_offset: 1, letter: "ا"}
+expect: {flags: [madd_6], no_flags: [madd_2, madd_badal]}
+description: "H-07/H-08: farq first alif of ءَآلَْٰٔنَ carries madd_6 after the H-01 word merge."
+source: "docs/architecture.md §5.2 D-5"
+---
+schema: tajweed-fixture/1
+id: hafs.h07.farq_second_carrier
+rule_id: madd_2.natural
+riwayat: [hafs]
+locator: {sura: 10, ayah: 51, word_key: "ءاليان", word_occurrence: 0, letter_offset: 4, letter: "ٰ"}
+expect: {flags: [madd_2], no_flags: [madd_6]}
+description: "H-07: second long-ā carrier of ءَآلَْٰٔنَ is natural madd_2."
+source: "docs/architecture.md §5.2 D-5"
+---
+schema: tajweed-fixture/1
+id: hafs.h07.before_wasl_2_11
+rule_id: silent.bare_long_vowel
+riwayat: [hafs]
+locator: {sura: 2, ayah: 11, word_key: "في", word_occurrence: 0, letter_offset: 1, letter: "ى"}
+expect: {flags: [silent, madd_2], no_flags: [madd_6]}
+description: "H-07: long vowel before hamzat waṣl stays silent + madd_2 (never madd_6)."
+source: "docs/architecture.md §5.2 D-5"
+---
+schema: tajweed-fixture/1
+id: hafs.h09.small_seen_2_245
+rule_id: optional_seen.small_seen
+riwayat: [hafs]
+locator: {sura: 2, ayah: 245, word_key: "ويبصط", word_occurrence: 0, letter_offset: 3, letter: "ص"}
+expect: {flags: [optional_seen], no_flags: [silent], metadata: {small_seen: true}, faces: [sin, sad]}
+description: "H-09/H-14/H-16: 2:245 وَيَبْصُطُ keeps ص + optional_seen + small_seen face; no pause 6, no silent."
+source: "docs/research.md H-09 / H-14 / H-16"
+---
+schema: tajweed-fixture/1
+id: hafs.h09.small_seen_7_69
+rule_id: optional_seen.small_seen
+riwayat: [hafs]
+locator: {sura: 7, ayah: 69, word_key: "بصطة", word_occurrence: 0, letter_offset: 1, letter: "ص"}
+expect: {flags: [optional_seen], no_flags: [silent], metadata: {small_seen: true}, faces: [sin, sad]}
+description: "H-09/H-14/H-16: 7:69 بَصْطَةً small-seen with optional_seen, no silent."
+source: "docs/research.md H-09 / H-14 / H-16"
+---
+schema: tajweed-fixture/1
+id: hafs.h09.small_seen_52_37
+rule_id: optional_seen.small_seen
+riwayat: [hafs]
+locator: {sura: 52, ayah: 37, word_key: "المصيطرون", word_occurrence: 0, letter_offset: 3, letter: "ص"}
+expect: {flags: [optional_seen], no_flags: [silent], metadata: {small_seen: true}, faces: [sad, sin]}
+description: "H-14: 52:37 ٱلْمُصَيْطِرُونَ small-seen, default ṣād face."
+source: "docs/research.md H-14"
+---
+schema: tajweed-fixture/1
+id: hafs.h09.small_seen_negative
+rule_id: optional_seen.small_seen
+riwayat: [hafs]
+locator: {sura: 2, ayah: 2, word_key: "هدا", word_occurrence: 0, letter_offset: 1, letter: "د"}
+expect: {no_flags: [optional_seen]}
+description: "H-09 negative: ordinary ṣād-free token has no optional_seen."
+source: "docs/research.md H-09"
+---
+schema: tajweed-fixture/1
+id: hafs.h10.sakt_18_1
+rule_id: sakt.four_hafs
+riwayat: [hafs]
+locator: {sura: 18, ayah: 1, word_key: "عوجا", word_occurrence: 0, letter_offset: 3, letter: "ا"}
+expect: {flags: [sakt], metadata: {sakt_kind: four_hafs}}
+description: "H-10: sakt bit + four_hafs metadata at 18:1 (pause 6 preserved, not ayah-end 5)."
+source: "docs/research.md H-10 / H-15"
+---
+schema: tajweed-fixture/1
+id: hafs.h10.sakt_36_52
+rule_id: sakt.four_hafs
+riwayat: [hafs]
+locator: {sura: 36, ayah: 52, word_key: "مرقدنا", word_occurrence: 0, letter_offset: 5, letter: "ا"}
+expect: {flags: [sakt], metadata: {sakt_kind: four_hafs}}
+description: "H-10: sakt at 36:52 (ۜ outranks ۗ by pause precedence → category 6)."
+source: "docs/research.md H-10"
+---
+schema: tajweed-fixture/1
+id: hafs.h10.sakt_75_27
+rule_id: sakt.four_hafs
+riwayat: [hafs]
+locator: {sura: 75, ayah: 27, word_key: "من", word_occurrence: 0, letter_offset: 1, letter: "ن"}
+expect: {flags: [sakt], metadata: {sakt_kind: four_hafs}}
+description: "H-10: sakt at 75:27 مَن ۜ."
+source: "docs/research.md H-10"
+---
+schema: tajweed-fixture/1
+id: hafs.h10.sakt_83_14_blocks_idgham
+rule_id: sakt.four_hafs
+riwayat: [hafs]
+locator: {sura: 83, ayah: 14, word_key: "بل", word_occurrence: 0, letter_offset: 1, letter: "ل"}
+expect: {flags: [sakt], no_flags: [idghaam_no_ghunnah, idghaam_mutaqaribayn], metadata: {sakt_kind: four_hafs}}
+description: "H-10: sakt at 83:14 بَلْ ۜ blocks lām→rāʾ idghām."
+source: "docs/architecture.md §8.1 test_hafs_profile_fixes"
+---
+schema: tajweed-fixture/1
+id: hafs.h10.ha_sakt_69_28
+rule_id: sakt.ha_sakt
+riwayat: [hafs]
+locator: {sura: 69, ayah: 28, word_key: "ماليه", word_occurrence: 0, letter_offset: 4, letter: "ه"}
+expect: {no_flags: [sakt], metadata: {ha_sakt: true}}
+description: "H-10: 69:28 hāʾ al-sakt gets ha_sakt metadata + pause 6, no sakt bit."
+source: "docs/architecture.md §5.2 D-7"
+---
+schema: tajweed-fixture/1
+id: hafs.h10.sakt_negative
+rule_id: sakt.four_hafs
+riwayat: [hafs]
+locator: {sura: 2, ayah: 2, word_key: "هدا", word_occurrence: 0, letter_offset: 1, letter: "د"}
+expect: {no_flags: [sakt]}
+description: "H-10 negative: no sakt outside the four locators/69:28."
+source: "docs/research.md H-10"
+---
+schema: tajweed-fixture/1
+id: hafs.h11.heavy_ikhfa_2_4
+rule_id: ghunnah_tafkheem.heavy_ikhfa
+riwayat: [hafs]
+locator: {sura: 2, ayah: 4, word_key: "من", word_occurrence: 0, letter_offset: 1, letter: "ن"}
+expect: {flags: [ikhfa, ghunnah_tafkheem]}
+description: "H-11: nūn sākinah of مِن before قَبْلِكَ gets ikhfāʾ + ghunnah_tafkheem (heavy ikhfāʾ enabled for Hafs)."
+source: "docs/research.md H-11 / D-2"
+---
+schema: tajweed-fixture/1
+id: hafs.h11.shadda_heavy_disabled_2_25
+rule_id: ghunnah_tafkheem.shadda_heavy
+riwayat: [hafs]
+expect_disabled: true
+locator: {sura: 2, ayah: 25, word_key: "مطهرة", word_occurrence: 0, letter_offset: 0, letter: "م"}
+expect: {no_flags: [ghunnah_tafkheem]}
+description: "H-11: مُّطَهَّرَةٌ shadda-heavy case is disabled for Hafs (19 non-Hafs enable it)."
+source: "docs/architecture.md §5.2 D-2"
+---
+schema: tajweed-fixture/1
+id: hafs.h13.silent_bare_2_11
+rule_id: silent.bare_long_vowel
+riwayat: [hafs]
+locator: {sura: 2, ayah: 11, word_key: "في", word_occurrence: 0, letter_offset: 1, letter: "ى"}
+expect: {flags: [silent, madd_2]}
+description: "H-13: bare ى of فِى before ٱلْأَرْضِ is silent in waṣl."
+source: "docs/research.md H-13"
+---
+schema: tajweed-fixture/1
+id: hafs.h13.silent_bare_alif_1_6
+rule_id: silent.bare_long_vowel
+riwayat: [hafs]
+locator: {sura: 1, ayah: 6, word_key: "اهدنا", word_occurrence: 0, letter_offset: 4, letter: "ا"}
+expect: {flags: [silent, madd_2]}
+description: "H-13: final bare ا of ٱهْدِنَا before ٱلصِّرَٰطَ is silent in waṣl."
+source: "docs/research.md H-13"
+---
+schema: tajweed-fixture/1
+id: hafs.h13.silent_cross_ayah_20_4
+rule_id: silent.bare_long_vowel
+riwayat: [hafs]
+locator: {sura: 20, ayah: 4, word_key: "العلا", word_occurrence: 0, letter_offset: 4, letter: "ى"}
+expect: {flags: [silent, madd_2]}
+description: "H-13: word-final ى of 20:4 ٱلْعُلَى before 20:5 ٱلرَّحْمَٰنُ (cross-āyah context)."
+source: "docs/architecture.md §3.2 Example 4"
+---
+schema: tajweed-fixture/1
+id: hafs.h13.tanwin_seat_2_2
+rule_id: silent.tanwin_seat
+riwayat: [hafs]
+locator: {sura: 2, ayah: 2, word_key: "هدا", word_occurrence: 0, letter_offset: 2, letter: "ى"}
+expect: {flags: [silent], no_flags: [madd_2]}
+description: "H-13/D-6: fatḥatān seat ى of هُدًى is flagged silent (separate rule id)."
+source: "docs/architecture.md §5.2 D-6"
+---
+schema: tajweed-fixture/1
+id: hafs.h13.silent_negative_2_2
+rule_id: silent.bare_long_vowel
+riwayat: [hafs]
+locator: {sura: 2, ayah: 2, word_key: "هدا", word_occurrence: 0, letter_offset: 1, letter: "د"}
+expect: {no_flags: [silent]}
+description: "H-13 negative: consonant before tanwīn seat is not silent.bare_long_vowel."
+source: "docs/architecture.md §3.2 Example 4"

@@ -1,0 +1,134 @@
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: profile_usul
+id: ha_kinaya_sukun.word
+rule: ha_kinaya_sukun
+priority: 100
+flag_scope: source
+when:
+  any:
+  - locator_in_table: {table: susi/ha_kinaya_sukun, kind: word}
+  - locator_in_table: {table: hisham/ha_kinaya_sukun, kind: word}
+  - locator_in_table: {table: shubah/ha_kinaya_sukun, kind: word}
+  - locator_in_table: {table: khalaf_an_hamza/ha_kinaya_sukun, kind: word}
+  - locator_in_table: {table: khallad/ha_kinaya_sukun, kind: word}
+  - locator_in_table: {table: ibn_jammaz/ha_kinaya_sukun, kind: word}
+effects:
+- {set_flag: ha_kinaya_sukun}
+- metadata: {ha_kinaya_kind: sukun}
+provenance:
+  citations: [Hāʾ kināya sukūn words (profile sukun_words) without ṣila glyph]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 20, ayah: 74, word_key: ياته, word_occurrence: 0, letter_offset: 3, letter: ه}
+    riwayat: [susi]
+    expect:
+      flags: [ha_kinaya_sukun]
+      metadata: {ha_kinaya_kind: sukun}
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: susi
+    expect:
+      no_flags: [ha_kinaya_sukun]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: profile_usul
+id: ha_kinaya_sukun.group
+rule: ha_kinaya_sukun
+priority: 100
+flag_scope: source
+when:
+  any:
+  - locator_in_table: {table: duri_abu_amr/ha_kinaya_sukun, kind: group}
+  - locator_in_table: {table: susi/ha_kinaya_sukun, kind: group}
+  - locator_in_table: {table: shubah/ha_kinaya_sukun, kind: group}
+  - locator_in_table: {table: khalaf_an_hamza/ha_kinaya_sukun, kind: group}
+  - locator_in_table: {table: khallad/ha_kinaya_sukun, kind: group}
+  - locator_in_table: {table: ibn_wardan/ha_kinaya_sukun, kind: group}
+  - locator_in_table: {table: ibn_jammaz/ha_kinaya_sukun, kind: group}
+effects:
+- {set_flag: ha_kinaya_sukun}
+- metadata: {ha_kinaya_kind: sukun}
+provenance:
+  citations: [Hāʾ kināya sukūn classical group (يؤده نؤته نوله نصله يتقه forms)]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 3, ayah: 74, word_key: يوده, word_occurrence: 0, letter_offset: 3, letter: ه}
+    riwayat: [duri_abu_amr]
+    expect:
+      flags: [ha_kinaya_sukun]
+      metadata: {ha_kinaya_kind: sukun}
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: duri_abu_amr
+    expect:
+      no_flags: [ha_kinaya_sukun]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: profile_usul
+id: ha_kinaya_damma.three_words
+rule: ha_kinaya_damma
+priority: 100
+flag_scope: source
+when:
+  any:
+  - locator_in_table: {table: khalaf_an_hamza/ha_kinaya_damma, kind: three_words}
+  - locator_in_table: {table: khallad/ha_kinaya_damma, kind: three_words}
+effects:
+- {set_flag: ha_kinaya_damma}
+- {haraka_override: damma}
+- metadata: {ha_kinaya_kind: three_words}
+provenance:
+  citations: ['Hamza: hāʾ kināya ḍamma in عليهم/إليهم/لديهم forms']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 1, ayah: 7, word_key: عليهم, word_occurrence: 0, letter_offset: 3, letter: ه}
+    riwayat: [khalaf_an_hamza]
+    expect:
+      flags: [ha_kinaya_damma]
+      metadata: {ha_kinaya_kind: three_words}
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: khalaf_an_hamza
+    expect:
+      no_flags: [ha_kinaya_damma]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: profile_usul
+id: ha_kinaya_damma.after_sakin_ya
+rule: ha_kinaya_damma
+priority: 100
+flag_scope: source
+when:
+  any:
+  - locator_in_table: {table: ruways/ha_kinaya_damma, kind: after_sakin_ya}
+  - locator_in_table: {table: rawh/ha_kinaya_damma, kind: after_sakin_ya}
+effects:
+- {set_flag: ha_kinaya_damma}
+- {haraka_override: damma}
+- metadata: {ha_kinaya_kind: after_sakin_ya}
+provenance:
+  citations: ['Yaʿqub: hāʾ kināya ḍamma after sākin yāʾ and three-word forms']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 1, ayah: 7, word_key: عليهم, word_occurrence: 0, letter_offset: 3, letter: ه}
+    riwayat: [ruways]
+    expect:
+      flags: [ha_kinaya_damma]
+      metadata: {ha_kinaya_kind: after_sakin_ya}
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: ruways
+    expect:
+      no_flags: [ha_kinaya_damma]

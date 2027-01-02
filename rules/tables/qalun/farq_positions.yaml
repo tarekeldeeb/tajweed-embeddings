@@ -1,0 +1,19 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: qalun/farq_positions
+kind: locator_set
+profiles: [qalun]
+notes: 'qalun madd farq spelling at 10:51 (ءَالَٰنَ, strict lex_key ءالان) → madd_6; Hafs-numbered locator resolved on qalun effective text.'
+source: docs/architecture.md D-5; v2.3.1 qalun effective text
+confidence: high
+entries:
+- sura: 10
+  ayah: 51
+  word_key: ءالان
+  word_occurrence: 0
+  letter_offset: 1
+  letter: ا
+  kind: farq
+  metadata: {madd_kind: farq}
+  source: qalun text ءَالَٰنَ
+  confidence: high

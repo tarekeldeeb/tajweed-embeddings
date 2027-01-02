@@ -1,0 +1,103 @@
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: hamza_transforms
+id: idkhal.two_hamza
+rule: idkhal
+priority: 100
+flag_scope: source
+when:
+  any:
+  - hint: {kind: two_hamza, field: idkhal, eq: true}
+  - all:
+    - profile_flag: {path: features.two_hamza.policy, eq: tashil_idkhal}
+    - any:
+      - all:
+        - {pos_in_word: 1}
+        - letter_in: [أ, إ, ؤ, ئ]
+        - prev: {same_word: true, offset: 1, skip_silent_seats: false, skip_tanwin_seats: false, skip_pause: false, letter: ء, haraka: fatha}
+      - all:
+        - {pos_in_word: 1}
+        - letter_in: [ء, ئ, ؤ]
+        - prev: {same_word: true, offset: 1, skip_silent_seats: false, skip_tanwin_seats: false, skip_pause: false, letter: أ, haraka: fatha}
+    - not:
+        hint: {kind: two_hamza}
+    - not:
+        any:
+        - locator_in_table: {table: hisham/two_hamza_overrides}
+        - locator_in_table: {table: ibn_dhakwan/two_hamza_overrides}
+effects:
+- {set_flag: idkhal}
+- metadata: {idkhal_count: 2}
+provenance:
+  citations: [Idkhāl (two-hamza insertion) for tashil_idkhal policy and hint-marked idkhal]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 11, ayah: 71, word_key: ءالد, letter_offset: 1, letter: أ}
+    riwayat: qalun
+    expect:
+      flags: [idkhal]
+      metadata: {idkhal_count: 2}
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: qalun
+    expect:
+      no_flags: [idkhal]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: hamza_transforms
+id: two_hamza.hisham_faces
+rule: idkhal
+priority: 100
+flag_scope: source
+when:
+  all:
+  - profile_flag: {path: features.two_hamza.policy, eq: hisham_two_faces}
+  - any:
+    - all:
+      - {pos_in_word: 1}
+      - letter_in: [أ, إ, ؤ, ئ]
+      - prev: {same_word: true, offset: 1, skip_silent_seats: false, skip_tanwin_seats: false, skip_pause: false, letter: ء, haraka: fatha}
+    - all:
+      - {pos_in_word: 1}
+      - letter_in: [ء, ئ, ؤ]
+      - prev: {same_word: true, offset: 1, skip_silent_seats: false, skip_tanwin_seats: false, skip_pause: false, letter: أ, haraka: fatha}
+  - not:
+      hint: {kind: two_hamza}
+  - not:
+      any:
+      - locator_in_table: {table: hisham/two_hamza_overrides}
+      - locator_in_table: {table: ibn_dhakwan/two_hamza_overrides}
+effects:
+- {set_flag: idkhal}
+- metadata: {idkhal_count: 2, two_hamza_face: tahqiq}
+- add_optional_face:
+    rule: two_hamza
+    faces:
+    - name: tahqiq_idkhal
+      madd: 0
+      flags: {idkhal: 1}
+    - name: tashil_idkhal
+      madd: 0
+      flags: {tas_heel: 1, idkhal: 1}
+    default_face: tahqiq_idkhal
+    confidence: medium
+    source: Q2 2:6; research §2.3.2
+provenance:
+  citations: ['Hisham: two-hamza khulf — taḥqīq+idkhāl (default) and tashīl+idkhāl faces (Q2 2:6)']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 6, word_key: ءانذرتهم, letter_offset: 1, letter: أ}
+    riwayat: hisham
+    expect:
+      flags: [idkhal]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: hisham
+    expect:
+      no_flags: [idkhal]
+notes: Canonical pattern word at 2:6 (no hint in overlay text).

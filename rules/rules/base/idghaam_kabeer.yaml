@@ -1,0 +1,184 @@
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: idgham_detectors
+id: idghaam_kabeer.susi_general
+rule: idghaam_kabeer
+priority: 100
+flag_scope: source
+when:
+  all:
+  - profile_flag: {path: features.idgham.general_kabeer, eq: true}
+  - any:
+    - locator_in_table: {table: susi/idgham_kabeer_positions, kind: general_fatha}
+    - locator_in_table: {table: susi/idgham_kabeer_positions, kind: general_damma}
+    - locator_in_table: {table: susi/idgham_kabeer_positions, kind: general_kasra}
+effects:
+- {clear_flag: idghaam_no_ghunnah}
+- {clear_flag: idghaam_ghunnah}
+- {clear_flag: idghaam_shafawi}
+- {set_flag: idghaam_kabeer}
+- metadata:
+    idgham_target: {from_next_pronounced: letter}
+- {haraka_override: null}
+- stop_restore_haraka: {from_token: base_haraka}
+- add_shadda: {target: next_pronounced}
+- {cross_stop: idghaam_kabeer}
+- {cross_start: idghaam_kabeer}
+on_stop:
+  clear_flag: [idghaam_kabeer]
+  clear_metadata: [idgham_target]
+on_start:
+  clear_flag: [idghaam_kabeer]
+provenance:
+  citations: ['Susi general idghām kabīr (same-letter, n→l/r, m→m, raw-encoded moving sources); clears core assimilation flags']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 1, ayah: 2, word_key: الرحيم, word_occurrence: 0, letter_offset: 5, letter: م}
+    riwayat: [susi]
+    expect:
+      flags: [idghaam_kabeer]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: susi
+    expect:
+      no_flags: [idghaam_kabeer]
+notes: Stop-restore uses from_token base_haraka; raw-encoded bare sources (no base vowel) restore to zero haraka instead of the hinted vowel (documented gap).
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: idgham_detectors
+id: idghaam_kabeer.susi_general_hint
+rule: idghaam_kabeer
+priority: 100
+flag_scope: source
+when:
+  all:
+  - profile_flag: {path: features.idgham.general_kabeer, eq: true}
+  - any:
+    - locator_in_table: {table: susi/idgham_kabeer_positions, kind: hint_fatha}
+    - locator_in_table: {table: susi/idgham_kabeer_positions, kind: hint_damma}
+    - locator_in_table: {table: susi/idgham_kabeer_positions, kind: hint_kasra}
+effects:
+- {clear_flag: idghaam_no_ghunnah}
+- {clear_flag: idghaam_ghunnah}
+- {clear_flag: idghaam_shafawi}
+- {set_flag: idghaam_kabeer}
+- metadata:
+    idgham_target: {from_next_pronounced: letter}
+- {haraka_override: null}
+- stop_restore_haraka: {from_hint: haraka}
+- add_shadda: {target: next_pronounced}
+- {cross_stop: idghaam_kabeer}
+- {cross_start: idghaam_kabeer}
+on_stop:
+  clear_flag: [idghaam_kabeer]
+  clear_metadata: [idgham_target]
+on_start:
+  clear_flag: [idghaam_kabeer]
+provenance:
+  citations: ['Susi general idghām kabīr raw-encoded sources: the written source is bare sākin and a typed idgham_kabeer_restore hint carries the original vowel restored on stop']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 1, ayah: 2, word_key: الرحيم, word_occurrence: 0, letter_offset: 5, letter: م}
+    riwayat: [susi]
+    expect:
+      flags: [idghaam_kabeer]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: susi
+    expect:
+      no_flags: [idghaam_kabeer]
+notes: Raw-encoded bare sources of Susi idghām kabīr restore their hinted haraka on stop (from_hint); primary sets idghaam_kabeer and drops the vowel.
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: idgham_detectors
+id: idghaam_kabeer.susi_general_hint_sukun
+rule: idghaam_kabeer
+priority: 100
+flag_scope: source
+when:
+  all:
+  - profile_flag: {path: features.idgham.general_kabeer, eq: true}
+  - any:
+    - locator_in_table: {table: susi/idgham_kabeer_positions, kind: hint_sukun}
+effects:
+- {clear_flag: idghaam_no_ghunnah}
+- {clear_flag: idghaam_ghunnah}
+- {clear_flag: idghaam_shafawi}
+- {set_flag: idghaam_kabeer}
+- metadata:
+    idgham_target: {from_next_pronounced: letter}
+- {haraka_override: null}
+- {stop_restore_haraka: sukun}
+- add_shadda: {target: next_pronounced}
+- {cross_stop: idghaam_kabeer}
+- {cross_start: idghaam_kabeer}
+on_stop:
+  clear_flag: [idghaam_kabeer]
+  clear_metadata: [idgham_target]
+on_start:
+  clear_flag: [idghaam_kabeer]
+provenance:
+  citations: [Susi general idghām kabīr raw-encoded sources whose stop restore is sukūn (hāʾ sources and sukun-restore rows)]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 1, word_key: فيه, word_occurrence: 0, letter_offset: 2, letter: ه}
+    riwayat: [susi]
+    expect:
+      flags: [idghaam_kabeer]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: susi
+    expect:
+      no_flags: [idghaam_kabeer]
+notes: Raw-encoded bare hāʾ/other sources of Susi idghām kabīr restore sukūn on stop; primary sets idghaam_kabeer and drops the vowel.
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: idgham_detectors
+id: idghaam_kabeer.whitelist_word
+rule: idghaam_kabeer
+priority: 100
+flag_scope: source
+when:
+  any:
+  - locator_in_table: {table: khalaf_an_hamza/idgham_whitelist}
+  - locator_in_table: {table: khallad/idgham_whitelist}
+  - locator_in_table: {table: ruways/idgham_whitelist}
+  - locator_in_table: {table: rawh/idgham_whitelist}
+effects:
+- {set_flag: idghaam_kabeer}
+- metadata:
+    idgham_target: {from_next_pronounced: letter}
+- {haraka_override: null}
+- stop_restore_haraka: {from_token: base_haraka}
+- add_shadda: {target: next_pronounced}
+- {cross_stop: idghaam_kabeer}
+- {cross_start: idghaam_kabeer}
+on_stop:
+  clear_flag: [idghaam_kabeer]
+  clear_metadata: [idgham_target]
+on_start:
+  clear_flag: [idghaam_kabeer]
+provenance:
+  citations: ['Yaʿqub/Hamza whitelist word idghām (ba_ba, nun_nun, ta_ta, kaf_kaf) at fixed locators']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 27, ayah: 36, word_key: اتمدونن, word_occurrence: 0, letter_offset: 5, letter: ن}
+    riwayat: [khalaf_an_hamza]
+    expect:
+      flags: [idghaam_kabeer]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: all
+    expect:
+      no_flags: [idghaam_kabeer]

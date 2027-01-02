@@ -1,0 +1,19 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: base/letter_classes
+kind: letter_classes
+classes:
+  heavy: [خ, ص, ض, غ, ط, ق, ظ]
+  isti_la: [خ, ص, ض, غ, ط, ق, ظ]
+  qalqalah: [ق, ط, ب, ج, د]
+  ikhfa: [ت, ث, ج, د, ذ, ز, س, ش, ص, ض, ط, ظ, ف, ق, ك]
+  heavy_ikhfa: [ص, ض, ط, ق, ظ]
+  idgham_ghunnah: [ي, ن, م, و]
+  idgham_no_ghunnah: [ل, ر]
+  sun: [ت, ث, د, ذ, ر, ز, س, ش, ص, ض, ط, ظ, ل, ن]
+  throat: [ء, أ, إ, ؤ, ئ, ه, ع, ح, غ, خ]
+  hamza_qat: [ء, أ, إ, ؤ, ئ, ٔ]
+  hamza_wasl: [ٱ]
+notes: Shared letter-class sets used by letter_class predicates.
+source: riwayat/engine.py constants; sifat.json
+confidence: high

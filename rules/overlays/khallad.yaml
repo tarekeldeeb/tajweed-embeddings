@@ -1,0 +1,2450 @@
+schema: tajweed-overlay-source/1
+id: khallad
+base: hafs
+profile_ref: khallad
+metadata:
+  profile_version: 2
+  normalization_version: v3-norm-1
+  ayah_count: 6236
+  classical_ayah_count: 6236
+  numbering_school: kufi
+  ayah_numbering: hafs
+  ayah_count_conflicts: []
+  support_level: overlay
+  scholarly_review: {date: '2026-12-31', status: not_reviewed}
+  farsh_overlay_coverage: {auto_diacritic_ops: 261, auto_letter_ops: 252, auto_word_ops: 513, curated_rule_ops: 0, curated_word_ops: 16, format: tajweed-farsh-coverage-1, khulf_optional_positions: 11, matched_base_positions: 2259, materialized_rule_ops: 0, materialized_word_ops: 0, note: Tier B farsh only; usul handled by profile/engine; no full farsh parity claim, qd1_farsh_positions: 2270, skipped_pause_span_positions: 4, source_entries_applied: 513, unmapped_or_placeholder_positions: 11}
+  resolved_delete_tokens:
+  - {sura: 18, ayah: 1, token: ۜ, occurrence: 1, reason: remove Hafs sakt marker; non-Hafs idgham/ikhfa, resolution: delete_on_overlay_effective_text, source: curated, confidence: high}
+  - {sura: 36, ayah: 52, token: ۜ, occurrence: 1, reason: remove Hafs sakt marker; non-Hafs idgham/ikhfa, resolution: delete_on_overlay_effective_text, source: curated, confidence: high}
+  - {sura: 75, ayah: 27, token: ۜ, occurrence: 1, reason: remove Hafs sakt marker; non-Hafs idgham/ikhfa, resolution: delete_on_overlay_effective_text, source: curated, confidence: high}
+  - {sura: 83, ayah: 14, token: ۜ, occurrence: 1, reason: remove Hafs sakt marker; non-Hafs idgham/ikhfa, resolution: delete_on_overlay_effective_text, source: curated, confidence: high}
+word_ops:
+- locator: {sura: 1, ayah: 4, word_key: مالك, word_occurrence: 0, word_idx: 0}
+  old_tokens: [مَٰلِكِ]
+  new_tokens: [مَلِكِ]
+  provenance:
+    source: Q2 1:3/1:4; QD1
+    confidence: high
+    origin: curated
+    rule: farsh_1_4
+    applies_to: [hisham, ibn_dhakwan, khalaf_an_hamza, khallad, ibn_wardan, ibn_jammaz]
+- locator: {sura: 1, ayah: 7, word_key: عليهم, word_occurrence: 0, word_idx: 3}
+  old_tokens: [عَلَيْهِمْ]
+  new_tokens: [عَلَيْهُمْ]
+  provenance: {source: 'QD1:s001_a007_farsh_004', confidence: medium, origin: tier_b, rule: farsh_1_7_004, qd1_id: s001_a007_farsh_004, nashr_ref: النشر ١/٢٧٢, source_tier: tier_b_ten_qiraat_nashr}
+- locator: {sura: 1, ayah: 7, word_key: عليهم, word_occurrence: 1, word_idx: 6}
+  old_tokens: [عَلَيْهِمْ]
+  new_tokens: [عَلَيْهُمْ]
+  provenance: {source: 'QD1:s001_a007_farsh_005', confidence: medium, origin: tier_b, rule: farsh_1_7_005, qd1_id: s001_a007_farsh_005, nashr_ref: النشر ١/٢٧٢, source_tier: tier_b_ten_qiraat_nashr}
+- locator: {sura: 2, ayah: 36, word_key: فازلهما, word_occurrence: 0, word_idx: 0}
+  old_tokens: [فَأَزَلَّهُمَا]
+  new_tokens: [فَأَزَالَهُمَا]
+  provenance: {source: 'QD1:s002_a036_farsh_008', confidence: medium, origin: tier_b, rule: farsh_2_36_008, qd1_id: s002_a036_farsh_008, nashr_ref: النشر ٢/٢١١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 67, word_key: هزوا, word_occurrence: 0, word_idx: 12}
+  old_tokens: [هُزُوًا]
+  new_tokens: [هُزْءًا]
+  provenance: {source: 'QD1:s002_a067_farsh_019', confidence: medium, origin: tier_b, rule: farsh_2_67_019, qd1_id: s002_a067_farsh_019, nashr_ref: النشر ٢/٢١٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 81, word_key: خطييته, word_occurrence: 0, word_idx: 6}
+  old_tokens: [خَطِيَٓٔتُهُۥ]
+  new_tokens: [خَطِيَٓٔتُهُۥ]
+  provenance: {source: 'QD1:s002_a081_farsh_023', confidence: medium, origin: tier_b, rule: farsh_2_81_023, qd1_id: s002_a081_farsh_023, nashr_ref: النشر ٢/٢١٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 83, word_key: تعبدون, word_occurrence: 0, word_idx: 6}
+  old_tokens: [تَعْبُدُونَ]
+  new_tokens: [يَعْبُدُونَ]
+  provenance: {source: 'QD1:s002_a083_farsh_024', confidence: medium, origin: tier_b, rule: farsh_2_83_024, qd1_id: s002_a083_farsh_024, nashr_ref: النشر ٢/٢١٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 83, word_key: حسنا, word_occurrence: 0, word_idx: 17}
+  old_tokens: [حُسْنًا]
+  new_tokens: [حَسَنًا]
+  provenance: {source: 'QD1:s002_a083_farsh_025', confidence: medium, origin: tier_b, rule: farsh_2_83_025, qd1_id: s002_a083_farsh_025, nashr_ref: النشر ٢/٢١٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 85, word_key: اسارا, word_occurrence: 0, word_idx: 16}
+  old_tokens: [أُسَٰرَىٰ]
+  new_tokens: [أَسْرَىٰ]
+  provenance: {source: 'QD1:s002_a085_farsh_027', confidence: medium, origin: tier_b, rule: farsh_2_85_027, qd1_id: s002_a085_farsh_027, nashr_ref: النشر ٢/٢١٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 85, word_key: تفادوهم, word_occurrence: 0, word_idx: 17}
+  old_tokens: [تُفَٰدُوهُمْ]
+  new_tokens: [تَفْدُوهُمْ]
+  provenance: {source: 'QD1:s002_a085_farsh_028', confidence: medium, origin: tier_b, rule: farsh_2_85_028, qd1_id: s002_a085_farsh_028, nashr_ref: النشر ٢/٢١٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 97, word_key: لجبريل, word_occurrence: 0, word_idx: 4}
+  old_tokens: [لِّجِبْرِيلَ]
+  new_tokens: [جَبْرَئِيلَ]
+  provenance: {source: 'QD1:s002_a097_farsh_037', confidence: medium, origin: tier_b, rule: farsh_2_97_037, qd1_id: s002_a097_farsh_037, nashr_ref: النشر ٢/٢١٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 98, word_key: وجبريل, word_occurrence: 0, word_idx: 6}
+  old_tokens: [وَجِبْرِيلَ]
+  new_tokens: [جَبْرَئِيلَ]
+  provenance: {source: 'QD1:s002_a098_farsh_038', confidence: medium, origin: tier_b, rule: farsh_2_98_038, qd1_id: s002_a098_farsh_038, nashr_ref: النشر ٢/٢١٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 98, word_key: وميكال, word_occurrence: 0, word_idx: 7}
+  old_tokens: [وَمِيكَىٰلَ]
+  new_tokens: [مِيكَائِيلَ]
+  provenance: {source: 'QD1:s002_a098_farsh_039', confidence: medium, origin: tier_b, rule: farsh_2_98_039, qd1_id: s002_a098_farsh_039, nashr_ref: النشر ٢/٢١٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 102, word_key: ولاكن, word_occurrence: 0, word_idx: 10}
+  old_tokens: [وَلَٰكِنَّ, ٱلشَّيَٰطِينَ]
+  new_tokens: [وَلَٰكِنِ, ٱلشَّيَٰطِينُ]
+  provenance: {source: 'QD1:s002_a102_farsh_040', confidence: medium, origin: tier_b, rule: farsh_2_102_040, qd1_id: s002_a102_farsh_040, nashr_ref: النشر ٢/٢١٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 125, word_key: بيتي, word_occurrence: 0, word_idx: 17}
+  old_tokens: [بَيْتِىَ]
+  new_tokens: [بَيْتِى]
+  provenance:
+    source: Q2 2:125
+    confidence: high
+    origin: curated
+    rule: farsh_2_125_bayti
+    applies_to: [ibn_dhakwan, khalaf_an_hamza, khallad, abu_al_harith, duri_kisai, ruways, rawh, ishaq, idris]
+- locator: {sura: 2, ayah: 144, word_key: يعملون, word_occurrence: 0, word_idx: 33}
+  old_tokens: [يَعْمَلُونَ]
+  new_tokens: [تَعْمَلُونَ]
+  provenance: {source: 'QD1:s002_a144_farsh_070', confidence: medium, origin: tier_b, rule: farsh_2_144_070, qd1_id: s002_a144_farsh_070, nashr_ref: النشر ٢/٢٢٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 158, word_key: تطوع, word_occurrence: 0, word_idx: 18}
+  old_tokens: [تَطَوَّعَ]
+  new_tokens: [يَطَّوَّعْ]
+  provenance: {source: 'QD1:s002_a158_farsh_073', confidence: medium, origin: tier_b, rule: farsh_2_158_073, qd1_id: s002_a158_farsh_073, nashr_ref: النشر ٢/٢٢٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 164, word_key: الرياح, word_occurrence: 0, word_idx: 34}
+  old_tokens: [ٱلرِّيَٰحِ]
+  new_tokens: [الرِّيح]
+  provenance: {source: 'QD1:s002_a164_farsh_074', confidence: medium, origin: tier_b, rule: farsh_2_164_074, qd1_id: s002_a164_farsh_074, nashr_ref: النشر ٢/٢٢٣–٢٢٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 165, word_key: ان, word_occurrence: 0, word_idx: 23}
+  old_tokens: [أَنَّ, ٱلْقُوَّةَ]
+  new_tokens: [أَنَّ]
+  provenance: {source: 'QD1:s002_a165_farsh_077', confidence: medium, origin: tier_b, rule: farsh_2_165_077, qd1_id: s002_a165_farsh_077, nashr_ref: النشر ٢/٢٢٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 165, word_key: وان, word_occurrence: 0, word_idx: 27}
+  old_tokens: [وَأَنَّ, ٱللَّهَ]
+  new_tokens: [وَأَنَّ]
+  provenance: {source: 'QD1:s002_a165_farsh_078', confidence: medium, origin: tier_b, rule: farsh_2_165_078, qd1_id: s002_a165_farsh_078, nashr_ref: النشر ٢/٢٢٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 168, word_key: خطوات, word_occurrence: 0, word_idx: 10}
+  old_tokens: [خُطُوَٰتِ]
+  new_tokens: [خُطْوَٰتِ]
+  provenance: {source: 'QD1:s002_a168_farsh_079', confidence: medium, origin: tier_b, rule: farsh_2_168_079, qd1_id: s002_a168_farsh_079, nashr_ref: النشر ٢/٢١٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 173, word_key: فمن, word_occurrence: 0, word_idx: 12}
+  old_tokens: [فَمَنِ, ٱضْطُرَّ]
+  new_tokens: [فَمَنِ]
+  provenance: {source: 'QD1:s002_a173_farsh_083', confidence: medium, origin: tier_b, rule: farsh_2_173_083, qd1_id: s002_a173_farsh_083, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 177, word_key: البر, word_occurrence: 0, word_idx: 1}
+  old_tokens: [ٱلْبِرَّ]
+  new_tokens: [ٱلْبِرَّ]
+  provenance: {source: 'QD1:s002_a177_farsh_085', confidence: medium, origin: tier_b, rule: farsh_2_177_085, qd1_id: s002_a177_farsh_085, nashr_ref: النشر ٢/٢٢٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 177, word_key: ولاكن, word_occurrence: 0, word_idx: 8}
+  old_tokens: [وَلَٰكِنَّ, ٱلْبِرَّ]
+  new_tokens: [وَلَٰكِنَّ, ٱلْبِرَّ]
+  provenance: {source: 'QD1:s002_a177_farsh_086', confidence: medium, origin: tier_b, rule: farsh_2_177_086, qd1_id: s002_a177_farsh_086, nashr_ref: النشر ٢/٢١٩، ٢/٢٢٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 182, word_key: موص, word_occurrence: 0, word_idx: 3}
+  old_tokens: [مُّوصٍ]
+  new_tokens: [مُوَصٍّ]
+  provenance: {source: 'QD1:s002_a182_farsh_087', confidence: medium, origin: tier_b, rule: farsh_2_182_087, qd1_id: s002_a182_farsh_087, nashr_ref: النشر ٢/٢٢٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 184, word_key: تطوع, word_occurrence: 0, word_idx: 20}
+  old_tokens: [تَطَوَّعَ]
+  new_tokens: [يَطَّوَّعْ]
+  provenance: {source: 'QD1:s002_a184_farsh_090', confidence: medium, origin: tier_b, rule: farsh_2_184_090, qd1_id: s002_a184_farsh_090, nashr_ref: النشر ٢/٢٢٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 189, word_key: ولاكن, word_occurrence: 0, word_idx: 15}
+  old_tokens: [وَلَٰكِنَّ, ٱلْبِرَّ]
+  new_tokens: [وَلَٰكِنَّ, ٱلْبِرَّ]
+  provenance: {source: 'QD1:s002_a189_farsh_096', confidence: medium, origin: tier_b, rule: farsh_2_189_096, qd1_id: s002_a189_farsh_096, nashr_ref: النشر ٢/٢١٩، ٢/٢٢٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 208, word_key: خطوات, word_occurrence: 0, word_idx: 9}
+  old_tokens: [خُطُوَٰتِ]
+  new_tokens: [خُطْوَٰتِ]
+  provenance: {source: 'QD1:s002_a208_farsh_108', confidence: medium, origin: tier_b, rule: farsh_2_208_108, qd1_id: s002_a208_farsh_108, nashr_ref: النشر ٢/٢١٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 210, word_key: ترجع, word_occurrence: 0, word_idx: 15}
+  old_tokens: [تُرْجَعُ]
+  new_tokens: [تَرْجِعُ]
+  provenance: {source: 'QD1:s002_a210_farsh_110', confidence: medium, origin: tier_b, rule: farsh_2_210_110, qd1_id: s002_a210_farsh_110, nashr_ref: النشر ٢/٢٠٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 219, word_key: كبير, word_occurrence: 0, word_idx: 7}
+  old_tokens: [كَبِيرٌ]
+  new_tokens: [كَثِيرٌ]
+  provenance: {source: 'QD1:s002_a219_farsh_118', confidence: medium, origin: tier_b, rule: farsh_2_219_118, qd1_id: s002_a219_farsh_118, nashr_ref: النشر ٢/٢٢٧, source_tier: tier_b_ten_qiraat_nashr}
+- locator: {sura: 2, ayah: 222, word_key: يطهرن, word_occurrence: 0, word_idx: 13}
+  old_tokens: [يَطْهُرْنَ]
+  new_tokens: [يَطَّهَّرْنَ]
+  provenance: {source: 'QD1:s002_a222_farsh_120', confidence: medium, origin: tier_b, rule: farsh_2_222_120, qd1_id: s002_a222_farsh_120, nashr_ref: النشر ٢/٢٢٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 229, word_key: يخافا, word_occurrence: 0, word_idx: 17}
+  old_tokens: [يَخَافَآ]
+  new_tokens: [يُخَافَا]
+  provenance: {source: 'QD1:s002_a229_farsh_121', confidence: medium, origin: tier_b, rule: farsh_2_229_121, qd1_id: s002_a229_farsh_121, nashr_ref: النشر ٢/٢٢٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 231, word_key: هزوا, word_occurrence: 0, word_idx: 24}
+  old_tokens: [هُزُوًا]
+  new_tokens: [هُزْءًا]
+  provenance: {source: 'QD1:s002_a231_farsh_122', confidence: medium, origin: tier_b, rule: farsh_2_231_122, qd1_id: s002_a231_farsh_122, nashr_ref: النشر ٢/٢١٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 236, word_key: تمسوهن, word_occurrence: 0, word_idx: 8}
+  old_tokens: [تَمَسُّوهُنَّ]
+  new_tokens: [تُمَاسُّوهُنَّ]
+  provenance: {source: 'QD1:s002_a236_farsh_125', confidence: medium, origin: tier_b, rule: farsh_2_236_125, qd1_id: s002_a236_farsh_125, nashr_ref: النشر ٢/٢٢٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 237, word_key: تمسوهن, word_occurrence: 0, word_idx: 5}
+  old_tokens: [تَمَسُّوهُنَّ]
+  new_tokens: [تُمَاسُّوهُنَّ]
+  provenance: {source: 'QD1:s002_a237_farsh_128', confidence: medium, origin: tier_b, rule: farsh_2_237_128, qd1_id: s002_a237_farsh_128, nashr_ref: النشر ٢/٢٢٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 245, word_key: فيضاعفه, word_occurrence: 0, word_idx: 7}
+  old_tokens: [فَيُضَٰعِفَهُۥ]
+  new_tokens: [فَيُضَٰعِفُهُۥ]
+  provenance: {source: 'QD1:s002_a245_farsh_130', confidence: medium, origin: tier_b, rule: farsh_2_245_130, qd1_id: s002_a245_farsh_130, nashr_ref: النشر ٢/٢٢٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 259, word_key: اعلم, word_occurrence: 0, word_idx: 60}
+  old_tokens: [أَعْلَمُ]
+  new_tokens: [ٱعْلَمْ]
+  provenance:
+    source: QD1 2:259
+    confidence: medium
+    origin: curated
+    rule: farsh_2_259_alam
+    applies_to: [khalaf_an_hamza, khallad, abu_al_harith, duri_kisai]
+- locator: {sura: 2, ayah: 260, word_key: فصرهن, word_occurrence: 0, word_idx: 21}
+  old_tokens: [فَصُرْهُنَّ]
+  new_tokens: [فَصِرْهُنَّ]
+  provenance: {source: 'QD1:s002_a260_farsh_150', confidence: medium, origin: tier_b, rule: farsh_2_260_150, qd1_id: s002_a260_farsh_150, nashr_ref: النشر ٢/٢٣٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 271, word_key: ويكفر, word_occurrence: 0, word_idx: 12}
+  old_tokens: [وَيُكَفِّرُ]
+  new_tokens: [وَنُكَفِّرْ]
+  provenance: {source: 'QD1:s002_a271_farsh_161', confidence: medium, origin: tier_b, rule: farsh_2_271_161, qd1_id: s002_a271_farsh_161, nashr_ref: النشر ٢/٢٣٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 279, word_key: فاذنو, word_occurrence: 0, word_idx: 3}
+  old_tokens: [فَأْذَنُوا۟]
+  new_tokens: [فََٔاذِنُوا۟]
+  provenance: {source: 'QD1:s002_a279_farsh_165', confidence: medium, origin: tier_b, rule: farsh_2_279_165, qd1_id: s002_a279_farsh_165, nashr_ref: النشر ٢/٢٣٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 280, word_key: تصدقو, word_occurrence: 0, word_idx: 8}
+  old_tokens: [تَصَدَّقُوا۟]
+  new_tokens: [تَصَّدَّقُوا۟]
+  provenance: {source: 'QD1:s002_a280_farsh_168', confidence: medium, origin: tier_b, rule: farsh_2_280_168, qd1_id: s002_a280_farsh_168, nashr_ref: النشر ٢/٢٣٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 282, word_key: هو, word_occurrence: 0, word_idx: 47}
+  old_tokens: [هُوَ]
+  new_tokens: [يُمِلَّ, هُوَ]
+  provenance: {source: 'QD1:s002_a282_farsh_170', confidence: medium, origin: tier_b, rule: farsh_2_282_170, qd1_id: s002_a282_farsh_170, nashr_ref: النشر ٢/٢٠٩، ٢/٢٣٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 282, word_key: ان, word_occurrence: 2, word_idx: 65}
+  old_tokens: [أَن, تَضِلَّ]
+  new_tokens: [إِن, تَضِلَّ]
+  provenance: {source: 'QD1:s002_a282_farsh_171', confidence: medium, origin: tier_b, rule: farsh_2_282_171, qd1_id: s002_a282_farsh_171, nashr_ref: النشر ٢/٢٣٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 282, word_key: فتذكر, word_occurrence: 0, word_idx: 68}
+  old_tokens: [فَتُذَكِّرَ]
+  new_tokens: [فَتُذَكِّرُ]
+  provenance: {source: 'QD1:s002_a282_farsh_172', confidence: medium, origin: tier_b, rule: farsh_2_282_172, qd1_id: s002_a282_farsh_172, nashr_ref: النشر ٢/٢٣٦–٢٣٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 282, word_key: تجارة, word_occurrence: 0, word_idx: 98}
+  old_tokens: [تِجَٰرَةً, حَاضِرَةً]
+  new_tokens: [تِجَٰرَةٌ, حَاضِرَةٌ]
+  provenance: {source: 'QD1:s002_a282_farsh_173', confidence: medium, origin: tier_b, rule: farsh_2_282_173, qd1_id: s002_a282_farsh_173, nashr_ref: النشر ٢/٢٣٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 2, ayah: 285, word_key: وكتبه, word_occurrence: 0, word_idx: 12}
+  old_tokens: [وَكُتُبِهِۦ]
+  new_tokens: [وَكِتَابِهِۦ]
+  provenance: {source: 'QD1:s002_a285_farsh_178', confidence: medium, origin: tier_b, rule: farsh_2_285_178, qd1_id: s002_a285_farsh_178, nashr_ref: النشر ٢/٢٣٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 3, ayah: 19, word_key: ان, word_occurrence: 0, word_idx: 0}
+  old_tokens: [إِنَّ, ٱلدِّينَ]
+  new_tokens: [إِنَّ]
+  provenance: {source: 'QD1:s003_a019_farsh_005', confidence: medium, origin: tier_b, rule: farsh_3_19_005, qd1_id: s003_a019_farsh_005, nashr_ref: النشر ٢/٢٣٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 3, ayah: 21, word_key: ويقتلون, word_occurrence: 1, word_idx: 9}
+  old_tokens: [وَيَقْتُلُونَ]
+  new_tokens: [وَيُقَٰتِلُونَ]
+  provenance: {source: 'QD1:s003_a021_farsh_006', confidence: medium, origin: tier_b, rule: farsh_3_21_006, qd1_id: s003_a021_farsh_006, nashr_ref: النشر ٢/٢٣٨–٢٣٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 3, ayah: 39, word_key: فنادته, word_occurrence: 0, word_idx: 0}
+  old_tokens: [فَنَادَتْهُ]
+  new_tokens: [فَنَادَاهُ]
+  provenance: {source: 'QD1:s003_a039_farsh_017', confidence: medium, origin: tier_b, rule: farsh_3_39_017, qd1_id: s003_a039_farsh_017, nashr_ref: النشر ٢/٢٣٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 3, ayah: 39, word_key: ان, word_occurrence: 0, word_idx: 7}
+  old_tokens: [أَنَّ, ٱللَّهَ]
+  new_tokens: [إِنَّ]
+  provenance: {source: 'QD1:s003_a039_farsh_019', confidence: medium, origin: tier_b, rule: farsh_3_39_019, qd1_id: s003_a039_farsh_019, nashr_ref: النشر ٢/٢٣٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 3, ayah: 48, word_key: ويعلمه, word_occurrence: 0, word_idx: 0}
+  old_tokens: [وَيُعَلِّمُهُ]
+  new_tokens: [وَنُعَلِّمُهُ]
+  provenance: {source: 'QD1:s003_a048_farsh_023', confidence: medium, origin: tier_b, rule: farsh_3_48_023, qd1_id: s003_a048_farsh_023, nashr_ref: النشر ٢/٢٤٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 3, ayah: 57, word_key: فيوفيهم, word_occurrence: 0, word_idx: 5}
+  old_tokens: [فَيُوَفِّيهِمْ]
+  new_tokens: [فَنُوَفِّيهِمْ]
+  provenance: {source: 'QD1:s003_a057_farsh_029', confidence: medium, origin: tier_b, rule: farsh_3_57_029, qd1_id: s003_a057_farsh_029, nashr_ref: النشر ٢/٢٤٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 3, ayah: 75, word_key: يوده, word_occurrence: 0, word_idx: 7}
+  old_tokens: [يُؤَدِّهِۦٓ]
+  new_tokens: [يُؤَدِّهْ]
+  provenance:
+    source: Q2 3:75; research §2.9
+    confidence: high
+    origin: curated
+    rule: ha_kinaya_3_75
+    applies_to: [khalaf_an_hamza, khallad]
+- locator: {sura: 3, ayah: 75, word_key: يوده, word_occurrence: 1, word_idx: 15}
+  old_tokens: [يُؤَدِّهِۦٓ]
+  new_tokens: [يُؤَدِّهْ]
+  provenance:
+    source: Q2 3:75; research §2.9
+    confidence: high
+    origin: curated
+    rule: ha_kinaya_3_75
+    applies_to: [khalaf_an_hamza, khallad]
+- locator: {sura: 3, ayah: 81, word_key: لما, word_occurrence: 0, word_idx: 5}
+  old_tokens: [لَمَآ]
+  new_tokens: [لِمَآ]
+  provenance: {source: 'QD1:s003_a081_farsh_036', confidence: medium, origin: tier_b, rule: farsh_3_81_036, qd1_id: s003_a081_farsh_036, nashr_ref: النشر ٢/٢٤١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 3, ayah: 81, word_key: لما, word_occurrence: 1, word_idx: 14}
+  old_tokens: [لِّمَا]
+  new_tokens: [لِمَآ]
+  provenance: {source: 'QD1:s003_a081_farsh_038', confidence: medium, origin: tier_b, rule: farsh_3_81_038, qd1_id: s003_a081_farsh_038, nashr_ref: النشر ٢/٢٤١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 3, ayah: 83, word_key: يبغون, word_occurrence: 0, word_idx: 3}
+  old_tokens: [يَبْغُونَ]
+  new_tokens: [تَبْغُونَ]
+  provenance: {source: 'QD1:s003_a083_farsh_039', confidence: medium, origin: tier_b, rule: farsh_3_83_039, qd1_id: s003_a083_farsh_039, nashr_ref: النشر ٢/٢٤١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 3, ayah: 83, word_key: يرجعون, word_occurrence: 0, word_idx: 13}
+  old_tokens: [يُرْجَعُونَ]
+  new_tokens: [تُرْجَعُونَ]
+  provenance: {source: 'QD1:s003_a083_farsh_040', confidence: medium, origin: tier_b, rule: farsh_3_83_040, qd1_id: s003_a083_farsh_040, nashr_ref: النشر ٢/٢٤١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 3, ayah: 109, word_key: ترجع, word_occurrence: 0, word_idx: 9}
+  old_tokens: [تُرْجَعُ]
+  new_tokens: [تَرْجِعُ]
+  provenance: {source: 'QD1:s003_a109_farsh_046', confidence: medium, origin: tier_b, rule: farsh_3_109_046, qd1_id: s003_a109_farsh_046, nashr_ref: النشر ٢/٢٠٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 3, ayah: 125, word_key: مسومين, word_occurrence: 0, word_idx: 14}
+  old_tokens: [مُسَوِّمِينَ]
+  new_tokens: [مُسَوَّمِينَ]
+  provenance: {source: 'QD1:s003_a125_farsh_051', confidence: medium, origin: tier_b, rule: farsh_3_125_051, qd1_id: s003_a125_farsh_051, nashr_ref: النشر ٢/٢٤٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 3, ayah: 154, word_key: يغشا, word_occurrence: 0, word_idx: 8}
+  old_tokens: [يَغْشَىٰ]
+  new_tokens: [تَغْشَىٰ]
+  provenance: {source: 'QD1:s003_a154_farsh_062', confidence: medium, origin: tier_b, rule: farsh_3_154_062, qd1_id: s003_a154_farsh_062, nashr_ref: النشر ٢/٢٤٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 3, ayah: 156, word_key: تعملون, word_occurrence: 0, word_idx: 34}
+  old_tokens: [تَعْمَلُونَ]
+  new_tokens: [يَعْمَلُونَ]
+  provenance: {source: 'QD1:s003_a156_farsh_065', confidence: medium, origin: tier_b, rule: farsh_3_156_065, qd1_id: s003_a156_farsh_065, nashr_ref: النشر ٢/٢٤٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 3, ayah: 157, word_key: متم, word_occurrence: 0, word_idx: 6}
+  old_tokens: [مُتُّمْ]
+  new_tokens: [مِتُّمْ]
+  provenance: {source: 'QD1:s003_a157_farsh_066', confidence: medium, origin: tier_b, rule: farsh_3_157_066, qd1_id: s003_a157_farsh_066, nashr_ref: النشر ٢/٢٤٢–٢٤٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 3, ayah: 157, word_key: يجمعون, word_occurrence: 0, word_idx: 13}
+  old_tokens: [يَجْمَعُونَ]
+  new_tokens: [تَجْمَعُونَ]
+  provenance: {source: 'QD1:s003_a157_farsh_067', confidence: medium, origin: tier_b, rule: farsh_3_157_067, qd1_id: s003_a157_farsh_067, nashr_ref: النشر ٢/٢٤٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 3, ayah: 158, word_key: متم, word_occurrence: 0, word_idx: 1}
+  old_tokens: [مُّتُّمْ]
+  new_tokens: [مِتُّمْ]
+  provenance: {source: 'QD1:s003_a158_farsh_068', confidence: medium, origin: tier_b, rule: farsh_3_158_068, qd1_id: s003_a158_farsh_068, nashr_ref: النشر ٢/٢٤٢–٢٤٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 3, ayah: 161, word_key: يغل, word_occurrence: 0, word_idx: 4}
+  old_tokens: [يَغُلَّ]
+  new_tokens: [يُغَلَّ]
+  provenance: {source: 'QD1:s003_a161_farsh_070', confidence: medium, origin: tier_b, rule: farsh_3_161_070, qd1_id: s003_a161_farsh_070, nashr_ref: النشر ٢/٢٤٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 3, ayah: 178, word_key: يحسبن, word_occurrence: 0, word_idx: 1}
+  old_tokens: [يَحْسَبَنَّ]
+  new_tokens: [تَحْسَبَنَّ]
+  provenance: {source: 'QD1:s003_a178_farsh_080', confidence: medium, origin: tier_b, rule: farsh_3_178_080, qd1_id: s003_a178_farsh_080, nashr_ref: النشر ٢/٢٤٤، ٢/٢٣٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 3, ayah: 180, word_key: يحسبن, word_occurrence: 0, word_idx: 1}
+  old_tokens: [يَحْسَبَنَّ]
+  new_tokens: [تَحْسَبَنَّ]
+  provenance: {source: 'QD1:s003_a180_farsh_082', confidence: medium, origin: tier_b, rule: farsh_3_180_082, qd1_id: s003_a180_farsh_082, nashr_ref: النشر ٢/٢٤٤، ٢/٢٣٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 3, ayah: 195, word_key: وقاتلو, word_occurrence: 0, word_idx: 24}
+  old_tokens: [وَقَٰتَلُوا۟, وَقُتِلُوا۟]
+  new_tokens: [وَقُتِلُوا۟, وَقَٰتَلُوا۟]
+  provenance: {source: 'QD1:s003_a195_farsh_093', confidence: medium, origin: tier_b, rule: farsh_3_195_093, qd1_id: s003_a195_farsh_093, nashr_ref: النشر ٢/٢٤٣، ٢/٢٤٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 4, ayah: 1, word_key: والارحام, word_occurrence: 0, word_idx: 26}
+  old_tokens: [وَٱلْأَرْحَامَ]
+  new_tokens: [وَٱلْأَرْحَامِ]
+  provenance: {source: 'QD1:s004_a001_farsh_002', confidence: medium, origin: tier_b, rule: farsh_4_1_002, qd1_id: s004_a001_farsh_002, nashr_ref: النشر ٢/٢٤٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 4, ayah: 12, word_key: يوصا, word_occurrence: 0, word_idx: 76}
+  old_tokens: [يُوصَىٰ]
+  new_tokens: [يُوصِي]
+  provenance: {source: 'QD1:s004_a012_farsh_010', confidence: medium, origin: tier_b, rule: farsh_4_12_010, qd1_id: s004_a012_farsh_010, nashr_ref: النشر ٢/٢٤٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 4, ayah: 19, word_key: كرها, word_occurrence: 0, word_idx: 9}
+  old_tokens: [كَرْهًا]
+  new_tokens: [كُرْهًا]
+  provenance: {source: 'QD1:s004_a019_farsh_015', confidence: medium, origin: tier_b, rule: farsh_4_19_015, qd1_id: s004_a019_farsh_015, nashr_ref: النشر ٢/٢٤٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 4, ayah: 25, word_key: احصن, word_occurrence: 0, word_idx: 35}
+  old_tokens: [أُحْصِنَّ]
+  new_tokens: [أَحْصَنَّ]
+  provenance: {source: 'QD1:s004_a025_farsh_020', confidence: medium, origin: tier_b, rule: farsh_4_25_020, qd1_id: s004_a025_farsh_020, nashr_ref: النشر ٢/٢٤٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 4, ayah: 34, word_key: حفظ, word_occurrence: 0, word_idx: 19}
+  old_tokens: [حَفِظَ, ٱللَّهُ]
+  new_tokens: [حَفِظَ, ٱللَّهُ]
+  provenance: {source: 'QD1:s004_a034_farsh_025', confidence: medium, origin: tier_b, rule: farsh_4_34_025, qd1_id: s004_a034_farsh_025, nashr_ref: النشر ٢/٢٤٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 4, ayah: 37, word_key: بالبخل, word_occurrence: 0, word_idx: 4}
+  old_tokens: [بِٱلْبُخْلِ]
+  new_tokens: [بِٱلْبَخَلِ]
+  provenance: {source: 'QD1:s004_a037_farsh_026', confidence: medium, origin: tier_b, rule: farsh_4_37_026, qd1_id: s004_a037_farsh_026, nashr_ref: النشر ٢/٢٤٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 4, ayah: 42, word_key: تسوا, word_occurrence: 0, word_idx: 7}
+  old_tokens: [تُسَوَّىٰ]
+  new_tokens: [تَسَوَّىٰ]
+  provenance: {source: 'QD1:s004_a042_farsh_029', confidence: medium, origin: tier_b, rule: farsh_4_42_029, qd1_id: s004_a042_farsh_029, nashr_ref: النشر ٢/٢٤٩–٢٥٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 4, ayah: 43, word_key: لامستم, word_occurrence: 0, word_idx: 32}
+  old_tokens: [لَٰمَسْتُمُ]
+  new_tokens: [لَمَسْتُمُ]
+  provenance: {source: 'QD1:s004_a043_farsh_030', confidence: medium, origin: tier_b, rule: farsh_4_43_030, qd1_id: s004_a043_farsh_030, nashr_ref: النشر ٢/٢٥٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 4, ayah: 66, word_key: ان, word_occurrence: 0, word_idx: 4}
+  old_tokens: [أَنِ, ٱقْتُلُوٓا۟]
+  new_tokens: [أَنِ]
+  provenance: {source: 'QD1:s004_a066_farsh_035', confidence: medium, origin: tier_b, rule: farsh_4_66_035, qd1_id: s004_a066_farsh_035, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 4, ayah: 66, word_key: او, word_occurrence: 0, word_idx: 7}
+  old_tokens: [أَوِ, ٱخْرُجُوا۟]
+  new_tokens: [أَوِ]
+  provenance: {source: 'QD1:s004_a066_farsh_036', confidence: medium, origin: tier_b, rule: farsh_4_66_036, qd1_id: s004_a066_farsh_036, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 4, ayah: 77, word_key: تظلمون, word_occurrence: 0, word_idx: 46}
+  old_tokens: [تُظْلَمُونَ]
+  new_tokens: [يُظْلَمُونَ]
+  provenance: {source: 'QD1:s004_a077_farsh_041', confidence: medium, origin: tier_b, rule: farsh_4_77_041, qd1_id: s004_a077_farsh_041, nashr_ref: النشر ٢/٢٥٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 4, ayah: 94, word_key: فتبينو, word_occurrence: 0, word_idx: 8}
+  old_tokens: [فَتَبَيَّنُوا۟]
+  new_tokens: [فَتَثَبَّتُوا۟]
+  provenance: {source: 'QD1:s004_a094_farsh_045', confidence: medium, origin: tier_b, rule: farsh_4_94_045, qd1_id: s004_a094_farsh_045, nashr_ref: النشر ٢/٢٥١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 4, ayah: 94, word_key: السلام, word_occurrence: 0, word_idx: 14}
+  old_tokens: [ٱلسَّلَٰمَ]
+  new_tokens: [ٱلسَّلَمَ]
+  provenance: {source: 'QD1:s004_a094_farsh_046', confidence: medium, origin: tier_b, rule: farsh_4_94_046, qd1_id: s004_a094_farsh_046, nashr_ref: النشر ٢/٢٥١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 4, ayah: 94, word_key: فتبينو, word_occurrence: 1, word_idx: 32}
+  old_tokens: [فَتَبَيَّنُوٓا۟]
+  new_tokens: [فَتَثَبَّتُوا۟]
+  provenance: {source: 'QD1:s004_a094_farsh_048', confidence: medium, origin: tier_b, rule: farsh_4_94_048, qd1_id: s004_a094_farsh_048, nashr_ref: النشر ٢/٢٥١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 4, ayah: 114, word_key: نوتيه, word_occurrence: 0, word_idx: 23}
+  old_tokens: [نُؤْتِيهِ]
+  new_tokens: [يُؤْتِيهِ]
+  provenance: {source: 'QD1:s004_a114_farsh_052', confidence: medium, origin: tier_b, rule: farsh_4_114_052, qd1_id: s004_a114_farsh_052, nashr_ref: النشر ٢/٢٥١–٢٥٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 4, ayah: 115, word_key: نوله, word_occurrence: 0, word_idx: 13}
+  old_tokens: [نُوَلِّهِۦ]
+  new_tokens: [نُوَلِّهْ]
+  provenance:
+    source: Q2 4:115; research §2.9
+    confidence: high
+    origin: curated
+    rule: ha_kinaya_4_115
+    applies_to: [khalaf_an_hamza, khallad, ibn_wardan, ibn_jammaz]
+- locator: {sura: 4, ayah: 115, word_key: ونصله, word_occurrence: 0, word_idx: 16}
+  old_tokens: [وَنُصْلِهِۦ]
+  new_tokens: [وَنُصْلِهْ]
+  provenance:
+    source: Q2 4:115; research §2.9
+    confidence: high
+    origin: curated
+    rule: ha_kinaya_4_115
+    applies_to: [khalaf_an_hamza, khallad, ibn_wardan, ibn_jammaz]
+- locator: {sura: 4, ayah: 135, word_key: تلو, word_occurrence: 0, word_idx: 28}
+  old_tokens: [تَلْوُۥٓا۟]
+  new_tokens: [تَلُوا۟]
+  provenance: {source: 'QD1:s004_a135_farsh_062', confidence: medium, origin: tier_b, rule: farsh_4_135_062, qd1_id: s004_a135_farsh_062, nashr_ref: النشر ٢/٢٥٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 4, ayah: 140, word_key: نزل, word_occurrence: 0, word_idx: 1}
+  old_tokens: [نَزَّلَ]
+  new_tokens: [نُزِّلَ]
+  provenance: {source: 'QD1:s004_a140_farsh_065', confidence: medium, origin: tier_b, rule: farsh_4_140_065, qd1_id: s004_a140_farsh_065, nashr_ref: النشر ٢/٢٥٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 4, ayah: 152, word_key: يوتيهم, word_occurrence: 0, word_idx: 11}
+  old_tokens: [يُؤْتِيهِمْ]
+  new_tokens: [نُؤْتِيهِمْ]
+  provenance: {source: 'QD1:s004_a152_farsh_068', confidence: medium, origin: tier_b, rule: farsh_4_152_068, qd1_id: s004_a152_farsh_068, nashr_ref: النشر ٢/٢٥٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 4, ayah: 162, word_key: سنوتيهم, word_occurrence: 0, word_idx: 23}
+  old_tokens: [سَنُؤْتِيهِمْ]
+  new_tokens: [سَيُؤْتِيهِمْ]
+  provenance: {source: 'QD1:s004_a162_farsh_072', confidence: medium, origin: tier_b, rule: farsh_4_162_072, qd1_id: s004_a162_farsh_072, nashr_ref: النشر ٢/٢٥٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 5, ayah: 2, word_key: ان, word_occurrence: 0, word_idx: 30}
+  old_tokens: [أَن, صَدُّوكُمْ]
+  new_tokens: [أَن, صَدُّوكُمْ]
+  provenance: {source: 'QD1:s005_a002_farsh_003', confidence: medium, origin: tier_b, rule: farsh_5_2_003, qd1_id: s005_a002_farsh_003, nashr_ref: النشر ٢/٢٥٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 5, ayah: 3, word_key: فمن, word_occurrence: 0, word_idx: 50}
+  old_tokens: [فَمَنِ, ٱضْطُرَّ]
+  new_tokens: [فَمَنِ]
+  provenance: {source: 'QD1:s005_a003_farsh_006', confidence: medium, origin: tier_b, rule: farsh_5_3_006, qd1_id: s005_a003_farsh_006, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 5, ayah: 6, word_key: وارجلكم, word_occurrence: 0, word_idx: 14}
+  old_tokens: [وَأَرْجُلَكُمْ]
+  new_tokens: [وَأَرْجُلِكُمْ]
+  provenance: {source: 'QD1:s005_a006_farsh_011', confidence: medium, origin: tier_b, rule: farsh_5_6_011, qd1_id: s005_a006_farsh_011, nashr_ref: النشر ٢/٢٥٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 5, ayah: 6, word_key: لامستم, word_occurrence: 0, word_idx: 34}
+  old_tokens: [لَٰمَسْتُمُ]
+  new_tokens: [لَمَسْتُمُ]
+  provenance: {source: 'QD1:s005_a006_farsh_012', confidence: medium, origin: tier_b, rule: farsh_5_6_012, qd1_id: s005_a006_farsh_012, nashr_ref: النشر ٢/٢٥٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 5, ayah: 13, word_key: قاسية, word_occurrence: 0, word_idx: 6}
+  old_tokens: [قَٰسِيَةً]
+  new_tokens: [قَسِيَّةً]
+  provenance: {source: 'QD1:s005_a013_farsh_014', confidence: medium, origin: tier_b, rule: farsh_5_13_014, qd1_id: s005_a013_farsh_014, nashr_ref: النشر ٢/٢٥٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 5, ayah: 47, word_key: وليحكم, word_occurrence: 0, word_idx: 0}
+  old_tokens: [وَلْيَحْكُمْ]
+  new_tokens: [وَلِيَحْكُمَ]
+  provenance: {source: 'QD1:s005_a047_farsh_028', confidence: medium, origin: tier_b, rule: farsh_5_47_028, qd1_id: s005_a047_farsh_028, nashr_ref: النشر ٢/٢٥٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 5, ayah: 49, word_key: وان, word_occurrence: 0, word_idx: 0}
+  old_tokens: [وَأَنِ, ٱحْكُم]
+  new_tokens: [وَأَنِ]
+  provenance: {source: 'QD1:s005_a049_farsh_029', confidence: medium, origin: tier_b, rule: farsh_5_49_029, qd1_id: s005_a049_farsh_029, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 5, ayah: 57, word_key: هزوا, word_occurrence: 0, word_idx: 8}
+  old_tokens: [هُزُوًا]
+  new_tokens: [هُزْءًا]
+  provenance: {source: 'QD1:s005_a057_farsh_033', confidence: medium, origin: tier_b, rule: farsh_5_57_033, qd1_id: s005_a057_farsh_033, nashr_ref: النشر ٢/٢١٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 5, ayah: 58, word_key: هزوا, word_occurrence: 0, word_idx: 5}
+  old_tokens: [هُزُوًا]
+  new_tokens: [هُزْءًا]
+  provenance: {source: 'QD1:s005_a058_farsh_035', confidence: medium, origin: tier_b, rule: farsh_5_58_035, qd1_id: s005_a058_farsh_035, nashr_ref: النشر ٢/٢١٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 5, ayah: 60, word_key: وعبد, word_occurrence: 0, word_idx: 18}
+  old_tokens: [وَعَبَدَ, ٱلطَّٰغُوتَ]
+  new_tokens: [وَعَبُدَ, ٱلطَّٰغُوتِ]
+  provenance: {source: 'QD1:s005_a060_farsh_036', confidence: medium, origin: tier_b, rule: farsh_5_60_036, qd1_id: s005_a060_farsh_036, nashr_ref: النشر ٢/٢٥٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 5, ayah: 71, word_key: تكون, word_occurrence: 0, word_idx: 2}
+  old_tokens: [تَكُونَ]
+  new_tokens: [تَكُونُ]
+  provenance: {source: 'QD1:s005_a071_farsh_041', confidence: medium, origin: tier_b, rule: farsh_5_71_041, qd1_id: s005_a071_farsh_041, nashr_ref: النشر ٢/٢٥٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 5, ayah: 89, word_key: عقدتم, word_occurrence: 0, word_idx: 9}
+  old_tokens: [عَقَّدتُّمُ]
+  new_tokens: [عَقَدتُّمُ]
+  provenance: {source: 'QD1:s005_a089_farsh_042', confidence: medium, origin: tier_b, rule: farsh_5_89_042, qd1_id: s005_a089_farsh_042, nashr_ref: النشر ٢/٢٥٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 5, ayah: 95, word_key: فجزاء, word_occurrence: 0, word_idx: 12}
+  old_tokens: [فَجَزَآءٌ, مِّثْلُ]
+  new_tokens: [فَجَزَآءٌ, مِّثْلُ]
+  provenance: {source: 'QD1:s005_a095_farsh_043', confidence: medium, origin: tier_b, rule: farsh_5_95_043, qd1_id: s005_a095_farsh_043, nashr_ref: النشر ٢/٢٥٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 5, ayah: 95, word_key: كفارة, word_occurrence: 0, word_idx: 27}
+  old_tokens: [كَفَّٰرَةٌ, طَعَامُ]
+  new_tokens: [كَفَّٰرَةٌ, طَعَامُ]
+  provenance: {source: 'QD1:s005_a095_farsh_044', confidence: medium, origin: tier_b, rule: farsh_5_95_044, qd1_id: s005_a095_farsh_044, nashr_ref: النشر ٢/٢٥٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 5, ayah: 107, word_key: استحق, word_occurrence: 0, word_idx: 11}
+  old_tokens: [ٱسْتَحَقَّ]
+  new_tokens: [ٱسْتُحِقَّ]
+  provenance: {source: 'QD1:s005_a107_farsh_048', confidence: medium, origin: tier_b, rule: farsh_5_107_048, qd1_id: s005_a107_farsh_048, nashr_ref: النشر ٢/٢٥٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 5, ayah: 107, word_key: الاوليان, word_occurrence: 0, word_idx: 13}
+  old_tokens: [ٱلْأَوْلَيَٰنِ]
+  new_tokens: [ٱلْأَوَّلِينَ]
+  provenance: {source: 'QD1:s005_a107_farsh_049', confidence: medium, origin: tier_b, rule: farsh_5_107_049, qd1_id: s005_a107_farsh_049, nashr_ref: النشر ٢/٢٥٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 5, ayah: 110, word_key: سحر, word_occurrence: 0, word_idx: 61}
+  old_tokens: [سِحْرٌ]
+  new_tokens: [سَٰحِرٌ]
+  provenance: {source: 'QD1:s005_a110_farsh_054', confidence: medium, origin: tier_b, rule: farsh_5_110_054, qd1_id: s005_a110_farsh_054, nashr_ref: النشر ٢/٢٥٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 5, ayah: 112, word_key: يستطيع, word_occurrence: 0, word_idx: 7}
+  old_tokens: [يَسْتَطِيعُ, رَبُّكَ]
+  new_tokens: [يَسْتَطِيعُ, رَبُّكَ]
+  provenance: {source: 'QD1:s005_a112_farsh_055', confidence: medium, origin: tier_b, rule: farsh_5_112_055, qd1_id: s005_a112_farsh_055, nashr_ref: النشر ٢/٢٥٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 5, ayah: 115, word_key: منزلها, word_occurrence: 0, word_idx: 3}
+  old_tokens: [مُنَزِّلُهَا]
+  new_tokens: [مُنزِلُهَا]
+  provenance: {source: 'QD1:s005_a115_farsh_057', confidence: medium, origin: tier_b, rule: farsh_5_115_057, qd1_id: s005_a115_farsh_057, nashr_ref: النشر ٢/٢٥٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 5, ayah: 117, word_key: ان, word_occurrence: 0, word_idx: 7}
+  old_tokens: [أَنِ, ٱعْبُدُوا۟]
+  new_tokens: [أَنِ]
+  provenance: {source: 'QD1:s005_a117_farsh_059', confidence: medium, origin: tier_b, rule: farsh_5_117_059, qd1_id: s005_a117_farsh_059, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 10, word_key: ولقد, word_occurrence: 0, word_idx: 0}
+  old_tokens: [وَلَقَدِ, ٱسْتُهْزِئَ]
+  new_tokens: [وَلَقَدِ]
+  provenance: {source: 'QD1:s006_a010_farsh_002', confidence: medium, origin: tier_b, rule: farsh_6_10_002, qd1_id: s006_a010_farsh_002, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 16, word_key: يصرف, word_occurrence: 0, word_idx: 1}
+  old_tokens: [يُصْرَفْ]
+  new_tokens: [يَصْرِفْ]
+  provenance: {source: 'QD1:s006_a016_farsh_005', confidence: medium, origin: tier_b, rule: farsh_6_16_005, qd1_id: s006_a016_farsh_005, nashr_ref: النشر ٢/٢٥٦–٢٥٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 23, word_key: تكن, word_occurrence: 0, word_idx: 2}
+  old_tokens: [تَكُن]
+  new_tokens: [يَكُن]
+  provenance: {source: 'QD1:s006_a023_farsh_011', confidence: medium, origin: tier_b, rule: farsh_6_23_011, qd1_id: s006_a023_farsh_011, nashr_ref: النشر ٢/٢٥٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 23, word_key: فتنتهم, word_occurrence: 0, word_idx: 3}
+  old_tokens: [فِتْنَتُهُمْ]
+  new_tokens: [فِتْنَتَهُمْ]
+  provenance: {source: 'QD1:s006_a023_farsh_012', confidence: medium, origin: tier_b, rule: farsh_6_23_012, qd1_id: s006_a023_farsh_012, nashr_ref: النشر ٢/٢٥٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 23, word_key: ربنا, word_occurrence: 0, word_idx: 8}
+  old_tokens: [رَبِّنَا]
+  new_tokens: [رَبَّنَا]
+  provenance: {source: 'QD1:s006_a023_farsh_013', confidence: medium, origin: tier_b, rule: farsh_6_23_013, qd1_id: s006_a023_farsh_013, nashr_ref: النشر ٢/٢٥٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 32, word_key: وللدار, word_occurrence: 0, word_idx: 6}
+  old_tokens: [وَلَلدَّارُ, ٱلَْٔاخِرَةُ]
+  new_tokens: [وَلَلدَّارُ, ٱلْءَاخِرَةُ]
+  provenance: {source: 'QD1:s006_a032_farsh_016', confidence: medium, origin: tier_b, rule: farsh_6_32_016, qd1_id: s006_a032_farsh_016, nashr_ref: النشر ٢/٢٥٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 32, word_key: تعقلون, word_occurrence: 0, word_idx: 12}
+  old_tokens: [تَعْقِلُونَ]
+  new_tokens: [يَعْقِلُونَ]
+  provenance: {source: 'QD1:s006_a032_farsh_017', confidence: medium, origin: tier_b, rule: farsh_6_32_017, qd1_id: s006_a032_farsh_017, nashr_ref: النشر ٢/٢٥٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 54, word_key: انه, word_occurrence: 0, word_idx: 13}
+  old_tokens: [أَنَّهُۥ]
+  new_tokens: [إِنَّهُۥ]
+  provenance: {source: 'QD1:s006_a054_farsh_027', confidence: medium, origin: tier_b, rule: farsh_6_54_027, qd1_id: s006_a054_farsh_027, nashr_ref: النشر ٢/٢٥٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 54, word_key: فانه, word_occurrence: 0, word_idx: 24}
+  old_tokens: [فَأَنَّهُۥ]
+  new_tokens: [فَإِنَّهُۥ]
+  provenance: {source: 'QD1:s006_a054_farsh_028', confidence: medium, origin: tier_b, rule: farsh_6_54_028, qd1_id: s006_a054_farsh_028, nashr_ref: النشر ٢/٢٥٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 55, word_key: ولتستبين, word_occurrence: 0, word_idx: 3}
+  old_tokens: [وَلِتَسْتَبِينَ]
+  new_tokens: [وَلِيَسْتَبِينَ]
+  provenance: {source: 'QD1:s006_a055_farsh_029', confidence: medium, origin: tier_b, rule: farsh_6_55_029, qd1_id: s006_a055_farsh_029, nashr_ref: النشر ٢/٢٥٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 57, word_key: يقص, word_occurrence: 0, word_idx: 17}
+  old_tokens: [يَقُصُّ]
+  new_tokens: [يَقْضِ]
+  provenance: {source: 'QD1:s006_a057_farsh_031', confidence: medium, origin: tier_b, rule: farsh_6_57_031, qd1_id: s006_a057_farsh_031, nashr_ref: النشر ٢/٢٥٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 61, word_key: توفته, word_occurrence: 0, word_idx: 12}
+  old_tokens: [تَوَفَّتْهُ]
+  new_tokens: [تَوَفَّىٰهُ]
+  provenance: {source: 'QD1:s006_a061_farsh_035', confidence: medium, origin: tier_b, rule: farsh_6_61_035, qd1_id: s006_a061_farsh_035, nashr_ref: النشر ٢/٢٥٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 71, word_key: استهوته, word_occurrence: 0, word_idx: 18}
+  old_tokens: [ٱسْتَهْوَتْهُ]
+  new_tokens: [ٱسْتَهْوَىٰهُ]
+  provenance: {source: 'QD1:s006_a071_farsh_045', confidence: medium, origin: tier_b, rule: farsh_6_71_045, qd1_id: s006_a071_farsh_045, nashr_ref: النشر ٢/٢٥٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 86, word_key: واليسع, word_occurrence: 0, word_idx: 1}
+  old_tokens: [وَٱلْيَسَعَ]
+  new_tokens: [وَٱللَّيْسَعَ]
+  provenance: {source: 'QD1:s006_a086_farsh_054', confidence: medium, origin: tier_b, rule: farsh_6_86_054, qd1_id: s006_a086_farsh_054, nashr_ref: النشر ٢/٢٦٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 96, word_key: وجعل, word_occurrence: 0, word_idx: 2}
+  old_tokens: [وَجَعَلَ, ٱلَّيْلَ]
+  new_tokens: [وَجَعَلَ, ٱلَّيْلَ]
+  provenance: {source: 'QD1:s006_a096_farsh_063', confidence: medium, origin: tier_b, rule: farsh_6_96_063, qd1_id: s006_a096_farsh_063, nashr_ref: النشر ٢/٢٦٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 109, word_key: يومنون, word_occurrence: 0, word_idx: 20}
+  old_tokens: [يُؤْمِنُونَ]
+  new_tokens: [تُؤْمِنُونَ]
+  provenance: {source: 'QD1:s006_a109_farsh_079', confidence: medium, origin: tier_b, rule: farsh_6_109_079, qd1_id: s006_a109_farsh_079, nashr_ref: النشر ٢/٢٦١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 114, word_key: منزل, word_occurrence: 0, word_idx: 15}
+  old_tokens: [مُنَزَّلٌ]
+  new_tokens: [مُنزَلٌ]
+  provenance: {source: 'QD1:s006_a114_farsh_082', confidence: medium, origin: tier_b, rule: farsh_6_114_082, qd1_id: s006_a114_farsh_082, nashr_ref: النشر ٢/٢٦٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 119, word_key: حرم, word_occurrence: 0, word_idx: 13}
+  old_tokens: [حَرَّمَ]
+  new_tokens: [حُرِّمَ]
+  provenance: {source: 'QD1:s006_a119_farsh_087', confidence: medium, origin: tier_b, rule: farsh_6_119_087, qd1_id: s006_a119_farsh_087, nashr_ref: النشر ٢/٢٦٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 124, word_key: رسالته, word_occurrence: 0, word_idx: 17}
+  old_tokens: [رِسَالَتَهُۥ]
+  new_tokens: [رِسَٰلَٰتِهِۦ]
+  provenance: {source: 'QD1:s006_a124_farsh_091', confidence: medium, origin: tier_b, rule: farsh_6_124_091, qd1_id: s006_a124_farsh_091, nashr_ref: النشر ٢/٢٦٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 128, word_key: يحشرهم, word_occurrence: 0, word_idx: 1}
+  old_tokens: [يَحْشُرُهُمْ]
+  new_tokens: [نَحْشُرُهُمْ]
+  provenance: {source: 'QD1:s006_a128_farsh_097', confidence: medium, origin: tier_b, rule: farsh_6_128_097, qd1_id: s006_a128_farsh_097, nashr_ref: النشر ٢/٢٦٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 135, word_key: تكون, word_occurrence: 0, word_idx: 10}
+  old_tokens: [تَكُونُ]
+  new_tokens: [يَكُونُ]
+  provenance: {source: 'QD1:s006_a135_farsh_100', confidence: medium, origin: tier_b, rule: farsh_6_135_100, qd1_id: s006_a135_farsh_100, nashr_ref: النشر ٢/٢٦٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 142, word_key: خطوات, word_occurrence: 0, word_idx: 10}
+  old_tokens: [خُطُوَٰتِ]
+  new_tokens: [خُطْوَٰتِ]
+  provenance: {source: 'QD1:s006_a142_farsh_112', confidence: medium, origin: tier_b, rule: farsh_6_142_112, qd1_id: s006_a142_farsh_112, nashr_ref: النشر ٢/٢١٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 145, word_key: يكون, word_occurrence: 0, word_idx: 13}
+  old_tokens: [يَكُونَ]
+  new_tokens: [تَكُونَ]
+  provenance: {source: 'QD1:s006_a145_farsh_114', confidence: medium, origin: tier_b, rule: farsh_6_145_114, qd1_id: s006_a145_farsh_114, nashr_ref: النشر ٢/٢٦٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 145, word_key: فمن, word_occurrence: 0, word_idx: 29}
+  old_tokens: [فَمَنِ, ٱضْطُرَّ]
+  new_tokens: [فَمَنِ]
+  provenance: {source: 'QD1:s006_a145_farsh_116', confidence: medium, origin: tier_b, rule: farsh_6_145_116, qd1_id: s006_a145_farsh_116, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 153, word_key: وان, word_occurrence: 0, word_idx: 0}
+  old_tokens: [وَأَنَّ, هَٰذَا]
+  new_tokens: [وَإِنَّ, هَٰذَا]
+  provenance: {source: 'QD1:s006_a153_farsh_119', confidence: medium, origin: tier_b, rule: farsh_6_153_119, qd1_id: s006_a153_farsh_119, nashr_ref: النشر ٢/٢٦٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 158, word_key: تاتيهم, word_occurrence: 0, word_idx: 4}
+  old_tokens: [تَأْتِيَهُمُ]
+  new_tokens: [يَأْتِيَهُمُ]
+  provenance: {source: 'QD1:s006_a158_farsh_124', confidence: medium, origin: tier_b, rule: farsh_6_158_124, qd1_id: s006_a158_farsh_124, nashr_ref: النشر ٢/٢٦٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 6, ayah: 159, word_key: فرقو, word_occurrence: 0, word_idx: 2}
+  old_tokens: [فَرَّقُوا۟]
+  new_tokens: [فَٰرَقُوا۟]
+  provenance: {source: 'QD1:s006_a159_farsh_125', confidence: medium, origin: tier_b, rule: farsh_6_159_125, qd1_id: s006_a159_farsh_125, nashr_ref: النشر ٢/٢٦٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 7, ayah: 25, word_key: تخرجون, word_occurrence: 0, word_idx: 6}
+  old_tokens: [تُخْرَجُونَ]
+  new_tokens: [تَخْرُجُونَ]
+  provenance: {source: 'QD1:s007_a025_farsh_004', confidence: medium, origin: tier_b, rule: farsh_7_25_004, qd1_id: s007_a025_farsh_004, nashr_ref: النشر ٢/٢٦٧–٢٦٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 7, ayah: 40, word_key: تفتح, word_occurrence: 0, word_idx: 7}
+  old_tokens: [تُفَتَّحُ]
+  new_tokens: [يُفْتَحُ]
+  provenance: {source: 'QD1:s007_a040_farsh_012', confidence: medium, origin: tier_b, rule: farsh_7_40_012, qd1_id: s007_a040_farsh_012, nashr_ref: النشر ٢/٢٦٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 7, ayah: 43, word_key: وما, word_occurrence: 0, word_idx: 16}
+  old_tokens: [وَمَا, كُنَّا]
+  new_tokens: [وَمَا, كُنَّا]
+  provenance: {source: 'QD1:s007_a043_farsh_013', confidence: medium, origin: tier_b, rule: farsh_7_43_013, qd1_id: s007_a043_farsh_013, nashr_ref: النشر ٢/٢٦٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 7, ayah: 44, word_key: ان, word_occurrence: 1, word_idx: 23}
+  old_tokens: [أَن, لَّعْنَةُ]
+  new_tokens: [أَنَّ, لَعْنَةَ]
+  provenance:
+    source: Q2 7:44
+    confidence: high
+    origin: curated
+    rule: farsh_7_44_laana
+    applies_to: [khalaf_an_hamza, khallad, abu_al_harith, duri_kisai, ibn_wardan, ibn_jammaz, ishaq, idris]
+- locator: {sura: 7, ayah: 54, word_key: يغشي, word_occurrence: 0, word_idx: 14}
+  old_tokens: [يُغْشِى]
+  new_tokens: [يُغَشِّى]
+  provenance: {source: 'QD1:s007_a054_farsh_018', confidence: medium, origin: tier_b, rule: farsh_7_54_018, qd1_id: s007_a054_farsh_018, nashr_ref: النشر ٢/٢٦٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 7, ayah: 54, word_key: والشمس, word_occurrence: 0, word_idx: 19}
+  old_tokens: [وَٱلشَّمْسَ, وَٱلْقَمَرَ, وَٱلنُّجُومَ, مُسَخَّرَٰتٍ]
+  new_tokens: [وَٱلشَّمْسَ, وَٱلْقَمَرَ, وَٱلنُّجُومَ, مُسَخَّرَٰتٍ]
+  provenance: {source: 'QD1:s007_a054_farsh_019', confidence: medium, origin: tier_b, rule: farsh_7_54_019, qd1_id: s007_a054_farsh_019, nashr_ref: النشر ٢/٢٦٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 7, ayah: 57, word_key: الرياح, word_occurrence: 0, word_idx: 3}
+  old_tokens: [ٱلرِّيَٰحَ]
+  new_tokens: [الرِّيح]
+  provenance: {source: 'QD1:s007_a057_farsh_022', confidence: medium, origin: tier_b, rule: farsh_7_57_022, qd1_id: s007_a057_farsh_022, nashr_ref: النشر ٢/٢٢٣–٢٢٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 7, ayah: 57, word_key: بشرا, word_occurrence: 0, word_idx: 4}
+  old_tokens: [بُشْرًا]
+  new_tokens: [نَشْرًا]
+  provenance: {source: 'QD1:s007_a057_farsh_023', confidence: medium, origin: tier_b, rule: farsh_7_57_023, qd1_id: s007_a057_farsh_023, nashr_ref: النشر ٢/٢٦٩–٢٧٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 7, ayah: 112, word_key: ساحر, word_occurrence: 0, word_idx: 2}
+  old_tokens: [سَٰحِرٍ]
+  new_tokens: [سَحَّارٍ]
+  provenance: {source: 'QD1:s007_a112_farsh_042', confidence: medium, origin: tier_b, rule: farsh_7_112_042, qd1_id: s007_a112_farsh_042, nashr_ref: النشر ٢/٢٧٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 7, ayah: 117, word_key: تلقف, word_occurrence: 0, word_idx: 8}
+  old_tokens: [تَلْقَفُ]
+  new_tokens: [تَلَقَّفُ]
+  provenance: {source: 'QD1:s007_a117_farsh_044', confidence: medium, origin: tier_b, rule: farsh_7_117_044, qd1_id: s007_a117_farsh_044, nashr_ref: النشر ٢/٢٧١، ٢/٢٣٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 7, ayah: 138, word_key: يعكفون, word_occurrence: 0, word_idx: 7}
+  old_tokens: [يَعْكُفُونَ]
+  new_tokens: [يَعْكِفُونَ]
+  provenance: {source: 'QD1:s007_a138_farsh_047', confidence: medium, origin: tier_b, rule: farsh_7_138_047, qd1_id: s007_a138_farsh_047, nashr_ref: النشر ٢/٢٧١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 7, ayah: 143, word_key: ولاكن, word_occurrence: 0, word_idx: 14}
+  old_tokens: [وَلَٰكِنِ, ٱنظُرْ]
+  new_tokens: [وَلَٰكِنِ]
+  provenance: {source: 'QD1:s007_a143_farsh_053', confidence: medium, origin: tier_b, rule: farsh_7_143_053, qd1_id: s007_a143_farsh_053, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 7, ayah: 143, word_key: دكا, word_occurrence: 0, word_idx: 28}
+  old_tokens: [دَكًّا]
+  new_tokens: [دَكَّآءَ]
+  provenance: {source: 'QD1:s007_a143_farsh_054', confidence: medium, origin: tier_b, rule: farsh_7_143_054, qd1_id: s007_a143_farsh_054, nashr_ref: النشر ٢/٢٧١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 7, ayah: 146, word_key: الرشد, word_occurrence: 0, word_idx: 19}
+  old_tokens: [ٱلرُّشْدِ]
+  new_tokens: [ٱلرَّشَدِ]
+  provenance: {source: 'QD1:s007_a146_farsh_057', confidence: medium, origin: tier_b, rule: farsh_7_146_057, qd1_id: s007_a146_farsh_057, nashr_ref: النشر ٢/٢٧٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 7, ayah: 148, word_key: حليهم, word_occurrence: 0, word_idx: 6}
+  old_tokens: [حُلِيِّهِمْ]
+  new_tokens: [حِلِيِّهِمْ]
+  provenance: {source: 'QD1:s007_a148_farsh_058', confidence: medium, origin: tier_b, rule: farsh_7_148_058, qd1_id: s007_a148_farsh_058, nashr_ref: النشر ٢/٢٧٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 7, ayah: 149, word_key: يرحمنا, word_occurrence: 0, word_idx: 11}
+  old_tokens: [يَرْحَمْنَا, رَبُّنَا, وَيَغْفِرْ]
+  new_tokens: [تَرْحَمْنَا, رَبَّنَا, وَتَغْفِرْ]
+  provenance: {source: 'QD1:s007_a149_farsh_059', confidence: medium, origin: tier_b, rule: farsh_7_149_059, qd1_id: s007_a149_farsh_059, nashr_ref: النشر ٢/٢٧٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 7, ayah: 164, word_key: معذرة, word_occurrence: 0, word_idx: 14}
+  old_tokens: [مَعْذِرَةً]
+  new_tokens: [مَعْذِرَةٌ]
+  provenance: {source: 'QD1:s007_a164_farsh_067', confidence: medium, origin: tier_b, rule: farsh_7_164_067, qd1_id: s007_a164_farsh_067, nashr_ref: النشر ٢/٢٧٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 7, ayah: 169, word_key: تعقلون, word_occurrence: 0, word_idx: 39}
+  old_tokens: [تَعْقِلُونَ]
+  new_tokens: [يَعْقِلُونَ]
+  provenance: {source: 'QD1:s007_a169_farsh_069', confidence: medium, origin: tier_b, rule: farsh_7_169_069, qd1_id: s007_a169_farsh_069, nashr_ref: النشر ٢/٢٥٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 7, ayah: 180, word_key: يلحدون, word_occurrence: 0, word_idx: 7}
+  old_tokens: [يُلْحِدُونَ]
+  new_tokens: [يَلْحَدُونَ]
+  provenance: {source: 'QD1:s007_a180_farsh_075', confidence: medium, origin: tier_b, rule: farsh_7_180_075, qd1_id: s007_a180_farsh_075, nashr_ref: النشر ٢/٢٧٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 7, ayah: 186, word_key: ويذرهم, word_occurrence: 0, word_idx: 6}
+  old_tokens: [وَيَذَرُهُمْ]
+  new_tokens: [وَيَذَرْهُمْ]
+  provenance: {source: 'QD1:s007_a186_farsh_076', confidence: medium, origin: tier_b, rule: farsh_7_186_076, qd1_id: s007_a186_farsh_076, nashr_ref: النشر ٢/٢٧٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 7, ayah: 195, word_key: قل, word_occurrence: 0, word_idx: 19}
+  old_tokens: [قُلِ, ٱدْعُوا۟]
+  new_tokens: [قُلِ]
+  provenance: {source: 'QD1:s007_a195_farsh_081', confidence: medium, origin: tier_b, rule: farsh_7_195_081, qd1_id: s007_a195_farsh_081, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 8, ayah: 11, word_key: يغشيكم, word_occurrence: 0, word_idx: 1}
+  old_tokens: [يُغَشِّيكُمُ, ٱلنُّعَاسَ]
+  new_tokens: [يُغَشِّيكُمُ, ٱلنُّعَاسَ]
+  provenance: {source: 'QD1:s008_a011_farsh_002', confidence: medium, origin: tier_b, rule: farsh_8_11_002, qd1_id: s008_a011_farsh_002, nashr_ref: النشر ٢/٢٧٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 8, ayah: 17, word_key: ولاكن, word_occurrence: 0, word_idx: 2}
+  old_tokens: [وَلَٰكِنَّ, ٱللَّهَ]
+  new_tokens: [وَلَٰكِنِ, ٱللَّهُ]
+  provenance: {source: 'QD1:s008_a017_farsh_005', confidence: medium, origin: tier_b, rule: farsh_8_17_005, qd1_id: s008_a017_farsh_005, nashr_ref: النشر ٢/٢١٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 8, ayah: 17, word_key: ولاكن, word_occurrence: 1, word_idx: 9}
+  old_tokens: [وَلَٰكِنَّ, ٱللَّهَ]
+  new_tokens: [وَلَٰكِنِ, ٱللَّهُ]
+  provenance: {source: 'QD1:s008_a017_farsh_006', confidence: medium, origin: tier_b, rule: farsh_8_17_006, qd1_id: s008_a017_farsh_006, nashr_ref: النشر ٢/٢١٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 8, ayah: 18, word_key: موهن, word_occurrence: 0, word_idx: 3}
+  old_tokens: [مُوهِنُ, كَيْدِ]
+  new_tokens: [مُوهِنٌ, كَيْدَ]
+  provenance: {source: 'QD1:s008_a018_farsh_007', confidence: medium, origin: tier_b, rule: farsh_8_18_007, qd1_id: s008_a018_farsh_007, nashr_ref: النشر ٢/٢٧٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 8, ayah: 19, word_key: وان, word_occurrence: 2, word_idx: 20}
+  old_tokens: [وَأَنَّ]
+  new_tokens: [وَإِنَّ]
+  provenance: {source: 'QD1:s008_a019_farsh_009', confidence: medium, origin: tier_b, rule: farsh_8_19_009, qd1_id: s008_a019_farsh_009, nashr_ref: النشر ٢/٢٧٦ (سقط «حفص» من المطبوع، أُثبت من البدور الزاهرة، وهو رسم مصحف حفص), source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 8, ayah: 44, word_key: ترجع, word_occurrence: 0, word_idx: 17}
+  old_tokens: [تُرْجَعُ]
+  new_tokens: [تَرْجِعُ]
+  provenance: {source: 'QD1:s008_a044_farsh_017', confidence: medium, origin: tier_b, rule: farsh_8_44_017, qd1_id: s008_a044_farsh_017, nashr_ref: النشر ٢/٢٠٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 8, ayah: 72, word_key: ولايتهم, word_occurrence: 0, word_idx: 24}
+  old_tokens: [وَلَٰيَتِهِم]
+  new_tokens: [وِلَٰيَتِهِم]
+  provenance: {source: 'QD1:s008_a072_farsh_030', confidence: medium, origin: tier_b, rule: farsh_8_72_030, qd1_id: s008_a072_farsh_030, nashr_ref: النشر ٢/٢٧٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 9, ayah: 30, word_key: عزير, word_occurrence: 0, word_idx: 2}
+  old_tokens: [عُزَيْرٌ]
+  new_tokens: [عُزَيْرُ]
+  provenance: {source: 'QD1:s009_a030_farsh_007', confidence: medium, origin: tier_b, rule: farsh_9_30_007, qd1_id: s009_a030_farsh_007, nashr_ref: النشر ٢/٢٧٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 9, ayah: 53, word_key: كرها, word_occurrence: 0, word_idx: 4}
+  old_tokens: [كَرْهًا]
+  new_tokens: [كُرْهًا]
+  provenance: {source: 'QD1:s009_a053_farsh_014', confidence: medium, origin: tier_b, rule: farsh_9_53_014, qd1_id: s009_a053_farsh_014, nashr_ref: النشر ٢/٢٤٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 9, ayah: 54, word_key: تقبل, word_occurrence: 0, word_idx: 3}
+  old_tokens: [تُقْبَلَ]
+  new_tokens: [يُقْبَلَ]
+  provenance: {source: 'QD1:s009_a054_farsh_015', confidence: medium, origin: tier_b, rule: farsh_9_54_015, qd1_id: s009_a054_farsh_015, nashr_ref: النشر ٢/٢٧٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 9, ayah: 61, word_key: ورحمة, word_occurrence: 0, word_idx: 15}
+  old_tokens: [وَرَحْمَةٌ]
+  new_tokens: [وَرَحْمَةٍ]
+  provenance: {source: 'QD1:s009_a061_farsh_020', confidence: medium, origin: tier_b, rule: farsh_9_61_020, qd1_id: s009_a061_farsh_020, nashr_ref: النشر ٢/٢٨٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 9, ayah: 109, word_key: اسس, word_occurrence: 0, word_idx: 1}
+  old_tokens: [أَسَّسَ, بُنْيَٰنَهُۥ]
+  new_tokens: [أَسَّسَ, بُنْيَٰنَهُۥ]
+  provenance: {source: 'QD1:s009_a109_farsh_034', confidence: medium, origin: tier_b, rule: farsh_9_109_034, qd1_id: s009_a109_farsh_034, nashr_ref: النشر ٢/٢٨١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 9, ayah: 109, word_key: اسس, word_occurrence: 1, word_idx: 11}
+  old_tokens: [أَسَّسَ, بُنْيَٰنَهُۥ]
+  new_tokens: [أَسَّسَ, بُنْيَٰنَهُۥ]
+  provenance: {source: 'QD1:s009_a109_farsh_036', confidence: medium, origin: tier_b, rule: farsh_9_109_036, qd1_id: s009_a109_farsh_036, nashr_ref: النشر ٢/٢٨١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 9, ayah: 109, word_key: جرف, word_occurrence: 0, word_idx: 15}
+  old_tokens: [جُرُفٍ]
+  new_tokens: [جُرْفٍ]
+  provenance:
+    source: Q2 9:109
+    confidence: high
+    origin: curated
+    rule: farsh_9_109_juruf
+    applies_to: [ibn_dhakwan, khalaf_an_hamza, khallad, ishaq, idris]
+- locator: {sura: 9, ayah: 111, word_key: فيقتلون, word_occurrence: 0, word_idx: 14}
+  old_tokens: [فَيَقْتُلُونَ, وَيُقْتَلُونَ]
+  new_tokens: [فَيُقْتَلُونَ, وَيَقْتُلُونَ]
+  provenance: {source: 'QD1:s009_a111_farsh_040', confidence: medium, origin: tier_b, rule: farsh_9_111_040, qd1_id: s009_a111_farsh_040, nashr_ref: النشر ٢/٢٤٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 9, ayah: 126, word_key: يرون, word_occurrence: 0, word_idx: 1}
+  old_tokens: [يَرَوْنَ]
+  new_tokens: [تَرَوْنَ]
+  provenance: {source: 'QD1:s009_a126_farsh_046', confidence: medium, origin: tier_b, rule: farsh_9_126_046, qd1_id: s009_a126_farsh_046, nashr_ref: النشر ٢/٢٨١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 10, ayah: 5, word_key: يفصل, word_occurrence: 0, word_idx: 19}
+  old_tokens: [يُفَصِّلُ]
+  new_tokens: [نُفَصِّلُ]
+  provenance: {source: 'QD1:s010_a005_farsh_004', confidence: medium, origin: tier_b, rule: farsh_10_5_004, qd1_id: s010_a005_farsh_004, nashr_ref: النشر ٢/٢٨٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 10, ayah: 18, word_key: يشركون, word_occurrence: 0, word_idx: 28}
+  old_tokens: [يُشْرِكُونَ]
+  new_tokens: [تُشْرِكُونَ]
+  provenance: {source: 'QD1:s010_a018_farsh_008', confidence: medium, origin: tier_b, rule: farsh_10_18_008, qd1_id: s010_a018_farsh_008, nashr_ref: النشر ٢/٢٨٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 10, ayah: 23, word_key: متاع, word_occurrence: 0, word_idx: 15}
+  old_tokens: [مَّتَٰعَ]
+  new_tokens: [مَتَٰعُ]
+  provenance: {source: 'QD1:s010_a023_farsh_012', confidence: medium, origin: tier_b, rule: farsh_10_23_012, qd1_id: s010_a023_farsh_012, nashr_ref: النشر ٢/٢٨٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 10, ayah: 30, word_key: تبلو, word_occurrence: 0, word_idx: 1}
+  old_tokens: [تَبْلُوا۟]
+  new_tokens: [تَتْلُوا۟]
+  provenance: {source: 'QD1:s010_a030_farsh_015', confidence: medium, origin: tier_b, rule: farsh_10_30_015, qd1_id: s010_a030_farsh_015, nashr_ref: النشر ٢/٢٨٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 10, ayah: 35, word_key: يهدي, word_occurrence: 3, word_idx: 21}
+  old_tokens: [يَهِدِّىٓ]
+  new_tokens: [يَهْدِىٓ]
+  provenance: {source: 'QD1:s010_a035_farsh_019', confidence: medium, origin: tier_b, rule: farsh_10_35_019, qd1_id: s010_a035_farsh_019, nashr_ref: النشر ٢/٢٨٣–٢٨٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 10, ayah: 44, word_key: ولاكن, word_occurrence: 0, word_idx: 6}
+  old_tokens: [وَلَٰكِنَّ, ٱلنَّاسَ]
+  new_tokens: [وَلَٰكِنِ, ٱلنَّاسُ]
+  provenance: {source: 'QD1:s010_a044_farsh_021', confidence: medium, origin: tier_b, rule: farsh_10_44_021, qd1_id: s010_a044_farsh_021, nashr_ref: النشر ٢/٢١٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 10, ayah: 45, word_key: يحشرهم, word_occurrence: 0, word_idx: 1}
+  old_tokens: [يَحْشُرُهُمْ]
+  new_tokens: [نَحْشُرُهُمْ]
+  provenance: {source: 'QD1:s010_a045_farsh_022', confidence: medium, origin: tier_b, rule: farsh_10_45_022, qd1_id: s010_a045_farsh_022, nashr_ref: النشر ٢/٢٦٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 10, ayah: 79, word_key: ساحر, word_occurrence: 0, word_idx: 4}
+  old_tokens: [سَٰحِرٍ]
+  new_tokens: [سَحَّارٍ]
+  provenance: {source: 'QD1:s010_a079_farsh_035', confidence: medium, origin: tier_b, rule: farsh_10_79_035, qd1_id: s010_a079_farsh_035, nashr_ref: النشر ٢/٢٧٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 10, ayah: 90, word_key: انه, word_occurrence: 0, word_idx: 15}
+  old_tokens: [أَنَّهُۥ]
+  new_tokens: [إِنَّهُۥ]
+  provenance: {source: 'QD1:s010_a090_farsh_040', confidence: medium, origin: tier_b, rule: farsh_10_90_040, qd1_id: s010_a090_farsh_040, nashr_ref: النشر ٢/٢٨٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 10, ayah: 101, word_key: قل, word_occurrence: 0, word_idx: 0}
+  old_tokens: [قُلِ, ٱنظُرُوا۟]
+  new_tokens: [قُلِ]
+  provenance: {source: 'QD1:s010_a101_farsh_044', confidence: medium, origin: tier_b, rule: farsh_10_101_044, qd1_id: s010_a101_farsh_044, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 10, ayah: 103, word_key: ننج, word_occurrence: 0, word_idx: 8}
+  old_tokens: [نُنجِ]
+  new_tokens: [نُنَجِّ]
+  provenance: {source: 'QD1:s010_a103_farsh_047', confidence: medium, origin: tier_b, rule: farsh_10_103_047, qd1_id: s010_a103_farsh_047, nashr_ref: النشر ٢/٢٥٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 11, ayah: 7, word_key: سحر, word_occurrence: 0, word_idx: 29}
+  old_tokens: [سِحْرٌ]
+  new_tokens: [سَٰحِرٌ]
+  provenance: {source: 'QD1:s011_a007_farsh_004', confidence: medium, origin: tier_b, rule: farsh_11_7_004, qd1_id: s011_a007_farsh_004, nashr_ref: النشر ٢/٢٥٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 11, ayah: 40, word_key: كل, word_occurrence: 0, word_idx: 10}
+  old_tokens: [كُلٍّ]
+  new_tokens: [كُلِّ]
+  provenance: {source: 'QD1:s011_a040_farsh_011', confidence: medium, origin: tier_b, rule: farsh_11_40_011, qd1_id: s011_a040_farsh_011, nashr_ref: النشر ٢/٢٨٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 11, ayah: 42, word_key: يابنا, word_occurrence: 0, word_idx: 12}
+  old_tokens: [يَٰبُنَىَّ]
+  new_tokens: [يَٰبُنَىِّ]
+  provenance: {source: 'QD1:s011_a042_farsh_014', confidence: medium, origin: tier_b, rule: farsh_11_42_014, qd1_id: s011_a042_farsh_014, nashr_ref: النشر ٢/٢٨٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 11, ayah: 69, word_key: سلام, word_occurrence: 0, word_idx: 8}
+  old_tokens: [سَلَٰمٌ]
+  new_tokens: [سِلْمٌ]
+  provenance: {source: 'QD1:s011_a069_farsh_029', confidence: medium, origin: tier_b, rule: farsh_11_69_029, qd1_id: s011_a069_farsh_029, nashr_ref: النشر ٢/٢٩٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 11, ayah: 123, word_key: يرجع, word_occurrence: 0, word_idx: 5}
+  old_tokens: [يُرْجَعُ]
+  new_tokens: [يَرْجِعُ]
+  provenance: {source: 'QD1:s011_a123_farsh_046', confidence: medium, origin: tier_b, rule: farsh_11_123_046, qd1_id: s011_a123_farsh_046, nashr_ref: النشر ٢/٢٠٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 11, ayah: 123, word_key: تعملون, word_occurrence: 0, word_idx: 15}
+  old_tokens: [تَعْمَلُونَ]
+  new_tokens: [يَعْمَلُونَ]
+  provenance: {source: 'QD1:s011_a123_farsh_047', confidence: medium, origin: tier_b, rule: farsh_11_123_047, qd1_id: s011_a123_farsh_047, nashr_ref: النشر ٢/٢٦٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 12, ayah: 5, word_key: يابنا, word_occurrence: 0, word_idx: 1}
+  old_tokens: [يَٰبُنَىَّ]
+  new_tokens: [يَٰبُنَىِّ]
+  provenance: {source: 'QD1:s012_a005_farsh_003', confidence: medium, origin: tier_b, rule: farsh_12_5_003, qd1_id: s012_a005_farsh_003, nashr_ref: النشر ٢/٢٨٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 12, ayah: 31, word_key: وقالت, word_occurrence: 0, word_idx: 13}
+  old_tokens: [وَقَالَتِ, ٱخْرُجْ]
+  new_tokens: [وَقَالَتِ]
+  provenance: {source: 'QD1:s012_a031_farsh_016', confidence: medium, origin: tier_b, rule: farsh_12_31_016, qd1_id: s012_a031_farsh_016, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 12, ayah: 49, word_key: يعصرون, word_occurrence: 0, word_idx: 10}
+  old_tokens: [يَعْصِرُونَ]
+  new_tokens: [تَعْصِرُونَ]
+  provenance: {source: 'QD1:s012_a049_farsh_021', confidence: medium, origin: tier_b, rule: farsh_12_49_021, qd1_id: s012_a049_farsh_021, nashr_ref: النشر ٢/٢٩٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 12, ayah: 63, word_key: نكتل, word_occurrence: 0, word_idx: 12}
+  old_tokens: [نَكْتَلْ]
+  new_tokens: [يَكْتَلْ]
+  provenance: {source: 'QD1:s012_a063_farsh_025', confidence: medium, origin: tier_b, rule: farsh_12_63_025, qd1_id: s012_a063_farsh_025, nashr_ref: النشر ٢/٢٩٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 12, ayah: 109, word_key: نوحي, word_occurrence: 0, word_idx: 6}
+  old_tokens: [نُّوحِىٓ]
+  new_tokens: [يُوحَىٰٓ]
+  provenance: {source: 'QD1:s012_a109_farsh_038', confidence: medium, origin: tier_b, rule: farsh_12_109_038, qd1_id: s012_a109_farsh_038, nashr_ref: النشر ٢/٢٩٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 12, ayah: 109, word_key: تعقلون, word_occurrence: 0, word_idx: 28}
+  old_tokens: [تَعْقِلُونَ]
+  new_tokens: [يَعْقِلُونَ]
+  provenance: {source: 'QD1:s012_a109_farsh_039', confidence: medium, origin: tier_b, rule: farsh_12_109_039, qd1_id: s012_a109_farsh_039, nashr_ref: النشر ٢/٢٥٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 12, ayah: 110, word_key: فنجي, word_occurrence: 0, word_idx: 10}
+  old_tokens: [فَنُجِّىَ]
+  new_tokens: [فَنُنجِى]
+  provenance: {source: 'QD1:s012_a110_farsh_041', confidence: medium, origin: tier_b, rule: farsh_12_110_041, qd1_id: s012_a110_farsh_041, nashr_ref: النشر ٢/٢٩٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 13, ayah: 3, word_key: يغشي, word_occurrence: 0, word_idx: 15}
+  old_tokens: [يُغْشِى]
+  new_tokens: [يُغَشِّى]
+  provenance: {source: 'QD1:s013_a003_farsh_002', confidence: medium, origin: tier_b, rule: farsh_13_3_002, qd1_id: s013_a003_farsh_002, nashr_ref: النشر ٢/٢٦٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 13, ayah: 4, word_key: يسقا, word_occurrence: 0, word_idx: 12}
+  old_tokens: [يُسْقَىٰ]
+  new_tokens: [تُسْقَىٰ]
+  provenance: {source: 'QD1:s013_a004_farsh_008', confidence: medium, origin: tier_b, rule: farsh_13_4_008, qd1_id: s013_a004_farsh_008, nashr_ref: النشر ٢/٢٩٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 13, ayah: 4, word_key: ونفضل, word_occurrence: 0, word_idx: 15}
+  old_tokens: [وَنُفَضِّلُ]
+  new_tokens: [وَيُفَضِّلُ]
+  provenance: {source: 'QD1:s013_a004_farsh_009', confidence: medium, origin: tier_b, rule: farsh_13_4_009, qd1_id: s013_a004_farsh_009, nashr_ref: النشر ٢/٢٩٧ (في المطبوع «ونفصل»، والمراد ونفضّل), source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 13, ayah: 16, word_key: تستوي, word_occurrence: 0, word_idx: 25}
+  old_tokens: [تَسْتَوِى]
+  new_tokens: [يَسْتَوِى]
+  provenance: {source: 'QD1:s013_a016_farsh_012', confidence: medium, origin: tier_b, rule: farsh_13_16_012, qd1_id: s013_a016_farsh_012, nashr_ref: النشر ٢/٢٩٧, source_tier: tier_b_ten_qiraat_nashr}
+- locator: {sura: 13, ayah: 32, word_key: ولقد, word_occurrence: 0, word_idx: 0}
+  old_tokens: [وَلَقَدِ, ٱسْتُهْزِئَ]
+  new_tokens: [وَلَقَدِ]
+  provenance: {source: 'QD1:s013_a032_farsh_015', confidence: medium, origin: tier_b, rule: farsh_13_32_015, qd1_id: s013_a032_farsh_015, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 13, ayah: 39, word_key: ويثبت, word_occurrence: 0, word_idx: 4}
+  old_tokens: [وَيُثْبِتُ]
+  new_tokens: [وَيُثَبِّتُ]
+  provenance: {source: 'QD1:s013_a039_farsh_018', confidence: medium, origin: tier_b, rule: farsh_13_39_018, qd1_id: s013_a039_farsh_018, nashr_ref: النشر ٢/٢٩٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 14, ayah: 18, word_key: الريح, word_occurrence: 0, word_idx: 8}
+  old_tokens: [ٱلرِّيحُ]
+  new_tokens: [الرِّيح]
+  provenance: {source: 'QD1:s014_a018_farsh_009', confidence: medium, origin: tier_b, rule: farsh_14_18_009, qd1_id: s014_a018_farsh_009, nashr_ref: النشر ٢/٢٢٣–٢٢٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 14, ayah: 19, word_key: خلق, word_occurrence: 0, word_idx: 4}
+  old_tokens: [خَلَقَ, ٱلسَّمَٰوَٰتِ, وَٱلْأَرْضَ]
+  new_tokens: [خَٰلِقُ, ٱلسَّمَٰوَٰتِ, وَٱلْأَرْضِ]
+  provenance: {source: 'QD1:s014_a019_farsh_010', confidence: medium, origin: tier_b, rule: farsh_14_19_010, qd1_id: s014_a019_farsh_010, nashr_ref: النشر ٢/٢٩٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 14, ayah: 22, word_key: بمصرخي, word_occurrence: 0, word_idx: 32}
+  old_tokens: [بِمُصْرِخِىَّ]
+  new_tokens: [بِمُصْرِخِىِّ]
+  provenance: {source: 'QD1:s014_a022_farsh_011', confidence: medium, origin: tier_b, rule: farsh_14_22_011, qd1_id: s014_a022_farsh_011, nashr_ref: النشر ٢/٢٩٨–٢٩٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 14, ayah: 26, word_key: خبيثة, word_occurrence: 1, word_idx: 4}
+  old_tokens: [خَبِيثَةٍ, ٱجْتُثَّتْ]
+  new_tokens: [خَبِيثَةٍ]
+  provenance: {source: 'QD1:s014_a026_farsh_013', confidence: medium, origin: tier_b, rule: farsh_14_26_013, qd1_id: s014_a026_farsh_013, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 15, ayah: 8, word_key: ننزل, word_occurrence: 0, word_idx: 1}
+  old_tokens: [نُنَزِّلُ, ٱلْمَلَٰٓئِكَةَ]
+  new_tokens: [نُنَزِّلُ, ٱلْمَلَٰٓئِكَةَ]
+  provenance: {source: 'QD1:s015_a008_farsh_002', confidence: medium, origin: tier_b, rule: farsh_15_8_002, qd1_id: s015_a008_farsh_002, nashr_ref: النشر ٢/٣٠١، ٢/٢٣٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 15, ayah: 22, word_key: الرياح, word_occurrence: 0, word_idx: 1}
+  old_tokens: [ٱلرِّيَٰحَ]
+  new_tokens: [الرِّيح]
+  provenance: {source: 'QD1:s015_a022_farsh_004', confidence: medium, origin: tier_b, rule: farsh_15_22_004, qd1_id: s015_a022_farsh_004, nashr_ref: النشر ٢/٢٢٣–٢٢٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 16, ayah: 1, word_key: يشركون, word_occurrence: 0, word_idx: 12}
+  old_tokens: [يُشْرِكُونَ]
+  new_tokens: [تُشْرِكُونَ]
+  provenance: {source: 'QD1:s016_a001_farsh_001', confidence: medium, origin: tier_b, rule: farsh_16_1_001, qd1_id: s016_a001_farsh_001, nashr_ref: النشر ٢/٢٨٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 16, ayah: 2, word_key: ينزل, word_occurrence: 0, word_idx: 0}
+  old_tokens: [يُنَزِّلُ, ٱلْمَلَٰٓئِكَةَ]
+  new_tokens: [يُنَزِّلُ, ٱلْمَلَٰٓئِكَةَ]
+  provenance: {source: 'QD1:s016_a002_farsh_002', confidence: medium, origin: tier_b, rule: farsh_16_2_002, qd1_id: s016_a002_farsh_002, nashr_ref: النشر ٢/٣٠٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 16, ayah: 3, word_key: يشركون, word_occurrence: 0, word_idx: 6}
+  old_tokens: [يُشْرِكُونَ]
+  new_tokens: [تُشْرِكُونَ]
+  provenance: {source: 'QD1:s016_a003_farsh_003', confidence: medium, origin: tier_b, rule: farsh_16_3_003, qd1_id: s016_a003_farsh_003, nashr_ref: النشر ٢/٢٨٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 16, ayah: 12, word_key: والشمس, word_occurrence: 0, word_idx: 4}
+  old_tokens: [وَٱلشَّمْسَ, وَٱلْقَمَرَ]
+  new_tokens: [وَٱلشَّمْسَ, وَٱلْقَمَرَ]
+  provenance: {source: 'QD1:s016_a012_farsh_008', confidence: medium, origin: tier_b, rule: farsh_16_12_008, qd1_id: s016_a012_farsh_008, nashr_ref: النشر ٢/٣٠٢–٣٠٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 16, ayah: 12, word_key: والنجوم, word_occurrence: 0, word_idx: 6}
+  old_tokens: [وَٱلنُّجُومُ, مُسَخَّرَٰتٌ]
+  new_tokens: [وَٱلنُّجُومَ, مُسَخَّرَٰتٍ]
+  provenance: {source: 'QD1:s016_a012_farsh_009', confidence: medium, origin: tier_b, rule: farsh_16_12_009, qd1_id: s016_a012_farsh_009, nashr_ref: النشر ٢/٣٠٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 16, ayah: 20, word_key: يدعون, word_occurrence: 0, word_idx: 1}
+  old_tokens: [يَدْعُونَ]
+  new_tokens: [تَدْعُونَ]
+  provenance: {source: 'QD1:s016_a020_farsh_012', confidence: medium, origin: tier_b, rule: farsh_16_20_012, qd1_id: s016_a020_farsh_012, nashr_ref: النشر ٢/٣٠٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 16, ayah: 28, word_key: تتوفاهم, word_occurrence: 0, word_idx: 1}
+  old_tokens: [تَتَوَفَّىٰهُمُ]
+  new_tokens: [يَتَوَفَّىٰهُمُ]
+  provenance: {source: 'QD1:s016_a028_farsh_015', confidence: medium, origin: tier_b, rule: farsh_16_28_015, qd1_id: s016_a028_farsh_015, nashr_ref: النشر ٢/٣٠٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 16, ayah: 32, word_key: تتوفاهم, word_occurrence: 0, word_idx: 1}
+  old_tokens: [تَتَوَفَّىٰهُمُ]
+  new_tokens: [يَتَوَفَّىٰهُمُ]
+  provenance: {source: 'QD1:s016_a032_farsh_017', confidence: medium, origin: tier_b, rule: farsh_16_32_017, qd1_id: s016_a032_farsh_017, nashr_ref: النشر ٢/٣٠٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 16, ayah: 33, word_key: تاتيهم, word_occurrence: 0, word_idx: 4}
+  old_tokens: [تَأْتِيَهُمُ]
+  new_tokens: [يَأْتِيَهُمُ]
+  provenance: {source: 'QD1:s016_a033_farsh_018', confidence: medium, origin: tier_b, rule: farsh_16_33_018, qd1_id: s016_a033_farsh_018, nashr_ref: النشر ٢/٢٦٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 16, ayah: 36, word_key: ان, word_occurrence: 0, word_idx: 6}
+  old_tokens: [أَنِ, ٱعْبُدُوا۟]
+  new_tokens: [أَنِ]
+  provenance: {source: 'QD1:s016_a036_farsh_019', confidence: medium, origin: tier_b, rule: farsh_16_36_019, qd1_id: s016_a036_farsh_019, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 16, ayah: 43, word_key: نوحي, word_occurrence: 0, word_idx: 6}
+  old_tokens: [نُّوحِىٓ]
+  new_tokens: [يُوحَىٰٓ]
+  provenance: {source: 'QD1:s016_a043_farsh_022', confidence: medium, origin: tier_b, rule: farsh_16_43_022, qd1_id: s016_a043_farsh_022, nashr_ref: النشر ٢/٢٩٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 16, ayah: 48, word_key: يرو, word_occurrence: 0, word_idx: 1}
+  old_tokens: [يَرَوْا۟]
+  new_tokens: [تَرَوْا۟]
+  provenance: {source: 'QD1:s016_a048_farsh_024', confidence: medium, origin: tier_b, rule: farsh_16_48_024, qd1_id: s016_a048_farsh_024, nashr_ref: النشر ٢/٣٠٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 16, ayah: 78, word_key: امهاتكم, word_occurrence: 0, word_idx: 4}
+  old_tokens: [أُمَّهَٰتِكُمْ]
+  new_tokens: [إِمِّهَٰتِكُمْ]
+  provenance: {source: 'QD1:s016_a078_farsh_038', confidence: medium, origin: tier_b, rule: farsh_16_78_038, qd1_id: s016_a078_farsh_038, nashr_ref: النشر ٢/٢٤٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 16, ayah: 79, word_key: يرو, word_occurrence: 0, word_idx: 1}
+  old_tokens: [يَرَوْا۟]
+  new_tokens: [تَرَوْا۟]
+  provenance: {source: 'QD1:s016_a079_farsh_039', confidence: medium, origin: tier_b, rule: farsh_16_79_039, qd1_id: s016_a079_farsh_039, nashr_ref: النشر ٢/٣٠٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 16, ayah: 96, word_key: ولنجزين, word_occurrence: 0, word_idx: 7}
+  old_tokens: [وَلَنَجْزِيَنَّ]
+  new_tokens: [وَلَيَجْزِيَنَّ]
+  provenance: {source: 'QD1:s016_a096_farsh_044', confidence: medium, origin: tier_b, rule: farsh_16_96_044, qd1_id: s016_a096_farsh_044, nashr_ref: النشر ٢/٣٠٤–٣٠٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 16, ayah: 103, word_key: يلحدون, word_occurrence: 0, word_idx: 9}
+  old_tokens: [يُلْحِدُونَ]
+  new_tokens: [يَلْحَدُونَ]
+  provenance: {source: 'QD1:s016_a103_farsh_048', confidence: medium, origin: tier_b, rule: farsh_16_103_048, qd1_id: s016_a103_farsh_048, nashr_ref: 'النشر ٢/٢٧٣ (في المطبوع نقص؛ والتصحيح من البدور الزاهرة ص١٨٢: حمزة والكسائي وخلف)', source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 16, ayah: 115, word_key: فمن, word_occurrence: 0, word_idx: 12}
+  old_tokens: [فَمَنِ, ٱضْطُرَّ]
+  new_tokens: [فَمَنِ]
+  provenance: {source: 'QD1:s016_a115_farsh_051', confidence: medium, origin: tier_b, rule: farsh_16_115_051, qd1_id: s016_a115_farsh_051, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 17, ayah: 7, word_key: ليسيو, word_occurrence: 0, word_idx: 11}
+  old_tokens: [لِيَسُۥُٓٔوا۟]
+  new_tokens: [لِيَسُوٓءَ]
+  provenance: {source: 'QD1:s017_a007_farsh_002', confidence: medium, origin: tier_b, rule: farsh_17_7_002, qd1_id: s017_a007_farsh_002, nashr_ref: النشر ٢/٣٠٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 17, ayah: 23, word_key: يبلغن, word_occurrence: 0, word_idx: 9}
+  old_tokens: [يَبْلُغَنَّ]
+  new_tokens: [يَبْلُغَآنِّ]
+  provenance: {source: 'QD1:s017_a023_farsh_009', confidence: medium, origin: tier_b, rule: farsh_17_23_009, qd1_id: s017_a023_farsh_009, nashr_ref: النشر ٢/٣٠٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 17, ayah: 23, word_key: اف, word_occurrence: 0, word_idx: 18}
+  old_tokens: [أُفٍّ]
+  new_tokens: [أُفِّ]
+  provenance: {source: 'QD1:s017_a023_farsh_010', confidence: medium, origin: tier_b, rule: farsh_17_23_010, qd1_id: s017_a023_farsh_010, nashr_ref: النشر ٢/٣٠٦–٣٠٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 17, ayah: 33, word_key: يسرف, word_occurrence: 0, word_idx: 16}
+  old_tokens: [يُسْرِف]
+  new_tokens: [تُسْرِف]
+  provenance: {source: 'QD1:s017_a033_farsh_012', confidence: medium, origin: tier_b, rule: farsh_17_33_012, qd1_id: s017_a033_farsh_012, nashr_ref: النشر ٢/٣٠٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 17, ayah: 41, word_key: ليذكرو, word_occurrence: 0, word_idx: 5}
+  old_tokens: [لِيَذَّكَّرُوا۟]
+  new_tokens: [لِيَذْكُرُوا۟]
+  provenance: {source: 'QD1:s017_a041_farsh_015', confidence: medium, origin: tier_b, rule: farsh_17_41_015, qd1_id: s017_a041_farsh_015, nashr_ref: النشر ٢/٣٠٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 17, ayah: 42, word_key: يقولون, word_occurrence: 0, word_idx: 6}
+  old_tokens: [يَقُولُونَ]
+  new_tokens: [تَقُولُونَ]
+  provenance: {source: 'QD1:s017_a042_farsh_016', confidence: medium, origin: tier_b, rule: farsh_17_42_016, qd1_id: s017_a042_farsh_016, nashr_ref: النشر ٢/٣٠٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 17, ayah: 43, word_key: يقولون, word_occurrence: 0, word_idx: 3}
+  old_tokens: [يَقُولُونَ]
+  new_tokens: [تَقُولُونَ]
+  provenance: {source: 'QD1:s017_a043_farsh_017', confidence: medium, origin: tier_b, rule: farsh_17_43_017, qd1_id: s017_a043_farsh_017, nashr_ref: النشر ٢/٣٠٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 17, ayah: 56, word_key: قل, word_occurrence: 0, word_idx: 0}
+  old_tokens: [قُلِ, ٱدْعُوا۟]
+  new_tokens: [قُلِ]
+  provenance: {source: 'QD1:s017_a056_farsh_021', confidence: medium, origin: tier_b, rule: farsh_17_56_021, qd1_id: s017_a056_farsh_021, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 17, ayah: 64, word_key: ورجلك, word_occurrence: 0, word_idx: 8}
+  old_tokens: [وَرَجِلِكَ]
+  new_tokens: [وَرَجْلِكَ]
+  provenance: {source: 'QD1:s017_a064_farsh_023', confidence: medium, origin: tier_b, rule: farsh_17_64_023, qd1_id: s017_a064_farsh_023, nashr_ref: النشر ٢/٣٠٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 17, ayah: 69, word_key: الريح, word_occurrence: 0, word_idx: 11}
+  old_tokens: [ٱلرِّيحِ]
+  new_tokens: [الرِّيح]
+  provenance: {source: 'QD1:s017_a069_farsh_028', confidence: medium, origin: tier_b, rule: farsh_17_69_028, qd1_id: s017_a069_farsh_028, nashr_ref: النشر ٢/٢٢٣–٢٢٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 17, ayah: 92, word_key: كسفا, word_occurrence: 0, word_idx: 6}
+  old_tokens: [كِسَفًا]
+  new_tokens: [كِسْفًا]
+  provenance: {source: 'QD1:s017_a092_farsh_035', confidence: medium, origin: tier_b, rule: farsh_17_92_035, qd1_id: s017_a092_farsh_035, nashr_ref: النشر ٢/٣٠٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 17, ayah: 110, word_key: قل, word_occurrence: 0, word_idx: 0}
+  old_tokens: [قُلِ, ٱدْعُوا۟]
+  new_tokens: [قُلِ]
+  provenance: {source: 'QD1:s017_a110_farsh_040', confidence: medium, origin: tier_b, rule: farsh_17_110_040, qd1_id: s017_a110_farsh_040, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 17, ayah: 110, word_key: او, word_occurrence: 0, word_idx: 3}
+  old_tokens: [أَوِ, ٱدْعُوا۟]
+  new_tokens: [أَوِ]
+  provenance: {source: 'QD1:s017_a110_farsh_041', confidence: medium, origin: tier_b, rule: farsh_17_110_041, qd1_id: s017_a110_farsh_041, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 18, ayah: 1, word_key: عوجا, word_occurrence: 0, word_idx: 14}
+  old_tokens: [عِوَجَا]
+  new_tokens: [عِوَجًا]
+  provenance:
+    source: Q2 18:1; research M7 (non-Hafs tanwin at qaf)
+    confidence: high
+    origin: curated
+    rule: farsh_18_1_tanwin
+    applies_to: [all]
+- locator: {sura: 18, ayah: 19, word_key: بورقكم, word_occurrence: 0, word_idx: 22}
+  old_tokens: [بِوَرِقِكُمْ]
+  new_tokens: [بِوَرْقِكُمْ]
+  provenance: {source: 'QD1:s018_a019_farsh_009', confidence: medium, origin: tier_b, rule: farsh_18_19_009, qd1_id: s018_a019_farsh_009, nashr_ref: النشر ٢/٣١٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 18, ayah: 25, word_key: مية, word_occurrence: 0, word_idx: 4}
+  old_tokens: [مِا۟ئَةٍ, سِنِينَ]
+  new_tokens: [مِا۟ئَةِ, سِنِينَ]
+  provenance: {source: 'QD1:s018_a025_farsh_010', confidence: medium, origin: tier_b, rule: farsh_18_25_010, qd1_id: s018_a025_farsh_010, nashr_ref: النشر ٢/٣١٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 18, ayah: 34, word_key: ثمر, word_occurrence: 0, word_idx: 2}
+  old_tokens: [ثَمَرٌ]
+  new_tokens: [ثُمُرٌ]
+  provenance: {source: 'QD1:s018_a034_farsh_014', confidence: medium, origin: tier_b, rule: farsh_18_34_014, qd1_id: s018_a034_farsh_014, nashr_ref: النشر ٢/٣١٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 18, ayah: 42, word_key: بثمره, word_occurrence: 0, word_idx: 1}
+  old_tokens: [بِثَمَرِهِۦ]
+  new_tokens: [بِثُمُرِهِۦ]
+  provenance: {source: 'QD1:s018_a042_farsh_022', confidence: medium, origin: tier_b, rule: farsh_18_42_022, qd1_id: s018_a042_farsh_022, nashr_ref: النشر ٢/٣١٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 18, ayah: 43, word_key: تكن, word_occurrence: 0, word_idx: 1}
+  old_tokens: [تَكُن]
+  new_tokens: [يَكُن]
+  provenance: {source: 'QD1:s018_a043_farsh_024', confidence: medium, origin: tier_b, rule: farsh_18_43_024, qd1_id: s018_a043_farsh_024, nashr_ref: النشر ٢/٣١١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 18, ayah: 44, word_key: الولاية, word_occurrence: 0, word_idx: 1}
+  old_tokens: [ٱلْوَلَٰيَةُ]
+  new_tokens: [ٱلْوِلَٰيَةُ]
+  provenance: {source: 'QD1:s018_a044_farsh_025', confidence: medium, origin: tier_b, rule: farsh_18_44_025, qd1_id: s018_a044_farsh_025, nashr_ref: النشر ٢/٢٧٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 18, ayah: 45, word_key: الرياح, word_occurrence: 0, word_idx: 16}
+  old_tokens: [ٱلرِّيَٰحُ]
+  new_tokens: [الرِّيح]
+  provenance: {source: 'QD1:s018_a045_farsh_028', confidence: medium, origin: tier_b, rule: farsh_18_45_028, qd1_id: s018_a045_farsh_028, nashr_ref: النشر ٢/٢٢٣–٢٢٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 18, ayah: 47, word_key: نسير, word_occurrence: 0, word_idx: 1}
+  old_tokens: [نُسَيِّرُ, ٱلْجِبَالَ]
+  new_tokens: [نُسَيِّرُ, ٱلْجِبَالَ]
+  provenance: {source: 'QD1:s018_a047_farsh_029', confidence: medium, origin: tier_b, rule: farsh_18_47_029, qd1_id: s018_a047_farsh_029, nashr_ref: النشر ٢/٣١١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 18, ayah: 52, word_key: يقول, word_occurrence: 0, word_idx: 1}
+  old_tokens: [يَقُولُ]
+  new_tokens: [نَقُولُ]
+  provenance: {source: 'QD1:s018_a052_farsh_033', confidence: medium, origin: tier_b, rule: farsh_18_52_033, qd1_id: s018_a052_farsh_033, nashr_ref: النشر ٢/٣١١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 18, ayah: 56, word_key: هزوا, word_occurrence: 0, word_idx: 17}
+  old_tokens: [هُزُوًا]
+  new_tokens: [هُزْءًا]
+  provenance: {source: 'QD1:s018_a056_farsh_035', confidence: medium, origin: tier_b, rule: farsh_18_56_035, qd1_id: s018_a056_farsh_035, nashr_ref: النشر ٢/٢١٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 18, ayah: 71, word_key: لتغرق, word_occurrence: 0, word_idx: 9}
+  old_tokens: [لِتُغْرِقَ, أَهْلَهَا]
+  new_tokens: [لِيَغْرَقَ, أَهْلُهَا]
+  provenance: {source: 'QD1:s018_a071_farsh_039', confidence: medium, origin: tier_b, rule: farsh_18_71_039, qd1_id: s018_a071_farsh_039, nashr_ref: النشر ٢/٣١٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 18, ayah: 86, word_key: حمية, word_occurrence: 0, word_idx: 9}
+  old_tokens: [حَمِئَةٍ]
+  new_tokens: [حَامِيَةٍ]
+  provenance: {source: 'QD1:s018_a086_farsh_048', confidence: medium, origin: tier_b, rule: farsh_18_86_048, qd1_id: s018_a086_farsh_048, nashr_ref: النشر ٢/٣١٤, source_tier: tier_b_ten_qiraat_nashr}
+- locator: {sura: 18, ayah: 93, word_key: السدين, word_occurrence: 0, word_idx: 4}
+  old_tokens: [ٱلسَّدَّيْنِ]
+  new_tokens: [ٱلسُّدَّيْنِ]
+  provenance: {source: 'QD1:s018_a093_farsh_054', confidence: medium, origin: tier_b, rule: farsh_18_93_054, qd1_id: s018_a093_farsh_054, nashr_ref: النشر ٢/٣١٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 18, ayah: 93, word_key: يفقهون, word_occurrence: 0, word_idx: 11}
+  old_tokens: [يَفْقَهُونَ]
+  new_tokens: [يُفْقِهُونَ]
+  provenance: {source: 'QD1:s018_a093_farsh_055', confidence: medium, origin: tier_b, rule: farsh_18_93_055, qd1_id: s018_a093_farsh_055, nashr_ref: النشر ٢/٣١٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 18, ayah: 94, word_key: خرجا, word_occurrence: 0, word_idx: 12}
+  old_tokens: [خَرْجًا]
+  new_tokens: [خَرَاجًا]
+  provenance: {source: 'QD1:s018_a094_farsh_056', confidence: medium, origin: tier_b, rule: farsh_18_94_056, qd1_id: s018_a094_farsh_056, nashr_ref: النشر ٢/٣١٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 18, ayah: 96, word_key: ءاتوني, word_occurrence: 1, word_idx: 15}
+  old_tokens: [ءَاتُونِىٓ]
+  new_tokens: [ٱئْتُونِى]
+  provenance: {source: 'QD1:s018_a096_farsh_060', confidence: medium, origin: tier_b, rule: farsh_18_96_060, qd1_id: s018_a096_farsh_060, nashr_ref: النشر ٢/٣١٥–٣١٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 18, ayah: 97, word_key: اسطاعو, word_occurrence: 0, word_idx: 1}
+  old_tokens: [ٱسْطَٰعُوٓا۟]
+  new_tokens: [ٱسْطَّٰعُوٓا۟]
+  provenance: {source: 'QD1:s018_a097_farsh_061', confidence: medium, origin: tier_b, rule: farsh_18_97_061, qd1_id: s018_a097_farsh_061, nashr_ref: النشر ٢/٣١٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 18, ayah: 106, word_key: هزوا, word_occurrence: 0, word_idx: 8}
+  old_tokens: [هُزُوًا]
+  new_tokens: [هُزْءًا]
+  provenance: {source: 'QD1:s018_a106_farsh_064', confidence: medium, origin: tier_b, rule: farsh_18_106_064, qd1_id: s018_a106_farsh_064, nashr_ref: النشر ٢/٢١٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 18, ayah: 109, word_key: تنفد, word_occurrence: 0, word_idx: 11}
+  old_tokens: [تَنفَدَ]
+  new_tokens: [يَنفَدَ]
+  provenance: {source: 'QD1:s018_a109_farsh_065', confidence: medium, origin: tier_b, rule: farsh_18_109_065, qd1_id: s018_a109_farsh_065, nashr_ref: النشر ٢/٣١٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 19, ayah: 9, word_key: خلقتك, word_occurrence: 0, word_idx: 8}
+  old_tokens: [خَلَقْتُكَ]
+  new_tokens: [خَلَقْنَٰكَ]
+  provenance: {source: 'QD1:s019_a009_farsh_007', confidence: medium, origin: tier_b, rule: farsh_19_9_007, qd1_id: s019_a009_farsh_007, nashr_ref: النشر ٢/٣١٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 19, ayah: 25, word_key: تساقط, word_occurrence: 0, word_idx: 4}
+  old_tokens: [تُسَٰقِطْ]
+  new_tokens: [تَسَٰقَطْ]
+  provenance: {source: 'QD1:s019_a025_farsh_012', confidence: medium, origin: tier_b, rule: farsh_19_25_012, qd1_id: s019_a025_farsh_012, nashr_ref: النشر ٢/٣١٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 19, ayah: 34, word_key: قول, word_occurrence: 0, word_idx: 4}
+  old_tokens: [قَوْلَ]
+  new_tokens: [قَوْلُ]
+  provenance: {source: 'QD1:s019_a034_farsh_013', confidence: medium, origin: tier_b, rule: farsh_19_34_013, qd1_id: s019_a034_farsh_013, nashr_ref: النشر ٢/٣١٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 19, ayah: 58, word_key: وبكيا, word_occurrence: 0, word_idx: 28}
+  old_tokens: [وَبُكِيًّا]
+  new_tokens: [وَبِكِيًّا]
+  provenance: {source: 'QD1:s019_a058_farsh_027', confidence: medium, origin: tier_b, rule: farsh_19_58_027, qd1_id: s019_a058_farsh_027, nashr_ref: النشر ٢/٣١٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 19, ayah: 67, word_key: يذكر, word_occurrence: 0, word_idx: 1}
+  old_tokens: [يَذْكُرُ]
+  new_tokens: [يَذَّكَّرُ]
+  provenance: {source: 'QD1:s019_a067_farsh_031', confidence: medium, origin: tier_b, rule: farsh_19_67_031, qd1_id: s019_a067_farsh_031, nashr_ref: النشر ٢/٣١٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 19, ayah: 90, word_key: يتفطرن, word_occurrence: 0, word_idx: 2}
+  old_tokens: [يَتَفَطَّرْنَ]
+  new_tokens: [يَنفَطِرْنَ]
+  provenance: {source: 'QD1:s019_a090_farsh_041', confidence: medium, origin: tier_b, rule: farsh_19_90_041, qd1_id: s019_a090_farsh_041, nashr_ref: النشر ٢/٣١٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 20, ayah: 13, word_key: وانا, word_occurrence: 0, word_idx: 0}
+  old_tokens: [وَأَنَا, ٱخْتَرْتُكَ]
+  new_tokens: [وَأَنَّا, ٱخْتَرْنَٰكَ]
+  provenance: {source: 'QD1:s020_a013_farsh_003', confidence: medium, origin: tier_b, rule: farsh_20_13_003, qd1_id: s020_a013_farsh_003, nashr_ref: النشر ٢/٣٢٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 20, ayah: 63, word_key: ان, word_occurrence: 0, word_idx: 1}
+  old_tokens: [إِنْ, هَٰذَٰنِ]
+  new_tokens: [إِنَّ, هَٰذَٰنِ]
+  provenance: {source: 'QD1:s020_a063_farsh_011', confidence: medium, origin: tier_b, rule: farsh_20_63_011, qd1_id: s020_a063_farsh_011, nashr_ref: النشر ٢/٣٢٠–٣٢١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 20, ayah: 69, word_key: تلقف, word_occurrence: 0, word_idx: 4}
+  old_tokens: [تَلْقَفْ]
+  new_tokens: [تَلَقَّفْ]
+  provenance: {source: 'QD1:s020_a069_farsh_014', confidence: medium, origin: tier_b, rule: farsh_20_69_014, qd1_id: s020_a069_farsh_014, nashr_ref: النشر ٢/٣٢١، ٢/٢٣٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 20, ayah: 69, word_key: ساحر, word_occurrence: 0, word_idx: 10}
+  old_tokens: [سَٰحِرٍ]
+  new_tokens: [سِحْرٍ]
+  provenance: {source: 'QD1:s020_a069_farsh_015', confidence: medium, origin: tier_b, rule: farsh_20_69_015, qd1_id: s020_a069_farsh_015, nashr_ref: النشر ٢/٣٢١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 20, ayah: 77, word_key: تخاف, word_occurrence: 0, word_idx: 14}
+  old_tokens: [تَخَٰفُ]
+  new_tokens: [تَخَفْ]
+  provenance: {source: 'QD1:s020_a077_farsh_017', confidence: medium, origin: tier_b, rule: farsh_20_77_017, qd1_id: s020_a077_farsh_017, nashr_ref: النشر ٢/٣٢١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 20, ayah: 80, word_key: وواعدناكم, word_occurrence: 0, word_idx: 6}
+  old_tokens: [وَوَٰعَدْنَٰكُمْ]
+  new_tokens: [وَوَٰعَدتُّكُمْ]
+  provenance: {source: 'QD1:s020_a080_farsh_019', confidence: medium, origin: tier_b, rule: farsh_20_80_019, qd1_id: s020_a080_farsh_019, nashr_ref: النشر ٢/٣٢١، ٢/٢١٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 20, ayah: 87, word_key: بملكنا, word_occurrence: 0, word_idx: 4}
+  old_tokens: [بِمَلْكِنَا]
+  new_tokens: [بِمُلْكِنَا]
+  provenance: {source: 'QD1:s020_a087_farsh_024', confidence: medium, origin: tier_b, rule: farsh_20_87_024, qd1_id: s020_a087_farsh_024, nashr_ref: النشر ٢/٣٢١–٣٢٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 20, ayah: 87, word_key: حملنا, word_occurrence: 0, word_idx: 6}
+  old_tokens: [حُمِّلْنَآ]
+  new_tokens: [حَمَلْنَآ]
+  provenance: {source: 'QD1:s020_a087_farsh_025', confidence: medium, origin: tier_b, rule: farsh_20_87_025, qd1_id: s020_a087_farsh_025, nashr_ref: النشر ٢/٣٢٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 20, ayah: 96, word_key: يبصرو, word_occurrence: 0, word_idx: 4}
+  old_tokens: [يَبْصُرُوا۟]
+  new_tokens: [تَبْصُرُوا۟]
+  provenance: {source: 'QD1:s020_a096_farsh_027', confidence: medium, origin: tier_b, rule: farsh_20_96_027, qd1_id: s020_a096_farsh_027, nashr_ref: النشر ٢/٣٢٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 20, ayah: 133, word_key: تاتهم, word_occurrence: 0, word_idx: 7}
+  old_tokens: [تَأْتِهِم]
+  new_tokens: [يَأْتِهِم]
+  provenance: {source: 'QD1:s020_a133_farsh_038', confidence: medium, origin: tier_b, rule: farsh_20_133_038, qd1_id: s020_a133_farsh_038, nashr_ref: النشر ٢/٣٢٢–٣٢٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 21, ayah: 4, word_key: قال, word_occurrence: 0, word_idx: 0}
+  old_tokens: [قَالَ]
+  new_tokens: [قَٰلَ]
+  provenance: {source: 'QD1:s021_a004_farsh_001', confidence: medium, origin: tier_b, rule: farsh_21_4_001, qd1_id: s021_a004_farsh_001, nashr_ref: النشر ٢/٣٢٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 21, ayah: 7, word_key: نوحي, word_occurrence: 0, word_idx: 5}
+  old_tokens: [نُّوحِىٓ]
+  new_tokens: [يُوحَىٰٓ]
+  provenance: {source: 'QD1:s021_a007_farsh_003', confidence: medium, origin: tier_b, rule: farsh_21_7_003, qd1_id: s021_a007_farsh_003, nashr_ref: النشر ٢/٢٩٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 21, ayah: 36, word_key: هزوا, word_occurrence: 0, word_idx: 7}
+  old_tokens: [هُزُوًا]
+  new_tokens: [هُزْءًا]
+  provenance: {source: 'QD1:s021_a036_farsh_009', confidence: medium, origin: tier_b, rule: farsh_21_36_009, qd1_id: s021_a036_farsh_009, nashr_ref: النشر ٢/٢١٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 21, ayah: 41, word_key: ولقد, word_occurrence: 0, word_idx: 0}
+  old_tokens: [وَلَقَدِ, ٱسْتُهْزِئَ]
+  new_tokens: [وَلَقَدِ]
+  provenance: {source: 'QD1:s021_a041_farsh_010', confidence: medium, origin: tier_b, rule: farsh_21_41_010, qd1_id: s021_a041_farsh_010, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 21, ayah: 45, word_key: يسمع, word_occurrence: 0, word_idx: 5}
+  old_tokens: [يَسْمَعُ, ٱلصُّمُّ]
+  new_tokens: [يَسْمَعُ, ٱلصُّمُّ]
+  provenance: {source: 'QD1:s021_a045_farsh_011', confidence: medium, origin: tier_b, rule: farsh_21_45_011, qd1_id: s021_a045_farsh_011, nashr_ref: النشر ٢/٣٢٣–٣٢٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 21, ayah: 67, word_key: اف, word_occurrence: 0, word_idx: 0}
+  old_tokens: [أُفٍّ]
+  new_tokens: [أُفِّ]
+  provenance: {source: 'QD1:s021_a067_farsh_014', confidence: medium, origin: tier_b, rule: farsh_21_67_014, qd1_id: s021_a067_farsh_014, nashr_ref: النشر ٢/٣٠٦–٣٠٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 21, ayah: 80, word_key: لتحصنكم, word_occurrence: 0, word_idx: 4}
+  old_tokens: [لِتُحْصِنَكُم]
+  new_tokens: [لِيُحْصِنَكُم]
+  provenance: {source: 'QD1:s021_a080_farsh_015', confidence: medium, origin: tier_b, rule: farsh_21_80_015, qd1_id: s021_a080_farsh_015, nashr_ref: النشر ٢/٣٢٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 21, ayah: 81, word_key: الريح, word_occurrence: 0, word_idx: 1}
+  old_tokens: [ٱلرِّيحَ]
+  new_tokens: [الرِّيح]
+  provenance: {source: 'QD1:s021_a081_farsh_016', confidence: medium, origin: tier_b, rule: farsh_21_81_016, qd1_id: s021_a081_farsh_016, nashr_ref: النشر ٢/٢٢٣–٢٢٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 21, ayah: 95, word_key: وحرام, word_occurrence: 0, word_idx: 0}
+  old_tokens: [وَحَرَٰمٌ]
+  new_tokens: [وَحِرْمٌ]
+  provenance: {source: 'QD1:s021_a095_farsh_021', confidence: medium, origin: tier_b, rule: farsh_21_95_021, qd1_id: s021_a095_farsh_021, nashr_ref: النشر ٢/٣٢٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 21, ayah: 104, word_key: نطوي, word_occurrence: 0, word_idx: 1}
+  old_tokens: [نَطْوِى, ٱلسَّمَآءَ]
+  new_tokens: [نَطْوِى, ٱلسَّمَآءَ]
+  provenance: {source: 'QD1:s021_a104_farsh_024', confidence: medium, origin: tier_b, rule: farsh_21_104_024, qd1_id: s021_a104_farsh_024, nashr_ref: النشر ٢/٣٢٤–٣٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 21, ayah: 112, word_key: قال, word_occurrence: 0, word_idx: 0}
+  old_tokens: [قَٰلَ]
+  new_tokens: [قُلْ]
+  provenance: {source: 'QD1:s021_a112_farsh_027', confidence: medium, origin: tier_b, rule: farsh_21_112_027, qd1_id: s021_a112_farsh_027, nashr_ref: النشر ٢/٣٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 22, ayah: 2, word_key: سكارا, word_occurrence: 0, word_idx: 14}
+  old_tokens: [سُكَٰرَىٰ]
+  new_tokens: [سَكْرَىٰ]
+  provenance: {source: 'QD1:s022_a002_farsh_001', confidence: medium, origin: tier_b, rule: farsh_22_2_001, qd1_id: s022_a002_farsh_001, nashr_ref: النشر ٢/٣٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 22, ayah: 2, word_key: بسكارا, word_occurrence: 0, word_idx: 17}
+  old_tokens: [بِسُكَٰرَىٰ]
+  new_tokens: [بِسَكْرَىٰ]
+  provenance: {source: 'QD1:s022_a002_farsh_002', confidence: medium, origin: tier_b, rule: farsh_22_2_002, qd1_id: s022_a002_farsh_002, nashr_ref: النشر ٢/٣٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 22, ayah: 23, word_key: ولولوا, word_occurrence: 0, word_idx: 18}
+  old_tokens: [وَلُؤْلُؤًا]
+  new_tokens: [وَلُؤْلُؤٍ]
+  provenance: {source: 'QD1:s022_a023_farsh_007', confidence: medium, origin: tier_b, rule: farsh_22_23_007, qd1_id: s022_a023_farsh_007, nashr_ref: النشر ٢/٣٢٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 22, ayah: 25, word_key: سواء, word_occurrence: 0, word_idx: 12}
+  old_tokens: [سَوَآءً]
+  new_tokens: [سَوَآءٌ]
+  provenance: {source: 'QD1:s022_a025_farsh_009', confidence: medium, origin: tier_b, rule: farsh_22_25_009, qd1_id: s022_a025_farsh_009, nashr_ref: النشر ٢/٣٢٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 22, ayah: 31, word_key: الريح, word_occurrence: 0, word_idx: 17}
+  old_tokens: [ٱلرِّيحُ]
+  new_tokens: [الرِّيح]
+  provenance: {source: 'QD1:s022_a031_farsh_015', confidence: medium, origin: tier_b, rule: farsh_22_31_015, qd1_id: s022_a031_farsh_015, nashr_ref: النشر ٢/٢٢٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 22, ayah: 34, word_key: منسكا, word_occurrence: 0, word_idx: 3}
+  old_tokens: [مَنسَكًا]
+  new_tokens: [مَنسِكًا]
+  provenance: {source: 'QD1:s022_a034_farsh_016', confidence: medium, origin: tier_b, rule: farsh_22_34_016, qd1_id: s022_a034_farsh_016, nashr_ref: النشر ٢/٣٢٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 22, ayah: 39, word_key: اذن, word_occurrence: 0, word_idx: 0}
+  old_tokens: [أُذِنَ]
+  new_tokens: [أَذِنَ]
+  provenance: {source: 'QD1:s022_a039_farsh_020', confidence: medium, origin: tier_b, rule: farsh_22_39_020, qd1_id: s022_a039_farsh_020, nashr_ref: النشر ٢/٣٢٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 22, ayah: 39, word_key: يقاتلون, word_occurrence: 0, word_idx: 2}
+  old_tokens: [يُقَٰتَلُونَ]
+  new_tokens: [يُقَٰتِلُونَ]
+  provenance: {source: 'QD1:s022_a039_farsh_021', confidence: medium, origin: tier_b, rule: farsh_22_39_021, qd1_id: s022_a039_farsh_021, nashr_ref: النشر ٢/٣٢٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 22, ayah: 47, word_key: تعدون, word_occurrence: 0, word_idx: 13}
+  old_tokens: [تَعُدُّونَ]
+  new_tokens: [يَعُدُّونَ]
+  provenance: {source: 'QD1:s022_a047_farsh_028', confidence: medium, origin: tier_b, rule: farsh_22_47_028, qd1_id: s022_a047_farsh_028, nashr_ref: النشر ٢/٣٢٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 22, ayah: 67, word_key: منسكا, word_occurrence: 0, word_idx: 3}
+  old_tokens: [مَنسَكًا]
+  new_tokens: [مَنسِكًا]
+  provenance: {source: 'QD1:s022_a067_farsh_041', confidence: medium, origin: tier_b, rule: farsh_22_67_041, qd1_id: s022_a067_farsh_041, nashr_ref: النشر ٢/٣٢٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 22, ayah: 76, word_key: ترجع, word_occurrence: 0, word_idx: 8}
+  old_tokens: [تُرْجَعُ]
+  new_tokens: [تَرْجِعُ]
+  provenance: {source: 'QD1:s022_a076_farsh_044', confidence: medium, origin: tier_b, rule: farsh_22_76_044, qd1_id: s022_a076_farsh_044, nashr_ref: النشر ٢/٢٠٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 23, ayah: 9, word_key: صلواتهم, word_occurrence: 0, word_idx: 3}
+  old_tokens: [صَلَوَٰتِهِمْ]
+  new_tokens: [صَلَاتِهِمْ]
+  provenance: {source: 'QD1:s023_a009_farsh_002', confidence: medium, origin: tier_b, rule: farsh_23_9_002, qd1_id: s023_a009_farsh_002, nashr_ref: النشر ٢/٣٢٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 23, ayah: 27, word_key: كل, word_occurrence: 0, word_idx: 15}
+  old_tokens: [كُلٍّ]
+  new_tokens: [كُلِّ]
+  provenance: {source: 'QD1:s023_a027_farsh_009', confidence: medium, origin: tier_b, rule: farsh_23_27_009, qd1_id: s023_a027_farsh_009, nashr_ref: النشر ٢/٢٨٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 23, ayah: 32, word_key: ان, word_occurrence: 0, word_idx: 4}
+  old_tokens: [أَنِ, ٱعْبُدُوا۟]
+  new_tokens: [أَنِ]
+  provenance: {source: 'QD1:s023_a032_farsh_011', confidence: medium, origin: tier_b, rule: farsh_23_32_011, qd1_id: s023_a032_farsh_011, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 23, ayah: 72, word_key: خرجا, word_occurrence: 0, word_idx: 2}
+  old_tokens: [خَرْجًا]
+  new_tokens: [خَرَاجًا]
+  provenance: {source: 'QD1:s023_a072_farsh_022', confidence: medium, origin: tier_b, rule: farsh_23_72_022, qd1_id: s023_a072_farsh_022, nashr_ref: النشر ٢/٣١٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 23, ayah: 92, word_key: عالم, word_occurrence: 0, word_idx: 0}
+  old_tokens: [عَٰلِمِ]
+  new_tokens: [عَٰلِمُ]
+  provenance: {source: 'QD1:s023_a092_farsh_035', confidence: medium, origin: tier_b, rule: farsh_23_92_035, qd1_id: s023_a092_farsh_035, nashr_ref: النشر ٢/٣٢٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 23, ayah: 106, word_key: شقوتنا, word_occurrence: 0, word_idx: 4}
+  old_tokens: [شِقْوَتُنَا]
+  new_tokens: [شَقَٰوَتُنَا]
+  provenance: {source: 'QD1:s023_a106_farsh_036', confidence: medium, origin: tier_b, rule: farsh_23_106_036, qd1_id: s023_a106_farsh_036, nashr_ref: النشر ٢/٣٢٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 23, ayah: 110, word_key: سخريا, word_occurrence: 0, word_idx: 1}
+  old_tokens: [سِخْرِيًّا]
+  new_tokens: [سُخْرِيًّا]
+  provenance: {source: 'QD1:s023_a110_farsh_037', confidence: medium, origin: tier_b, rule: farsh_23_110_037, qd1_id: s023_a110_farsh_037, nashr_ref: النشر ٢/٣٢٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 23, ayah: 111, word_key: انهم, word_occurrence: 0, word_idx: 5}
+  old_tokens: [أَنَّهُمْ]
+  new_tokens: [إِنَّهُمْ]
+  provenance: {source: 'QD1:s023_a111_farsh_038', confidence: medium, origin: tier_b, rule: farsh_23_111_038, qd1_id: s023_a111_farsh_038, nashr_ref: النشر ٢/٣٢٩–٣٣٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 23, ayah: 112, word_key: قال, word_occurrence: 0, word_idx: 0}
+  old_tokens: [قَٰلَ]
+  new_tokens: [قُلْ]
+  provenance: {source: 'QD1:s023_a112_farsh_039', confidence: medium, origin: tier_b, rule: farsh_23_112_039, qd1_id: s023_a112_farsh_039, nashr_ref: النشر ٢/٣٣٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 23, ayah: 114, word_key: قال, word_occurrence: 0, word_idx: 0}
+  old_tokens: [قَٰلَ]
+  new_tokens: [قُلْ]
+  provenance: {source: 'QD1:s023_a114_farsh_040', confidence: medium, origin: tier_b, rule: farsh_23_114_040, qd1_id: s023_a114_farsh_040, nashr_ref: النشر ٢/٣٣٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 23, ayah: 115, word_key: ترجعون, word_occurrence: 0, word_idx: 7}
+  old_tokens: [تُرْجَعُونَ]
+  new_tokens: [تَرْجِعُونَ]
+  provenance: {source: 'QD1:s023_a115_farsh_041', confidence: medium, origin: tier_b, rule: farsh_23_115_041, qd1_id: s023_a115_farsh_041, nashr_ref: النشر ٢/٢٠٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 24, ayah: 7, word_key: ان, word_occurrence: 0, word_idx: 1}
+  old_tokens: [أَنَّ, لَعْنَتَ]
+  new_tokens: [أَنَّ, لَعْنَتَ]
+  provenance: {source: 'QD1:s024_a007_farsh_006', confidence: medium, origin: tier_b, rule: farsh_24_7_006, qd1_id: s024_a007_farsh_006, nashr_ref: النشر ٢/٣٣٠–٣٣١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 24, ayah: 9, word_key: والخامسة, word_occurrence: 0, word_idx: 0}
+  old_tokens: [وَٱلْخَٰمِسَةَ]
+  new_tokens: [وَٱلْخَٰمِسَةُ]
+  provenance: {source: 'QD1:s024_a009_farsh_007', confidence: medium, origin: tier_b, rule: farsh_24_9_007, qd1_id: s024_a009_farsh_007, nashr_ref: النشر ٢/٣٣١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 24, ayah: 9, word_key: ان, word_occurrence: 0, word_idx: 1}
+  old_tokens: [أَنَّ, غَضَبَ]
+  new_tokens: [أَنَّ, غَضَبَ, ٱللَّهِ]
+  provenance: {source: 'QD1:s024_a009_farsh_008', confidence: medium, origin: tier_b, rule: farsh_24_9_008, qd1_id: s024_a009_farsh_008, nashr_ref: النشر ٢/٣٣٠–٣٣١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 24, ayah: 21, word_key: خطوات, word_occurrence: 0, word_idx: 5}
+  old_tokens: [خُطُوَٰتِ]
+  new_tokens: [خُطْوَٰتِ]
+  provenance: {source: 'QD1:s024_a021_farsh_015', confidence: medium, origin: tier_b, rule: farsh_24_21_015, qd1_id: s024_a021_farsh_015, nashr_ref: النشر ٢/٢١٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 24, ayah: 21, word_key: خطوات, word_occurrence: 1, word_idx: 9}
+  old_tokens: [خُطُوَٰتِ]
+  new_tokens: [خُطْوَٰتِ]
+  provenance: {source: 'QD1:s024_a021_farsh_016', confidence: medium, origin: tier_b, rule: farsh_24_21_016, qd1_id: s024_a021_farsh_016, nashr_ref: النشر ٢/٢١٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 24, ayah: 24, word_key: تشهد, word_occurrence: 0, word_idx: 1}
+  old_tokens: [تَشْهَدُ]
+  new_tokens: [يَشْهَدُ]
+  provenance: {source: 'QD1:s024_a024_farsh_019', confidence: medium, origin: tier_b, rule: farsh_24_24_019, qd1_id: s024_a024_farsh_019, nashr_ref: النشر ٢/٣٣١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 24, ayah: 35, word_key: دري, word_occurrence: 0, word_idx: 15}
+  old_tokens: [دُرِّىٌّ]
+  new_tokens: [دُرِّىٓءٌ]
+  provenance: {source: 'QD1:s024_a035_farsh_028', confidence: medium, origin: tier_b, rule: farsh_24_35_028, qd1_id: s024_a035_farsh_028, nashr_ref: النشر ٢/٣٣٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 24, ayah: 35, word_key: يوقد, word_occurrence: 0, word_idx: 16}
+  old_tokens: [يُوقَدُ]
+  new_tokens: [تُوقَدُ]
+  provenance: {source: 'QD1:s024_a035_farsh_029', confidence: medium, origin: tier_b, rule: farsh_24_35_029, qd1_id: s024_a035_farsh_029, nashr_ref: النشر ٢/٣٣٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 24, ayah: 45, word_key: خلق, word_occurrence: 0, word_idx: 1}
+  old_tokens: [خَلَقَ, كُلَّ, دَآبَّةٍ]
+  new_tokens: [خَٰلِقُ, كُلِّ, دَآبَّةٍ]
+  provenance: {source: 'QD1:s024_a045_farsh_036', confidence: medium, origin: tier_b, rule: farsh_24_45_036, qd1_id: s024_a045_farsh_036, nashr_ref: النشر ٢/٢٩٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 24, ayah: 52, word_key: ويتقه, word_occurrence: 0, word_idx: 6}
+  old_tokens: [وَيَتَّقْهِ]
+  new_tokens: [وَيَتَّقِهْ]
+  provenance:
+    source: Q2 24:52
+    confidence: high
+    origin: curated
+    rule: ha_kinaya_24_52
+    applies_to: [ibn_wardan, khallad]
+- locator: {sura: 24, ayah: 57, word_key: تحسبن, word_occurrence: 0, word_idx: 1}
+  old_tokens: [تَحْسَبَنَّ]
+  new_tokens: [يَحْسَبَنَّ]
+  provenance: {source: 'QD1:s024_a057_farsh_044', confidence: medium, origin: tier_b, rule: farsh_24_57_044, qd1_id: s024_a057_farsh_044, nashr_ref: النشر ٢/٢٧٧، ٢/٢٣٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 24, ayah: 58, word_key: ثلاث, word_occurrence: 1, word_idx: 27}
+  old_tokens: [ثَلَٰثُ]
+  new_tokens: [ثَلَٰثَ]
+  provenance: {source: 'QD1:s024_a058_farsh_045', confidence: medium, origin: tier_b, rule: farsh_24_58_045, qd1_id: s024_a058_farsh_045, nashr_ref: النشر ٢/٣٣٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 24, ayah: 61, word_key: امهاتكم, word_occurrence: 0, word_idx: 24}
+  old_tokens: [أُمَّهَٰتِكُمْ]
+  new_tokens: [إِمِّهَٰتِكُمْ]
+  provenance: {source: 'QD1:s024_a061_farsh_049', confidence: medium, origin: tier_b, rule: farsh_24_61_049, qd1_id: s024_a061_farsh_049, nashr_ref: النشر ٢/٢٤٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 25, ayah: 8, word_key: ياكل, word_occurrence: 0, word_idx: 8}
+  old_tokens: [يَأْكُلُ]
+  new_tokens: [نَأْكُلُ]
+  provenance: {source: 'QD1:s025_a008_farsh_002', confidence: medium, origin: tier_b, rule: farsh_25_8_002, qd1_id: s025_a008_farsh_002, nashr_ref: النشر ٢/٣٣٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 25, ayah: 17, word_key: يحشرهم, word_occurrence: 0, word_idx: 1}
+  old_tokens: [يَحْشُرُهُمْ]
+  new_tokens: [نَحْشُرُهُمْ]
+  provenance: {source: 'QD1:s025_a017_farsh_006', confidence: medium, origin: tier_b, rule: farsh_25_17_006, qd1_id: s025_a017_farsh_006, nashr_ref: النشر ٢/٣٣٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 25, ayah: 19, word_key: تستطيعون, word_occurrence: 0, word_idx: 5}
+  old_tokens: [تَسْتَطِيعُونَ]
+  new_tokens: [يَسْتَطِيعُونَ]
+  provenance: {source: 'QD1:s025_a019_farsh_010', confidence: medium, origin: tier_b, rule: farsh_25_19_010, qd1_id: s025_a019_farsh_010, nashr_ref: النشر ٢/٣٣٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 25, ayah: 25, word_key: ونزل, word_occurrence: 0, word_idx: 4}
+  old_tokens: [وَنُزِّلَ, ٱلْمَلَٰٓئِكَةُ]
+  new_tokens: [وَنُزِّلَ, ٱلْمَلَٰٓئِكَةُ]
+  provenance: {source: 'QD1:s025_a025_farsh_012', confidence: medium, origin: tier_b, rule: farsh_25_25_012, qd1_id: s025_a025_farsh_012, nashr_ref: النشر ٢/٣٣٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 25, ayah: 41, word_key: هزوا, word_occurrence: 0, word_idx: 5}
+  old_tokens: [هُزُوًا]
+  new_tokens: [هُزْءًا]
+  provenance: {source: 'QD1:s025_a041_farsh_014', confidence: medium, origin: tier_b, rule: farsh_25_41_014, qd1_id: s025_a041_farsh_014, nashr_ref: النشر ٢/٢١٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 25, ayah: 48, word_key: الرياح, word_occurrence: 0, word_idx: 3}
+  old_tokens: [ٱلرِّيَٰحَ]
+  new_tokens: [الرِّيَاح]
+  provenance: {source: 'QD1:s025_a048_farsh_018', confidence: medium, origin: tier_b, rule: farsh_25_48_018, qd1_id: s025_a048_farsh_018, nashr_ref: النشر ٢/٢٢٣–٢٢٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 25, ayah: 48, word_key: بشرا, word_occurrence: 0, word_idx: 4}
+  old_tokens: [بُشْرًا]
+  new_tokens: [نَشْرًا]
+  provenance: {source: 'QD1:s025_a048_farsh_019', confidence: medium, origin: tier_b, rule: farsh_25_48_019, qd1_id: s025_a048_farsh_019, nashr_ref: النشر ٢/٢٦٩–٢٧٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 25, ayah: 50, word_key: ليذكرو, word_occurrence: 0, word_idx: 3}
+  old_tokens: [لِيَذَّكَّرُوا۟]
+  new_tokens: [لِيَذْكُرُوا۟]
+  provenance: {source: 'QD1:s025_a050_farsh_021', confidence: medium, origin: tier_b, rule: farsh_25_50_021, qd1_id: s025_a050_farsh_021, nashr_ref: النشر ٢/٣٠٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 25, ayah: 60, word_key: تامرنا, word_occurrence: 0, word_idx: 10}
+  old_tokens: [تَأْمُرُنَا]
+  new_tokens: [يَأْمُرُنَا]
+  provenance: {source: 'QD1:s025_a060_farsh_025', confidence: medium, origin: tier_b, rule: farsh_25_60_025, qd1_id: s025_a060_farsh_025, nashr_ref: النشر ٢/٣٣٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 25, ayah: 61, word_key: سراجا, word_occurrence: 0, word_idx: 8}
+  old_tokens: [سِرَٰجًا]
+  new_tokens: [سُرُجًا]
+  provenance: {source: 'QD1:s025_a061_farsh_026', confidence: medium, origin: tier_b, rule: farsh_25_61_026, qd1_id: s025_a061_farsh_026, nashr_ref: النشر ٢/٣٣٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 25, ayah: 62, word_key: يذكر, word_occurrence: 0, word_idx: 9}
+  old_tokens: [يَذَّكَّرَ]
+  new_tokens: [يَذْكُرَ]
+  provenance: {source: 'QD1:s025_a062_farsh_028', confidence: medium, origin: tier_b, rule: farsh_25_62_028, qd1_id: s025_a062_farsh_028, nashr_ref: النشر ٢/٣٣٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 25, ayah: 69, word_key: فيه, word_occurrence: 0, word_idx: 6}
+  old_tokens: [فِيهِۦ]
+  new_tokens: [فِيهِ]
+  provenance: {source: 'Q2 25:69; research C8', confidence: high, origin: curated, rule: ha_kinaya_25_69, applies_to: all}
+- locator: {sura: 25, ayah: 74, word_key: وذرياتنا, word_occurrence: 0, word_idx: 7}
+  old_tokens: [وَذُرِّيَّٰتِنَا]
+  new_tokens: [وَذُرِّيَّتِنَا]
+  provenance: {source: 'QD1:s025_a074_farsh_032', confidence: medium, origin: tier_b, rule: farsh_25_74_032, qd1_id: s025_a074_farsh_032, nashr_ref: النشر ٢/٣٣٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 25, ayah: 75, word_key: ويلقون, word_occurrence: 0, word_idx: 5}
+  old_tokens: [وَيُلَقَّوْنَ]
+  new_tokens: [وَيَلْقَوْنَ]
+  provenance: {source: 'QD1:s025_a075_farsh_033', confidence: medium, origin: tier_b, rule: farsh_25_75_033, qd1_id: s025_a075_farsh_033, nashr_ref: النشر ٢/٣٣٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 26, ayah: 45, word_key: تلقف, word_occurrence: 0, word_idx: 5}
+  old_tokens: [تَلْقَفُ]
+  new_tokens: [تَلَقَّفُ]
+  provenance: {source: 'QD1:s026_a045_farsh_007', confidence: medium, origin: tier_b, rule: farsh_26_45_007, qd1_id: s026_a045_farsh_007, nashr_ref: النشر ٢/٢٧١، ٢/٢٣٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 26, ayah: 187, word_key: كسفا, word_occurrence: 0, word_idx: 2}
+  old_tokens: [كِسَفًا]
+  new_tokens: [كِسْفًا]
+  provenance: {source: 'QD1:s026_a187_farsh_029', confidence: medium, origin: tier_b, rule: farsh_26_187_029, qd1_id: s026_a187_farsh_029, nashr_ref: النشر ٢/٣٠٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 26, ayah: 193, word_key: نزل, word_occurrence: 0, word_idx: 0}
+  old_tokens: [نَزَلَ, بِهِ, ٱلرُّوحُ, ٱلْأَمِينُ]
+  new_tokens: [نَزَّلَ, بِهِ, ٱلرُّوحَ, ٱلْأَمِينَ]
+  provenance: {source: 'QD1:s026_a193_farsh_031', confidence: medium, origin: tier_b, rule: farsh_26_193_031, qd1_id: s026_a193_farsh_031, nashr_ref: النشر ٢/٣٣٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 27, ayah: 22, word_key: فمكث, word_occurrence: 0, word_idx: 0}
+  old_tokens: [فَمَكَثَ]
+  new_tokens: [فَمَكُثَ]
+  provenance: {source: 'QD1:s027_a022_farsh_005', confidence: medium, origin: tier_b, rule: farsh_27_22_005, qd1_id: s027_a022_farsh_005, nashr_ref: النشر ٢/٣٣٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 27, ayah: 25, word_key: الا, word_occurrence: 0, word_idx: 0}
+  old_tokens: [أَلَّا, يَسْجُدُوا۟]
+  new_tokens: [أَلَّا, يَسْجُدُوا۟]
+  provenance: {source: 'QD1:s027_a025_farsh_007', confidence: medium, origin: tier_b, rule: farsh_27_25_007, qd1_id: s027_a025_farsh_007, nashr_ref: النشر ٢/٣٣٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 27, ayah: 36, word_key: اتمدونن, word_occurrence: 0, word_idx: 4}
+  old_tokens: [أَتُمِدُّونَنِ]
+  new_tokens: [أَتُمِدُّونَنِۦ]
+  provenance:
+    source: Q2 27:36; research §2.11 (proven yāʾ; Hamza/Ya'qub idghām)
+    confidence: high
+    origin: curated
+    rule: farsh_27_36_atumiddunani_ya
+    applies_to: [ibn_wardan, ibn_jammaz, khalaf_an_hamza, khallad, ruways, rawh]
+- locator: {sura: 27, ayah: 36, word_key: ءاتان, word_occurrence: 0, word_idx: 7}
+  old_tokens: [ءَاتَىٰنِۦَ]
+  new_tokens: [ءَاتَىٰنِ]
+  provenance:
+    source: Q2 27:36
+    confidence: medium
+    origin: curated
+    rule: farsh_27_36_atani
+    applies_to: [hisham, ibn_dhakwan, khalaf_an_hamza, khallad, abu_al_harith, duri_kisai, ishaq, idris]
+- locator: {sura: 27, ayah: 45, word_key: ان, word_occurrence: 0, word_idx: 6}
+  old_tokens: [أَنِ, ٱعْبُدُوا۟]
+  new_tokens: [أَنِ]
+  provenance: {source: 'QD1:s027_a045_farsh_015', confidence: medium, origin: tier_b, rule: farsh_27_45_015, qd1_id: s027_a045_farsh_015, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 27, ayah: 59, word_key: يشركون, word_occurrence: 0, word_idx: 11}
+  old_tokens: [يُشْرِكُونَ]
+  new_tokens: [تُشْرِكُونَ]
+  provenance: {source: 'QD1:s027_a059_farsh_022', confidence: medium, origin: tier_b, rule: farsh_27_59_022, qd1_id: s027_a059_farsh_022, nashr_ref: النشر ٢/٣٣٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 27, ayah: 63, word_key: الرياح, word_occurrence: 0, word_idx: 8}
+  old_tokens: [ٱلرِّيَٰحَ]
+  new_tokens: [الرِّيح]
+  provenance: {source: 'QD1:s027_a063_farsh_024', confidence: medium, origin: tier_b, rule: farsh_27_63_024, qd1_id: s027_a063_farsh_024, nashr_ref: النشر ٢/٢٢٣–٢٢٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 27, ayah: 63, word_key: بشرا, word_occurrence: 0, word_idx: 9}
+  old_tokens: [بُشْرًا]
+  new_tokens: [نَشْرًا]
+  provenance: {source: 'QD1:s027_a063_farsh_025', confidence: medium, origin: tier_b, rule: farsh_27_63_025, qd1_id: s027_a063_farsh_025, nashr_ref: النشر ٢/٢٦٩–٢٧٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 27, ayah: 80, word_key: تسمع, word_occurrence: 1, word_idx: 5}
+  old_tokens: [تُسْمِعُ, ٱلصُّمَّ]
+  new_tokens: [تُسْمِعُ, ٱلصُّمَّ]
+  provenance: {source: 'QD1:s027_a080_farsh_029', confidence: medium, origin: tier_b, rule: farsh_27_80_029, qd1_id: s027_a080_farsh_029, nashr_ref: النشر ٢/٣٣٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 27, ayah: 81, word_key: بهادي, word_occurrence: 0, word_idx: 2}
+  old_tokens: [بِهَٰدِى, ٱلْعُمْىِ]
+  new_tokens: [تَهْدِى, ٱلْعُمْىَ]
+  provenance: {source: 'QD1:s027_a081_farsh_030', confidence: medium, origin: tier_b, rule: farsh_27_81_030, qd1_id: s027_a081_farsh_030, nashr_ref: النشر ٢/٣٣٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 27, ayah: 93, word_key: تعملون, word_occurrence: 0, word_idx: 10}
+  old_tokens: [تَعْمَلُونَ]
+  new_tokens: [يَعْمَلُونَ]
+  provenance: {source: 'QD1:s027_a093_farsh_038', confidence: medium, origin: tier_b, rule: farsh_27_93_038, qd1_id: s027_a093_farsh_038, nashr_ref: النشر ٢/٢٦٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 28, ayah: 6, word_key: ونري, word_occurrence: 0, word_idx: 4}
+  old_tokens: [وَنُرِىَ, فِرْعَوْنَ, وَهَٰمَٰنَ, وَجُنُودَهُمَا]
+  new_tokens: [وَيَرَى, فِرْعَوْنُ, وَهَٰمَٰنُ, وَجُنُودُهُمَا]
+  provenance: {source: 'QD1:s028_a006_farsh_001', confidence: medium, origin: tier_b, rule: farsh_28_6_001, qd1_id: s028_a006_farsh_001, nashr_ref: النشر ٢/٣٤١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 28, ayah: 8, word_key: وحزنا, word_occurrence: 0, word_idx: 6}
+  old_tokens: [وَحَزَنًا]
+  new_tokens: [وَحُزْنًا]
+  provenance: {source: 'QD1:s028_a008_farsh_002', confidence: medium, origin: tier_b, rule: farsh_28_8_002, qd1_id: s028_a008_farsh_002, nashr_ref: النشر ٢/٣٤١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 28, ayah: 29, word_key: جذوة, word_occurrence: 0, word_idx: 22}
+  old_tokens: [جَذْوَةٍ]
+  new_tokens: [جُذْوَةٍ]
+  provenance: {source: 'QD1:s028_a029_farsh_007', confidence: medium, origin: tier_b, rule: farsh_28_29_007, qd1_id: s028_a029_farsh_007, nashr_ref: النشر ٢/٣٤١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 28, ayah: 32, word_key: الرهب, word_occurrence: 0, word_idx: 13}
+  old_tokens: [ٱلرَّهْبِ]
+  new_tokens: [ٱلرُّهْبِ]
+  provenance: {source: 'QD1:s028_a032_farsh_008', confidence: medium, origin: tier_b, rule: farsh_28_32_008, qd1_id: s028_a032_farsh_008, nashr_ref: النشر ٢/٣٤١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 28, ayah: 34, word_key: يصدقني, word_occurrence: 0, word_idx: 9}
+  old_tokens: [يُصَدِّقُنِىٓ]
+  new_tokens: [يُصَدِّقُنِىٓ]
+  provenance: {source: 'QD1:s028_a034_farsh_010', confidence: medium, origin: tier_b, rule: farsh_28_34_010, qd1_id: s028_a034_farsh_010, nashr_ref: النشر ٢/٣٤١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 28, ayah: 37, word_key: تكون, word_occurrence: 0, word_idx: 10}
+  old_tokens: [تَكُونُ]
+  new_tokens: [يَكُونُ]
+  provenance: {source: 'QD1:s028_a037_farsh_012', confidence: medium, origin: tier_b, rule: farsh_28_37_012, qd1_id: s028_a037_farsh_012, nashr_ref: النشر ٢/٢٦٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 28, ayah: 39, word_key: يرجعون, word_occurrence: 0, word_idx: 11}
+  old_tokens: [يُرْجَعُونَ]
+  new_tokens: [يَرْجِعُونَ]
+  provenance: {source: 'QD1:s028_a039_farsh_013', confidence: medium, origin: tier_b, rule: farsh_28_39_013, qd1_id: s028_a039_farsh_013, nashr_ref: النشر ٢/٢٠٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 28, ayah: 61, word_key: هو, word_occurrence: 0, word_idx: 12}
+  old_tokens: [هُوَ]
+  new_tokens: [ثُمَّ, هُوَ]
+  provenance: {source: 'QD1:s028_a061_farsh_020', confidence: medium, origin: tier_b, rule: farsh_28_61_020, qd1_id: s028_a061_farsh_020, nashr_ref: النشر ٢/٢٠٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 28, ayah: 82, word_key: لخسف, word_occurrence: 0, word_idx: 20}
+  old_tokens: [لَخَسَفَ]
+  new_tokens: [لَخُسِفَ]
+  provenance: {source: 'QD1:s028_a082_farsh_024', confidence: medium, origin: tier_b, rule: farsh_28_82_024, qd1_id: s028_a082_farsh_024, nashr_ref: النشر ٢/٣٤٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 29, ayah: 19, word_key: يرو, word_occurrence: 0, word_idx: 1}
+  old_tokens: [يَرَوْا۟]
+  new_tokens: [تَرَوْا۟]
+  provenance: {source: 'QD1:s029_a019_farsh_003', confidence: medium, origin: tier_b, rule: farsh_29_19_003, qd1_id: s029_a019_farsh_003, nashr_ref: النشر ٢/٣٤٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 29, ayah: 25, word_key: مودة, word_occurrence: 0, word_idx: 7}
+  old_tokens: [مَّوَدَّةَ, بَيْنِكُمْ]
+  new_tokens: [مَّوَدَّةَ, بَيْنِكُمْ]
+  provenance: {source: 'QD1:s029_a025_farsh_005', confidence: medium, origin: tier_b, rule: farsh_29_25_005, qd1_id: s029_a025_farsh_005, nashr_ref: النشر ٢/٣٤٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 29, ayah: 33, word_key: منجوك, word_occurrence: 0, word_idx: 16}
+  old_tokens: [مُنَجُّوكَ]
+  new_tokens: [مُنجُوكَ]
+  provenance: {source: 'QD1:s029_a033_farsh_011', confidence: medium, origin: tier_b, rule: farsh_29_33_011, qd1_id: s029_a033_farsh_011, nashr_ref: النشر ٢/٢٥٩ (سقط «الكسائي» من المطبوع، أُثبت من البدور الزاهرة), source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 29, ayah: 42, word_key: يدعون, word_occurrence: 0, word_idx: 4}
+  old_tokens: [يَدْعُونَ]
+  new_tokens: [تَدْعُونَ]
+  provenance: {source: 'QD1:s029_a042_farsh_015', confidence: medium, origin: tier_b, rule: farsh_29_42_015, qd1_id: s029_a042_farsh_015, nashr_ref: النشر ٢/٣٤٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 29, ayah: 50, word_key: ءايات, word_occurrence: 0, word_idx: 4}
+  old_tokens: [ءَايَٰتٌ]
+  new_tokens: [ءَايَةٌ]
+  provenance: {source: 'QD1:s029_a050_farsh_017', confidence: medium, origin: tier_b, rule: farsh_29_50_017, qd1_id: s029_a050_farsh_017, nashr_ref: النشر ٢/٣٤٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 29, ayah: 58, word_key: لنبوينهم, word_occurrence: 0, word_idx: 4}
+  old_tokens: [لَنُبَوِّئَنَّهُم]
+  new_tokens: [لَنُثْوِيَنَّهُم]
+  provenance: {source: 'QD1:s029_a058_farsh_020', confidence: medium, origin: tier_b, rule: farsh_29_58_020, qd1_id: s029_a058_farsh_020, nashr_ref: النشر ٢/٣٤٣–٣٤٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 29, ayah: 66, word_key: وليتمتعو, word_occurrence: 0, word_idx: 3}
+  old_tokens: [وَلِيَتَمَتَّعُوا۟]
+  new_tokens: [وَلْيَتَمَتَّعُوا۟]
+  provenance: {source: 'QD1:s029_a066_farsh_024', confidence: medium, origin: tier_b, rule: farsh_29_66_024, qd1_id: s029_a066_farsh_024, nashr_ref: النشر ٢/٣٤٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 30, ayah: 19, word_key: تخرجون, word_occurrence: 0, word_idx: 13}
+  old_tokens: [تُخْرَجُونَ]
+  new_tokens: [تَخْرُجُونَ]
+  provenance: {source: 'QD1:s030_a019_farsh_007', confidence: medium, origin: tier_b, rule: farsh_30_19_007, qd1_id: s030_a019_farsh_007, nashr_ref: النشر ٢/٢٦٧–٢٦٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 30, ayah: 22, word_key: للعالمين, word_occurrence: 0, word_idx: 12}
+  old_tokens: [لِّلْعَٰلِمِينَ]
+  new_tokens: [لِّلْعَٰلَمِينَ]
+  provenance: {source: 'QD1:s030_a022_farsh_008', confidence: medium, origin: tier_b, rule: farsh_30_22_008, qd1_id: s030_a022_farsh_008, nashr_ref: النشر ٢/٣٤٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 30, ayah: 32, word_key: فرقو, word_occurrence: 0, word_idx: 2}
+  old_tokens: [فَرَّقُوا۟]
+  new_tokens: [فَٰرَقُوا۟]
+  provenance: {source: 'QD1:s030_a032_farsh_013', confidence: medium, origin: tier_b, rule: farsh_30_32_013, qd1_id: s030_a032_farsh_013, nashr_ref: النشر ٢/٢٦٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 30, ayah: 40, word_key: يشركون, word_occurrence: 0, word_idx: 21}
+  old_tokens: [يُشْرِكُونَ]
+  new_tokens: [تُشْرِكُونَ]
+  provenance: {source: 'QD1:s030_a040_farsh_018', confidence: medium, origin: tier_b, rule: farsh_30_40_018, qd1_id: s030_a040_farsh_018, nashr_ref: النشر ٢/٢٨٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 30, ayah: 48, word_key: الرياح, word_occurrence: 0, word_idx: 3}
+  old_tokens: [ٱلرِّيَٰحَ]
+  new_tokens: [الرِّيح]
+  provenance: {source: 'QD1:s030_a048_farsh_020', confidence: medium, origin: tier_b, rule: farsh_30_48_020, qd1_id: s030_a048_farsh_020, nashr_ref: النشر ٢/٢٢٣–٢٢٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 30, ayah: 52, word_key: تسمع, word_occurrence: 1, word_idx: 5}
+  old_tokens: [تُسْمِعُ, ٱلصُّمَّ]
+  new_tokens: [تُسْمِعُ, ٱلصُّمَّ]
+  provenance: {source: 'QD1:s030_a052_farsh_025', confidence: medium, origin: tier_b, rule: farsh_30_52_025, qd1_id: s030_a052_farsh_025, nashr_ref: النشر ٢/٣٣٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 30, ayah: 53, word_key: بهاد, word_occurrence: 0, word_idx: 2}
+  old_tokens: [بِهَٰدِ, ٱلْعُمْىِ]
+  new_tokens: [تَهْدِى, ٱلْعُمْىَ]
+  provenance: {source: 'QD1:s030_a053_farsh_026', confidence: medium, origin: tier_b, rule: farsh_30_53_026, qd1_id: s030_a053_farsh_026, nashr_ref: النشر ٢/٣٣٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 31, ayah: 3, word_key: ورحمة, word_occurrence: 0, word_idx: 1}
+  old_tokens: [وَرَحْمَةً]
+  new_tokens: [وَرَحْمَةٌ]
+  provenance: {source: 'QD1:s031_a003_farsh_001', confidence: medium, origin: tier_b, rule: farsh_31_3_001, qd1_id: s031_a003_farsh_001, nashr_ref: النشر ٢/٣٤٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 31, ayah: 6, word_key: هزوا, word_occurrence: 0, word_idx: 13}
+  old_tokens: [هُزُوًا]
+  new_tokens: [هُزْءًا]
+  provenance: {source: 'QD1:s031_a006_farsh_004', confidence: medium, origin: tier_b, rule: farsh_31_6_004, qd1_id: s031_a006_farsh_004, nashr_ref: النشر ٢/٢١٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 31, ayah: 12, word_key: ان, word_occurrence: 0, word_idx: 4}
+  old_tokens: [أَنِ, ٱشْكُرْ]
+  new_tokens: [أَنِ]
+  provenance: {source: 'QD1:s031_a012_farsh_007', confidence: medium, origin: tier_b, rule: farsh_31_12_007, qd1_id: s031_a012_farsh_007, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 31, ayah: 13, word_key: يابنا, word_occurrence: 0, word_idx: 6}
+  old_tokens: [يَٰبُنَىَّ]
+  new_tokens: [يَٰبُنَىِّ]
+  provenance: {source: 'QD1:s031_a013_farsh_009', confidence: medium, origin: tier_b, rule: farsh_31_13_009, qd1_id: s031_a013_farsh_009, nashr_ref: النشر ٢/٢٨٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 31, ayah: 14, word_key: ان, word_occurrence: 0, word_idx: 11}
+  old_tokens: [أَنِ, ٱشْكُرْ]
+  new_tokens: [أَنِ]
+  provenance: {source: 'QD1:s031_a014_farsh_010', confidence: medium, origin: tier_b, rule: farsh_31_14_010, qd1_id: s031_a014_farsh_010, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 31, ayah: 16, word_key: يابنا, word_occurrence: 0, word_idx: 0}
+  old_tokens: [يَٰبُنَىَّ]
+  new_tokens: [يَٰبُنَىِّ]
+  provenance: {source: 'QD1:s031_a016_farsh_011', confidence: medium, origin: tier_b, rule: farsh_31_16_011, qd1_id: s031_a016_farsh_011, nashr_ref: النشر ٢/٢٨٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 31, ayah: 17, word_key: يابنا, word_occurrence: 0, word_idx: 0}
+  old_tokens: [يَٰبُنَىَّ]
+  new_tokens: [يَٰبُنَىِّ]
+  provenance: {source: 'QD1:s031_a017_farsh_013', confidence: medium, origin: tier_b, rule: farsh_31_17_013, qd1_id: s031_a017_farsh_013, nashr_ref: النشر ٢/٢٨٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 31, ayah: 18, word_key: تصعر, word_occurrence: 0, word_idx: 1}
+  old_tokens: [تُصَعِّرْ]
+  new_tokens: [تُصَٰعِرْ]
+  provenance: {source: 'QD1:s031_a018_farsh_014', confidence: medium, origin: tier_b, rule: farsh_31_18_014, qd1_id: s031_a018_farsh_014, nashr_ref: النشر ٢/٣٤٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 31, ayah: 20, word_key: نعمه, word_occurrence: 0, word_idx: 14}
+  old_tokens: [نِعَمَهُۥ]
+  new_tokens: [نِعْمَةً]
+  provenance: {source: 'QD1:s031_a020_farsh_015', confidence: medium, origin: tier_b, rule: farsh_31_20_015, qd1_id: s031_a020_farsh_015, nashr_ref: النشر ٢/٣٤٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 32, ayah: 17, word_key: اخفي, word_occurrence: 0, word_idx: 4}
+  old_tokens: [أُخْفِىَ]
+  new_tokens: [أُخْفِى]
+  provenance: {source: 'QD1:s032_a017_farsh_003', confidence: medium, origin: tier_b, rule: farsh_32_17_003, qd1_id: s032_a017_farsh_003, nashr_ref: النشر ٢/٣٤٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 32, ayah: 24, word_key: لما, word_occurrence: 0, word_idx: 5}
+  old_tokens: [لَمَّا]
+  new_tokens: [لِمَا]
+  provenance: {source: 'QD1:s032_a024_farsh_005', confidence: medium, origin: tier_b, rule: farsh_32_24_005, qd1_id: s032_a024_farsh_005, nashr_ref: النشر ٢/٣٤٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 33, ayah: 4, word_key: تظاهرون, word_occurrence: 0, word_idx: 12}
+  old_tokens: [تُظَٰهِرُونَ]
+  new_tokens: [تَظَٰهَرُونَ]
+  provenance: {source: 'QD1:s033_a004_farsh_002', confidence: medium, origin: tier_b, rule: farsh_33_4_002, qd1_id: s033_a004_farsh_002, nashr_ref: النشر ٢/٣٤٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 33, ayah: 33, word_key: وقرن, word_occurrence: 0, word_idx: 0}
+  old_tokens: [وَقَرْنَ]
+  new_tokens: [وَقِرْنَ]
+  provenance: {source: 'QD1:s033_a033_farsh_017', confidence: medium, origin: tier_b, rule: farsh_33_33_017, qd1_id: s033_a033_farsh_017, nashr_ref: النشر ٢/٣٤٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 33, ayah: 40, word_key: وخاتم, word_occurrence: 0, word_idx: 10}
+  old_tokens: [وَخَاتَمَ]
+  new_tokens: [وَخَاتِمَ]
+  provenance: {source: 'QD1:s033_a040_farsh_022', confidence: medium, origin: tier_b, rule: farsh_33_40_022, qd1_id: s033_a040_farsh_022, nashr_ref: النشر ٢/٣٤٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 33, ayah: 49, word_key: تمسوهن, word_occurrence: 0, word_idx: 11}
+  old_tokens: [تَمَسُّوهُنَّ]
+  new_tokens: [تُمَاسُّوهُنَّ]
+  provenance: {source: 'QD1:s033_a049_farsh_023', confidence: medium, origin: tier_b, rule: farsh_33_49_023, qd1_id: s033_a049_farsh_023, nashr_ref: النشر ٢/٢٢٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 33, ayah: 53, word_key: بيوت, word_occurrence: 0, word_idx: 5}
+  old_tokens: [بُيُوتَ]
+  new_tokens: [بِيُوتَ]
+  provenance:
+    source: Q2 33:53
+    confidence: high
+    origin: curated
+    rule: farsh_33_53_buyut
+    applies_to: [hisham, ibn_dhakwan, khalaf_an_hamza, khallad, abu_al_harith, duri_kisai, ishaq, idris]
+- locator: {sura: 33, ayah: 68, word_key: كبيرا, word_occurrence: 0, word_idx: 7}
+  old_tokens: [كَبِيرًا]
+  new_tokens: [كَثِيرًا]
+  provenance: {source: 'QD1:s033_a068_farsh_030', confidence: medium, origin: tier_b, rule: farsh_33_68_030, qd1_id: s033_a068_farsh_030, nashr_ref: النشر ٢/٣٤٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 34, ayah: 3, word_key: عالم, word_occurrence: 0, word_idx: 10}
+  old_tokens: [عَٰلِمِ]
+  new_tokens: [عَلَّٰمِ]
+  provenance: {source: 'QD1:s034_a003_farsh_003', confidence: medium, origin: tier_b, rule: farsh_34_3_003, qd1_id: s034_a003_farsh_003, nashr_ref: النشر ٢/٣٤٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 34, ayah: 5, word_key: اليم, word_occurrence: 0, word_idx: 10}
+  old_tokens: [أَلِيمٌ]
+  new_tokens: [أَلِيمٍ]
+  provenance: {source: 'QD1:s034_a005_farsh_006', confidence: medium, origin: tier_b, rule: farsh_34_5_006, qd1_id: s034_a005_farsh_006, nashr_ref: النشر ٢/٣٤٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 34, ayah: 9, word_key: كسفا, word_occurrence: 0, word_idx: 19}
+  old_tokens: [كِسَفًا]
+  new_tokens: [كِسْفًا]
+  provenance: {source: 'QD1:s034_a009_farsh_011', confidence: medium, origin: tier_b, rule: farsh_34_9_011, qd1_id: s034_a009_farsh_011, nashr_ref: النشر ٢/٣٠٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 34, ayah: 12, word_key: الريح, word_occurrence: 0, word_idx: 1}
+  old_tokens: [ٱلرِّيحَ]
+  new_tokens: [الرِّيح]
+  provenance: {source: 'QD1:s034_a012_farsh_012', confidence: medium, origin: tier_b, rule: farsh_34_12_012, qd1_id: s034_a012_farsh_012, nashr_ref: النشر ٢/٢٢٣–٢٢٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 34, ayah: 17, word_key: نجازي, word_occurrence: 0, word_idx: 5}
+  old_tokens: [نُجَٰزِىٓ, إِلَّا, ٱلْكَفُورَ]
+  new_tokens: [نُجَٰزِىٓ, إِلَّا, ٱلْكَفُورَ]
+  provenance: {source: 'QD1:s034_a017_farsh_018', confidence: medium, origin: tier_b, rule: farsh_34_17_018, qd1_id: s034_a017_farsh_018, nashr_ref: النشر ٢/٣٥٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 34, ayah: 19, word_key: ربنا, word_occurrence: 0, word_idx: 1}
+  old_tokens: [رَبَّنَا, بَٰعِدْ]
+  new_tokens: [رَبَّنَا, بَٰعِدْ]
+  provenance: {source: 'QD1:s034_a019_farsh_019', confidence: medium, origin: tier_b, rule: farsh_34_19_019, qd1_id: s034_a019_farsh_019, nashr_ref: النشر ٢/٣٥٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 34, ayah: 22, word_key: قل, word_occurrence: 0, word_idx: 0}
+  old_tokens: [قُلِ, ٱدْعُوا۟]
+  new_tokens: [قُلِ]
+  provenance: {source: 'QD1:s034_a022_farsh_021', confidence: medium, origin: tier_b, rule: farsh_34_22_021, qd1_id: s034_a022_farsh_021, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 34, ayah: 23, word_key: اذن, word_occurrence: 0, word_idx: 6}
+  old_tokens: [أَذِنَ]
+  new_tokens: [أُذِنَ]
+  provenance: {source: 'QD1:s034_a023_farsh_022', confidence: medium, origin: tier_b, rule: farsh_34_23_022, qd1_id: s034_a023_farsh_022, nashr_ref: النشر ٢/٣٥٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 34, ayah: 37, word_key: جزاء, word_occurrence: 0, word_idx: 15}
+  old_tokens: [جَزَآءُ, ٱلضِّعْفِ]
+  new_tokens: [جَزَآءُ, ٱلضِّعْفِ]
+  provenance: {source: 'QD1:s034_a037_farsh_026', confidence: medium, origin: tier_b, rule: farsh_34_37_026, qd1_id: s034_a037_farsh_026, nashr_ref: النشر ٢/٣٥١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 34, ayah: 37, word_key: الغرفات, word_occurrence: 0, word_idx: 21}
+  old_tokens: [ٱلْغُرُفَٰتِ]
+  new_tokens: [ٱلْغُرْفَةِ]
+  provenance: {source: 'QD1:s034_a037_farsh_027', confidence: medium, origin: tier_b, rule: farsh_34_37_027, qd1_id: s034_a037_farsh_027, nashr_ref: النشر ٢/٣٥١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 34, ayah: 52, word_key: التناوش, word_occurrence: 0, word_idx: 5}
+  old_tokens: [ٱلتَّنَاوُشُ]
+  new_tokens: [ٱلتَّنَآؤُشُ]
+  provenance: {source: 'QD1:s034_a052_farsh_036', confidence: medium, origin: tier_b, rule: farsh_34_52_036, qd1_id: s034_a052_farsh_036, nashr_ref: النشر ٢/٣٥١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 35, ayah: 3, word_key: غير, word_occurrence: 0, word_idx: 9}
+  old_tokens: [غَيْرُ]
+  new_tokens: [غَيْرِ]
+  provenance: {source: 'QD1:s035_a003_farsh_002', confidence: medium, origin: tier_b, rule: farsh_35_3_002, qd1_id: s035_a003_farsh_002, nashr_ref: النشر ٢/٣٥١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 35, ayah: 4, word_key: ترجع, word_occurrence: 0, word_idx: 9}
+  old_tokens: [تُرْجَعُ]
+  new_tokens: [تَرْجِعُ]
+  provenance: {source: 'QD1:s035_a004_farsh_003', confidence: medium, origin: tier_b, rule: farsh_35_4_003, qd1_id: s035_a004_farsh_003, nashr_ref: النشر ٢/٢٠٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 35, ayah: 9, word_key: الرياح, word_occurrence: 0, word_idx: 3}
+  old_tokens: [ٱلرِّيَٰحَ]
+  new_tokens: [الرِّيح]
+  provenance: {source: 'QD1:s035_a009_farsh_005', confidence: medium, origin: tier_b, rule: farsh_35_9_005, qd1_id: s035_a009_farsh_005, nashr_ref: النشر ٢/٢٢٣–٢٢٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 35, ayah: 33, word_key: ولولوا, word_occurrence: 0, word_idx: 9}
+  old_tokens: [وَلُؤْلُؤًا]
+  new_tokens: [وَلُؤْلُؤٍ]
+  provenance: {source: 'QD1:s035_a033_farsh_010', confidence: medium, origin: tier_b, rule: farsh_35_33_010, qd1_id: s035_a033_farsh_010, nashr_ref: النشر ٢/٣٢٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 35, ayah: 36, word_key: نجزي, word_occurrence: 0, word_idx: 15}
+  old_tokens: [نَجْزِى, كُلَّ]
+  new_tokens: [نَجْزِى, كُلَّ]
+  provenance: {source: 'QD1:s035_a036_farsh_011', confidence: medium, origin: tier_b, rule: farsh_35_36_011, qd1_id: s035_a036_farsh_011, nashr_ref: النشر ٢/٣٥٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 35, ayah: 43, word_key: السيي, word_occurrence: 0, word_idx: 4}
+  old_tokens: [ٱلسَّيِّئِ]
+  new_tokens: [ٱلسَّيِّئْ]
+  provenance: {source: 'QD1:s035_a043_farsh_013', confidence: medium, origin: tier_b, rule: farsh_35_43_013, qd1_id: s035_a043_farsh_013, nashr_ref: النشر ٢/٣٥٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 36, ayah: 35, word_key: عملته, word_occurrence: 0, word_idx: 4}
+  old_tokens: [عَمِلَتْهُ]
+  new_tokens: [عَمِلَتْ]
+  provenance: {source: 'QD1:s036_a035_farsh_016', confidence: medium, origin: tier_b, rule: farsh_36_35_016, qd1_id: s036_a035_farsh_016, nashr_ref: النشر ٢/٣٥٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 36, ayah: 49, word_key: يخصمون, word_occurrence: 0, word_idx: 7}
+  old_tokens: [يَخِصِّمُونَ]
+  new_tokens: [يَخْصِمُونَ]
+  provenance: {source: 'QD1:s036_a049_farsh_021', confidence: medium, origin: tier_b, rule: farsh_36_49_021, qd1_id: s036_a049_farsh_021, nashr_ref: النشر ٢/٣٥٣–٣٥٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 36, ayah: 56, word_key: ظلال, word_occurrence: 0, word_idx: 3}
+  old_tokens: [ظِلَٰلٍ]
+  new_tokens: [ظُلَلٍ]
+  provenance: {source: 'QD1:s036_a056_farsh_025', confidence: medium, origin: tier_b, rule: farsh_36_56_025, qd1_id: s036_a056_farsh_025, nashr_ref: النشر ٢/٣٥٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 36, ayah: 61, word_key: وان, word_occurrence: 0, word_idx: 0}
+  old_tokens: [وَأَنِ, ٱعْبُدُونِى]
+  new_tokens: [وَأَنِ]
+  provenance: {source: 'QD1:s036_a061_farsh_026', confidence: medium, origin: tier_b, rule: farsh_36_61_026, qd1_id: s036_a061_farsh_026, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 36, ayah: 62, word_key: جبلا, word_occurrence: 0, word_idx: 3}
+  old_tokens: [جِبِلًّا]
+  new_tokens: [جُبُلًا]
+  provenance: {source: 'QD1:s036_a062_farsh_028', confidence: medium, origin: tier_b, rule: farsh_36_62_028, qd1_id: s036_a062_farsh_028, nashr_ref: النشر ٢/٣٥٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 37, ayah: 12, word_key: عجبت, word_occurrence: 0, word_idx: 1}
+  old_tokens: [عَجِبْتَ]
+  new_tokens: [عَجِبْتُ]
+  provenance: {source: 'QD1:s037_a012_farsh_003', confidence: medium, origin: tier_b, rule: farsh_37_12_003, qd1_id: s037_a012_farsh_003, nashr_ref: النشر ٢/٣٥٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 37, ayah: 47, word_key: ينزفون, word_occurrence: 0, word_idx: 6}
+  old_tokens: [يُنزَفُونَ]
+  new_tokens: [يُنزِفُونَ]
+  provenance: {source: 'QD1:s037_a047_farsh_011', confidence: medium, origin: tier_b, rule: farsh_37_47_011, qd1_id: s037_a047_farsh_011, nashr_ref: النشر ٢/٣٥٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 37, ayah: 94, word_key: يزفون, word_occurrence: 0, word_idx: 2}
+  old_tokens: [يَزِفُّونَ]
+  new_tokens: [يُزِفُّونَ]
+  provenance: {source: 'QD1:s037_a094_farsh_015', confidence: medium, origin: tier_b, rule: farsh_37_94_015, qd1_id: s037_a094_farsh_015, nashr_ref: النشر ٢/٣٥٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 37, ayah: 102, word_key: يابنا, word_occurrence: 0, word_idx: 5}
+  old_tokens: [يَٰبُنَىَّ]
+  new_tokens: [يَٰبُنَىِّ]
+  provenance: {source: 'QD1:s037_a102_farsh_016', confidence: medium, origin: tier_b, rule: farsh_37_102_016, qd1_id: s037_a102_farsh_016, nashr_ref: النشر ٢/٢٨٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 37, ayah: 102, word_key: ترا, word_occurrence: 0, word_idx: 14}
+  old_tokens: [تَرَىٰ]
+  new_tokens: [تُرِى]
+  provenance: {source: 'QD1:s037_a102_farsh_017', confidence: medium, origin: tier_b, rule: farsh_37_102_017, qd1_id: s037_a102_farsh_017, nashr_ref: النشر ٢/٣٥٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 37, ayah: 126, word_key: الله, word_occurrence: 0, word_idx: 0}
+  old_tokens: [ٱللَّهَ, رَبَّكُمْ, وَرَبَّ]
+  new_tokens: [ٱللَّهَ, رَبَّكُمْ, وَرَبَّ]
+  provenance: {source: 'QD1:s037_a126_farsh_022', confidence: medium, origin: tier_b, rule: farsh_37_126_022, qd1_id: s037_a126_farsh_022, nashr_ref: النشر ٢/٣٦٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 37, ayah: 130, word_key: ال, word_occurrence: 0, word_idx: 2}
+  old_tokens: [إِلْ, يَاسِينَ]
+  new_tokens: [إِلْيَاسِينَ]
+  provenance: {source: 'QD1:s037_a130_farsh_024', confidence: medium, origin: tier_b, rule: farsh_37_130_024, qd1_id: s037_a130_farsh_024, nashr_ref: النشر ٢/٣٦٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 38, ayah: 6, word_key: ان, word_occurrence: 0, word_idx: 3}
+  old_tokens: [أَنِ, ٱمْشُوا۟]
+  new_tokens: [أَنِ]
+  provenance: {source: 'QD1:s038_a006_farsh_001', confidence: medium, origin: tier_b, rule: farsh_38_6_001, qd1_id: s038_a006_farsh_001, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 38, ayah: 15, word_key: فواق, word_occurrence: 0, word_idx: 9}
+  old_tokens: [فَوَاقٍ]
+  new_tokens: [فُوَاقٍ]
+  provenance: {source: 'QD1:s038_a015_farsh_003', confidence: medium, origin: tier_b, rule: farsh_38_15_003, qd1_id: s038_a015_farsh_003, nashr_ref: النشر ٢/٣٦١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 38, ayah: 36, word_key: الريح, word_occurrence: 0, word_idx: 2}
+  old_tokens: [ٱلرِّيحَ]
+  new_tokens: [الرِّيح]
+  provenance: {source: 'QD1:s038_a036_farsh_007', confidence: medium, origin: tier_b, rule: farsh_38_36_007, qd1_id: s038_a036_farsh_007, nashr_ref: النشر ٢/٢٢٣–٢٢٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 38, ayah: 48, word_key: واليسع, word_occurrence: 0, word_idx: 2}
+  old_tokens: [وَٱلْيَسَعَ]
+  new_tokens: [وَٱللَّيْسَعَ]
+  provenance: {source: 'QD1:s038_a048_farsh_012', confidence: medium, origin: tier_b, rule: farsh_38_48_012, qd1_id: s038_a048_farsh_012, nashr_ref: النشر ٢/٢٦٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 38, ayah: 63, word_key: اتخذناهم, word_occurrence: 0, word_idx: 0}
+  old_tokens: [أَتَّخَذْنَٰهُمْ]
+  new_tokens: [ٱتَّخَذْنَٰهُمْ]
+  provenance: {source: 'QD1:s038_a063_farsh_016', confidence: medium, origin: tier_b, rule: farsh_38_63_016, qd1_id: s038_a063_farsh_016, nashr_ref: النشر ٢/٣٦١–٣٦٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 38, ayah: 63, word_key: سخريا, word_occurrence: 0, word_idx: 1}
+  old_tokens: [سِخْرِيًّا]
+  new_tokens: [سُخْرِيًّا]
+  provenance: {source: 'QD1:s038_a063_farsh_017', confidence: medium, origin: tier_b, rule: farsh_38_63_017, qd1_id: s038_a063_farsh_017, nashr_ref: النشر ٢/٣٢٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 38, ayah: 84, word_key: فالحق, word_occurrence: 0, word_idx: 1}
+  old_tokens: [فَٱلْحَقُّ]
+  new_tokens: [فَٱلْحَقُّ]
+  provenance: {source: 'QD1:s038_a084_farsh_020', confidence: medium, origin: tier_b, rule: farsh_38_84_020, qd1_id: s038_a084_farsh_020, nashr_ref: النشر ٢/٣٦٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 39, ayah: 6, word_key: امهاتكم, word_occurrence: 0, word_idx: 17}
+  old_tokens: [أُمَّهَٰتِكُمْ]
+  new_tokens: [إِمِّهَٰتِكُمْ]
+  provenance: {source: 'QD1:s039_a006_farsh_001', confidence: medium, origin: tier_b, rule: farsh_39_6_001, qd1_id: s039_a006_farsh_001, nashr_ref: النشر ٢/٢٤٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 39, ayah: 9, word_key: امن, word_occurrence: 0, word_idx: 0}
+  old_tokens: [أَمَّنْ]
+  new_tokens: [أَمَنْ]
+  provenance: {source: 'QD1:s039_a009_farsh_003', confidence: medium, origin: tier_b, rule: farsh_39_9_003, qd1_id: s039_a009_farsh_003, nashr_ref: النشر ٢/٣٦٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 39, ayah: 36, word_key: عبده, word_occurrence: 0, word_idx: 3}
+  old_tokens: [عَبْدَهُۥ]
+  new_tokens: [عِبَادَهُۥ]
+  provenance: {source: 'QD1:s039_a036_farsh_008', confidence: medium, origin: tier_b, rule: farsh_39_36_008, qd1_id: s039_a036_farsh_008, nashr_ref: النشر ٢/٣٦٢–٣٦٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 39, ayah: 38, word_key: كاشفات, word_occurrence: 0, word_idx: 21}
+  old_tokens: [كَٰشِفَٰتُ, ضُرِّهِۦٓ]
+  new_tokens: [كَٰشِفَٰتُ, ضُرِّهِۦٓ]
+  provenance: {source: 'QD1:s039_a038_farsh_009', confidence: medium, origin: tier_b, rule: farsh_39_38_009, qd1_id: s039_a038_farsh_009, nashr_ref: النشر ٢/٣٦٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 39, ayah: 42, word_key: قضا, word_occurrence: 0, word_idx: 12}
+  old_tokens: [قَضَىٰ, عَلَيْهَا, ٱلْمَوْتَ]
+  new_tokens: [قُضِىَ, عَلَيْهَا, ٱلْمَوْتُ]
+  provenance: {source: 'QD1:s039_a042_farsh_012', confidence: medium, origin: tier_b, rule: farsh_39_42_012, qd1_id: s039_a042_farsh_012, nashr_ref: النشر ٢/٣٦٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 39, ayah: 61, word_key: بمفازتهم, word_occurrence: 0, word_idx: 4}
+  old_tokens: [بِمَفَازَتِهِمْ]
+  new_tokens: [بِمَفَازَاتِهِمْ]
+  provenance: {source: 'QD1:s039_a061_farsh_017', confidence: medium, origin: tier_b, rule: farsh_39_61_017, qd1_id: s039_a061_farsh_017, nashr_ref: النشر ٢/٣٦٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 40, ayah: 37, word_key: فاطلع, word_occurrence: 0, word_idx: 2}
+  old_tokens: [فَأَطَّلِعَ]
+  new_tokens: [فَأَطَّلِعُ]
+  provenance: {source: 'QD1:s040_a037_farsh_009', confidence: medium, origin: tier_b, rule: farsh_40_37_009, qd1_id: s040_a037_farsh_009, nashr_ref: النشر ٢/٣٦٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 41, ayah: 40, word_key: يلحدون, word_occurrence: 0, word_idx: 2}
+  old_tokens: [يُلْحِدُونَ]
+  new_tokens: [يَلْحَدُونَ]
+  provenance: {source: 'QD1:s041_a040_farsh_010', confidence: medium, origin: tier_b, rule: farsh_41_40_010, qd1_id: s041_a040_farsh_010, nashr_ref: النشر ٢/٢٧٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 41, ayah: 44, word_key: ءاعجمي, word_occurrence: 0, word_idx: 8}
+  old_tokens: [ءَاعْجَمِىٌّ]
+  new_tokens: [ءَأَعْجَمِىٌّ]
+  provenance:
+    source: Q2 41:44 + QD1
+    confidence: high
+    origin: curated
+    rule: farsh_41_44_two_hamza
+    applies_to: [ibn_dhakwan, khalaf_an_hamza, khallad, abu_al_harith, duri_kisai, ibn_wardan, ibn_jammaz, ruways, rawh, ishaq, idris]
+- locator: {sura: 41, ayah: 47, word_key: ثمرات, word_occurrence: 0, word_idx: 7}
+  old_tokens: [ثَمَرَٰتٍ]
+  new_tokens: [ثَمَرَةٍ]
+  provenance: {source: 'QD1:s041_a047_farsh_013', confidence: medium, origin: tier_b, rule: farsh_41_47_013, qd1_id: s041_a047_farsh_013, nashr_ref: النشر ٢/٣٦٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 42, ayah: 33, word_key: الريح, word_occurrence: 0, word_idx: 3}
+  old_tokens: [ٱلرِّيحَ]
+  new_tokens: [الرِّيح]
+  provenance: {source: 'QD1:s042_a033_farsh_020', confidence: medium, origin: tier_b, rule: farsh_42_33_020, qd1_id: s042_a033_farsh_020, nashr_ref: النشر ٢/٢٢٣–٢٢٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 42, ayah: 37, word_key: كباير, word_occurrence: 0, word_idx: 2}
+  old_tokens: [كَبَٰٓئِرَ]
+  new_tokens: [كَبِيرَ]
+  provenance: {source: 'QD1:s042_a037_farsh_022', confidence: medium, origin: tier_b, rule: farsh_42_37_022, qd1_id: s042_a037_farsh_022, nashr_ref: النشر ٢/٣٦٧–٣٦٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 43, ayah: 5, word_key: ان, word_occurrence: 0, word_idx: 4}
+  old_tokens: [أَن]
+  new_tokens: [إِن]
+  provenance: {source: 'QD1:s043_a005_farsh_002', confidence: medium, origin: tier_b, rule: farsh_43_5_002, qd1_id: s043_a005_farsh_002, nashr_ref: النشر ٢/٣٦٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 43, ayah: 11, word_key: تخرجون, word_occurrence: 0, word_idx: 11}
+  old_tokens: [تُخْرَجُونَ]
+  new_tokens: [تَخْرُجُونَ]
+  provenance: {source: 'QD1:s043_a011_farsh_005', confidence: medium, origin: tier_b, rule: farsh_43_11_005, qd1_id: s043_a011_farsh_005, nashr_ref: النشر ٢/٢٦٧–٢٦٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 43, ayah: 24, word_key: قال, word_occurrence: 0, word_idx: 0}
+  old_tokens: [قَٰلَ]
+  new_tokens: [قُلْ]
+  provenance: {source: 'QD1:s043_a024_farsh_012', confidence: medium, origin: tier_b, rule: farsh_43_24_012, qd1_id: s043_a024_farsh_012, nashr_ref: النشر ٢/٣٦٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 43, ayah: 53, word_key: اسورة, word_occurrence: 0, word_idx: 3}
+  old_tokens: [أَسْوِرَةٌ]
+  new_tokens: [أَسَٰوِرَةٌ]
+  provenance: {source: 'QD1:s043_a053_farsh_025', confidence: medium, origin: tier_b, rule: farsh_43_53_025, qd1_id: s043_a053_farsh_025, nashr_ref: النشر ٢/٣٦٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 43, ayah: 56, word_key: سلفا, word_occurrence: 0, word_idx: 1}
+  old_tokens: [سَلَفًا]
+  new_tokens: [سُلُفًا]
+  provenance: {source: 'QD1:s043_a056_farsh_026', confidence: medium, origin: tier_b, rule: farsh_43_56_026, qd1_id: s043_a056_farsh_026, nashr_ref: النشر ٢/٣٦٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 43, ayah: 71, word_key: تشتهيه, word_occurrence: 0, word_idx: 8}
+  old_tokens: [تَشْتَهِيهِ]
+  new_tokens: [تَشْتَهِى]
+  provenance: {source: 'QD1:s043_a071_farsh_031', confidence: medium, origin: tier_b, rule: farsh_43_71_031, qd1_id: s043_a071_farsh_031, nashr_ref: النشر ٢/٣٧٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 43, ayah: 85, word_key: ترجعون, word_occurrence: 0, word_idx: 12}
+  old_tokens: [تُرْجَعُونَ]
+  new_tokens: [يُرْجَعُونَ]
+  provenance: {source: 'QD1:s043_a085_farsh_039', confidence: medium, origin: tier_b, rule: farsh_43_85_039, qd1_id: s043_a085_farsh_039, nashr_ref: النشر ٢/٣٧٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 44, ayah: 45, word_key: يغلي, word_occurrence: 0, word_idx: 1}
+  old_tokens: [يَغْلِى]
+  new_tokens: [تَغْلِى]
+  provenance: {source: 'QD1:s044_a045_farsh_006', confidence: medium, origin: tier_b, rule: farsh_44_45_006, qd1_id: s044_a045_farsh_006, nashr_ref: النشر ٢/٣٧١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 45, ayah: 4, word_key: ءايات, word_occurrence: 0, word_idx: 6}
+  old_tokens: [ءَايَٰتٌ]
+  new_tokens: [ءَايَٰتٍ]
+  provenance: {source: 'QD1:s045_a004_farsh_001', confidence: medium, origin: tier_b, rule: farsh_45_4_001, qd1_id: s045_a004_farsh_001, nashr_ref: النشر ٢/٣٧١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 45, ayah: 5, word_key: الرياح, word_occurrence: 0, word_idx: 16}
+  old_tokens: [ٱلرِّيَٰحِ]
+  new_tokens: [الرِّيح]
+  provenance: {source: 'QD1:s045_a005_farsh_002', confidence: medium, origin: tier_b, rule: farsh_45_5_002, qd1_id: s045_a005_farsh_002, nashr_ref: النشر ٢/٢٢٣–٢٢٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 45, ayah: 5, word_key: ءايات, word_occurrence: 0, word_idx: 17}
+  old_tokens: [ءَايَٰتٌ]
+  new_tokens: [ءَايَٰتٍ]
+  provenance: {source: 'QD1:s045_a005_farsh_003', confidence: medium, origin: tier_b, rule: farsh_45_5_003, qd1_id: s045_a005_farsh_003, nashr_ref: النشر ٢/٣٧١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 45, ayah: 6, word_key: يومنون, word_occurrence: 0, word_idx: 11}
+  old_tokens: [يُؤْمِنُونَ]
+  new_tokens: [تُؤْمِنُونَ]
+  provenance: {source: 'QD1:s045_a006_farsh_004', confidence: medium, origin: tier_b, rule: farsh_45_6_004, qd1_id: s045_a006_farsh_004, nashr_ref: النشر ٢/٣٧١–٣٧٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 45, ayah: 9, word_key: هزوا, word_occurrence: 0, word_idx: 6}
+  old_tokens: [هُزُوًا]
+  new_tokens: [هُزْءًا]
+  provenance: {source: 'QD1:s045_a009_farsh_005', confidence: medium, origin: tier_b, rule: farsh_45_9_005, qd1_id: s045_a009_farsh_005, nashr_ref: النشر ٢/٢١٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 45, ayah: 11, word_key: اليم, word_occurrence: 0, word_idx: 10}
+  old_tokens: [أَلِيمٌ]
+  new_tokens: [أَلِيمٍ]
+  provenance: {source: 'QD1:s045_a011_farsh_006', confidence: medium, origin: tier_b, rule: farsh_45_11_006, qd1_id: s045_a011_farsh_006, nashr_ref: النشر ٢/٣٤٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 45, ayah: 14, word_key: ليجزي, word_occurrence: 0, word_idx: 9}
+  old_tokens: [لِيَجْزِىَ]
+  new_tokens: [لِنَجْزِىَ]
+  provenance: {source: 'QD1:s045_a014_farsh_007', confidence: medium, origin: tier_b, rule: farsh_45_14_007, qd1_id: s045_a014_farsh_007, nashr_ref: النشر ٢/٣٧٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 45, ayah: 23, word_key: غشاوة, word_occurrence: 0, word_idx: 16}
+  old_tokens: [غِشَٰوَةً]
+  new_tokens: [غَشْوَةً]
+  provenance: {source: 'QD1:s045_a023_farsh_010', confidence: medium, origin: tier_b, rule: farsh_45_23_010, qd1_id: s045_a023_farsh_010, nashr_ref: النشر ٢/٣٧٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 45, ayah: 32, word_key: والساعة, word_occurrence: 0, word_idx: 6}
+  old_tokens: [وَٱلسَّاعَةُ]
+  new_tokens: [وَٱلسَّاعَةَ]
+  provenance: {source: 'QD1:s045_a032_farsh_015', confidence: medium, origin: tier_b, rule: farsh_45_32_015, qd1_id: s045_a032_farsh_015, nashr_ref: النشر ٢/٣٧٢, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 45, ayah: 35, word_key: هزوا, word_occurrence: 0, word_idx: 5}
+  old_tokens: [هُزُوًا]
+  new_tokens: [هُزْءًا]
+  provenance: {source: 'QD1:s045_a035_farsh_017', confidence: medium, origin: tier_b, rule: farsh_45_35_017, qd1_id: s045_a035_farsh_017, nashr_ref: النشر ٢/٢١٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 45, ayah: 35, word_key: يخرجون, word_occurrence: 0, word_idx: 11}
+  old_tokens: [يُخْرَجُونَ]
+  new_tokens: [يَخْرُجُونَ]
+  provenance: {source: 'QD1:s045_a035_farsh_018', confidence: medium, origin: tier_b, rule: farsh_45_35_018, qd1_id: s045_a035_farsh_018, nashr_ref: النشر ٢/٢٦٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 46, ayah: 17, word_key: اف, word_occurrence: 0, word_idx: 3}
+  old_tokens: [أُفٍّ]
+  new_tokens: [أُفِّ]
+  provenance: {source: 'QD1:s046_a017_farsh_010', confidence: medium, origin: tier_b, rule: farsh_46_17_010, qd1_id: s046_a017_farsh_010, nashr_ref: النشر ٢/٣٠٦–٣٠٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 46, ayah: 19, word_key: وليوفيهم, word_occurrence: 0, word_idx: 4}
+  old_tokens: [وَلِيُوَفِّيَهُمْ]
+  new_tokens: [وَلِنُوَفِّيَهُمْ]
+  provenance: {source: 'QD1:s046_a019_farsh_011', confidence: medium, origin: tier_b, rule: farsh_46_19_011, qd1_id: s046_a019_farsh_011, nashr_ref: النشر ٢/٣٧٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 46, ayah: 25, word_key: لا, word_occurrence: 0, word_idx: 6}
+  old_tokens: [لَا, يُرَىٰٓ, إِلَّا, مَسَٰكِنُهُمْ]
+  new_tokens: [لَا, يُرَىٰٓ, إِلَّا, مَسَٰكِنُهُمْ]
+  provenance: {source: 'QD1:s046_a025_farsh_013', confidence: medium, origin: tier_b, rule: farsh_46_25_013, qd1_id: s046_a025_farsh_013, nashr_ref: النشر ٢/٣٧٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 47, ayah: 4, word_key: قتلو, word_occurrence: 0, word_idx: 31}
+  old_tokens: [قُتِلُوا۟]
+  new_tokens: [قَٰتَلُوا۟]
+  provenance: {source: 'QD1:s047_a004_farsh_002', confidence: medium, origin: tier_b, rule: farsh_47_4_002, qd1_id: s047_a004_farsh_002, nashr_ref: النشر ٢/٣٧٤, source_tier: tier_b_ten_qiraat_nashr}
+- locator: {sura: 47, ayah: 35, word_key: السلم, word_occurrence: 0, word_idx: 4}
+  old_tokens: [ٱلسَّلْمِ]
+  new_tokens: [ٱلسِّلْمِ]
+  provenance: {source: 'QD1:s047_a035_farsh_015', confidence: medium, origin: tier_b, rule: farsh_47_35_015, qd1_id: s047_a035_farsh_015, nashr_ref: النشر ٢/٢٢٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 48, ayah: 11, word_key: ضرا, word_occurrence: 0, word_idx: 26}
+  old_tokens: [ضَرًّا]
+  new_tokens: [ضُرًّا]
+  provenance: {source: 'QD1:s048_a011_farsh_008', confidence: medium, origin: tier_b, rule: farsh_48_11_008, qd1_id: s048_a011_farsh_008, nashr_ref: النشر ٢/٣٧٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 48, ayah: 15, word_key: كلام, word_occurrence: 0, word_idx: 12}
+  old_tokens: [كَلَٰمَ]
+  new_tokens: [كَلِمَ]
+  provenance: {source: 'QD1:s048_a015_farsh_009', confidence: medium, origin: tier_b, rule: farsh_48_15_009, qd1_id: s048_a015_farsh_009, nashr_ref: النشر ٢/٣٧٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 49, ayah: 6, word_key: فتبينو, word_occurrence: 0, word_idx: 7}
+  old_tokens: [فَتَبَيَّنُوٓا۟]
+  new_tokens: [فَتَثَبَّتُوا۟]
+  provenance: {source: 'QD1:s049_a006_farsh_003', confidence: medium, origin: tier_b, rule: farsh_49_6_003, qd1_id: s049_a006_farsh_003, nashr_ref: النشر ٢/٢٥١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 50, ayah: 40, word_key: وادبار, word_occurrence: 0, word_idx: 3}
+  old_tokens: [وَأَدْبَٰرَ]
+  new_tokens: [وَإِدْبَٰرَ]
+  provenance: {source: 'QD1:s050_a040_farsh_007', confidence: medium, origin: tier_b, rule: farsh_50_40_007, qd1_id: s050_a040_farsh_007, nashr_ref: النشر ٢/٣٧٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 51, ayah: 23, word_key: مثل, word_occurrence: 0, word_idx: 5}
+  old_tokens: [مِّثْلَ]
+  new_tokens: [مِثْلُ]
+  provenance: {source: 'QD1:s051_a023_farsh_003', confidence: medium, origin: tier_b, rule: farsh_51_23_003, qd1_id: s051_a023_farsh_003, nashr_ref: النشر ٢/٣٧٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 51, ayah: 25, word_key: سلام, word_occurrence: 0, word_idx: 6}
+  old_tokens: [سَلَٰمٌ]
+  new_tokens: [سِلْمٌ]
+  provenance: {source: 'QD1:s051_a025_farsh_005', confidence: medium, origin: tier_b, rule: farsh_51_25_005, qd1_id: s051_a025_farsh_005, nashr_ref: النشر ٢/٢٩٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 51, ayah: 46, word_key: وقوم, word_occurrence: 0, word_idx: 0}
+  old_tokens: [وَقَوْمَ]
+  new_tokens: [وَقَوْمِ]
+  provenance: {source: 'QD1:s051_a046_farsh_009', confidence: medium, origin: tier_b, rule: farsh_51_46_009, qd1_id: s051_a046_farsh_009, nashr_ref: النشر ٢/٣٧٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 52, ayah: 45, word_key: يصعقون, word_occurrence: 0, word_idx: 6}
+  old_tokens: [يُصْعَقُونَ]
+  new_tokens: [يَصْعَقُونَ]
+  provenance: {source: 'QD1:s052_a045_farsh_012', confidence: medium, origin: tier_b, rule: farsh_52_45_012, qd1_id: s052_a045_farsh_012, nashr_ref: النشر ٢/٣٧٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 53, ayah: 12, word_key: افتمارونه, word_occurrence: 0, word_idx: 0}
+  old_tokens: [أَفَتُمَٰرُونَهُۥ]
+  new_tokens: [أَفَتَمْرُونَهُۥ]
+  provenance: {source: 'QD1:s053_a012_farsh_003', confidence: medium, origin: tier_b, rule: farsh_53_12_003, qd1_id: s053_a012_farsh_003, nashr_ref: النشر ٢/٣٧٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 53, ayah: 32, word_key: كباير, word_occurrence: 0, word_idx: 2}
+  old_tokens: [كَبَٰٓئِرَ]
+  new_tokens: [كَبِيرَ]
+  provenance: {source: 'QD1:s053_a032_farsh_007', confidence: medium, origin: tier_b, rule: farsh_53_32_007, qd1_id: s053_a032_farsh_007, nashr_ref: النشر ٢/٣٦٧–٣٦٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 53, ayah: 32, word_key: امهاتكم, word_occurrence: 0, word_idx: 23}
+  old_tokens: [أُمَّهَٰتِكُمْ]
+  new_tokens: [إِمِّهَٰتِكُمْ]
+  provenance: {source: 'QD1:s053_a032_farsh_008', confidence: medium, origin: tier_b, rule: farsh_53_32_008, qd1_id: s053_a032_farsh_008, nashr_ref: النشر ٢/٢٤٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 54, ayah: 7, word_key: خشعا, word_occurrence: 0, word_idx: 0}
+  old_tokens: [خُشَّعًا]
+  new_tokens: [خَٰشِعًا]
+  provenance: {source: 'QD1:s054_a007_farsh_003', confidence: medium, origin: tier_b, rule: farsh_54_7_003, qd1_id: s054_a007_farsh_003, nashr_ref: النشر ٢/٣٨٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 54, ayah: 26, word_key: سيعلمون, word_occurrence: 0, word_idx: 0}
+  old_tokens: [سَيَعْلَمُونَ]
+  new_tokens: [سَتَعْلَمُونَ]
+  provenance: {source: 'QD1:s054_a026_farsh_006', confidence: medium, origin: tier_b, rule: farsh_54_26_006, qd1_id: s054_a026_farsh_006, nashr_ref: النشر ٢/٣٨٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 55, ayah: 12, word_key: والحب, word_occurrence: 0, word_idx: 0}
+  old_tokens: [وَٱلْحَبُّ, ذُو, ٱلْعَصْفِ, وَٱلرَّيْحَانُ]
+  new_tokens: [وَٱلْحَبُّ, ذُو, ٱلْعَصْفِ, وَٱلرَّيْحَانِ]
+  provenance: {source: 'QD1:s055_a012_farsh_001', confidence: medium, origin: tier_b, rule: farsh_55_12_001, qd1_id: s055_a012_farsh_001, nashr_ref: النشر ٢/٣٨٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 55, ayah: 24, word_key: المنشيات, word_occurrence: 0, word_idx: 2}
+  old_tokens: [ٱلْمُنشََٔاتُ]
+  new_tokens: [ٱلْمُنشَِٔاتُ]
+  provenance: {source: 'QD1:s055_a024_farsh_003', confidence: medium, origin: tier_b, rule: farsh_55_24_003, qd1_id: s055_a024_farsh_003, nashr_ref: النشر ٢/٣٨١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 55, ayah: 31, word_key: سنفرغ, word_occurrence: 0, word_idx: 0}
+  old_tokens: [سَنَفْرُغُ]
+  new_tokens: [سَيَفْرُغُ]
+  provenance: {source: 'QD1:s055_a031_farsh_004', confidence: medium, origin: tier_b, rule: farsh_55_31_004, qd1_id: s055_a031_farsh_004, nashr_ref: النشر ٢/٣٨١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 56, ayah: 22, word_key: وحور, word_occurrence: 0, word_idx: 0}
+  old_tokens: [وَحُورٌ, عِينٌ]
+  new_tokens: [وَحُورٍ, عِينٍ]
+  provenance: {source: 'QD1:s056_a022_farsh_002', confidence: medium, origin: tier_b, rule: farsh_56_22_002, qd1_id: s056_a022_farsh_002, nashr_ref: النشر ٢/٣٨٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 56, ayah: 37, word_key: عربا, word_occurrence: 0, word_idx: 0}
+  old_tokens: [عُرُبًا]
+  new_tokens: [عُرْبًا]
+  provenance: {source: 'QD1:s056_a037_farsh_003', confidence: medium, origin: tier_b, rule: farsh_56_37_003, qd1_id: s056_a037_farsh_003, nashr_ref: النشر ٢/٢١٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 56, ayah: 75, word_key: بمواقع, word_occurrence: 0, word_idx: 2}
+  old_tokens: [بِمَوَٰقِعِ]
+  new_tokens: [بِمَوْقِعِ]
+  provenance: {source: 'QD1:s056_a075_farsh_011', confidence: medium, origin: tier_b, rule: farsh_56_75_011, qd1_id: s056_a075_farsh_011, nashr_ref: النشر ٢/٣٨٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 57, ayah: 5, word_key: ترجع, word_occurrence: 0, word_idx: 6}
+  old_tokens: [تُرْجَعُ]
+  new_tokens: [تَرْجِعُ]
+  provenance: {source: 'QD1:s057_a005_farsh_005', confidence: medium, origin: tier_b, rule: farsh_57_5_005, qd1_id: s057_a005_farsh_005, nashr_ref: النشر ٢/٢٠٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 57, ayah: 11, word_key: فيضاعفه, word_occurrence: 0, word_idx: 7}
+  old_tokens: [فَيُضَٰعِفَهُۥ]
+  new_tokens: [فَيُضَٰعِفُهُۥ]
+  provenance: {source: 'QD1:s057_a011_farsh_011', confidence: medium, origin: tier_b, rule: farsh_57_11_011, qd1_id: s057_a011_farsh_011, nashr_ref: النشر ٢/٢٢٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 57, ayah: 13, word_key: انظرونا, word_occurrence: 0, word_idx: 6}
+  old_tokens: [ٱنظُرُونَا]
+  new_tokens: [أَنظِرُونَا]
+  provenance: {source: 'QD1:s057_a013_farsh_012', confidence: medium, origin: tier_b, rule: farsh_57_13_012, qd1_id: s057_a013_farsh_012, nashr_ref: النشر ٢/٣٨٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 57, ayah: 16, word_key: نزل, word_occurrence: 0, word_idx: 10}
+  old_tokens: [نَزَلَ]
+  new_tokens: [نَزَّلَ]
+  provenance: {source: 'QD1:s057_a016_farsh_015', confidence: medium, origin: tier_b, rule: farsh_57_16_015, qd1_id: s057_a016_farsh_015, nashr_ref: النشر ٢/٣٨٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 57, ayah: 24, word_key: بالبخل, word_occurrence: 0, word_idx: 4}
+  old_tokens: [بِٱلْبُخْلِ]
+  new_tokens: [بِٱلْبَخَلِ]
+  provenance: {source: 'QD1:s057_a024_farsh_022', confidence: medium, origin: tier_b, rule: farsh_57_24_022, qd1_id: s057_a024_farsh_022, nashr_ref: النشر ٢/٢٤٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 58, ayah: 2, word_key: يظاهرون, word_occurrence: 0, word_idx: 1}
+  old_tokens: [يُظَٰهِرُونَ]
+  new_tokens: [يَظَّٰهَرُونَ]
+  provenance: {source: 'QD1:s058_a002_farsh_001', confidence: medium, origin: tier_b, rule: farsh_58_2_001, qd1_id: s058_a002_farsh_001, nashr_ref: النشر ٢/٣٨٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 58, ayah: 3, word_key: يظاهرون, word_occurrence: 0, word_idx: 1}
+  old_tokens: [يُظَٰهِرُونَ]
+  new_tokens: [يَظَّٰهَرُونَ]
+  provenance: {source: 'QD1:s058_a003_farsh_002', confidence: medium, origin: tier_b, rule: farsh_58_3_002, qd1_id: s058_a003_farsh_002, nashr_ref: النشر ٢/٣٨٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 58, ayah: 8, word_key: ويتناجون, word_occurrence: 0, word_idx: 12}
+  old_tokens: [وَيَتَنَٰجَوْنَ]
+  new_tokens: [وَيَنتَجُونَ]
+  provenance: {source: 'QD1:s058_a008_farsh_005', confidence: medium, origin: tier_b, rule: farsh_58_8_005, qd1_id: s058_a008_farsh_005, nashr_ref: النشر ٢/٣٨٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 58, ayah: 11, word_key: المجالس, word_occurrence: 0, word_idx: 8}
+  old_tokens: [ٱلْمَجَٰلِسِ]
+  new_tokens: [ٱلْمَجْلِسِ]
+  provenance: {source: 'QD1:s058_a011_farsh_009', confidence: medium, origin: tier_b, rule: farsh_58_11_009, qd1_id: s058_a011_farsh_009, nashr_ref: النشر ٢/٣٨٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 60, ayah: 3, word_key: يفصل, word_occurrence: 0, word_idx: 7}
+  old_tokens: [يَفْصِلُ]
+  new_tokens: [يُفَصِّلُ]
+  provenance: {source: 'QD1:s060_a003_farsh_002', confidence: medium, origin: tier_b, rule: farsh_60_3_002, qd1_id: s060_a003_farsh_002, nashr_ref: النشر ٢/٣٨٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 61, ayah: 6, word_key: سحر, word_occurrence: 0, word_idx: 29}
+  old_tokens: [سِحْرٌ]
+  new_tokens: [سَٰحِرٌ]
+  provenance: {source: 'QD1:s061_a006_farsh_002', confidence: medium, origin: tier_b, rule: farsh_61_6_002, qd1_id: s061_a006_farsh_002, nashr_ref: النشر ٢/٢٥٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 61, ayah: 8, word_key: متم, word_occurrence: 0, word_idx: 6}
+  old_tokens: [مُتِمُّ, نُورِهِۦ]
+  new_tokens: [مُتِمُّ, نُورِهِۦ]
+  provenance: {source: 'QD1:s061_a008_farsh_004', confidence: medium, origin: tier_b, rule: farsh_61_8_004, qd1_id: s061_a008_farsh_004, nashr_ref: النشر ٢/٣٨٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 61, ayah: 14, word_key: انصار, word_occurrence: 0, word_idx: 4}
+  old_tokens: [أَنصَارَ, ٱللَّهِ]
+  new_tokens: [أَنصَارَ, ٱللَّهِ]
+  provenance: {source: 'QD1:s061_a014_farsh_006', confidence: medium, origin: tier_b, rule: farsh_61_14_006, qd1_id: s061_a014_farsh_006, nashr_ref: النشر ٢/٣٨٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 61, ayah: 14, word_key: انصار, word_occurrence: 1, word_idx: 19}
+  old_tokens: [أَنصَارُ, ٱللَّهِ]
+  new_tokens: [أَنصَارَ, ٱللَّهِ]
+  provenance: {source: 'QD1:s061_a014_farsh_007', confidence: medium, origin: tier_b, rule: farsh_61_14_007, qd1_id: s061_a014_farsh_007, nashr_ref: النشر ٢/٣٨٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 65, ayah: 3, word_key: بالغ, word_occurrence: 0, word_idx: 13}
+  old_tokens: [بَٰلِغُ, أَمْرِهِۦ]
+  new_tokens: [بَٰلِغٌ, أَمْرَهُۥ]
+  provenance: {source: 'QD1:s065_a003_farsh_004', confidence: medium, origin: tier_b, rule: farsh_65_3_004, qd1_id: s065_a003_farsh_004, nashr_ref: النشر ٢/٣٨٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 66, ayah: 4, word_key: وجبريل, word_occurrence: 0, word_idx: 14}
+  old_tokens: [وَجِبْرِيلُ]
+  new_tokens: [جَبْرَئِيلَ]
+  provenance: {source: 'QD1:s066_a004_farsh_004', confidence: medium, origin: tier_b, rule: farsh_66_4_004, qd1_id: s066_a004_farsh_004, nashr_ref: النشر ٢/٢١٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 66, ayah: 12, word_key: وكتبه, word_occurrence: 0, word_idx: 13}
+  old_tokens: [وَكُتُبِهِۦ]
+  new_tokens: [وَكِتَٰبِهِۦ]
+  provenance: {source: 'QD1:s066_a012_farsh_008', confidence: medium, origin: tier_b, rule: farsh_66_12_008, qd1_id: s066_a012_farsh_008, nashr_ref: النشر ٢/٣٨٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 67, ayah: 3, word_key: تفاوت, word_occurrence: 0, word_idx: 11}
+  old_tokens: [تَفَٰوُتٍ]
+  new_tokens: [تَفَوُّتٍ]
+  provenance: {source: 'QD1:s067_a003_farsh_003', confidence: medium, origin: tier_b, rule: farsh_67_3_003, qd1_id: s067_a003_farsh_003, nashr_ref: النشر ٢/٣٨٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 68, ayah: 22, word_key: ان, word_occurrence: 0, word_idx: 0}
+  old_tokens: [أَنِ, ٱغْدُوا۟]
+  new_tokens: [أَنِ]
+  provenance: {source: 'QD1:s068_a022_farsh_002', confidence: medium, origin: tier_b, rule: farsh_68_22_002, qd1_id: s068_a022_farsh_002, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 69, ayah: 18, word_key: تخفا, word_occurrence: 0, word_idx: 3}
+  old_tokens: [تَخْفَىٰ]
+  new_tokens: [يَخْفَىٰ]
+  provenance: {source: 'QD1:s069_a018_farsh_004', confidence: medium, origin: tier_b, rule: farsh_69_18_004, qd1_id: s069_a018_farsh_004, nashr_ref: النشر ٢/٣٨٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 70, ayah: 16, word_key: نزاعة, word_occurrence: 0, word_idx: 0}
+  old_tokens: [نَزَّاعَةً]
+  new_tokens: [نَزَّاعَةٌ]
+  provenance: {source: 'QD1:s070_a016_farsh_005', confidence: medium, origin: tier_b, rule: farsh_70_16_005, qd1_id: s070_a016_farsh_005, nashr_ref: النشر ٢/٣٩٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 70, ayah: 33, word_key: بشهاداتهم, word_occurrence: 0, word_idx: 2}
+  old_tokens: [بِشَهَٰدَٰتِهِمْ]
+  new_tokens: [بِشَهَٰدَتِهِمْ]
+  provenance: {source: 'QD1:s070_a033_farsh_007', confidence: medium, origin: tier_b, rule: farsh_70_33_007, qd1_id: s070_a033_farsh_007, nashr_ref: النشر ٢/٣٩١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 70, ayah: 43, word_key: نصب, word_occurrence: 0, word_idx: 7}
+  old_tokens: [نُصُبٍ]
+  new_tokens: [نَصْبٍ]
+  provenance: {source: 'QD1:s070_a043_farsh_009', confidence: medium, origin: tier_b, rule: farsh_70_43_009, qd1_id: s070_a043_farsh_009, nashr_ref: النشر ٢/٣٩١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 71, ayah: 3, word_key: ان, word_occurrence: 0, word_idx: 0}
+  old_tokens: [أَنِ, ٱعْبُدُوا۟]
+  new_tokens: [أَنِ]
+  provenance: {source: 'QD1:s071_a003_farsh_001', confidence: medium, origin: tier_b, rule: farsh_71_3_001, qd1_id: s071_a003_farsh_001, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 71, ayah: 21, word_key: وولده, word_occurrence: 0, word_idx: 10}
+  old_tokens: [وَوَلَدُهُۥٓ]
+  new_tokens: [وَوُلْدُهُۥٓ]
+  provenance: {source: 'QD1:s071_a021_farsh_002', confidence: medium, origin: tier_b, rule: farsh_71_21_002, qd1_id: s071_a021_farsh_002, nashr_ref: النشر ٢/٣٩١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 73, ayah: 3, word_key: او, word_occurrence: 0, word_idx: 1}
+  old_tokens: [أَوِ, ٱنقُصْ]
+  new_tokens: [أَوِ]
+  provenance: {source: 'QD1:s073_a003_farsh_001', confidence: medium, origin: tier_b, rule: farsh_73_3_001, qd1_id: s073_a003_farsh_001, nashr_ref: النشر ٢/٢٢٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 73, ayah: 9, word_key: رب, word_occurrence: 0, word_idx: 0}
+  old_tokens: [رَّبُّ]
+  new_tokens: [رَّبِّ]
+  provenance: {source: 'QD1:s073_a009_farsh_003', confidence: medium, origin: tier_b, rule: farsh_73_9_003, qd1_id: s073_a009_farsh_003, nashr_ref: النشر ٢/٣٩٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 74, ayah: 5, word_key: والرجز, word_occurrence: 0, word_idx: 0}
+  old_tokens: [وَٱلرُّجْزَ]
+  new_tokens: [وَٱلرِّجْزَ]
+  provenance: {source: 'QD1:s074_a005_farsh_001', confidence: medium, origin: tier_b, rule: farsh_74_5_001, qd1_id: s074_a005_farsh_001, nashr_ref: النشر ٢/٣٩٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 75, ayah: 37, word_key: يمنا, word_occurrence: 0, word_idx: 5}
+  old_tokens: [يُمْنَىٰ]
+  new_tokens: [تُمْنَىٰ]
+  provenance: {source: 'QD1:s075_a037_farsh_008', confidence: medium, origin: tier_b, rule: farsh_75_37_008, qd1_id: s075_a037_farsh_008, nashr_ref: النشر ٢/٣٩٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 76, ayah: 21, word_key: عاليهم, word_occurrence: 0, word_idx: 0}
+  old_tokens: [عَٰلِيَهُمْ]
+  new_tokens: [عَٰلِيْهِمْ]
+  provenance: {source: 'QD1:s076_a021_farsh_004', confidence: medium, origin: tier_b, rule: farsh_76_21_004, qd1_id: s076_a021_farsh_004, nashr_ref: النشر ٢/٣٩٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 76, ayah: 21, word_key: خضر, word_occurrence: 0, word_idx: 3}
+  old_tokens: [خُضْرٌ]
+  new_tokens: [خُضْرٍ]
+  provenance: {source: 'QD1:s076_a021_farsh_005', confidence: medium, origin: tier_b, rule: farsh_76_21_005, qd1_id: s076_a021_farsh_005, nashr_ref: النشر ٢/٣٩٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 76, ayah: 21, word_key: واستبرق, word_occurrence: 0, word_idx: 4}
+  old_tokens: [وَإِسْتَبْرَقٌ]
+  new_tokens: [وَإِسْتَبْرَقٍ]
+  provenance: {source: 'QD1:s076_a021_farsh_006', confidence: medium, origin: tier_b, rule: farsh_76_21_006, qd1_id: s076_a021_farsh_006, nashr_ref: النشر ٢/٣٩٦, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 78, ayah: 23, word_key: لابثين, word_occurrence: 0, word_idx: 0}
+  old_tokens: [لَّٰبِثِينَ]
+  new_tokens: [لَّبِثِينَ]
+  provenance: {source: 'QD1:s078_a023_farsh_002', confidence: medium, origin: tier_b, rule: farsh_78_23_002, qd1_id: s078_a023_farsh_002, nashr_ref: النشر ٢/٣٩٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 78, ayah: 37, word_key: الرحمان, word_occurrence: 0, word_idx: 5}
+  old_tokens: [ٱلرَّحْمَٰنِ]
+  new_tokens: [ٱلرَّحْمَٰنُ]
+  provenance: {source: 'QD1:s078_a037_farsh_006', confidence: medium, origin: tier_b, rule: farsh_78_37_006, qd1_id: s078_a037_farsh_006, nashr_ref: النشر ٢/٣٩٧, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 79, ayah: 11, word_key: نخرة, word_occurrence: 0, word_idx: 3}
+  old_tokens: [نَّخِرَةً]
+  new_tokens: [نَّاخِرَةً]
+  provenance: {source: 'QD1:s079_a011_farsh_001', confidence: medium, origin: tier_b, rule: farsh_79_11_001, qd1_id: s079_a011_farsh_001, nashr_ref: 'النشر ٢/٣٩٧–٣٩٨ (سقطت أسماء القراء من المطبوع؛ أُكملت من البدور الزاهرة: شعبة والأخوان ورويس وخلف، ووافقه بقية نص النشر: «هذا الذي عليه العمل عن الكسائي… وروي عن الدوري التخيير»)', source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 80, ayah: 4, word_key: فتنفعه, word_occurrence: 0, word_idx: 2}
+  old_tokens: [فَتَنفَعَهُ]
+  new_tokens: [فَتَنفَعُهُ]
+  provenance: {source: 'QD1:s080_a004_farsh_001', confidence: medium, origin: tier_b, rule: farsh_80_4_001, qd1_id: s080_a004_farsh_001, nashr_ref: النشر ٢/٣٩٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 81, ayah: 10, word_key: نشرت, word_occurrence: 0, word_idx: 2}
+  old_tokens: [نُشِرَتْ]
+  new_tokens: [نُشِّرَتْ]
+  provenance: {source: 'QD1:s081_a010_farsh_003', confidence: medium, origin: tier_b, rule: farsh_81_10_003, qd1_id: s081_a010_farsh_003, nashr_ref: النشر ٢/٣٩٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 81, ayah: 12, word_key: سعرت, word_occurrence: 0, word_idx: 2}
+  old_tokens: [سُعِّرَتْ]
+  new_tokens: [سُعِرَتْ]
+  provenance: {source: 'QD1:s081_a012_farsh_004', confidence: medium, origin: tier_b, rule: farsh_81_12_004, qd1_id: s081_a012_farsh_004, nashr_ref: النشر ٢/٣٩٨, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 83, ayah: 31, word_key: فكهين, word_occurrence: 0, word_idx: 5}
+  old_tokens: [فَكِهِينَ]
+  new_tokens: [فَٰكِهِينَ]
+  provenance: {source: 'QD1:s083_a031_farsh_004', confidence: medium, origin: tier_b, rule: farsh_83_31_004, qd1_id: s083_a031_farsh_004, nashr_ref: النشر ٢/٣٥٤–٣٥٥, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 84, ayah: 19, word_key: لتركبن, word_occurrence: 0, word_idx: 0}
+  old_tokens: [لَتَرْكَبُنَّ]
+  new_tokens: [لَتَرْكَبَنَّ]
+  provenance: {source: 'QD1:s084_a019_farsh_002', confidence: medium, origin: tier_b, rule: farsh_84_19_002, qd1_id: s084_a019_farsh_002, nashr_ref: النشر ٢/٣٩٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 85, ayah: 15, word_key: المجيد, word_occurrence: 0, word_idx: 2}
+  old_tokens: [ٱلْمَجِيدُ]
+  new_tokens: [ٱلْمَجِيدِ]
+  provenance: {source: 'QD1:s085_a015_farsh_002', confidence: medium, origin: tier_b, rule: farsh_85_15_002, qd1_id: s085_a015_farsh_002, nashr_ref: النشر ٢/٣٩٩, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 89, ayah: 3, word_key: والوتر, word_occurrence: 0, word_idx: 1}
+  old_tokens: [وَٱلْوَتْرِ]
+  new_tokens: [وَٱلْوِتْرِ]
+  provenance: {source: 'QD1:s089_a003_farsh_001', confidence: medium, origin: tier_b, rule: farsh_89_3_001, qd1_id: s089_a003_farsh_001, nashr_ref: النشر ٢/٤٠٠, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 90, ayah: 13, word_key: فك, word_occurrence: 0, word_idx: 0}
+  old_tokens: [فَكُّ, رَقَبَةٍ]
+  new_tokens: [فَكُّ]
+  provenance: {source: 'QD1:s090_a013_farsh_004', confidence: medium, origin: tier_b, rule: farsh_90_13_004, qd1_id: s090_a013_farsh_004, nashr_ref: النشر ٢/٤٠١, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 104, ayah: 2, word_key: جمع, word_occurrence: 0, word_idx: 1}
+  old_tokens: [جَمَعَ]
+  new_tokens: [جَمَّعَ]
+  provenance: {source: 'QD1:s104_a002_farsh_001', confidence: medium, origin: tier_b, rule: farsh_104_2_001, qd1_id: s104_a002_farsh_001, nashr_ref: النشر ٢/٤٠٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 104, ayah: 9, word_key: عمد, word_occurrence: 0, word_idx: 1}
+  old_tokens: [عَمَدٍ]
+  new_tokens: [عُمُدٍ]
+  provenance: {source: 'QD1:s104_a009_farsh_003', confidence: medium, origin: tier_b, rule: farsh_104_9_003, qd1_id: s104_a009_farsh_003, nashr_ref: النشر ٢/٤٠٣, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 106, ayah: 2, word_key: الافهم, word_occurrence: 0, word_idx: 0}
+  old_tokens: [إِۦلَٰفِهِمْ]
+  new_tokens: [إِيلَٰفِهِمْ]
+  provenance: {source: 'QD1:s106_a002_farsh_002', confidence: medium, origin: tier_b, rule: farsh_106_2_002, qd1_id: s106_a002_farsh_002, nashr_ref: النشر ٢/٤٠٣–٤٠٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 111, ayah: 4, word_key: حمالة, word_occurrence: 0, word_idx: 1}
+  old_tokens: [حَمَّالَةَ]
+  new_tokens: [حَمَّالَةُ]
+  provenance: {source: 'QD1:s111_a004_farsh_002', confidence: medium, origin: tier_b, rule: farsh_111_4_002, qd1_id: s111_a004_farsh_002, nashr_ref: النشر ٢/٤٠٤, source_tier: tier_a_and_b_cross_verified}
+- locator: {sura: 112, ayah: 4, word_key: كفوا, word_occurrence: 0, word_idx: 3}
+  old_tokens: [كُفُوًا]
+  new_tokens: [كُفْءًا]
+  provenance: {source: 'QD1:s112_a004_farsh_001', confidence: medium, origin: tier_b, rule: farsh_112_4_001, qd1_id: s112_a004_farsh_001, nashr_ref: النشر ٢/٢١٥–٢١٦, source_tier: tier_a_and_b_cross_verified}
+delete_tokens:
+- {sura: 18, ayah: 1, token: ۜ, occurrence: 1, reason: remove Hafs sakt marker; non-Hafs idgham/ikhfa, resolution: delete_on_overlay_effective_text, source: curated, confidence: high}
+- {sura: 36, ayah: 52, token: ۜ, occurrence: 1, reason: remove Hafs sakt marker; non-Hafs idgham/ikhfa, resolution: delete_on_overlay_effective_text, source: curated, confidence: high}
+- {sura: 75, ayah: 27, token: ۜ, occurrence: 1, reason: remove Hafs sakt marker; non-Hafs idgham/ikhfa, resolution: delete_on_overlay_effective_text, source: curated, confidence: high}
+- {sura: 83, ayah: 14, token: ۜ, occurrence: 1, reason: remove Hafs sakt marker; non-Hafs idgham/ikhfa, resolution: delete_on_overlay_effective_text, source: curated, confidence: high}
+rule_ops: []
+optional_faces:
+- locator: {sura: 1, ayah: 6, word_key: الصراط, word_occurrence: 0, word_idx: 1, letter_offset: 0, letter: ٱ, token_idx: 5}
+  rule: khulf
+  faces:
+  - name: face_1
+    flags: {}
+    text: ٱلصِّرَٰطَ
+  - name: face_2
+    flags: {}
+    text: ٱلصِّرَٰطَ
+  default_face: face_1
+  confidence: medium
+  source: QD1:s001_a006_farsh_002
+  layer: overlay
+- locator: {sura: 1, ayah: 7, word_key: صراط, word_occurrence: 0, word_idx: 0, letter_offset: 0, letter: ص, token_idx: 0}
+  rule: ishmam
+  faces:
+  - name: plain_sad
+    flags: {}
+  - name: sad_zay
+    flags: {ishmam: 1}
+    metadata: {ishmam_kind: sad_zay}
+  default_face: plain_sad
+  confidence: medium
+  source: Q2 1:7 Khallad khulf
+  layer: overlay
+- locator: {sura: 1, ayah: 7, word_key: صراط, word_occurrence: 0, word_idx: 0, letter_offset: 0, letter: ص, token_idx: 0}
+  rule: khulf
+  faces:
+  - name: face_1
+    flags: {}
+    text: صِرَٰطَ
+  - name: face_2
+    flags: {}
+    text: صِرَٰطَ
+  default_face: face_1
+  confidence: medium
+  source: QD1:s001_a007_farsh_003
+  layer: overlay
+- locator: {sura: 2, ayah: 245, word_key: ويبصط, word_occurrence: 0, word_idx: 13, letter_offset: 0, letter: و, token_idx: 55}
+  rule: khulf
+  faces:
+  - name: face_1
+    flags: {}
+    text: وَيَبْصُطُ
+  - name: face_2
+    flags: {}
+    text: وَيَبْصُطُ
+  default_face: face_1
+  confidence: medium
+  source: QD1:s002_a245_farsh_131
+  layer: overlay
+- locator: {sura: 7, ayah: 69, word_key: بصطة, word_occurrence: 0, word_idx: 21, letter_offset: 0, letter: ب, token_idx: 84}
+  rule: khulf
+  faces:
+  - name: face_1
+    flags: {}
+    text: بَصْطَةً
+  - name: face_2
+    flags: {}
+    text: بَصْطَةً
+  default_face: face_1
+  confidence: medium
+  source: QD1:s007_a069_farsh_031
+  layer: overlay
+- locator: {sura: 10, ayah: 51, word_key: ءاليان, word_occurrence: 0, word_idx: 6, letter_offset: 2, letter: ل, token_idx: 22}
+  rule: sakt
+  faces:
+  - name: sakt
+    flags: {sakt: 1}
+    metadata: {sakt_kind: al}
+  - name: no_sakt
+    flags: {}
+  default_face: sakt
+  confidence: medium
+  source: Q2 10:51; eshia Khallad
+  layer: overlay
+- locator: {sura: 12, ayah: 51, word_key: اليان, word_occurrence: 0, word_idx: 19, letter_offset: 1, letter: ل, token_idx: 70}
+  rule: sakt
+  faces:
+  - name: sakt
+    flags: {sakt: 1}
+    metadata: {sakt_kind: al}
+  - name: no_sakt
+    flags: {}
+  default_face: sakt
+  confidence: medium
+  source: Q2 12:51
+  layer: overlay
+- locator: {sura: 20, ayah: 135, word_key: الصراط, word_occurrence: 0, word_idx: 7, letter_offset: 0, letter: ٱ, token_idx: 31}
+  rule: khulf
+  faces:
+  - name: face_1
+    flags: {}
+    text: ٱلصِّرَٰطِ
+  - name: face_2
+    flags: {}
+    text: ٱلصِّرَٰطِ
+  default_face: face_1
+  confidence: medium
+  source: QD1:s020_a135_farsh_039
+  layer: overlay
+- locator: {sura: 23, ayah: 74, word_key: الصراط, word_occurrence: 0, word_idx: 6, letter_offset: 0, letter: ٱ, token_idx: 26}
+  rule: khulf
+  faces:
+  - name: face_1
+    flags: {}
+    text: ٱلصِّرَٰطِ
+  - name: face_2
+    flags: {}
+    text: ٱلصِّرَٰطِ
+  default_face: face_1
+  confidence: medium
+  source: QD1:s023_a074_farsh_026
+  layer: overlay
+- locator: {sura: 24, ayah: 52, word_key: ويتقه, word_occurrence: 0, word_idx: 6, letter_offset: 4, letter: ه, token_idx: 29}
+  rule: ha_kinaya
+  faces:
+  - name: sukun
+    madd: 0
+    flags: {ha_kinaya_sukun: 1}
+  - name: silah
+    madd: 2
+    flags: {madd_2: 1}
+  default_face: sukun
+  confidence: medium
+  source: Q2 24:52 Khallad khulf
+  layer: overlay
+- locator: {sura: 36, ayah: 66, word_key: الصراط, word_occurrence: 0, word_idx: 6, letter_offset: 0, letter: ٱ, token_idx: 31}
+  rule: khulf
+  faces:
+  - name: face_1
+    flags: {}
+    text: ٱلصِّرَٰطَ
+  - name: face_2
+    flags: {}
+    text: ٱلصِّرَٰطَ
+  default_face: face_1
+  confidence: medium
+  source: QD1:s036_a066_farsh_029
+  layer: overlay
+- locator: {sura: 37, ayah: 118, word_key: الصراط, word_occurrence: 0, word_idx: 1, letter_offset: 0, letter: ٱ, token_idx: 9}
+  rule: khulf
+  faces:
+  - name: face_1
+    flags: {}
+    text: ٱلصِّرَٰطَ
+  - name: face_2
+    flags: {}
+    text: ٱلصِّرَٰطَ
+  default_face: face_1
+  confidence: medium
+  source: QD1:s037_a118_farsh_020
+  layer: overlay
+- locator: {sura: 38, ayah: 22, word_key: الصراط, word_occurrence: 0, word_idx: 22, letter_offset: 0, letter: ٱ, token_idx: 91}
+  rule: khulf
+  faces:
+  - name: face_1
+    flags: {}
+    text: ٱلصِّرَٰطِ
+  - name: face_2
+    flags: {}
+    text: ٱلصِّرَٰطِ
+  default_face: face_1
+  confidence: medium
+  source: QD1:s038_a022_farsh_004
+  layer: overlay
+- locator: {sura: 52, ayah: 37, word_key: المصيطرون, word_occurrence: 0, word_idx: 6, letter_offset: 0, letter: ٱ, token_idx: 19}
+  rule: khulf
+  faces:
+  - name: face_1
+    flags: {}
+    text: ٱلْمُصَيْطِرُونَ
+  - name: face_2
+    flags: {}
+    text: ٱلْمُصَيْطِرُونَ
+  default_face: face_1
+  confidence: medium
+  source: QD1:s052_a037_farsh_010
+  layer: overlay
+- locator: {sura: 52, ayah: 37, word_key: المصيطرون, word_occurrence: 0, word_idx: 6, letter_offset: 3, letter: ص, token_idx: 22}
+  rule: ishmam
+  faces:
+  - name: plain_sad
+    flags: {}
+  - name: sad_zay
+    flags: {ishmam: 1}
+    metadata: {ishmam_kind: sad_zay}
+  default_face: plain_sad
+  confidence: medium
+  source: Q2 52:37 Khallad khulf
+  layer: overlay
+- locator: {sura: 88, ayah: 22, word_key: بمصيطر, word_occurrence: 0, word_idx: 2, letter_offset: 0, letter: ب, token_idx: 8}
+  rule: khulf
+  faces:
+  - name: face_1
+    flags: {}
+    text: بِمُصَيْطِرٍ
+  - name: face_2
+    flags: {}
+    text: بِمُصَيْطِرٍ
+  default_face: face_1
+  confidence: medium
+  source: QD1:s088_a022_farsh_004
+  layer: overlay
+conflicts:
+- Duri/Susi observed ayah count 6218 vs classical 6217 (Madani I) / 6204 (Basri); dump count not 'fixed'
+- Duri/Susi Fatiha 1:1 unmapped and 1:7 maps to [6,7]; overlay numbering uses Hafs identity
+- Susi 11:41 raw marker 065C = taqlil base; Q2 reports imala (conflict; optional imala face)
+- Qunbul 1:6/1:7 raw small seen = sīn base; QD1 records khulf ṣād/sīn; optional ṣād face
+- Warsh 68:1 raw/khulf face conflict (idgham vs izhar); base per raw text,optional faces
+- Warsh 2:6 local 2:5 and 41:44 raw ibdāl single hamza base, optional tashil face (data adjustment)
+- Duri 17:72 raw imala; Susi 17:72 raw taqlil; Susi 11:41 base taqlil (live data adjustments)
+- Duri/Susi 3:75 raw hāʾ sukūn (ha_kinaya_sukun)
+- Duri 39:7 duplicate/khulf report (Q2); Khallad/Hisham 24:52 duplicate; Ibn Dhakwan 9:109 khulf
+- Hisham/Ibn Dhakwan classical ayah count 6,226 unverified; overlay uses Hafs numbering
+- Abu Ja'far classical count 6,217 vs alternate 6,214; overlay uses Hafs numbering
+- Ruways 2:24 imala Medium/verify; Ishaq/Idris base text may coincide and are distinguished via optional faces/sakt route metadata
+- QD1 snapshot lacks sources/PROVENANCE.json and separate LICENSE; local hashes pinned in sources.json
+- QD1 text_ar noise on 33:53 بيوت, 90:7 يحسب, 1:6/1:7 Khalaf ishmam, 2:13/75:27 ishmam qaf; curated ops fill gaps
+- Scholarly review not performed; legal review of KGFQPC/Quranpedia/QD1 terms recommended
+- Susi 67:3 raw 065C taqlil overridden to imala per M12 contract (profile taqlil_as_imala_words=['ترى'])
+- Qalun 9:109 raw 065C taqlil base; Q2 reports imala (raw hint wins over profile fallback)
+- 'Susi 79:41 ٱلْمَأْوَىٰ: sākin-hamza ibdāl applied per Susi general rule (research Medium/verify); QD1/Tier B has no 79:41 entry and Q2 usul omits it (conflict; optional face)'
+- '90:7 يَحْسَب: QD1 groups Abu Ja''far with fatḥa sīn entries (like Hafs) and does not encode the Q2-reported bāʾ shadda; overlay follows QD1 base and records the conflict (Abu Ja''far bāʾ shadda question)'
+- '8→9 (al-Anfal→at-Tawbah) surah juncture: all riwayat have three faces (waqf, sakt, wasl); metadata enumerates them explicitly and no single face is mandatory (not a vector rule)'
+- {ayah: 4, dropped_rule: farsh_1_4_001, kept_rule: farsh_1_4, reason: overlapping overlay op; higher-priority op kept, start_token: 0, sura: 1}
+- {ayah: 259, dropped_rule: farsh_2_259_147, kept_rule: farsh_2_259_alam, reason: overlapping overlay op; higher-priority op kept, start_token: 67, sura: 2}
+- {ayah: 44, dropped_rule: farsh_7_44_015, kept_rule: farsh_7_44_laana, reason: overlapping overlay op; higher-priority op kept, start_token: 25, sura: 7}
+- {ayah: 109, dropped_rule: farsh_9_109_037, kept_rule: farsh_9_109_juruf, reason: overlapping overlay op; higher-priority op kept, start_token: 15, sura: 9}
+limitations: [Rule-profile/farsh overlay (not a full Uthmani text); built on Hafs base with Hafs/Kufi ayah numbering., Full farsh parity is not implemented; see supported_rules/deferred_rules., Rawm and ishmam stop styles are not modeled; default sukun arid stop variants only., Scholarly review and legal review not completed., Full Hamza/Hisham waqf on hamza and full farsh/usul catalogs deferred; see deferred_rules., Waqf on hamza deferred (documented in deferred_rules)., 'Known out-of-MVP limitation: madd farq at 10:51 is not modeled as madd_6; 19 non-Hafs riwayat use madd_2/madd_badal on the first alif (Hafs legacy retains its data-backed madd_6).', 'Lexical imala/taqlil word rules match exact attested word skeletons with limited clitics/pronoun suffixes; the scholarly-suspect تراءت (8:48-49) is intentionally not emitted pending review.']
+deferred_rules: [Full farsh parity beyond Tier B + curated ops, Full Hamza/Hisham waqf on hamza wajh, General rawm/ishmam stop styles and stop madd-count interactions, Full idgham catalogs/blockers beyond gated items, Full imala/taqlil/muqattaat idiom lists and muqattaat length tables, Full ya'at al-zawaid / ya'at al-idafa catalogs, Ha al-sakt stop additions (S-10/S-11/S-14/S-15), Kisa'i ha al-ta'nith stop (S-13), Basmala/juncture vector modes and scholarly ijaza review, Legal review of KFGQPC/Quranpedia/QD1 redistribution terms]

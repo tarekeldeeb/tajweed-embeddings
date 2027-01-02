@@ -1,0 +1,19 @@
+schema: tajweed-table/1
+rule_set_version: "3.0.0"
+id: hafs/ishmam_12_11
+kind: locator_set
+profiles: [hafs]
+notes: >-
+  Hafs ishmām at 12:11 (تَأْمَ۫نَّا).  The inline marker ۫ is queued to the
+  following letter; the legacy target letter is the first nūn (shadda + fatha).
+entries:
+  - sura: 12
+    ayah: 11
+    word_key: "تامنا"
+    word_occurrence: 0
+    letter_offset: 3
+    letter: "ن"
+    kind: word_12_11
+    metadata: {ishmam_kind: word_12_11}
+    source: "Hafs ʿan ʿĀṣim: 12:11 ishmām of تَأْمَنَّا (Shatibiyyah)"
+    confidence: high

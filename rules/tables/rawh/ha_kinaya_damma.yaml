@@ -1,0 +1,4475 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: rawh/ha_kinaya_damma
+kind: locator_set
+profiles: [rawh]
+notes: rawh ha_kinaya_damma locators resolved on the profile effective text (v3-norm-1).
+source: data/riwayat/profiles.json rawh features + effective text scan
+confidence: high
+entries:
+- sura: 1
+  ayah: 7
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 1
+  ayah: 7
+  word_key: عليهم
+  word_occurrence: 1
+  word_index: 6
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 6
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 20
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 38
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 61
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 37
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 62
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 79
+  word_key: بايديهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 79
+  word_key: ايديهم
+  word_occurrence: 0
+  word_index: 19
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 85
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 95
+  word_key: ايديهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 112
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 129
+  word_key: فيهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 129
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 129
+  word_key: ويزكيهم
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 157
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 160
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 161
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 167
+  word_key: يريهم
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 167
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 174
+  word_key: يزكيهم
+  word_occurrence: 0
+  word_index: 25
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 197
+  word_key: فيهن
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 219
+  word_key: فيهما
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 228
+  word_key: عليهن
+  word_occurrence: 0
+  word_index: 32
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 228
+  word_key: عليهن
+  word_occurrence: 1
+  word_index: 35
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 229
+  word_key: عليهما
+  word_occurrence: 0
+  word_index: 30
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 230
+  word_key: عليهما
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 233
+  word_key: عليهما
+  word_occurrence: 0
+  word_index: 42
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 246
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 45
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 255
+  word_key: ايديهم
+  word_occurrence: 0
+  word_index: 29
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 262
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 274
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 2
+  ayah: 277
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 3
+  ayah: 13
+  word_key: مثليهم
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 3
+  ayah: 44
+  word_key: لديهم
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 3
+  ayah: 44
+  word_key: لديهم
+  word_occurrence: 1
+  word_index: 17
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 3
+  ayah: 57
+  word_key: فنوفيهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 3
+  ayah: 77
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 19
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 3
+  ayah: 77
+  word_key: يزكيهم
+  word_occurrence: 0
+  word_index: 23
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 3
+  ayah: 87
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 3
+  ayah: 112
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 3
+  ayah: 112
+  word_key: عليهم
+  word_occurrence: 1
+  word_index: 18
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 3
+  ayah: 128
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 3
+  ayah: 154
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 58
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 3
+  ayah: 164
+  word_key: فيهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 3
+  ayah: 164
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 3
+  ayah: 164
+  word_key: ويزكيهم
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 3
+  ayah: 170
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 3
+  ayah: 199
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 6
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 6
+  word_key: اليهم
+  word_occurrence: 1
+  word_index: 30
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 6
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 33
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 9
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 15
+  word_key: عليهن
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 17
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 25
+  word_key: فعليهن
+  word_occurrence: 0
+  word_index: 39
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 34
+  word_key: عليهن
+  word_occurrence: 0
+  word_index: 33
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 39
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 56
+  word_key: نصليهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 62
+  word_key: ايديهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 66
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 69
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 77
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 80
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 90
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 34
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 91
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 29
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 102
+  word_key: فيهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 109
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 16
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 120
+  word_key: ويمنيهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 127
+  word_key: فيهن
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 128
+  word_key: عليهما
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 152
+  word_key: نوتيهم
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 153
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 159
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 160
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 162
+  word_key: سنوتيهم
+  word_occurrence: 0
+  word_index: 23
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 173
+  word_key: فيوفيهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 4
+  ayah: 175
+  word_key: ويهديهم
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 5
+  ayah: 16
+  word_key: ويهديهم
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 5
+  ayah: 23
+  word_key: عليهما
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 5
+  ayah: 23
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 5
+  ayah: 26
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 5
+  ayah: 27
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 5
+  ayah: 33
+  word_key: ايديهم
+  word_occurrence: 0
+  word_index: 16
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 5
+  ayah: 34
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 5
+  ayah: 45
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 5
+  ayah: 52
+  word_key: فيهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 5
+  ayah: 64
+  word_key: ايديهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 5
+  ayah: 66
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 5
+  ayah: 69
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 16
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 5
+  ayah: 70
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 5
+  ayah: 71
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 5
+  ayah: 80
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 5
+  ayah: 107
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 5
+  ayah: 117
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 5
+  ayah: 117
+  word_key: فيهم
+  word_occurrence: 0
+  word_index: 16
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 5
+  ayah: 117
+  word_key: عليهم
+  word_occurrence: 1
+  word_index: 22
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 5
+  ayah: 120
+  word_key: فيهن
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 6
+  ayah: 4
+  word_key: تاتيهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 6
+  ayah: 5
+  word_key: ياتيهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 6
+  ayah: 6
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 6
+  ayah: 7
+  word_key: بايديهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 6
+  ayah: 9
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 6
+  ayah: 44
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 6
+  ayah: 48
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 6
+  ayah: 52
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 18
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 6
+  ayah: 53
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 6
+  ayah: 93
+  word_key: ايديهم
+  word_occurrence: 0
+  word_index: 31
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 6
+  ayah: 107
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 6
+  ayah: 107
+  word_key: عليهم
+  word_occurrence: 1
+  word_index: 11
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 6
+  ayah: 111
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 6
+  ayah: 111
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 6
+  ayah: 137
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 6
+  ayah: 138
+  word_key: سيجزيهم
+  word_occurrence: 0
+  word_index: 22
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 6
+  ayah: 139
+  word_key: سيجزيهم
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 6
+  ayah: 146
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 7
+  ayah: 6
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 7
+  ayah: 7
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 7
+  ayah: 17
+  word_key: ايديهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 7
+  ayah: 22
+  word_key: عليهما
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 7
+  ayah: 30
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 7
+  ayah: 35
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 7
+  ayah: 84
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 7
+  ayah: 96
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 7
+  ayah: 133
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 7
+  ayah: 134
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 7
+  ayah: 148
+  word_key: يهديهم
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 7
+  ayah: 149
+  word_key: ايديهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 7
+  ayah: 157
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 21
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 7
+  ayah: 157
+  word_key: عليهم
+  word_occurrence: 1
+  word_index: 29
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 7
+  ayah: 160
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 26
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 7
+  ayah: 160
+  word_key: عليهم
+  word_occurrence: 1
+  word_index: 29
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 7
+  ayah: 162
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 7
+  ayah: 163
+  word_key: تاتيهم
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 7
+  ayah: 163
+  word_key: تاتيهم
+  word_occurrence: 1
+  word_index: 21
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 7
+  ayah: 167
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 7
+  ayah: 169
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 7
+  ayah: 175
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 8
+  ayah: 2
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 8
+  ayah: 23
+  word_key: فيهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 8
+  ayah: 31
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 8
+  ayah: 33
+  word_key: فيهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 8
+  ayah: 36
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 8
+  ayah: 58
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 9
+  ayah: 4
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 9
+  ayah: 14
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 9
+  ayah: 36
+  word_key: فيهن
+  word_occurrence: 0
+  word_index: 23
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 9
+  ayah: 42
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 9
+  ayah: 64
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 9
+  ayah: 73
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 9
+  ayah: 94
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 9
+  ayah: 95
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 9
+  ayah: 98
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 9
+  ayah: 102
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 9
+  ayah: 103
+  word_key: وتزكيهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 9
+  ayah: 103
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 9
+  ayah: 106
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 9
+  ayah: 117
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 22
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 9
+  ayah: 118
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 9
+  ayah: 118
+  word_key: عليهم
+  word_occurrence: 1
+  word_index: 12
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 9
+  ayah: 118
+  word_key: عليهم
+  word_occurrence: 2
+  word_index: 24
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 9
+  ayah: 122
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 19
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 10
+  ayah: 9
+  word_key: يهديهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 10
+  ayah: 11
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 10
+  ayah: 15
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 10
+  ayah: 62
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 10
+  ayah: 71
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 10
+  ayah: 83
+  word_key: وملايهم
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 10
+  ayah: 96
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 11
+  ayah: 8
+  word_key: ياتيهم
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 11
+  ayah: 15
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 11
+  ayah: 76
+  word_key: ءاتيهم
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 12
+  ayah: 31
+  word_key: اليهن
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 12
+  ayah: 31
+  word_key: عليهن
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 12
+  ayah: 33
+  word_key: اليهن
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 12
+  ayah: 63
+  word_key: ابيهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 12
+  ayah: 65
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 12
+  ayah: 71
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 12
+  ayah: 102
+  word_key: لديهم
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 12
+  ayah: 109
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 13
+  ayah: 16
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 36
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 13
+  ayah: 23
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 13
+  ayah: 30
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 14
+  ayah: 13
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 14
+  ayah: 37
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 14
+  ayah: 43
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 14
+  ayah: 44
+  word_key: ياتيهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 15
+  ayah: 11
+  word_key: ياتيهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 15
+  ayah: 14
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 15
+  ayah: 42
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 15
+  ayah: 74
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 15
+  ayah: 88
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 16
+  ayah: 26
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 16
+  ayah: 27
+  word_key: يخزيهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 16
+  ayah: 27
+  word_key: فيهم
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 16
+  ayah: 43
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 16
+  ayah: 44
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 16
+  ayah: 86
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 16
+  ayah: 89
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 16
+  ayah: 104
+  word_key: يهديهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 16
+  ayah: 106
+  word_key: فعليهم
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 16
+  ayah: 127
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 17
+  ayah: 6
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 17
+  ayah: 44
+  word_key: فيهن
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 17
+  ayah: 54
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 17
+  ayah: 64
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 17
+  ayah: 65
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 17
+  ayah: 74
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 17
+  ayah: 95
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 17
+  ayah: 107
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 18
+  ayah: 15
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 18
+  ayah: 18
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 18
+  ayah: 21
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 18
+  ayah: 21
+  word_key: عليهم
+  word_occurrence: 1
+  word_index: 19
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 18
+  ayah: 21
+  word_key: عليهم
+  word_occurrence: 2
+  word_index: 30
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 18
+  ayah: 22
+  word_key: فيهم
+  word_occurrence: 0
+  word_index: 24
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 18
+  ayah: 22
+  word_key: فيهم
+  word_occurrence: 1
+  word_index: 30
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 18
+  ayah: 86
+  word_key: فيهم
+  word_occurrence: 0
+  word_index: 22
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 19
+  ayah: 11
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 19
+  ayah: 58
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 19
+  ayah: 58
+  word_key: عليهم
+  word_occurrence: 1
+  word_index: 23
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 19
+  ayah: 73
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 19
+  ayah: 82
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 19
+  ayah: 84
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 20
+  ayah: 89
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 20
+  ayah: 110
+  word_key: ايديهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 20
+  ayah: 121
+  word_key: عليهما
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 21
+  ayah: 2
+  word_key: ياتيهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 21
+  ayah: 7
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 21
+  ayah: 22
+  word_key: فيهما
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 21
+  ayah: 28
+  word_key: ايديهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 21
+  ayah: 40
+  word_key: تاتيهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 21
+  ayah: 44
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 21
+  ayah: 73
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 22
+  ayah: 72
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 22
+  ayah: 72
+  word_key: عليهم
+  word_occurrence: 1
+  word_index: 15
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 22
+  ayah: 76
+  word_key: ايديهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 23
+  ayah: 32
+  word_key: فيهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 23
+  ayah: 53
+  word_key: لديهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 23
+  ayah: 64
+  word_key: مترفيهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 23
+  ayah: 71
+  word_key: فيهن
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 23
+  ayah: 77
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 24
+  ayah: 24
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 24
+  ayah: 24
+  word_key: وايديهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 24
+  ayah: 25
+  word_key: يوفيهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 24
+  ayah: 33
+  word_key: فيهم
+  word_occurrence: 0
+  word_index: 19
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 24
+  ayah: 37
+  word_key: تلهيهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 24
+  ayah: 50
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 24
+  ayah: 58
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 33
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 24
+  ayah: 60
+  word_key: عليهن
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 26
+  ayah: 4
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 26
+  ayah: 5
+  word_key: ياتيهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 26
+  ayah: 6
+  word_key: فسياتيهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 6
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 26
+  ayah: 69
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 26
+  ayah: 173
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 26
+  ayah: 199
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 27
+  ayah: 28
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 27
+  ayah: 35
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 27
+  ayah: 37
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 27
+  ayah: 58
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 27
+  ayah: 70
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 27
+  ayah: 82
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 27
+  ayah: 85
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 28
+  ayah: 45
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 28
+  ayah: 45
+  word_key: عليهم
+  word_occurrence: 1
+  word_index: 13
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 28
+  ayah: 47
+  word_key: ايديهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 28
+  ayah: 53
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 28
+  ayah: 59
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 28
+  ayah: 62
+  word_key: يناديهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 28
+  ayah: 63
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 28
+  ayah: 65
+  word_key: يناديهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 28
+  ayah: 66
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 28
+  ayah: 74
+  word_key: يناديهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 28
+  ayah: 76
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 29
+  ayah: 14
+  word_key: فيهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 29
+  ayah: 51
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 30
+  ayah: 32
+  word_key: لديهم
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 30
+  ayah: 35
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 30
+  ayah: 36
+  word_key: ايديهم
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 30
+  ayah: 49
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 33
+  ayah: 9
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 33
+  ayah: 14
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 33
+  ayah: 24
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 33
+  ayah: 26
+  word_key: صياصيهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 33
+  ayah: 49
+  word_key: عليهن
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 33
+  ayah: 50
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 47
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 33
+  ayah: 55
+  word_key: عليهن
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 33
+  ayah: 59
+  word_key: عليهن
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 34
+  ayah: 9
+  word_key: ايديهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 34
+  ayah: 9
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 18
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 34
+  ayah: 16
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 34
+  ayah: 16
+  word_key: بجنتيهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 34
+  ayah: 20
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 34
+  ayah: 21
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 34
+  ayah: 22
+  word_key: فيهما
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 34
+  ayah: 43
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 34
+  ayah: 44
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 35
+  ayah: 8
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 18
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 35
+  ayah: 36
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 36
+  ayah: 9
+  word_key: ايديهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 36
+  ayah: 10
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 36
+  ayah: 14
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 36
+  ayah: 30
+  word_key: ياتيهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 36
+  ayah: 31
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 36
+  ayah: 35
+  word_key: ايديهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 36
+  ayah: 46
+  word_key: تاتيهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 36
+  ayah: 65
+  word_key: ايديهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 37
+  ayah: 45
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 37
+  ayah: 72
+  word_key: فيهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 37
+  ayah: 93
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 37
+  ayah: 119
+  word_key: عليهما
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 37
+  ayah: 137
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 39
+  ayah: 15
+  word_key: واهليهم
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 39
+  ayah: 41
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 16
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 40
+  ayah: 22
+  word_key: تاتيهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 41
+  ayah: 14
+  word_key: ايديهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 41
+  ayah: 16
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 41
+  ayah: 20
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 41
+  ayah: 25
+  word_key: ايديهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 41
+  ayah: 25
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 41
+  ayah: 30
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 41
+  ayah: 44
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 23
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 41
+  ayah: 47
+  word_key: يناديهم
+  word_occurrence: 0
+  word_index: 19
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 41
+  ayah: 53
+  word_key: سنريهم
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 42
+  ayah: 6
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 42
+  ayah: 6
+  word_key: عليهم
+  word_occurrence: 1
+  word_index: 10
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 42
+  ayah: 16
+  word_key: وعليهم
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 42
+  ayah: 29
+  word_key: فيهما
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 42
+  ayah: 41
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 42
+  ayah: 45
+  word_key: واهليهم
+  word_occurrence: 0
+  word_index: 18
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 42
+  ayah: 48
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 42
+  ayah: 48
+  word_key: ايديهم
+  word_occurrence: 0
+  word_index: 23
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 43
+  ayah: 7
+  word_key: ياتيهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 43
+  ayah: 42
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 43
+  ayah: 48
+  word_key: نريهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 43
+  ayah: 71
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 43
+  ayah: 80
+  word_key: لديهم
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 44
+  ayah: 29
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 45
+  ayah: 25
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 46
+  ayah: 7
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 46
+  ayah: 13
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 46
+  ayah: 18
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 47
+  ayah: 5
+  word_key: سيهديهم
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 47
+  ayah: 10
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 48
+  ayah: 6
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 48
+  ayah: 6
+  word_key: عليهم
+  word_occurrence: 1
+  word_index: 14
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 48
+  ayah: 10
+  word_key: ايديهم
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 48
+  ayah: 12
+  word_key: اهليهم
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 48
+  ayah: 18
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 48
+  ayah: 24
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 49
+  ayah: 5
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 50
+  ayah: 45
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 51
+  ayah: 27
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 51
+  ayah: 33
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 51
+  ayah: 41
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 52
+  ayah: 24
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 54
+  ayah: 19
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 54
+  ayah: 31
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 54
+  ayah: 34
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 55
+  ayah: 50
+  word_key: فيهما
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 55
+  ayah: 52
+  word_key: فيهما
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 55
+  ayah: 56
+  word_key: فيهن
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 55
+  ayah: 66
+  word_key: فيهما
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 55
+  ayah: 68
+  word_key: فيهما
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 55
+  ayah: 70
+  word_key: فيهن
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 56
+  ayah: 17
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 57
+  ayah: 12
+  word_key: ايديهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 57
+  ayah: 16
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 21
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 57
+  ayah: 27
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 22
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 58
+  ayah: 14
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 58
+  ayah: 19
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 59
+  ayah: 2
+  word_key: بايديهم
+  word_occurrence: 0
+  word_index: 34
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 59
+  ayah: 3
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 59
+  ayah: 9
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 60
+  ayah: 1
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 60
+  ayah: 1
+  word_key: اليهم
+  word_occurrence: 1
+  word_index: 37
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 60
+  ayah: 6
+  word_key: فيهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 60
+  ayah: 8
+  word_key: اليهم
+  word_occurrence: 0
+  word_index: 16
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 60
+  ayah: 12
+  word_key: ايديهن
+  word_occurrence: 0
+  word_index: 24
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 60
+  ayah: 13
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 62
+  ayah: 2
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 62
+  ayah: 2
+  word_key: ويزكيهم
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 5
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 62
+  ayah: 7
+  word_key: ايديهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 63
+  ayah: 4
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 63
+  ayah: 6
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 64
+  ayah: 6
+  word_key: تاتيهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 65
+  ayah: 6
+  word_key: عليهن
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 65
+  ayah: 6
+  word_key: عليهن
+  word_occurrence: 1
+  word_index: 15
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 66
+  ayah: 8
+  word_key: ايديهم
+  word_occurrence: 0
+  word_index: 31
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 66
+  ayah: 9
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 69
+  ayah: 7
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 71
+  ayah: 16
+  word_key: فيهن
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 2
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 72
+  ayah: 28
+  word_key: لديهم
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 76
+  ayah: 14
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 76
+  ayah: 15
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 76
+  ayah: 19
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 76
+  ayah: 21
+  word_key: عاليهم
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 83
+  ayah: 33
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 84
+  ayah: 21
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 88
+  ayah: 22
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 89
+  ayah: 13
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 90
+  ayah: 20
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 91
+  ayah: 14
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 104
+  ayah: 8
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 105
+  ayah: 3
+  word_key: عليهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high
+- sura: 105
+  ayah: 4
+  word_key: ترميهم
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 4
+  letter: ه
+  kind: after_sakin_ya
+  metadata: {ha_kinaya_kind: after_sakin_ya}
+  source: v2.3.1 rawh profile table (ha_kinaya_damma)
+  confidence: high

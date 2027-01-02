@@ -1,0 +1,92 @@
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: core_consonants
+id: silent.bare_long_vowel
+rule: silent
+priority: 100
+flag_scope: source
+when:
+  all:
+  - letter_in: [ا, ى, ي, ٰ]
+  - {haraka: null}
+  - not: {is_tanwin_seat: true}
+  - not: {is_word_seat_before_dagger: true}
+  - next_pronounced: {same_word: false, skip_silent_seats: true, skip_tanwin_seats: true, skip_pause: true, allow_next_ayah_context: true, letter: ٱ}
+effects:
+- {set_flag: silent}
+- {cross_stop: silent}
+on_stop:
+  clear_flag: [silent]
+  set_flag: [madd_2]
+provenance:
+  citations: ['All 20: bare long vowel ا/ى/ي/ٰ before hamzat waṣl silent in waṣl, madd_2 at waqf (H-13/D-6)']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 11, word_key: في, letter_offset: 1, letter: ى}
+    riwayat: hafs
+    expect:
+      flags: [silent, madd_2]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: all
+    expect:
+      no_flags: [silent]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: core_consonants
+id: silent.tanwin_seat
+rule: silent
+priority: 100
+flag_scope: source
+when:
+  all:
+  - {is_tanwin_seat: true}
+effects:
+- {set_flag: silent}
+provenance:
+  citations: ['All 20: fatḥatān seat silent in waṣl (madd al-ʿiwaḍ at stop; D-6)']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 5, word_key: هدا, letter_offset: 2, letter: ى}
+    riwayat: hafs
+    expect:
+      flags: [silent]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: all
+    expect:
+      no_flags: [silent]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: core_consonants
+id: silent.silent_circle
+rule: silent
+priority: 100
+flag_scope: source
+when:
+  all:
+  - {is_silent_circle: true}
+  - letter_in: [ا, و, ي, ى]
+effects:
+- {set_flag: silent}
+provenance:
+  citations: ['All 20: silent-circle ۟ letters emit silent only, no madd_2 (H-05/D-6)']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 86, word_key: اولايك, letter_offset: 1, letter: و}
+    riwayat: hafs
+    expect:
+      flags: [silent]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: all
+    expect:
+      no_flags: [silent]

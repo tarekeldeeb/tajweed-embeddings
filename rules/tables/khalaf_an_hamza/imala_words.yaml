@@ -1,0 +1,570 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: khalaf_an_hamza/imala_words
+kind: locator_set
+profiles: [khalaf_an_hamza]
+notes: khalaf_an_hamza imala_words locators resolved on the profile effective text (v3-norm-1).
+source: data/riwayat/profiles.json khalaf_an_hamza features + effective text scan
+confidence: high
+entries:
+- sura: 5
+  ayah: 52
+  word_key: فترا
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 3
+  letter: ى
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 5
+  ayah: 62
+  word_key: وترا
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 4
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 5
+  ayah: 80
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 5
+  ayah: 83
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 6
+  ayah: 27
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 6
+  ayah: 30
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 6
+  ayah: 93
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 23
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 7
+  ayah: 143
+  word_key: تراني
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 7
+  ayah: 143
+  word_key: تراني
+  word_occurrence: 1
+  word_index: 21
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 7
+  ayah: 198
+  word_key: وتراهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 4
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 8
+  ayah: 50
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 11
+  ayah: 41
+  word_key: مجراها
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 4
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 13
+  ayah: 19
+  word_key: اعما
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 4
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 14
+  ayah: 49
+  word_key: وترا
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 3
+  letter: ى
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 16
+  ayah: 14
+  word_key: وترا
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ى
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 17
+  ayah: 72
+  word_key: اعما
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 4
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 17
+  ayah: 72
+  word_key: اعما
+  word_occurrence: 1
+  word_index: 8
+  letter_offset: 4
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 18
+  ayah: 17
+  word_key: وترا
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 3
+  letter: ى
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 18
+  ayah: 47
+  word_key: وترا
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ى
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 18
+  ayah: 49
+  word_key: فترا
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ى
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 20
+  ayah: 107
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 20
+  ayah: 124
+  word_key: اعما
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 4
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 20
+  ayah: 125
+  word_key: اعما
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 4
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 22
+  ayah: 2
+  word_key: وترا
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ى
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 22
+  ayah: 5
+  word_key: وترا
+  word_occurrence: 0
+  word_index: 55
+  letter_offset: 3
+  letter: ى
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 24
+  ayah: 43
+  word_key: فترا
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ى
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 27
+  ayah: 88
+  word_key: وترا
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 3
+  letter: ى
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 30
+  ayah: 48
+  word_key: فترا
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ى
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 32
+  ayah: 12
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 33
+  ayah: 53
+  word_key: اناه
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 34
+  ayah: 31
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 34
+  ayah: 51
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 35
+  ayah: 12
+  word_key: وترا
+  word_occurrence: 0
+  word_index: 19
+  letter_offset: 3
+  letter: ى
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 39
+  ayah: 21
+  word_key: فتراه
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 4
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 39
+  ayah: 58
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 2
+  letter: ى
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 39
+  ayah: 60
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 2
+  letter: ى
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 39
+  ayah: 75
+  word_key: وترا
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 3
+  letter: ى
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 41
+  ayah: 39
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 2
+  letter: ى
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 42
+  ayah: 22
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ى
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 42
+  ayah: 44
+  word_key: وترا
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ى
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 42
+  ayah: 45
+  word_key: وتراهم
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 4
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 45
+  ayah: 28
+  word_key: وترا
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 4
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 47
+  ayah: 23
+  word_key: واعما
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 5
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 48
+  ayah: 29
+  word_key: تراهم
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 57
+  ayah: 12
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 2
+  letter: ى
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 57
+  ayah: 20
+  word_key: فتراه
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 4
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 67
+  ayah: 3
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 67
+  ayah: 3
+  word_key: ترا
+  word_occurrence: 1
+  word_index: 15
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 69
+  ayah: 7
+  word_key: فترا
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ى
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 69
+  ayah: 8
+  word_key: ترا
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high
+- sura: 83
+  ayah: 14
+  word_key: ران
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ا
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 khalaf_an_hamza profile table (imala_words)
+  confidence: high

@@ -1,0 +1,11 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: duri_abu_amr/small_seen_positions
+kind: locator_set
+profiles: [duri_abu_amr]
+notes: duri_abu_amr small_seen_positions locators resolved on the profile effective text (v3-norm-1).
+source: data/riwayat/profiles.json duri_abu_amr features + effective text scan
+confidence: high
+entries:
+- {sura: 2, ayah: 243, word_key: ويبسط, word_occurrence: 0, word_index: 13, letter_offset: 3, letter: س, kind: small_seen, source: v2.3.1 duri_abu_amr profile table (small_seen_positions), confidence: high}
+- {sura: 7, ayah: 68, word_key: بسطة, word_occurrence: 0, word_index: 21, letter_offset: 1, letter: س, kind: small_seen, source: v2.3.1 duri_abu_amr profile table (small_seen_positions), confidence: high}

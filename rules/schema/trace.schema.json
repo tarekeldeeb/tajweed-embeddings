@@ -1,0 +1,57 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "tajweed-trace/1",
+  "title": "Rule evaluation trace (tajweed-trace/1)",
+  "type": "object",
+  "required": [
+    "schema",
+    "engine_info",
+    "sura",
+    "ayah",
+    "level",
+    "tokens",
+    "events",
+    "result",
+    "summary"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "tajweed-trace/1"
+    },
+    "engine_info": {
+      "type": "object"
+    },
+    "sura": {
+      "type": "integer"
+    },
+    "ayah": {
+      "type": "integer"
+    },
+    "level": {
+      "enum": [
+        "summary",
+        "matched",
+        "full"
+      ]
+    },
+    "tokens": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "result": {
+      "type": "object"
+    },
+    "summary": {
+      "type": "object"
+    }
+  }
+}

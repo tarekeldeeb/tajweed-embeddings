@@ -1,0 +1,20 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: khallad/idgham_whitelist
+kind: locator_set
+profiles: [khallad]
+notes: khallad idgham_whitelist locators resolved on the profile effective text (v3-norm-1).
+source: data/riwayat/profiles.json khallad features + effective text scan
+confidence: high
+entries:
+- sura: 27
+  ayah: 36
+  word_key: اتمدونن
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 5
+  letter: ن
+  kind: whitelist_within
+  metadata: {event: nun_nun}
+  source: v2.3.1 khallad profile table (idgham_whitelist)
+  confidence: high

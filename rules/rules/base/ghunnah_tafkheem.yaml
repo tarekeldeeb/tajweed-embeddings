@@ -1,0 +1,80 @@
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: core_consonants
+id: ghunnah_tafkheem.heavy_ikhfa
+rule: ghunnah_tafkheem
+priority: 100
+flag_scope: source
+when:
+  all:
+  - any:
+    - all:
+      - {letter: ن}
+      - {is_sakin: true}
+      - {has_shadda: false}
+    - {has_tanwin: true}
+  - next_pronounced:
+      same_word: false
+      skip_silent_seats: true
+      skip_tanwin_seats: true
+      skip_pause: true
+      allow_next_ayah_context: true
+      letter_in: [ص, ض, ط, ق, ظ]
+effects:
+- {set_flag: ghunnah_tafkheem}
+- metadata: {ghunnah_kind: heavy_ikhfa}
+provenance:
+  citations: [Shatibiyyah/Durrah; classical tajweed catalogue (docs/v3/research.md §2.2)]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+  source_data: [base/heavy_ikhfa_letters, base/ikhfa_letters]
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 4, word_key: من, word_occurrence: 0, letter_offset: 1, letter: ن}
+    riwayat: hafs
+    expect:
+      flags: [ghunnah_tafkheem]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: hafs
+    expect:
+      no_flags: [ghunnah_tafkheem]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: core_consonants
+id: ghunnah_tafkheem.shadda_heavy
+rule: ghunnah_tafkheem
+priority: 100
+flag_scope: source
+when:
+  all:
+  - letter_in: [ن, م]
+  - {has_shadda: true}
+  - next:
+      same_word: true
+      offset: 1
+      skip_silent_seats: false
+      skip_tanwin_seats: false
+      skip_pause: false
+      letter_in: [ص, ض, ط, ق, ظ]
+effects:
+- {set_flag: ghunnah_tafkheem}
+- metadata: {ghunnah_kind: shadda_heavy}
+provenance:
+  citations: [Shatibiyyah/Durrah; classical tajweed catalogue (docs/v3/research.md §2.2)]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+  source_data: [base/heavy_ikhfa_letters]
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 25, word_key: مطهرة, word_occurrence: 0, letter_offset: 0, letter: م}
+    riwayat: hafs
+    expect:
+      flags: [ghunnah_tafkheem]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: hafs
+    expect:
+      no_flags: [ghunnah_tafkheem]
+notes: 19 non-Hafs enabled; Hafs disables this rule (D-2/HS-2).

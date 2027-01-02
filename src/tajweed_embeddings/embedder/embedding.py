@@ -50,6 +50,9 @@ class TajweedEmbedding(list):
         madd_policy: Optional[Dict[str, Any]] = None,
         optional_faces: Optional[Dict[int, List[dict]]] = None,
         rule_metadata: Optional[Dict[int, Dict[str, Any]]] = None,
+        rule_set_version: Optional[str] = None,
+        engine_info: Optional[Dict[str, Any]] = None,
+        trace: Any = None,
     ):
         super().__init__(vectors)
         self.words: List[Tuple[int, int]] = list(words or [])
@@ -64,6 +67,10 @@ class TajweedEmbedding(list):
         self.rule_metadata: Dict[int, Dict[str, Any]] = {
             int(k): dict(v) for k, v in (rule_metadata or {}).items()
         }
+        # v3 additive metadata (architecture §1.2 / §1.3)
+        self.rule_set_version: Optional[str] = rule_set_version
+        self.engine_info: Dict[str, Any] = dict(engine_info or {})
+        self.trace: Any = trace
 
     @property
     def vectors(self) -> List[np.ndarray]:
@@ -82,6 +89,12 @@ class TajweedEmbedding(list):
             self.layout_version = other.layout_version
         if not self.madd_policy and other.madd_policy:
             self.madd_policy = dict(other.madd_policy)
+        if self.rule_set_version is None and getattr(other, "rule_set_version", None):
+            self.rule_set_version = other.rule_set_version
+        if not self.engine_info and getattr(other, "engine_info", None):
+            self.engine_info = dict(other.engine_info)
+        if self.trace is None and getattr(other, "trace", None) is not None:
+            self.trace = other.trace
         self.words.extend((a + offset, b + offset) for a, b in other.words)
         self.stop_variants.update(
             {i + offset: v for i, v in other.stop_variants.items()}

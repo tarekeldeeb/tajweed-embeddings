@@ -1,0 +1,10 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: duri_abu_amr/r_imala_locators
+kind: locator_set
+profiles: [duri_abu_amr]
+notes: duri_abu_amr r_imala locators resolved on the profile effective text (v3-norm-1).
+source: data/riwayat/profiles.json duri_abu_amr features + effective text scan
+confidence: high
+entries:
+- {sura: 11, ayah: 41, word_key: مجراها, word_occurrence: 0, word_index: 5, letter_offset: 4, letter: ٰ, kind: r_imala, source: v2.3.1 duri_abu_amr profile table (r_imala), confidence: high}

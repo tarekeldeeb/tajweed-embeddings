@@ -1,0 +1,8 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: base/idgham_ghunnah_letters
+kind: letter_set
+values: [ي, ن, م, و]
+notes: يرملون subset with ghunnah (ي ن م و).
+source: riwayat/engine.py IDGHAM_GHUNNAH_LETTERS
+confidence: high

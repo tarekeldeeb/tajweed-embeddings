@@ -1,0 +1,8 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: base/ikhfa_letters
+kind: letter_set
+values: [ت, ث, ج, د, ذ, ز, س, ش, ص, ض, ط, ظ, ف, ق, ك]
+notes: 15 ikhfa letters for nun sakinah/tanwin (ص ض ط ظ are the heavy-ikhfa subset).
+source: riwayat/engine.py IKHFA_LETTERS; classical tajweed
+confidence: high

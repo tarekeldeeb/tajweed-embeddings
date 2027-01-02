@@ -1,0 +1,60 @@
+schema: tajweed-table/1
+rule_set_version: "3.0.0"
+id: hafs/sakt_positions
+kind: locator_set
+profiles: [hafs]
+notes: >-
+  Hafs ʿan ʿĀṣim sakt positions (architecture §5.2 D-7 / H-10) plus the 69:28
+  hāʾ al-sakt word (metadata only, no sakt bit).  Locators resolve against the
+  Hafs v3 effective text (v3-norm-1); word keys are strict lex_key values.
+entries:
+  - sura: 18
+    ayah: 1
+    word_key: "عوجا"
+    word_occurrence: 0
+    letter_offset: 3
+    letter: "ا"
+    kind: four_hafs
+    metadata: {sakt_kind: four_hafs}
+    source: "Hafs ʿan ʿĀṣim: sakt at 18:1 عِوَجَا ۜ (Shatibiyyah)"
+    confidence: high
+  - sura: 36
+    ayah: 52
+    word_key: "مرقدنا"
+    word_occurrence: 0
+    letter_offset: 5
+    letter: "ا"
+    kind: four_hafs
+    metadata: {sakt_kind: four_hafs}
+    source: "Hafs ʿan ʿĀṣim: sakt at 36:52 مَّرْقَدِنَا ۜ (Shatibiyyah)"
+    confidence: high
+  - sura: 75
+    ayah: 27
+    word_key: "من"
+    word_occurrence: 0
+    letter_offset: 1
+    letter: "ن"
+    kind: four_hafs
+    metadata: {sakt_kind: four_hafs}
+    source: "Hafs ʿan ʿĀṣim: sakt at 75:27 مَن ۜ (Shatibiyyah)"
+    confidence: high
+  - sura: 83
+    ayah: 14
+    word_key: "بل"
+    word_occurrence: 0
+    letter_offset: 1
+    letter: "ل"
+    kind: four_hafs
+    metadata: {sakt_kind: four_hafs}
+    source: "Hafs ʿan ʿĀṣim: sakt at 83:14 بَلْ ۜ (Shatibiyyah)"
+    confidence: high
+  - sura: 69
+    ayah: 28
+    word_key: "ماليه"
+    word_occurrence: 0
+    letter_offset: 4
+    letter: "ه"
+    kind: ha_sakt
+    metadata: {ha_sakt: true}
+    source: "Hafs ʿan ʿĀṣim: hāʾ al-sakt at 69:28 مَالِيَهْ ۜ (pause category 6, no sakt bit)"
+    confidence: high

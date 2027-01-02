@@ -1,0 +1,43 @@
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: idgham_detectors
+id: idghaam_mutajanisayn.dhal_ta
+rule: idghaam_mutajanisayn
+priority: 100
+flag_scope: source
+when:
+  all:
+  - profile_flag: {path: features.idgham.dhal_ta, eq: true}
+  - {letter: ذ}
+  - {is_sakin: true}
+  - {has_shadda: false}
+  - next_pronounced: {same_word: false, skip_silent_seats: true, skip_tanwin_seats: true, skip_pause: true, allow_next_ayah_context: true, letter: ت}
+  - not: {sakt_between: true}
+effects:
+- {set_flag: idghaam_mutajanisayn}
+- metadata: {idgham_target: ت}
+- {haraka_override: null}
+- stop_restore_haraka: {from_token: base_haraka}
+- add_shadda: {target: next_pronounced}
+- {cross_stop: idghaam_mutajanisayn}
+- {cross_start: idghaam_mutajanisayn}
+on_stop:
+  clear_flag: [idghaam_mutajanisayn]
+  clear_metadata: [idgham_target]
+on_start:
+  clear_flag: [idghaam_mutajanisayn]
+provenance:
+  citations: [Extended/mutajānisayn pair ذْ→ت (profile features.idgham.dhal_ta)]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 51, word_key: اتخذتم, word_occurrence: 0, letter_offset: 3, letter: ذ}
+    riwayat: hafs
+    expect:
+      flags: [idghaam_mutajanisayn]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: hafs
+    expect:
+      no_flags: [idghaam_mutajanisayn]

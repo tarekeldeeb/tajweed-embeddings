@@ -1,0 +1,5509 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: duri_kisai/final_kasra_ra_positions
+kind: locator_set
+profiles: [duri_kisai]
+notes: duri_kisai final_kasra_ra locators resolved on the profile effective text (v3-norm-1).
+source: data/riwayat/profiles.json duri_kisai features + effective text scan
+confidence: high
+entries:
+- sura: 2
+  ayah: 7
+  word_key: ابصارهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 8
+  word_key: الياخر
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 19
+  word_key: بالكافرين
+  word_occurrence: 0
+  word_index: 18
+  letter_offset: 4
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 20
+  word_key: وابصارهم
+  word_occurrence: 0
+  word_index: 18
+  letter_offset: 4
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 24
+  word_key: للكافرين
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 34
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 39
+  word_key: النار
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 41
+  word_key: كافر
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 62
+  word_key: الياخر
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 64
+  word_key: الخاسرين
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 69
+  word_key: الناظرين
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 81
+  word_key: النار
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 84
+  word_key: دياركم
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 2
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 85
+  word_key: ديارهم
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 2
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 89
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 25
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 90
+  word_key: وللكافرين
+  word_occurrence: 0
+  word_index: 24
+  letter_offset: 4
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 98
+  word_key: للكافرين
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 102
+  word_key: بضارين
+  word_occurrence: 0
+  word_index: 44
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 104
+  word_key: وللكافرين
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 4
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 126
+  word_key: الياخر
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 126
+  word_key: النار
+  word_occurrence: 0
+  word_index: 27
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 153
+  word_key: الصابرين
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 155
+  word_key: الصابرين
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 158
+  word_key: شعاير
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 164
+  word_key: والنهار
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 5
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 167
+  word_key: النار
+  word_occurrence: 0
+  word_index: 22
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 175
+  word_key: النار
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 177
+  word_key: الياخر
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 177
+  word_key: والصابرين
+  word_occurrence: 0
+  word_index: 39
+  letter_offset: 4
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 191
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 24
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 201
+  word_key: النار
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 217
+  word_key: النار
+  word_occurrence: 0
+  word_index: 53
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 221
+  word_key: النار
+  word_occurrence: 0
+  word_index: 27
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 228
+  word_key: الياخر
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 232
+  word_key: الياخر
+  word_occurrence: 0
+  word_index: 23
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 233
+  word_key: وتشاور
+  word_occurrence: 0
+  word_index: 39
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 243
+  word_key: ديارهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 2
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 246
+  word_key: ديارنا
+  word_occurrence: 0
+  word_index: 41
+  letter_offset: 2
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 249
+  word_key: الصابرين
+  word_occurrence: 0
+  word_index: 59
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 250
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 257
+  word_key: النار
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 259
+  word_key: حمارك
+  word_occurrence: 0
+  word_index: 44
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 264
+  word_key: الياخر
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 264
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 37
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 270
+  word_key: انصار
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 274
+  word_key: والنهار
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 5
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 275
+  word_key: النار
+  word_occurrence: 0
+  word_index: 41
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 276
+  word_key: كفار
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 2
+  ayah: 286
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 48
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 10
+  word_key: النار
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 13
+  word_key: الابصار
+  word_occurrence: 0
+  word_index: 28
+  letter_offset: 5
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 14
+  word_key: والقناطير
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 5
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 16
+  word_key: النار
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 17
+  word_key: الصابرين
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 17
+  word_key: بالاسحار
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 6
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 22
+  word_key: ناصرين
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 27
+  word_key: النهار
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 28
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 32
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 41
+  word_key: والابكار
+  word_occurrence: 0
+  word_index: 19
+  letter_offset: 6
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 54
+  word_key: الماكرين
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 56
+  word_key: ناصرين
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 72
+  word_key: النهار
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 75
+  word_key: بقنطار
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 75
+  word_key: بدينار
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 85
+  word_key: الخاسرين
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 91
+  word_key: ناصرين
+  word_occurrence: 0
+  word_index: 23
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 100
+  word_key: كافرين
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 103
+  word_key: النار
+  word_occurrence: 0
+  word_index: 24
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 114
+  word_key: الياخر
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 116
+  word_key: النار
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 131
+  word_key: للكافرين
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 141
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 142
+  word_key: الصابرين
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 144
+  word_key: الشاكرين
+  word_occurrence: 0
+  word_index: 26
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 145
+  word_key: الشاكرين
+  word_occurrence: 0
+  word_index: 23
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 146
+  word_key: الصابرين
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 147
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 18
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 149
+  word_key: خاسرين
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 150
+  word_key: الناصرين
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 185
+  word_key: النار
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 190
+  word_key: والنهار
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 5
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 191
+  word_key: النار
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 192
+  word_key: انصار
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 193
+  word_key: الابرار
+  word_occurrence: 0
+  word_index: 19
+  letter_offset: 5
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 195
+  word_key: ديارهم
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 2
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 3
+  ayah: 198
+  word_key: للابرار
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 5
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 4
+  ayah: 12
+  word_key: مضار
+  word_occurrence: 0
+  word_index: 81
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 4
+  ayah: 36
+  word_key: والجار
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 4
+  ayah: 36
+  word_key: والجار
+  word_occurrence: 1
+  word_index: 15
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 4
+  ayah: 37
+  word_key: للكافرين
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 4
+  ayah: 38
+  word_key: الياخر
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 4
+  ayah: 39
+  word_key: الياخر
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 4
+  ayah: 47
+  word_key: ادبارها
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 4
+  ayah: 59
+  word_key: الياخر
+  word_occurrence: 0
+  word_index: 23
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 4
+  ayah: 66
+  word_key: دياركم
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 2
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 4
+  ayah: 91
+  word_key: ءاخرين
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 4
+  ayah: 101
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 18
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 4
+  ayah: 102
+  word_key: للكافرين
+  word_occurrence: 0
+  word_index: 59
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 4
+  ayah: 133
+  word_key: بياخرين
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 4
+  ayah: 136
+  word_key: الياخر
+  word_occurrence: 0
+  word_index: 23
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 4
+  ayah: 139
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 4
+  ayah: 140
+  word_key: والكافرين
+  word_occurrence: 0
+  word_index: 29
+  letter_offset: 4
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 4
+  ayah: 141
+  word_key: للكافرين
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 4
+  ayah: 141
+  word_key: للكافرين
+  word_occurrence: 1
+  word_index: 32
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 4
+  ayah: 144
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 4
+  ayah: 145
+  word_key: النار
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 4
+  ayah: 151
+  word_key: للكافرين
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 4
+  ayah: 161
+  word_key: للكافرين
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 4
+  ayah: 162
+  word_key: الياخر
+  word_occurrence: 0
+  word_index: 21
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 5
+  ayah: 5
+  word_key: الخاسرين
+  word_occurrence: 0
+  word_index: 42
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 5
+  ayah: 21
+  word_key: ادباركم
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 5
+  ayah: 21
+  word_key: خاسرين
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 5
+  ayah: 22
+  word_key: جبارين
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 5
+  ayah: 27
+  word_key: الياخر
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 5
+  ayah: 29
+  word_key: النار
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 5
+  ayah: 30
+  word_key: الخاسرين
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 5
+  ayah: 37
+  word_key: النار
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 5
+  ayah: 41
+  word_key: ءاخرين
+  word_occurrence: 0
+  word_index: 23
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 5
+  ayah: 46
+  word_key: ءاثارهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 5
+  ayah: 46
+  word_key: ءاثارهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 5
+  ayah: 53
+  word_key: خاسرين
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 5
+  ayah: 54
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 19
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 5
+  ayah: 57
+  word_key: والكفار
+  word_occurrence: 0
+  word_index: 16
+  letter_offset: 5
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 5
+  ayah: 67
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 23
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 5
+  ayah: 68
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 29
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 5
+  ayah: 69
+  word_key: الياخر
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 5
+  ayah: 72
+  word_key: انصار
+  word_occurrence: 0
+  word_index: 32
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 5
+  ayah: 102
+  word_key: كافرين
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 5
+  ayah: 114
+  word_key: وءاخرنا
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 6
+  ayah: 6
+  word_key: ءاخرين
+  word_occurrence: 0
+  word_index: 30
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 6
+  ayah: 13
+  word_key: والنهار
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 5
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 6
+  ayah: 14
+  word_key: فاطر
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 6
+  ayah: 27
+  word_key: النار
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 6
+  ayah: 38
+  word_key: طاير
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 6
+  ayah: 53
+  word_key: بالشاكرين
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 4
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 6
+  ayah: 60
+  word_key: بالنهار
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 5
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 6
+  ayah: 63
+  word_key: الشاكرين
+  word_occurrence: 0
+  word_index: 16
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 6
+  ayah: 89
+  word_key: بكافرين
+  word_occurrence: 0
+  word_index: 16
+  letter_offset: 2
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 6
+  ayah: 122
+  word_key: للكافرين
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 6
+  ayah: 130
+  word_key: كافرين
+  word_occurrence: 0
+  word_index: 26
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 6
+  ayah: 133
+  word_key: ءاخرين
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 6
+  ayah: 135
+  word_key: الدار
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 12
+  word_key: نار
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 13
+  word_key: الصاغرين
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 17
+  word_key: شاكرين
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 23
+  word_key: الخاسرين
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 36
+  word_key: النار
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 37
+  word_key: كافرين
+  word_occurrence: 0
+  word_index: 36
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 38
+  word_key: النار
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 38
+  word_key: النار
+  word_occurrence: 1
+  word_index: 33
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 44
+  word_key: النار
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 47
+  word_key: النار
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 50
+  word_key: النار
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 50
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 19
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 78
+  word_key: دارهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 83
+  word_key: الغابرين
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 88
+  word_key: كارهين
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 91
+  word_key: دارهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 92
+  word_key: الخاسرين
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 93
+  word_key: كافرين
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 101
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 22
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 108
+  word_key: للناظرين
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 111
+  word_key: حاشرين
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 112
+  word_key: سحار
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 119
+  word_key: صاغرين
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 144
+  word_key: الشاكرين
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 149
+  word_key: الخاسرين
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 155
+  word_key: الغافرين
+  word_occurrence: 0
+  word_index: 40
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 7
+  ayah: 189
+  word_key: الشاكرين
+  word_occurrence: 0
+  word_index: 28
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 8
+  ayah: 7
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 22
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 8
+  ayah: 14
+  word_key: للكافرين
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 8
+  ayah: 14
+  word_key: النار
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 8
+  ayah: 18
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 8
+  ayah: 30
+  word_key: الماكرين
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 8
+  ayah: 46
+  word_key: الصابرين
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 8
+  ayah: 47
+  word_key: ديارهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 2
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 8
+  ayah: 60
+  word_key: وءاخرين
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 8
+  ayah: 66
+  word_key: الصابرين
+  word_occurrence: 0
+  word_index: 25
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 9
+  ayah: 2
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 9
+  ayah: 17
+  word_key: النار
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 9
+  ayah: 18
+  word_key: الياخر
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 9
+  ayah: 19
+  word_key: الياخر
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 9
+  ayah: 26
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 9
+  ayah: 29
+  word_key: الياخر
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 9
+  ayah: 34
+  word_key: الاحبار
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 5
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 9
+  ayah: 35
+  word_key: نار
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 9
+  ayah: 37
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 30
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 9
+  ayah: 40
+  word_key: الغار
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 9
+  ayah: 44
+  word_key: الياخر
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 9
+  ayah: 45
+  word_key: الياخر
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 9
+  ayah: 49
+  word_key: بالكافرين
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 4
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 9
+  ayah: 60
+  word_key: والغارمين
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 4
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 9
+  ayah: 94
+  word_key: اخباركم
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 9
+  ayah: 99
+  word_key: الياخر
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 9
+  ayah: 100
+  word_key: المهاجرين
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 4
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 9
+  ayah: 100
+  word_key: والانصار
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 6
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 9
+  ayah: 109
+  word_key: نار
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 9
+  ayah: 117
+  word_key: والمهاجرين
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 5
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 9
+  ayah: 117
+  word_key: والانصار
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 6
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 9
+  ayah: 123
+  word_key: الكفار
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 10
+  ayah: 6
+  word_key: والنهار
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 5
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 10
+  ayah: 22
+  word_key: الشاكرين
+  word_occurrence: 0
+  word_index: 40
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 10
+  ayah: 25
+  word_key: دار
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 10
+  ayah: 27
+  word_key: النار
+  word_occurrence: 0
+  word_index: 23
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 10
+  ayah: 45
+  word_key: النهار
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 10
+  ayah: 79
+  word_key: سحار
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 10
+  ayah: 86
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 10
+  ayah: 95
+  word_key: الخاسرين
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 11
+  ayah: 12
+  word_key: تارك
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 11
+  ayah: 42
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 18
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 11
+  ayah: 47
+  word_key: الخاسرين
+  word_occurrence: 0
+  word_index: 18
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 11
+  ayah: 59
+  word_key: جبار
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 11
+  ayah: 65
+  word_key: داركم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 11
+  ayah: 67
+  word_key: ديارهم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 2
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 11
+  ayah: 94
+  word_key: ديارهم
+  word_occurrence: 0
+  word_index: 16
+  letter_offset: 2
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 11
+  ayah: 106
+  word_key: النار
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 11
+  ayah: 114
+  word_key: النهار
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 11
+  ayah: 114
+  word_key: للذاكرين
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 12
+  ayah: 32
+  word_key: الصاغرين
+  word_occurrence: 0
+  word_index: 18
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 13
+  ayah: 5
+  word_key: النار
+  word_occurrence: 0
+  word_index: 21
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 13
+  ayah: 8
+  word_key: بمقدار
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 13
+  ayah: 10
+  word_key: بالنهار
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 5
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 13
+  ayah: 14
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 23
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 13
+  ayah: 17
+  word_key: النار
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 13
+  ayah: 22
+  word_key: الدار
+  word_occurrence: 0
+  word_index: 18
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 13
+  ayah: 24
+  word_key: الدار
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 13
+  ayah: 25
+  word_key: الدار
+  word_occurrence: 0
+  word_index: 22
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 13
+  ayah: 31
+  word_key: دارهم
+  word_occurrence: 0
+  word_index: 41
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 13
+  ayah: 33
+  word_key: بظاهر
+  word_occurrence: 0
+  word_index: 21
+  letter_offset: 2
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 13
+  ayah: 35
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 13
+  ayah: 42
+  word_key: الدار
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 14
+  ayah: 2
+  word_key: للكافرين
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 14
+  ayah: 5
+  word_key: صبار
+  word_occurrence: 0
+  word_index: 19
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 14
+  ayah: 10
+  word_key: فاطر
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 14
+  ayah: 15
+  word_key: جبار
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 14
+  ayah: 26
+  word_key: قرار
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 14
+  ayah: 28
+  word_key: البوار
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 14
+  ayah: 30
+  word_key: النار
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 14
+  ayah: 48
+  word_key: القهار
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 15
+  ayah: 16
+  word_key: للناظرين
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 15
+  ayah: 27
+  word_key: نار
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 15
+  ayah: 60
+  word_key: الغابرين
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 16
+  ayah: 25
+  word_key: اوزار
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 16
+  ayah: 27
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 16
+  ayah: 37
+  word_key: ناصرين
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 16
+  ayah: 80
+  word_key: واوبارها
+  word_occurrence: 0
+  word_index: 19
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 16
+  ayah: 80
+  word_key: واشعارها
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 16
+  ayah: 107
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 16
+  ayah: 108
+  word_key: وابصارهم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 4
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 16
+  ayah: 126
+  word_key: للصابرين
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 17
+  ayah: 5
+  word_key: الديار
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 17
+  ayah: 8
+  word_key: للكافرين
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 17
+  ayah: 12
+  word_key: النهار
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 17
+  ayah: 46
+  word_key: ادبارهم
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 17
+  ayah: 64
+  word_key: وشاركهم
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 18
+  ayah: 6
+  word_key: ءاثارهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 18
+  ayah: 6
+  word_key: ءاثارهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 18
+  ayah: 22
+  word_key: تمار
+  word_occurrence: 0
+  word_index: 23
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 18
+  ayah: 64
+  word_key: ءاثارهما
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 18
+  ayah: 64
+  word_key: ءاثارهما
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 18
+  ayah: 100
+  word_key: للكافرين
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 18
+  ayah: 102
+  word_key: للكافرين
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 19
+  ayah: 7
+  word_key: يازكريا
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 19
+  ayah: 83
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 20
+  ayah: 10
+  word_key: النار
+  word_occurrence: 0
+  word_index: 16
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 20
+  ayah: 130
+  word_key: النهار
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 21
+  ayah: 11
+  word_key: ءاخرين
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 21
+  ayah: 42
+  word_key: والنهار
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 5
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 21
+  ayah: 85
+  word_key: الصابرين
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 22
+  ayah: 19
+  word_key: نار
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 22
+  ayah: 27
+  word_key: ضامر
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 22
+  ayah: 35
+  word_key: والصابرين
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 4
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 22
+  ayah: 36
+  word_key: شعاير
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 2
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 22
+  ayah: 40
+  word_key: ديارهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 2
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 22
+  ayah: 44
+  word_key: للكافرين
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 22
+  ayah: 61
+  word_key: النهار
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 23
+  ayah: 13
+  word_key: قرار
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 23
+  ayah: 31
+  word_key: ءاخرين
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 23
+  ayah: 42
+  word_key: ءاخرين
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 23
+  ayah: 50
+  word_key: قرار
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 23
+  ayah: 80
+  word_key: والنهار
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 5
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 24
+  ayah: 2
+  word_key: الياخر
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 24
+  ayah: 22
+  word_key: والمهاجرين
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 5
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 24
+  ayah: 30
+  word_key: ابصارهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 24
+  ayah: 31
+  word_key: ابصارهن
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 24
+  ayah: 43
+  word_key: بالابصار
+  word_occurrence: 0
+  word_index: 37
+  letter_offset: 6
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 24
+  ayah: 44
+  word_key: الابصار
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 5
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 25
+  ayah: 26
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 25
+  ayah: 52
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 26
+  ayah: 19
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 26
+  ayah: 33
+  word_key: للناظرين
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 26
+  ayah: 36
+  word_key: حاشرين
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 26
+  ayah: 37
+  word_key: سحار
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 26
+  ayah: 53
+  word_key: حاشرين
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 26
+  ayah: 64
+  word_key: الياخرين
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 26
+  ayah: 66
+  word_key: الياخرين
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 26
+  ayah: 84
+  word_key: الياخرين
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 26
+  ayah: 130
+  word_key: جبارين
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 26
+  ayah: 149
+  word_key: فارهين
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 26
+  ayah: 171
+  word_key: الغابرين
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 26
+  ayah: 172
+  word_key: الياخرين
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 27
+  ayah: 8
+  word_key: النار
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 27
+  ayah: 43
+  word_key: كافرين
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 27
+  ayah: 57
+  word_key: الغابرين
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 27
+  ayah: 87
+  word_key: داخرين
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 27
+  ayah: 90
+  word_key: النار
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 28
+  ayah: 29
+  word_key: النار
+  word_occurrence: 0
+  word_index: 24
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 28
+  ayah: 37
+  word_key: الدار
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 28
+  ayah: 41
+  word_key: النار
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 28
+  ayah: 81
+  word_key: وبداره
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 28
+  ayah: 86
+  word_key: للكافرين
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 29
+  ayah: 24
+  word_key: النار
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 29
+  ayah: 25
+  word_key: ناصرين
+  word_occurrence: 0
+  word_index: 26
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 29
+  ayah: 32
+  word_key: الغابرين
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 29
+  ayah: 33
+  word_key: الغابرين
+  word_occurrence: 0
+  word_index: 22
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 29
+  ayah: 37
+  word_key: دارهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 29
+  ayah: 54
+  word_key: بالكافرين
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 4
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 29
+  ayah: 68
+  word_key: للكافرين
+  word_occurrence: 0
+  word_index: 16
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 30
+  ayah: 13
+  word_key: كافرين
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 30
+  ayah: 23
+  word_key: والنهار
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 5
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 30
+  ayah: 29
+  word_key: ناصرين
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 30
+  ayah: 45
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 30
+  ayah: 50
+  word_key: ءاثار
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 30
+  ayah: 50
+  word_key: ءاثار
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 31
+  ayah: 29
+  word_key: النهار
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 31
+  ayah: 31
+  word_key: صبار
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 31
+  ayah: 32
+  word_key: ختار
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 32
+  ayah: 20
+  word_key: النار
+  word_occurrence: 1
+  word_index: 16
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 33
+  ayah: 1
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 33
+  ayah: 6
+  word_key: والمهاجرين
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 5
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 33
+  ayah: 8
+  word_key: للكافرين
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 33
+  ayah: 14
+  word_key: اقطارها
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 33
+  ayah: 35
+  word_key: والصابرين
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 4
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 33
+  ayah: 35
+  word_key: والذاكرين
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 4
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 33
+  ayah: 48
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 33
+  ayah: 53
+  word_key: ناظرين
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 33
+  ayah: 64
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 33
+  ayah: 66
+  word_key: النار
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 34
+  ayah: 19
+  word_key: اسفارنا
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 34
+  ayah: 19
+  word_key: صبار
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 34
+  ayah: 33
+  word_key: والنهار
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 5
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 34
+  ayah: 42
+  word_key: النار
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 35
+  ayah: 1
+  word_key: فاطر
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 35
+  ayah: 13
+  word_key: النهار
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 35
+  ayah: 39
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 35
+  ayah: 39
+  word_key: الكافرين
+  word_occurrence: 1
+  word_index: 20
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 36
+  ayah: 40
+  word_key: النهار
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 36
+  ayah: 70
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 36
+  ayah: 81
+  word_key: بقادر
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 2
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 37
+  ayah: 36
+  word_key: لشاعر
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 37
+  ayah: 70
+  word_key: ءاثارهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 37
+  ayah: 70
+  word_key: ءاثارهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 37
+  ayah: 78
+  word_key: الياخرين
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 37
+  ayah: 82
+  word_key: الياخرين
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 37
+  ayah: 102
+  word_key: الصابرين
+  word_occurrence: 0
+  word_index: 25
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 37
+  ayah: 108
+  word_key: الياخرين
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 37
+  ayah: 119
+  word_key: الياخرين
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 37
+  ayah: 129
+  word_key: الياخرين
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 37
+  ayah: 135
+  word_key: الغابرين
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 37
+  ayah: 136
+  word_key: الياخرين
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 38
+  ayah: 27
+  word_key: النار
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 38
+  ayah: 28
+  word_key: كالفجار
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 5
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 38
+  ayah: 38
+  word_key: وءاخرين
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 38
+  ayah: 45
+  word_key: والابصار
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 6
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 38
+  ayah: 46
+  word_key: الدار
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 38
+  ayah: 47
+  word_key: الاخيار
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 5
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 38
+  ayah: 48
+  word_key: الاخيار
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 5
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 38
+  ayah: 59
+  word_key: النار
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 38
+  ayah: 61
+  word_key: النار
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 38
+  ayah: 62
+  word_key: الاشرار
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 5
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 38
+  ayah: 64
+  word_key: النار
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 38
+  ayah: 74
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 38
+  ayah: 76
+  word_key: نار
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 39
+  ayah: 5
+  word_key: النهار
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 39
+  ayah: 8
+  word_key: النار
+  word_occurrence: 0
+  word_index: 33
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 39
+  ayah: 15
+  word_key: الخاسرين
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 39
+  ayah: 16
+  word_key: النار
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 39
+  ayah: 19
+  word_key: النار
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 39
+  ayah: 32
+  word_key: للكافرين
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 39
+  ayah: 56
+  word_key: الساخرين
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 39
+  ayah: 59
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 39
+  ayah: 65
+  word_key: الخاسرين
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 39
+  ayah: 66
+  word_key: الشاكرين
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 39
+  ayah: 71
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 33
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 40
+  ayah: 3
+  word_key: غافر
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 40
+  ayah: 6
+  word_key: النار
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 40
+  ayah: 16
+  word_key: القهار
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 40
+  ayah: 18
+  word_key: الحناجر
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 40
+  ayah: 25
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 40
+  ayah: 29
+  word_key: ظاهرين
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 40
+  ayah: 35
+  word_key: جبار
+  word_occurrence: 0
+  word_index: 22
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 40
+  ayah: 39
+  word_key: القرار
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 40
+  ayah: 41
+  word_key: النار
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 40
+  ayah: 42
+  word_key: الغفار
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 4
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 40
+  ayah: 43
+  word_key: النار
+  word_occurrence: 0
+  word_index: 21
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 40
+  ayah: 47
+  word_key: النار
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 40
+  ayah: 47
+  word_key: النار
+  word_occurrence: 1
+  word_index: 18
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 40
+  ayah: 49
+  word_key: النار
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 40
+  ayah: 50
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 40
+  ayah: 52
+  word_key: الدار
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 40
+  ayah: 55
+  word_key: والابكار
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 6
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 40
+  ayah: 60
+  word_key: داخرين
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 40
+  ayah: 72
+  word_key: النار
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 40
+  ayah: 74
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 16
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 41
+  ayah: 19
+  word_key: النار
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 41
+  ayah: 23
+  word_key: الخاسرين
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 41
+  ayah: 25
+  word_key: خاسرين
+  word_occurrence: 0
+  word_index: 24
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 41
+  ayah: 38
+  word_key: والنهار
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 5
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 41
+  ayah: 40
+  word_key: النار
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 42
+  ayah: 32
+  word_key: الجوار
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 42
+  ayah: 33
+  word_key: صبار
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 42
+  ayah: 45
+  word_key: الخاسرين
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 43
+  ayah: 22
+  word_key: ءاثارهم
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 43
+  ayah: 22
+  word_key: ءاثارهم
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 43
+  ayah: 23
+  word_key: ءاثارهم
+  word_occurrence: 0
+  word_index: 19
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 43
+  ayah: 23
+  word_key: ءاثارهم
+  word_occurrence: 0
+  word_index: 19
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 43
+  ayah: 56
+  word_key: للياخرين
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 44
+  ayah: 28
+  word_key: ءاخرين
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 45
+  ayah: 5
+  word_key: والنهار
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 5
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 45
+  ayah: 34
+  word_key: ناصرين
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 46
+  ayah: 6
+  word_key: كافرين
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 46
+  ayah: 18
+  word_key: خاسرين
+  word_occurrence: 0
+  word_index: 16
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 46
+  ayah: 20
+  word_key: النار
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 46
+  ayah: 33
+  word_key: بقادر
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 2
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 46
+  ayah: 34
+  word_key: النار
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 46
+  ayah: 35
+  word_key: نهار
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 47
+  ayah: 10
+  word_key: وللكافرين
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 4
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 47
+  ayah: 11
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 47
+  ayah: 15
+  word_key: النار
+  word_occurrence: 0
+  word_index: 38
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 47
+  ayah: 25
+  word_key: ادبارهم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 47
+  ayah: 31
+  word_key: والصابرين
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 4
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 48
+  ayah: 13
+  word_key: للكافرين
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 48
+  ayah: 29
+  word_key: الكفار
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 50
+  ayah: 24
+  word_key: كفار
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 50
+  ayah: 45
+  word_key: بجبار
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 51
+  ayah: 13
+  word_key: النار
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 51
+  ayah: 18
+  word_key: وبالاسحار
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 7
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 52
+  ayah: 13
+  word_key: نار
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 54
+  ayah: 48
+  word_key: النار
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 55
+  ayah: 14
+  word_key: كالفخار
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 5
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 55
+  ayah: 15
+  word_key: نار
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 55
+  ayah: 24
+  word_key: الجوار
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 55
+  ayah: 33
+  word_key: اقطار
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 55
+  ayah: 35
+  word_key: نار
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 56
+  ayah: 14
+  word_key: الياخرين
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 56
+  ayah: 40
+  word_key: الياخرين
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 56
+  ayah: 49
+  word_key: والياخرين
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 57
+  ayah: 6
+  word_key: النهار
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 57
+  ayah: 27
+  word_key: ءاثارهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 57
+  ayah: 27
+  word_key: ءاثارهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 58
+  ayah: 4
+  word_key: وللكافرين
+  word_occurrence: 0
+  word_index: 23
+  letter_offset: 4
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 58
+  ayah: 5
+  word_key: وللكافرين
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 4
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 58
+  ayah: 10
+  word_key: بضارهم
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 58
+  ayah: 17
+  word_key: النار
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 58
+  ayah: 22
+  word_key: الياخر
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 59
+  ayah: 2
+  word_key: ديارهم
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 2
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 59
+  ayah: 2
+  word_key: الابصار
+  word_occurrence: 0
+  word_index: 39
+  letter_offset: 5
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 59
+  ayah: 3
+  word_key: النار
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 59
+  ayah: 8
+  word_key: المهاجرين
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 4
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 59
+  ayah: 8
+  word_key: ديارهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 2
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 59
+  ayah: 17
+  word_key: النار
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 59
+  ayah: 20
+  word_key: النار
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 60
+  ayah: 8
+  word_key: دياركم
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 2
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 60
+  ayah: 9
+  word_key: دياركم
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 2
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 60
+  ayah: 10
+  word_key: الكفار
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 60
+  ayah: 10
+  word_key: الكوافر
+  word_occurrence: 0
+  word_index: 40
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 60
+  ayah: 11
+  word_key: الكفار
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 61
+  ayah: 14
+  word_key: ظاهرين
+  word_occurrence: 0
+  word_index: 34
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 62
+  ayah: 3
+  word_key: وءاخرين
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 62
+  ayah: 5
+  word_key: الحمار
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 64
+  ayah: 10
+  word_key: النار
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 65
+  ayah: 2
+  word_key: الياخر
+  word_occurrence: 0
+  word_index: 23
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 67
+  ayah: 28
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 68
+  ayah: 22
+  word_key: صارمين
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 68
+  ayah: 25
+  word_key: قادرين
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 68
+  ayah: 51
+  word_key: بابصارهم
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 4
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 69
+  ayah: 41
+  word_key: شاعر
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 69
+  ayah: 50
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 70
+  ayah: 2
+  word_key: للكافرين
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 71
+  ayah: 26
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 73
+  ayah: 7
+  word_key: النهار
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 74
+  ayah: 8
+  word_key: الناقور
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 74
+  ayah: 10
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 74
+  ayah: 31
+  word_key: النار
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 75
+  ayah: 4
+  word_key: قادرين
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 75
+  ayah: 40
+  word_key: بقادر
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 2
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 76
+  ayah: 4
+  word_key: للكافرين
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 77
+  ayah: 17
+  word_key: الياخرين
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 77
+  ayah: 21
+  word_key: قرار
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 2
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 81
+  ayah: 16
+  word_key: الجوار
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 83
+  ayah: 7
+  word_key: الفجار
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 83
+  ayah: 18
+  word_key: الابرار
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 5
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 83
+  ayah: 34
+  word_key: الكفار
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 4
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 85
+  ayah: 5
+  word_key: النار
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 3
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 86
+  ayah: 10
+  word_key: ناصر
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 86
+  ayah: 17
+  word_key: الكافرين
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ٰ
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 91
+  ayah: 3
+  word_key: والنهار
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 5
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 92
+  ayah: 2
+  word_key: والنهار
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 5
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high
+- sura: 98
+  ayah: 6
+  word_key: نار
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 1
+  letter: ا
+  kind: final_kasra_ra
+  metadata: {imala_kind: kubra, carrier: true}
+  source: v2.3.1 duri_kisai profile table (final_kasra_ra)
+  confidence: high

@@ -1,0 +1,8 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: base/heavy_letters
+kind: letter_set
+values: [خ, ص, ض, غ, ط, ق, ظ]
+notes: Seven isti'la/heavy letters (خ ص ض غ ط ق ظ).
+source: sifat.json isti_la; classical tajweed
+confidence: high

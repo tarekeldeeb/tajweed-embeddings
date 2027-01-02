@@ -1,0 +1,54 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "tajweed-engine-info/1",
+  "title": "Engine metadata (tajweed-engine-info/1)",
+  "type": "object",
+  "required": [
+    "engine_version",
+    "rule_set_version",
+    "schema_version",
+    "profile_version",
+    "layout_version",
+    "profile_id",
+    "hints_version",
+    "normalization_version",
+    "rulepack_sha256",
+    "data_sha256"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "engine_version": {
+      "type": "string"
+    },
+    "rule_set_version": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "profile_version": {
+      "type": "integer"
+    },
+    "layout_version": {
+      "type": "string"
+    },
+    "profile_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "hints_version": {
+      "type": "string"
+    },
+    "normalization_version": {
+      "type": "string"
+    },
+    "rulepack_sha256": {
+      "type": "string"
+    },
+    "data_sha256": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+# Hafs 12:11 ishmam fixtures.
+---
+schema: tajweed-fixture/1
+id: hafs.ishmam_12_11.positive
+rule_id: ishmam.word_12_11
+riwayat: [hafs]
+locator: {sura: 12, ayah: 11, word_key: "تامنا", word_occurrence: 0, letter_offset: 3, letter: "ن"}
+expect: {flags: [ishmam], metadata: {ishmam_kind: word_12_11, rawm_ishmam: ishmam}}
+description: "12:11 تَأْمَ۫نَّا: legacy target letter is the first nūn (shadda + fatha)."
+source: "rules/tables/hafs/ishmam_12_11.yaml"
+---
+schema: tajweed-fixture/1
+id: hafs.ishmam_12_11.negative_wanna
+rule_id: ishmam.word_12_11
+riwayat: [hafs]
+locator: {sura: 12, ayah: 11, word_key: "وانا", word_occurrence: 0, letter_offset: 2, letter: "ن"}
+expect: {no_flags: [ishmam]}
+description: "Negative: the nūn of وَإِنَّا is not the 12:11 ishmam target."
+source: "rules/tables/hafs/ishmam_12_11.yaml"
+---
+schema: tajweed-fixture/1
+id: hafs.ishmam_12_11.negative_other_ayah
+rule_id: ishmam.word_12_11
+riwayat: [hafs]
+locator: {sura: 2, ayah: 2, word_key: "هدا", word_occurrence: 0, letter_offset: 1, letter: "د"}
+expect: {no_flags: [ishmam]}
+description: "Negative: no ishmam outside 12:11 for Hafs."
+source: "rules/tables/hafs/ishmam_12_11.yaml"

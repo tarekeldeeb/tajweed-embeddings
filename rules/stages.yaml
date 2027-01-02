@@ -1,0 +1,96 @@
+schema: tajweed-stages/1
+rule_set_version: "3.0.0"
+
+kernel_pre_stages:
+  - normalize
+  - parse
+kernel_post_stages:
+  - sifat_eval
+  - vector_encoding
+
+# Frozen stage order (architecture §3.5). Stage ids are immutable; new
+# stages append at the end and bump the schema version.
+stages:
+  - id: hints
+    order: 0
+    mode: accumulate
+    description: Apply typed hints (fixed_flags pre_asserts) and hint-driven rules.
+  - id: hamza_transforms
+    order: 1
+    mode: accumulate
+    description: Two-hamza faces, hamza ibdal, naql, two-word hamza.
+  - id: muqattaat
+    order: 2
+    mode: accumulate
+    description: Muqattaat detection/sakt flags (madd decided in stage 3).
+  - id: madd_classification
+    order: 3
+    mode: accumulate
+    exclusive_groups: [madd_class]
+    description: Single winning madd class per carrier.
+  - id: core_consonants
+    order: 4
+    mode: accumulate
+    exclusive_groups: [nun_tanwin_target, mim_sakin_target]
+    description: Ghunnah, qalqalah, hamzat wasl, lam shamsiyyah, silent, nun/mim sakinah core.
+  - id: idgham_detectors
+    order: 5
+    mode: accumulate
+    description: Pair-table idgham, lam-ra, Susi kabir, whitelist, fixed positions.
+  - id: profile_usul
+    order: 6
+    mode: accumulate
+    description: Profile-gated usul (silat mim, ha kinaya, ishmam, sakt, lam taghliz, ra tarqiq).
+  - id: overlay_ops
+    order: 7
+    mode: data_layer
+    description: Overlay rule_ops data layer (set / clear / override_haraka).
+  - id: optional_faces
+    order: 8
+    mode: accumulate
+    description: Profile/overlay face catalog merge + dedupe (idx, rule).
+  - id: secondary_stop
+    order: 9
+    mode: secondary
+    description: Stop-variant mechanics + on_stop actions.
+  - id: secondary_start
+    order: 10
+    mode: secondary
+    description: Start-variant mechanics + on_start actions.
+
+# Exclusive groups referenced by rule documents (`exclusive_group:`).
+exclusive_groups:
+  madd_class:
+    description: Canonical madd priority chain (highest first).
+    priority_order: [madd_6, madd_muttasil, madd_munfasil, madd_badal, madd_2]
+    priorities:
+      madd_6: 100
+      madd_muttasil: 90
+      madd_munfasil: 80
+      madd_badal: 70
+      madd_2: 10
+  nun_tanwin_target:
+    description: Single winning nun sakinah/tanwin target rule.
+  mim_sakin_target:
+    description: Single winning mim sakinah target rule.
+
+# Kernel action defaults exempting a cross_stop/cross_start rule from
+# requiring an explicit on_stop/on_start action map (lint L-18).
+kernel_defaults:
+  on_stop: []
+  on_start: []
+
+# Pause-glyph precedence (highest first) and category codes (architecture §4.2).
+pause_precedence: ["ۜ", "ۗ", "ۖ", "ۚ", "ۛ", "ۘ", "ۙ"]
+pause_char_categories:
+  "ۖ": 2
+  "ۗ": 5
+  "ۚ": 3
+  "ۛ": 4
+  "ۘ": 7
+  "ۜ": 6
+  "ۙ": 0
+pause_defaults:
+  intra: 0
+  word_boundary: 1
+  ayah_end: 5

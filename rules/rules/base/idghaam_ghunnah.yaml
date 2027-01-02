@@ -1,0 +1,142 @@
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: core_consonants
+id: idghaam_ghunnah.nun_tanwin
+rule: idghaam_ghunnah
+priority: 100
+flag_scope: source
+when:
+  all:
+  - any:
+    - all:
+      - {letter: ن}
+      - {is_sakin: true}
+      - {has_shadda: false}
+    - {has_tanwin: true}
+  - next_pronounced: {same_word: false, skip_silent_seats: true, skip_tanwin_seats: true, skip_pause: true, allow_next_ayah_context: true, letter_in_table: base/idgham_ghunnah_letters}
+  - not:
+      all:
+      - next_pronounced:
+          same_word: false
+          skip_silent_seats: true
+          skip_tanwin_seats: true
+          skip_pause: true
+          allow_next_ayah_context: true
+          letter_in: [و, ي]
+      - profile_flag: {path: features.idgham.nun_waw_ya_no_ghunnah, eq: true}
+  - not: {sakt_between: true}
+effects:
+- {set_flag: idghaam_ghunnah}
+- add_shadda: {target: next_pronounced}
+- haraka_override: {from_token: haraka}
+- metadata:
+    idgham_target: {from_next_pronounced: letter}
+- {cross_stop: idghaam_ghunnah}
+- {cross_start: idghaam_ghunnah}
+on_stop:
+  clear_flag: [idghaam_ghunnah]
+  clear_metadata: [idgham_target]
+on_start:
+  clear_flag: [idghaam_ghunnah]
+provenance:
+  citations: [Shatibiyyah/Durrah; classical tajweed catalogue (docs/v3/research.md §2.2)]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+  source_data: [base/idgham_ghunnah_letters]
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 5, word_key: هدا, word_occurrence: 0, letter_offset: 1, letter: د}
+    riwayat: hafs
+    expect:
+      flags: [idghaam_ghunnah]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: hafs
+    expect:
+      no_flags: [idghaam_ghunnah]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: idgham_detectors
+id: idghaam_ghunnah.fixed_68_nun_waw
+rule: idghaam_ghunnah
+priority: 100
+flag_scope: source
+when:
+  any:
+  - locator_in_table: {table: hisham/idgham_fixed_positions, kind: 68_nun_waw}
+  - locator_in_table: {table: ibn_dhakwan/idgham_fixed_positions, kind: 68_nun_waw}
+  - locator_in_table: {table: shubah/idgham_fixed_positions, kind: 68_nun_waw}
+  - locator_in_table: {table: abu_al_harith/idgham_fixed_positions, kind: 68_nun_waw}
+  - locator_in_table: {table: duri_kisai/idgham_fixed_positions, kind: 68_nun_waw}
+  - locator_in_table: {table: ruways/idgham_fixed_positions, kind: 68_nun_waw}
+  - locator_in_table: {table: rawh/idgham_fixed_positions, kind: 68_nun_waw}
+  - locator_in_table: {table: ishaq/idgham_fixed_positions, kind: 68_nun_waw}
+  - locator_in_table: {table: idris/idgham_fixed_positions, kind: 68_nun_waw}
+effects:
+- {set_flag: idghaam_ghunnah}
+- metadata: {idgham_target: و}
+- {haraka_override: null}
+- add_shadda: {target: next_pronounced}
+- {cross_stop: idghaam_ghunnah}
+- {cross_start: idghaam_ghunnah}
+on_stop:
+  clear_flag: [idghaam_ghunnah]
+  clear_metadata: [idgham_target]
+on_start:
+  clear_flag: [idghaam_ghunnah]
+provenance:
+  citations: ['Fixed position 68:1 نٓ → وَٱلْقَلَمِ (68_nun_waw) for profiles with fixed_positions']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 68, ayah: 1, word_key: ن, word_occurrence: 0, letter_offset: 0, letter: ن}
+    riwayat: [hisham]
+    expect:
+      flags: [idghaam_ghunnah]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: all
+    expect:
+      no_flags: [idghaam_ghunnah]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: idgham_detectors
+id: idghaam_ghunnah.fixed_68_nun_waw_khulf
+rule: idghaam_ghunnah
+priority: 100
+flag_scope: source
+when:
+  all:
+  - {has_shadda: true}
+  - any:
+    - locator_in_table: {table: warsh/idgham_fixed_positions, kind: 68_nun_waw_raw_base}
+effects:
+- {set_flag: idghaam_ghunnah}
+- metadata: {idgham_target: و}
+- {haraka_override: null}
+- add_shadda: {target: next_pronounced}
+- {cross_stop: idghaam_ghunnah}
+- {cross_start: idghaam_ghunnah}
+on_stop:
+  clear_flag: [idghaam_ghunnah]
+  clear_metadata: [idgham_target]
+on_start:
+  clear_flag: [idghaam_ghunnah]
+provenance:
+  citations: ['Warsh 68:1 khulf raw_base: idghām only with the raw shadda''d nūn (HS/Warsh)']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 68, ayah: 1, word_key: ن, word_occurrence: 0, letter_offset: 0, letter: ن}
+    riwayat: [warsh]
+    expect:
+      flags: [idghaam_ghunnah]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: all
+    expect:
+      no_flags: [idghaam_ghunnah]

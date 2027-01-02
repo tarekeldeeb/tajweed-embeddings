@@ -1,0 +1,28 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: warsh/sifat_policy
+kind: sifat_policy
+profiles: [warsh]
+ra_tarqiq:
+  enabled: true
+  exceptions: [إِبْرَاهِيم, إِسْمَاعِيل, إِسْحَاق, مِدْرَار, فِرَار, ذِكْرًا, سِتْرًا, حِجْرًا, أَمْرًا, وِزْرًا, صِهْرًا, حِيرَان]
+  disputed_words: [ذِكْرًا, سِتْرًا, حِجْرًا, أَمْرًا, وِزْرًا, صِهْرًا]
+  special_tarqiq_words: [حيران]
+lam_taghliz:
+  enabled: true
+  exceptions: [سَيَصْلَىٰ, فَصَالًا, فَطَالَ]
+  preceding_letters: [ص, ط, ظ]
+metadata:
+  isti_la_letters: [خ, ص, ض, غ, ط, ق, ظ]
+  ra_tarqiq:
+    enabled: true
+    exceptions: [إِبْرَاهِيم, إِسْمَاعِيل, إِسْحَاق, مِدْرَار, فِرَار, ذِكْرًا, سِتْرًا, حِجْرًا, أَمْرًا, وِزْرًا, صِهْرًا, حِيرَان]
+    disputed_words: [ذِكْرًا, سِتْرًا, حِجْرًا, أَمْرًا, وِزْرًا, صِهْرًا]
+    special_tarqiq_words: [حيران]
+  lam_taghliz:
+    enabled: true
+    exceptions: [سَيَصْلَىٰ, فَصَالًا, فَطَالَ]
+    preceding_letters: [ص, ط, ظ]
+notes: Warsh ʿan Nafiʿ rāʾ tarqīq / lām taghlīẓ policy (profile table; kernel/sifat.py).
+source: data/riwayat/profiles.json warsh features.ra_tarqiq / features.lam_taghliz
+confidence: high

@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "tajweed-v3-hints-1",
+  "title": "Per-ayah typed hints document (tajweed-v3-hints-1)",
+  "type": "object",
+  "required": [
+    "version",
+    "records"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": "v3-hints-1"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "kind",
+          "letter_index"
+        ],
+        "additionalProperties": true,
+        "properties": {
+          "kind": {
+            "enum": [
+              "two_hamza",
+              "hamza_ibdal",
+              "naql",
+              "imala",
+              "taqlil",
+              "ishmam",
+              "idgham_kabeer_restore",
+              "small_seen",
+              "sakt",
+              "fixed_flags",
+              "fix"
+            ]
+          },
+          "letter_index": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    }
+  }
+}

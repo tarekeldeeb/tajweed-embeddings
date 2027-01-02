@@ -1,0 +1,20 @@
+schema: tajweed-table/1
+rule_set_version: "3.0.0"
+id: hafs/imala_11_41
+kind: locator_set
+profiles: [hafs]
+notes: >-
+  Hafs imāla kubrā at 11:41 (مَجْر۪ىٰهَا).  The locator anchors on the dagger
+  alif carrier (single-carrier model, H-12); the rāʾ receives fatha and
+  istiʿlāʾ=1 (heavy).
+entries:
+  - sura: 11
+    ayah: 41
+    word_key: "مجراها"
+    word_occurrence: 0
+    letter_offset: 4
+    letter: "ٰ"
+    kind: imala
+    metadata: {imala_kind: kubra, r_imala: true}
+    source: "Hafs ʿan ʿĀṣim: 11:41 imāla kubrā of مَجْرَىٰهَا (Shatibiyyah; HS-1 default)"
+    confidence: high

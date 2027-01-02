@@ -1,0 +1,80 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "tajweed-overlay-source/1",
+  "title": "Overlay / farsh source or compiled document",
+  "type": "object",
+  "required": [
+    "schema",
+    "id",
+    "base"
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "schema": {
+      "enum": [
+        "tajweed-overlay-source/1",
+        "tajweed-v3-overlay-1"
+      ]
+    },
+    "id": {
+      "type": "string"
+    },
+    "base": {
+      "type": "string"
+    },
+    "profile_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "rule_set_version": {
+      "type": "string"
+    },
+    "layout_version": {
+      "type": "string"
+    },
+    "word_ops": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "delete_tokens": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "rule_ops": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "optional_faces": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "conflicts": {
+      "type": "array"
+    },
+    "limitations": {
+      "type": "array"
+    },
+    "metadata": {
+      "type": "object"
+    },
+    "provenance": {
+      "type": "object"
+    },
+    "source": {
+      "type": "object"
+    },
+    "hash": {
+      "type": "string"
+    }
+  }
+}

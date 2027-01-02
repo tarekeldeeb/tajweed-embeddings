@@ -1,0 +1,53 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: ibn_wardan/ikhfa_ghayn_kha_exceptions
+kind: locator_set
+profiles: [ibn_wardan]
+notes: ibn_wardan ikhfa_ghayn_kha_exceptions locators resolved on the profile effective text (v3-norm-1).
+source: data/riwayat/profiles.json ibn_wardan features + effective text scan
+confidence: high
+entries:
+- sura: 4
+  ayah: 135
+  word_key: يكن
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 2
+  letter: ن
+  kind: ghayn_kha_exception
+  metadata: {ikhfa_target: غ}
+  source: v2.3.1 ibn_wardan profile table (ikhfa_ghayn_kha_exceptions)
+  confidence: high
+- sura: 5
+  ayah: 3
+  word_key: والمنخنقة
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 4
+  letter: ن
+  kind: ghayn_kha_exception
+  metadata: {ikhfa_target: خ}
+  source: v2.3.1 ibn_wardan profile table (ikhfa_ghayn_kha_exceptions)
+  confidence: high
+- sura: 5
+  ayah: 3
+  word_key: مخمصة
+  word_occurrence: 0
+  word_index: 52
+  letter_offset: 4
+  letter: ة
+  kind: ghayn_kha_exception
+  metadata: {ikhfa_target: غ}
+  source: v2.3.1 ibn_wardan profile table (ikhfa_ghayn_kha_exceptions)
+  confidence: high
+- sura: 17
+  ayah: 51
+  word_key: فسينغضون
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 3
+  letter: ن
+  kind: ghayn_kha_exception
+  metadata: {ikhfa_target: غ}
+  source: v2.3.1 ibn_wardan profile table (ikhfa_ghayn_kha_exceptions)
+  confidence: high

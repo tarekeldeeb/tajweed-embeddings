@@ -1,0 +1,35 @@
+schema: tajweed-rule/1
+rule_set_version: "3.0.0"
+stage: profile_usul
+id: imala.hafs_11_41
+rule: imala
+priority: 100
+flag_scope: source
+when:
+  all:
+    - profile_flag: {path: features.imala.hafs_11_41, eq: true}
+    - locator_in_table: {table: hafs/imala_11_41, kind: imala}
+effects:
+  - set_flag: imala
+  - metadata: {imala_kind: kubra, carrier: true, r_imala: true}
+  - haraka_override: {value: fatha, target: {offset: -2}}
+  - set_sifat_bit: {bit: isti_la, value: 1, target: {offset: -2}}
+provenance:
+  citations:
+    - "Hafs ʿan ʿĀṣim: 11:41 imāla kubrā of مَجْرَىٰهَا (Shatibiyyah; HS-1 default)"
+    - "Unified carrier representation D-8/H-06: carrier = dagger alif ٰ; rāʾ fatha + istiʿlāʾ = 1"
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+  source_data: ["rules/tables/hafs/imala_11_41.yaml"]
+fixtures:
+  positive:
+    - locator: {sura: 11, ayah: 41, word_key: "مجراها", letter: "ٰ"}
+      riwayat: [hafs]
+      expect: {flags: [imala], metadata: {imala_kind: kubra, r_imala: true, carrier: true}}
+    - locator: {sura: 11, ayah: 41, word_key: "مجراها", letter: "ر"}
+      riwayat: [hafs]
+      expect: {haraka: fatha, no_flags: [imala]}
+  negative:
+    - locator: {sura: 11, ayah: 41, word_key: "ومرساها", letter: "ٰ"}
+      riwayat: [hafs]
+      expect: {no_flags: [imala]}

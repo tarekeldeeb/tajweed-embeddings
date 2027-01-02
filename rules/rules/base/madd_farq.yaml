@@ -1,0 +1,38 @@
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: madd_classification
+id: madd_6.farq
+rule: madd_6
+priority: 100
+exclusive_group: madd_class
+overrides: [madd_6.lazim, madd_6.muqattaat_6]
+flag_scope: source
+when:
+  any:
+  - locator_in_table: {table: base/farq_positions, kind: farq}
+  - locator_in_table: {table: warsh/farq_positions, kind: farq}
+  - locator_in_table: {table: qalun/farq_positions, kind: farq}
+effects:
+- {set_flag: madd_6}
+- metadata: {madd_kind: farq}
+provenance:
+  citations: ['D-5/HS-4 (H-07): madd farq at 10:51 first alif → madd_6 for all 20']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+  source_data: [base/farq_positions]
+fixtures:
+  positive:
+  - locator: {sura: 10, ayah: 51, word_key: ءاليان, letter_offset: 1, letter: ا}
+    riwayat: hafs
+    expect:
+      flags: [madd_6]
+      metadata: {madd_kind: farq}
+  - locator: {sura: 10, ayah: 51, word_key: ءالان, letter_offset: 1, letter: ا}
+    riwayat: warsh
+    expect:
+      flags: [madd_6]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: all
+    expect:
+      no_flags: [madd_6]

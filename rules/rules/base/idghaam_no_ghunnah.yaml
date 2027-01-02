@@ -1,0 +1,143 @@
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: core_consonants
+id: idghaam_no_ghunnah.nun_tanwin
+rule: idghaam_no_ghunnah
+priority: 100
+flag_scope: source
+when:
+  all:
+  - any:
+    - all:
+      - {letter: ن}
+      - {is_sakin: true}
+      - {has_shadda: false}
+    - {has_tanwin: true}
+  - next_pronounced: {same_word: false, skip_silent_seats: true, skip_tanwin_seats: true, skip_pause: true, allow_next_ayah_context: true, letter_in_table: base/idgham_no_ghunnah_letters}
+  - not: {sakt_between: true}
+effects:
+- {set_flag: idghaam_no_ghunnah}
+- add_shadda: {target: next_pronounced}
+- haraka_override: {from_token: haraka}
+- metadata:
+    idgham_target: {from_next_pronounced: letter}
+- {cross_stop: idghaam_no_ghunnah}
+- {cross_start: idghaam_no_ghunnah}
+on_stop:
+  clear_flag: [idghaam_no_ghunnah]
+  clear_metadata: [idgham_target]
+on_start:
+  clear_flag: [idghaam_no_ghunnah]
+provenance:
+  citations: [Shatibiyyah/Durrah; classical tajweed catalogue (docs/v3/research.md §2.2)]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+  source_data: [base/idgham_no_ghunnah_letters]
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 5, word_key: من, letter_offset: 1, letter: ن}
+    riwayat: all
+    expect:
+      flags: [idghaam_no_ghunnah]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: all
+    expect:
+      no_flags: [idghaam_no_ghunnah]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: idgham_detectors
+id: idghaam_no_ghunnah.lam_ra
+rule: idghaam_no_ghunnah
+priority: 100
+flag_scope: source
+when:
+  all:
+  - {letter: ل}
+  - {is_last_in_word: true}
+  - {is_sakin: true}
+  - {has_shadda: false}
+  - next_pronounced: {same_word: false, skip_silent_seats: true, skip_tanwin_seats: true, skip_pause: true, allow_next_ayah_context: true, letter: ر}
+  - not: {sakt_between: true}
+effects:
+- {set_flag: idghaam_no_ghunnah}
+- metadata: {idgham_target: ر}
+- {haraka_override: null}
+- {stop_restore_haraka: sukun}
+- add_shadda: {target: next_pronounced}
+- {cross_stop: idghaam_no_ghunnah}
+- {cross_start: idghaam_no_ghunnah}
+on_stop:
+  clear_flag: [idghaam_no_ghunnah]
+  clear_metadata: [idgham_target]
+on_start:
+  clear_flag: [idghaam_no_ghunnah]
+provenance:
+  citations: ['All 20: lam sākin word-final before rāʾ → idghaam_no_ghunnah (lam→rā unified D24); sakt blocks idghām (H-10)']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 4, ayah: 158, word_key: بل, word_occurrence: 0, letter_offset: 1, letter: ل}
+    riwayat: hafs
+    expect:
+      flags: [idghaam_no_ghunnah]
+  negative:
+  - locator: {sura: 83, ayah: 14, word_key: بل, letter_offset: 1, letter: ل}
+    riwayat: hafs
+    expect:
+      no_flags: [idghaam_no_ghunnah]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: core_consonants
+id: idghaam_no_ghunnah.khalaf_ya_waw
+rule: idghaam_no_ghunnah
+priority: 100
+flag_scope: source
+when:
+  all:
+  - any:
+    - all:
+      - {letter: ن}
+      - {is_sakin: true}
+      - {has_shadda: false}
+    - {has_tanwin: true}
+  - next_pronounced:
+      same_word: false
+      skip_silent_seats: true
+      skip_tanwin_seats: true
+      skip_pause: true
+      allow_next_ayah_context: true
+      letter_in: [و, ي]
+  - profile_flag: {path: features.idgham.nun_waw_ya_no_ghunnah, eq: true}
+  - not: {sakt_between: true}
+effects:
+- {set_flag: idghaam_no_ghunnah}
+- add_shadda: {target: next_pronounced}
+- metadata:
+    idgham_target: {from_next_pronounced: letter}
+- {cross_stop: idghaam_no_ghunnah}
+- {cross_start: idghaam_no_ghunnah}
+on_stop:
+  clear_flag: [idghaam_no_ghunnah]
+  clear_metadata: [idgham_target]
+on_start:
+  clear_flag: [idghaam_no_ghunnah]
+provenance:
+  citations: ['Khalaf ʿan Hamza: nūn sākinah/tanwīn before و/ي idghām without ghunnah']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 7, word_key: غشاوة, word_occurrence: 0, letter_offset: 4, letter: ة}
+    riwayat: khalaf_an_hamza
+    expect:
+      flags: [idghaam_no_ghunnah]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: khalaf_an_hamza
+    expect:
+      no_flags: [idghaam_no_ghunnah]
+notes: Positive fixture is a placeholder resolved below.

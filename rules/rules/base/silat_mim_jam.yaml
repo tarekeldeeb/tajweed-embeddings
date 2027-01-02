@@ -1,0 +1,100 @@
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: profile_usul
+id: silat_mim_jam.always_2
+rule: silat_mim_jam
+priority: 100
+flag_scope: source
+when:
+  any:
+  - locator_in_table: {table: bazzi/silat_mim_positions, kind: always_2}
+  - locator_in_table: {table: qunbul/silat_mim_positions, kind: always_2}
+  - locator_in_table: {table: ibn_wardan/silat_mim_positions, kind: always_2}
+  - locator_in_table: {table: ibn_jammaz/silat_mim_positions, kind: always_2}
+effects:
+- {set_flag: silat_mim_jam}
+- {set_flag: madd_2}
+- metadata: {silat_kind: always_2}
+- {cross_stop: silat_mim_jam}
+provenance:
+  citations: ['Bazzi/Qunbul/Abu Ja''far: ṣilat mīm al-jamʿ always 2 counts (before moving letter)']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 1, ayah: 7, word_key: عليهم, word_occurrence: 0, letter_offset: 4, letter: م}
+    riwayat: [bazzi]
+    expect:
+      flags: [silat_mim_jam, madd_2]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: bazzi
+    expect:
+      no_flags: [silat_mim_jam]
+on_stop:
+  clear_flag: [silat_mim_jam]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: profile_usul
+id: silat_mim_jam.before_hamza
+rule: silat_mim_jam
+priority: 100
+flag_scope: source
+when:
+  any:
+  - locator_in_table: {table: warsh/silat_mim_positions, kind: before_hamza}
+effects:
+- {set_flag: silat_mim_jam}
+- {set_flag: madd_munfasil}
+- metadata: {silat_kind: before_hamza}
+- {cross_stop: silat_mim_jam}
+provenance:
+  citations: ['Warsh: ṣilat mīm al-jamʿ before hamza qaṭʿ → madd_munfasil']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 5, word_key: عليهم, word_occurrence: 0, letter_offset: 4, letter: م}
+    riwayat: [warsh]
+    expect:
+      flags: [silat_mim_jam, madd_munfasil]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: warsh
+    expect:
+      no_flags: [silat_mim_jam]
+on_stop:
+  clear_flag: [silat_mim_jam]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: profile_usul
+id: silat_mim_jam.optional
+rule: silat_mim_jam
+priority: 100
+flag_scope: source
+when:
+  any:
+  - locator_in_table: {table: qalun/silat_mim_positions, kind: optional}
+effects:
+- {set_flag: silat_mim_jam}
+- metadata: {silat_kind: optional}
+- {cross_stop: silat_mim_jam}
+provenance:
+  citations: ['Qalun: optional ṣilat mīm al-jamʿ (faces in profile/overlay catalog; dynamic face generation retired E-06)']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 1, ayah: 6, word_key: عليهم, word_occurrence: 0, letter_offset: 4, letter: م}
+    riwayat: [qalun]
+    expect:
+      flags: [silat_mim_jam]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: qalun
+    expect:
+      no_flags: [silat_mim_jam]
+on_stop:
+  clear_flag: [silat_mim_jam]

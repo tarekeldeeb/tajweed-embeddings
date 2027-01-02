@@ -1,0 +1,8 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: base/allah_words
+kind: lexical_set
+values: [الله, لله, اللهم, بالله, فالله, تالله, والله, كالله]
+notes: Strict lex_key values of the Divine Name (Allah) word forms.
+source: legacy classifier allah_madd_annotations; quran corpus
+confidence: high

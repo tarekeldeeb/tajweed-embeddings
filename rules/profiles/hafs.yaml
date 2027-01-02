@@ -1,0 +1,295 @@
+schema: tajweed-profile/1
+profile_version: 2
+rule_set_version: "3.0.0"
+layout_version: riwayat-v3-97
+id: hafs
+metadata:
+  qiraah: asim
+  qiraah_id: asim
+  rawis: [hafs]
+  rawi: Hafs
+  display_name: "Hafs ʿan ʿĀṣim"
+  arabic: "حفص عن عاصم"
+  tariq: shattibiyyah
+  tariq_detail: "Ubayd ibn al-Sabbah"
+  support_level: full
+  ayah_count: 6236
+  ayah_numbering: hafs
+  classical_ayah_count: 6236
+  numbering_school: kufi
+  ayah_count_conflicts: []
+  text_source: hafs-uthmani-v3
+  license: "see NOTICE.md / data/riwayat/NOTICE.md"
+  source_version: wasl-4
+  text_sha256: "4ac921a7eea7d2e8101a68226198b8d413a1e2d2bf832a6611212439069a79fa"
+  source_text_sha256: "98986631e8072e79085d00398c36c251fc554798ede668b9e0110d55af1ed592"
+  pack_sha256: "2d7099965b4534255b0bfeca26aa1e4c3cbc29460349526c2fdb06f51804f007"
+  citations:
+    - id: Q1
+      source: "Tanzil Hafs ʿan ʿĀṣim (Uthmani, wasl-4)"
+      url: "https://tanzil.net"
+      note: "v3 canonical normalization v3-norm-1 (tatweel/markers stripped; hints extracted)."
+    - id: SHAT
+      source: "Shatibiyyah / Durrah"
+      note: "Classical Hafs ʿan ʿĀṣim usul (sakt, imala, ishmam, tasheel, small-seen, madd policy)."
+    - id: ARCH
+      source: "docs/architecture.md"
+      note: "v3 Hafs profile contract (§5), D-1..D-9, HS-1..HS-7 defaults."
+    - id: RES
+      source: "docs/research.md"
+      note: "H-01..H-16 defect register and rule catalogue."
+  confidence:
+    overall: high
+    notes: "Hafs usul fixed by architecture §5 defaults; HS-1..HS-6 scholarly sign-off pending (ai_drafted)."
+  limitations:
+    - "Rawm/ishmam stop styles are out of scope for v3.0.0 (no stop-style axis)."
+    - "Waqf-on-hamza wajh, ha al-sakt stop additions and Kisa'i ha al-ta'nith stop imala are not modeled."
+    - "Madd counts (4/5 etc.) are policy metadata only; the vector flags carry the class, not the count."
+    - "Scholarly review sign-off (HS-1..HS-7) is pending; defaults ship as ai_drafted."
+  conflicts:
+    - "HS-1 (11:41 imala): classical Shāṭibiyyah Hafs contract retains imāla kubrā on the dagger-alif carrier with heavy rāʾ; an external report expects fatḥ/heavy-rāʾ without imāla. Default kept pending sign-off."
+    - "HS-5 (small-seen): letter identity kept ص with optional sīn/ṣād faces; 2:245/7:69 default sīn, 52:37 default ṣād, pending sign-off."
+    - "HS-6 (sakt): four Hafs sakt positions get the sakt bit; 69:28 is hāʾ al-sakt (metadata + pause 6, no sakt bit); pending sign-off."
+  basmala_juncture:
+    between_surahs: [basmala]
+    8_to_9: [waqf, sakt, wasl]
+    no_single_mandatory_face_where_three: true
+madd_policy:
+  madd_munfasil: {counts: [4, 5], default: 4}
+  madd_muttasil: {counts: [4, 5], default: 4}
+  madd_badal: {counts: [2], default: 2}
+  madd_6: {counts: [6], default: 6}
+  madd_246: {counts: [2, 4, 6], default: 2}
+  silat: {counts: [0], default: 0}
+  farq: {counts: [6], default: 6, note: "Madd farq at 10:51 uses madd_6 (D-5 / H-07); before-wasl stays silent + madd_2."}
+features:
+  two_hamza: {policy: tahqiq, exceptions: [], two_word: tahqiq, hafs_41_44: true}
+  badal: {enabled: false, exceptions: []}
+  naql: {enabled: false}
+  ibdal: {sakin: none, moving_words: [], exceptions: []}
+  sakt: {four_hafs: true, ha_sakt: true, sakin_before_hamza: false, al: false, shay: false, muqattaat: false}
+  ishmam: {word_12_11: true, qaf_enabled: false, sad_zay_words: [], sad_before_dal: false, stop: false}
+  idgham:
+    lam_ra: true
+    dhal_ta: true
+    lam_ta: false
+    dhal_jim: false
+    general_kabeer: false
+    nun_waw_ya_no_ghunnah: false
+    lam_dhal_phrase: false
+    fixed_positions: []
+    whitelist_word_idgham: []
+    ikhfa_ghayn_kha: false
+    ikhfa_ghayn_kha_exceptions: []
+  silat_mim: {mode: none, counts: [0]}
+  ha_kinaya: {damma_policy: none, sukun_words: [], word_overrides: {}, silah_after_sakin: false, damma_exceptions: [], rawi_overrides: {}}
+  imala:
+    enabled: true
+    kind: kubra
+    hafs_11_41: true
+    word_rules:
+      - {locator: "11:41", kind: kubra, r_imala: true}
+    muqattaat: {}
+    final_kasra_ra: false
+    r_imala_words: ["مجراها"]
+    taqlil_word_rules: []
+  lam_taghliz: {enabled: false, exceptions: []}
+  ra_tarqiq: {enabled: false, exceptions: [], disputed_words: []}
+  small_seen: {enabled: true, words: ["المصيطرون", "ويبصط", "بصطة"]}
+  muqattaat: {policy: canonical}
+  farq: {enabled: true}
+  ghunnah_tafkheem: {heavy_ikhfa: true, shadda_heavy: false}
+  pause_map: {"ۖ": seli, "ۗ": qeli, "ۘ": lazem, "ۚ": jaiz, "ۛ": taanoq, "ۜ": sakta, "ۙ": mamnoo, "࣌": jaiz}
+  basmala_policy: basmala
+  juncture_mode: basmala
+  secondary_features: {waqf_hamza_deferred: true, ha_sakt_deferred: true, ha_tanith_deferred: true, rawm_ishmam_deferred: true}
+  juncture_faces: [basmala]
+  eight_to_nine_faces: [waqf, sakt, wasl]
+  basmala_juncture: {between_surahs: [basmala], 8_to_9: [waqf, sakt, wasl], no_single_mandatory_face_where_three: true}
+tables:
+  - base/qalqalah_letters
+  - base/ikhfa_letters
+  - base/idgham_ghunnah_letters
+  - base/idgham_no_ghunnah_letters
+  - base/heavy_letters
+  - base/allah_words
+  - base/muqattaat
+  - base/farq_positions
+  - base/pause_precedence
+  - base/wasl
+  - base/sifat_policy.base
+  - hafs/sakt_positions
+  - hafs/small_seen
+  - hafs/imala_11_41
+  - hafs/ishmam_12_11
+  - hafs/tas_heel_41_44
+rule_enablement:
+  default: true
+  disable:
+    - ghunnah_tafkheem.shadda_heavy
+    - madd_badal.warsh
+    - naql.acceptor
+    - naql.hamza
+    - idghaam_kabeer.susi_general
+    - idghaam_kabeer.whitelist_word
+    - lam_taghliz.warsh
+    - silat_mim_jam.always_2
+    - silat_mim_jam.before_hamza
+    - silat_mim_jam.optional
+    - ha_kinaya_damma.three_words
+    - ha_kinaya_damma.after_sakin_ya
+    - ha_kinaya_sukun.word
+    - ha_kinaya_sukun.group
+    - idkhal.two_hamza
+    - taqlil.carrier_hint
+    - taqlil.profile_word
+    - taqlil.muqattaat
+    - hamza_ibdal.sakin_hint
+    - hamza_ibdal.moving_hint
+    - hamza_ibdal.two_word
+    - hamza_ibdal.overlay
+optional_faces:
+  - locator: {sura: 2, ayah: 245, word_key: "ويبصط", word_occurrence: 0, letter_offset: 3, letter: "ص"}
+    rule: small_seen
+    faces:
+      - {name: sin, madd: 0, flags: {optional_seen: 1}, haraka: null, text: null, metadata: {small_seen: true}}
+      - {name: sad, madd: 0, flags: {optional_seen: 1}, haraka: null, text: null, metadata: {small_seen: true}}
+    default_face: sin
+    confidence: high
+    source: "Hafs ʿan ʿĀṣim: 2:245 وَيَبْصُطُ small sīn reading (Shatibiyyah / Hafs)"
+    layer: profile
+  - locator: {sura: 7, ayah: 69, word_key: "بصطة", word_occurrence: 0, letter_offset: 1, letter: "ص"}
+    rule: small_seen
+    faces:
+      - {name: sin, madd: 0, flags: {optional_seen: 1}, haraka: null, text: null, metadata: {small_seen: true}}
+      - {name: sad, madd: 0, flags: {optional_seen: 1}, haraka: null, text: null, metadata: {small_seen: true}}
+    default_face: sin
+    confidence: high
+    source: "Hafs ʿan ʿĀṣim: 7:69 بَصْطَةً small sīn reading (Shatibiyyah / Hafs)"
+    layer: profile
+  - locator: {sura: 52, ayah: 37, word_key: "المصيطرون", word_occurrence: 0, letter_offset: 3, letter: "ص"}
+    rule: small_seen
+    faces:
+      - {name: sad, madd: 0, flags: {optional_seen: 1}, haraka: null, text: null, metadata: {small_seen: true}}
+      - {name: sin, madd: 0, flags: {optional_seen: 1}, haraka: null, text: null, metadata: {small_seen: true}}
+    default_face: sad
+    confidence: high
+    source: "Hafs ʿan ʿĀṣim: 52:37 ٱلْمُصَيْطِرُونَ small sīn / ṣād (Shatibiyyah; default ṣād)"
+    layer: profile
+overlay: null
+rule_confidence:
+  ghunnah: high
+  ghunnah_tafkheem: high
+  hamzat_wasl: high
+  idghaam_ghunnah: high
+  idghaam_mutajanisayn: high
+  idghaam_no_ghunnah: high
+  idghaam_shafawi: high
+  ikhfa: high
+  ikhfa_shafawi: high
+  imala: high
+  iqlab: high
+  ishmam: high
+  lam_shamsiyyah: high
+  madd_2: high
+  madd_246: high
+  madd_6: high
+  madd_munfasil: high
+  madd_muttasil: high
+  optional_seen: high
+  qalqalah: high
+  silent: high
+  tas_heel: high
+  sakt: high
+rule_citations:
+  ghunnah: ["Shatibiyyah/Durrah; classical tajweed: shadda nūn/mīm ghunnah", "Q1 Hafs Tanzil"]
+  ghunnah_tafkheem: ["Shatibiyyah/Durrah; Hafs heavy ikhfāʾ before ص ض ط ق ظ", "Q1 Hafs Tanzil"]
+  hamzat_wasl: ["Shatibiyyah/Durrah; every ٱ flagged (H-03)", "Q1 Hafs Tanzil"]
+  idghaam_ghunnah: ["Shatibiyyah/Durrah; nūn sākinah/tanwīn before يرملون", "Q1 Hafs Tanzil"]
+  idghaam_mutajanisayn: ["Shatibiyyah/Durrah; mutajānisayn pairs (e.g. ذْ→ت)", "Q1 Hafs Tanzil"]
+  idghaam_no_ghunnah: ["Shatibiyyah/Durrah; nūn/tanwīn before ل ر; lam→rā unified (D24)", "Q1 Hafs Tanzil"]
+  idghaam_shafawi: ["Shatibiyyah/Durrah; mīm sākinah before mīm", "Q1 Hafs Tanzil"]
+  ikhfa: ["Shatibiyyah/Durrah; nūn sākinah/tanwīn before 15 letters", "Q1 Hafs Tanzil"]
+  ikhfa_shafawi: ["Shatibiyyah/Durrah; mīm sākinah before ب", "Q1 Hafs Tanzil"]
+  imala: ["Shatibiyyah/Durrah; Hafs imāla kubrā at 11:41 (H-06, D-8)", "hafs/imala_11_41"]
+  iqlab: ["Shatibiyyah/Durrah; nūn sākinah/tanwīn before ب", "Q1 Hafs Tanzil"]
+  ishmam: ["Shatibiyyah/Durrah; Hafs ishmām at 12:11 (D-7)", "hafs/ishmam_12_11"]
+  lam_shamsiyyah: ["Shatibiyyah/Durrah; lām after ٱ before sun letter", "Q1 Hafs Tanzil"]
+  madd_2: ["Shatibiyyah/Durrah; natural madd, Allāh lām, ṣila sughra (H-02, D-3)", "hafs/small_seen"]
+  madd_246: ["Shatibiyyah/Durrah; madd ʿāriḍ stop-only (secondary)", "Q1 Hafs Tanzil"]
+  madd_6: ["Shatibiyyah/Durrah; lāzim, muqattaat, farq 10:51 (D-4, D-5)", "Q1 Hafs Tanzil"]
+  madd_munfasil: ["Shatibiyyah/Durrah; munfaṣil and ṣila kubra (H-02)", "Q1 Hafs Tanzil"]
+  madd_muttasil: ["Shatibiyyah/Durrah; muttaṣil", "Q1 Hafs Tanzil"]
+  optional_seen: ["Shatibiyyah/Durrah; small-seen 2:245, 7:69, 52:37 (H-09/H-14/H-16, D-7)", "hafs/small_seen"]
+  qalqalah: ["Shatibiyyah/Durrah; ق ط ب ج د sākin", "Q1 Hafs Tanzil"]
+  silent: ["Shatibiyyah/Durrah; bare long vowel before ٱ and silent-circle ۟ (H-05, H-13)", "Q1 Hafs Tanzil"]
+  tas_heel: ["Shatibiyyah/Durrah; Hafs tashīl at 41:44", "hafs/tas_heel_41_44"]
+  sakt: ["Shatibiyyah/Durrah; Hafs sakt at 18:1, 36:52, 75:27, 83:14 (H-10, H-15)", "hafs/sakt_positions"]
+conflicts:
+  - id: HS-1
+    item: "11:41 imala representation & rāʾ heaviness"
+    status: ai_drafted
+    resolution: "Imāla kubrā retained on dagger-alif carrier ٰ; rāʾ fatha + istiʿlāʾ=1; metadata imala_kind/r_imala/carrier."
+    fixture: "rules/fixtures/hafs/imala_11_41.yaml"
+  - id: HS-2
+    item: "ghunnah_tafkheem triggers"
+    status: ai_drafted
+    resolution: "Hafs heavy-ikhfāʾ enabled; shadda-heavy disabled (parity with v2 Hafs)."
+    fixture: "rules/fixtures/hafs/hafs_fixes.yaml"
+  - id: HS-3
+    item: "Muqattaat lengths"
+    status: ai_drafted
+    resolution: "Canonical per-letter table: حي طهر → madd_2; alif → none; others → madd_6 (Hafs convention)."
+    fixture: "rules/fixtures/hafs/profile_rules.yaml"
+  - id: HS-4
+    item: "Madd farq at 10:51"
+    status: ai_drafted
+    resolution: "madd_6 on first alif of ءَآلَْٰٔنَ; before-waṣl stays silent + madd_2."
+    fixture: "rules/fixtures/hafs/profile_rules.yaml"
+  - id: HS-5
+    item: "Small-seen defaults & letter identity"
+    status: ai_drafted
+    resolution: "Letter ص kept; optional_seen + metadata small_seen; faces sin/sin/sad for 2:245, 7:69, 52:37."
+    fixture: "rules/fixtures/hafs/small_seen.yaml"
+  - id: HS-6
+    item: "Sakt model & pause precedence"
+    status: ai_drafted
+    resolution: "four_hafs locators + 69:28 hāʾ sakt; sakt blocks idghām; ۜ pause category 6."
+    fixture: "rules/fixtures/hafs/sakt.yaml"
+  - id: HS-7
+    item: "Allāh madd all 20"
+    status: ai_drafted
+    resolution: "madd_2.allah_lam on second lām of ٱللَّه (Hafs matches v2)."
+    fixture: "rules/fixtures/hafs/profile_rules.yaml"
+deferred_rules:
+  - id: rawm_ishmam_stop_styles
+    note: "Rawm/ishmām stop styles are out of scope for v3.0.0."
+  - id: waqf_on_hamza_wajh
+    note: "Waqf-on-hamza faces are deferred."
+  - id: ha_sakt_stop_additions
+    note: "Hāʾ al-sakt stop additions beyond 69:28 pause category 6 are deferred."
+  - id: kisa_i_ha_tanith_stop_imala
+    note: "Kisāʾī hāʾ al-taʾnīth stop imāla is deferred."
+  - id: farsh_non_hafs
+    note: "Hafs full pack carries no farsh overlay (other 12 riwayat use overlays on Hafs base)."
+provenance:
+  source_data:
+    - "src/tajweed_embeddings/data/quran.json#sha256=98986631e8072e79085d00398c36c251fc554798ede668b9e0110d55af1ed592"
+    - "src/tajweed_embeddings/data/engine/text/hafs.json.gz#sha256=2d7099965b4534255b0bfeca26aa1e4c3cbc29460349526c2fdb06f51804f007"
+    - "rules/tables/hafs/sakt_positions.yaml"
+    - "rules/tables/hafs/small_seen.yaml"
+    - "rules/tables/hafs/imala_11_41.yaml"
+    - "rules/tables/hafs/ishmam_12_11.yaml"
+    - "rules/tables/hafs/tas_heel_41_44.yaml"
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+farsh_overlay_coverage:
+  overlay: null
+  coverage: "full_pack (Hafs base effective text; no farsh overlay)"
+notes: >-
+  Hafs is a normal v3 profile on layout riwayat-v3-97.  Expected computed
+  supported_rules (24): ghunnah, ghunnah_tafkheem, hamzat_wasl,
+  idghaam_ghunnah, idghaam_mutajanisayn, idghaam_mutaqaribayn,
+  idghaam_no_ghunnah, idghaam_shafawi, ikhfa, ikhfa_shafawi, imala, iqlab,
+  ishmam, lam_shamsiyyah, madd_2, madd_246, madd_6, madd_munfasil,
+  madd_muttasil, optional_seen, qalqalah, silent, tas_heel, sakt.

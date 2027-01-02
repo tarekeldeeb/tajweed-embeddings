@@ -1,0 +1,8 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: base/muqattaat_letters_0
+kind: letter_set
+values: [ا]
+notes: Standalone muqattaat alif carries no madd flag (D-4).
+source: docs/architecture.md §3.9 example; D-4
+confidence: high

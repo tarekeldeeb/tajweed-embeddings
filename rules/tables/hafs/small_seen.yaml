@@ -1,0 +1,43 @@
+schema: tajweed-table/1
+rule_set_version: "3.0.0"
+id: hafs/small_seen
+kind: small_seen
+profiles: [hafs]
+notes: >-
+  Hafs small-seen (ص / س) words (architecture §5.2 D-7 / H-09, H-14, H-16).
+  The vector letter stays ص; the reading alternatives are carried as optional
+  faces (2:245 and 7:69 default sīn, 52:37 default ṣād).
+entries:
+  - sura: 2
+    ayah: 245
+    word_key: "ويبصط"
+    word_occurrence: 0
+    letter_offset: 3
+    letter: "ص"
+    kind: small_seen
+    default_face: sin
+    alt_face: sad
+    source: "Hafs ʿan ʿĀṣim: 2:245 وَيَبْصُطُ small sīn reading (Shatibiyyah / Hafs)"
+    confidence: high
+  - sura: 7
+    ayah: 69
+    word_key: "بصطة"
+    word_occurrence: 0
+    letter_offset: 1
+    letter: "ص"
+    kind: small_seen
+    default_face: sin
+    alt_face: sad
+    source: "Hafs ʿan ʿĀṣim: 7:69 بَصْطَةً small sīn reading (Shatibiyyah / Hafs)"
+    confidence: high
+  - sura: 52
+    ayah: 37
+    word_key: "المصيطرون"
+    word_occurrence: 0
+    letter_offset: 3
+    letter: "ص"
+    kind: small_seen
+    default_face: sad
+    alt_face: sin
+    source: "Hafs ʿan ʿĀṣim: 52:37 ٱلْمُصَيْطِرُونَ small sīn / ṣād (Shatibiyyah; default ṣād)"
+    confidence: high

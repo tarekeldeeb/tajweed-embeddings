@@ -1,0 +1,144 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "tajweed-fixture/1",
+  "title": "Rule fixture document (tajweed-fixture/1)",
+  "type": "object",
+  "required": [
+    "schema",
+    "id",
+    "rule_id"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "tajweed-fixture/1"
+    },
+    "id": {
+      "type": "string"
+    },
+    "rule_id": {
+      "type": "string"
+    },
+    "riwayat": {
+      "oneOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      ]
+    },
+    "locator": {
+      "type": "object"
+    },
+    "expect": {
+      "type": "object"
+    },
+    "expect_disabled": {
+      "type": "boolean"
+    },
+    "description": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "sura": {
+      "type": "integer"
+    },
+    "ayah": {
+      "type": "integer"
+    },
+    "word_index": {
+      "type": "integer"
+    },
+    "word_key": {
+      "type": "string"
+    },
+    "word_occurrence": {
+      "type": "integer"
+    },
+    "last_word": {
+      "type": "boolean"
+    },
+    "letter_offset": {
+      "type": "integer"
+    },
+    "letter": {
+      "type": "string"
+    },
+    "last_letter": {
+      "type": "boolean"
+    },
+    "letter_index": {
+      "type": "integer"
+    },
+    "text": {
+      "type": "string"
+    },
+    "expect_flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "expect_no_flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "expect_haraka": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "expect_metadata": {
+      "type": "object"
+    },
+    "expect_cross_stop": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "expect_cross_start": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "expect_faces": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "expect_letter": {
+      "type": "string"
+    },
+    "expect_cross_start_map": {
+      "type": "object"
+    },
+    "expect_stop_restore_haraka": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "expect_start_restore_haraka": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

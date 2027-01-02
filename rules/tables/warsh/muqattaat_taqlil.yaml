@@ -1,0 +1,53 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: warsh/muqattaat_taqlil
+kind: locator_set
+profiles: [warsh]
+notes: warsh muqattaat_taqlil locators resolved on the profile effective text (v3-norm-1).
+source: data/riwayat/profiles.json warsh features + effective text scan
+confidence: high
+entries:
+- sura: 10
+  ayah: 1
+  word_key: الر
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ر
+  kind: taqlil
+  metadata: {imala_kind: sughra}
+  source: v2.3.1 warsh profile table (muqattaat_taqlil)
+  confidence: high
+- sura: 19
+  ayah: 1
+  word_key: كهيعص
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 1
+  letter: ه
+  kind: taqlil
+  metadata: {imala_kind: sughra}
+  source: v2.3.1 warsh profile table (muqattaat_taqlil)
+  confidence: high
+- sura: 19
+  ayah: 1
+  word_key: كهيعص
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ي
+  kind: taqlil
+  metadata: {imala_kind: sughra}
+  source: v2.3.1 warsh profile table (muqattaat_taqlil)
+  confidence: high
+- sura: 20
+  ayah: 1
+  word_key: طه
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 1
+  letter: ه
+  kind: taqlil
+  metadata: {imala_kind: sughra}
+  source: v2.3.1 warsh profile table (muqattaat_taqlil)
+  confidence: high

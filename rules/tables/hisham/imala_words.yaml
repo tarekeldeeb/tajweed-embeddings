@@ -1,0 +1,20 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: hisham/imala_words
+kind: locator_set
+profiles: [hisham]
+notes: hisham imala_words locators resolved on the profile effective text (v3-norm-1).
+source: data/riwayat/profiles.json hisham features + effective text scan
+confidence: high
+entries:
+- sura: 33
+  ayah: 53
+  word_key: اناه
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 3
+  letter: ٰ
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 hisham profile table (imala_words)
+  confidence: high

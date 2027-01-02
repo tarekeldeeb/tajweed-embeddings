@@ -1,0 +1,24 @@
+schema: tajweed-rule/1
+rule_set_version: "3.0.0"
+stage: profile_usul
+id: sakt.four_hafs
+rule: sakt
+priority: 100
+flag_scope: source
+when:
+  all:
+    - profile_flag: {path: features.sakt.four_hafs, eq: true}
+    - locator_in_table: {table: hafs/sakt_positions, kind: four_hafs}
+effects:
+  - set_flag: sakt
+  - metadata: {sakt_kind: four_hafs}
+provenance:
+  citations: ["Hafs ʿan ʿĀṣim: sakt at 18:1, 36:52, 75:27, 83:14"]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+    - {sura: 18, ayah: 1, last_word: true, last_letter: true, riwayat: [hafs], expect_flags: [sakt], expect_metadata: {sakt_kind: four_hafs}}
+    - {sura: 83, ayah: 14, word_key: "بل", letter: "ل", riwayat: [hafs], expect_flags: [sakt]}
+  negative:
+    - {sura: 2, ayah: 2, word_key: "هدى", letter: "ى", riwayat: [hafs], expect_no_flags: [sakt]}

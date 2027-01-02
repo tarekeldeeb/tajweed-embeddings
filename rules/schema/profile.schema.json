@@ -1,0 +1,131 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "tajweed-profile/1",
+  "title": "Riwayah profile source document (tajweed-profile/1)",
+  "type": "object",
+  "required": [
+    "schema",
+    "profile_version",
+    "rule_set_version",
+    "layout_version",
+    "id",
+    "metadata",
+    "madd_policy",
+    "features",
+    "tables"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "tajweed-profile/1"
+    },
+    "profile_version": {
+      "const": 2
+    },
+    "rule_set_version": {
+      "type": "string"
+    },
+    "layout_version": {
+      "const": "riwayat-v3-97"
+    },
+    "id": {
+      "type": "string"
+    },
+    "metadata": {
+      "type": "object"
+    },
+    "madd_policy": {
+      "type": "object"
+    },
+    "features": {
+      "type": "object"
+    },
+    "rule_enablement": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "default": {
+          "type": "boolean"
+        },
+        "enable": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "disable": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "table_overrides": {
+          "type": "object"
+        }
+      }
+    },
+    "tables": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "optional_faces": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "overlay": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "supported_rules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "rule_confidence": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "rule_citations": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "conflicts": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "deferred_rules": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "provenance": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "farsh_overlay_coverage": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

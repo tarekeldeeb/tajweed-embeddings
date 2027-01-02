@@ -1,0 +1,10 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: base/wasl
+kind: wasl_tables
+wasl_kasra_nouns: [ٱسم, ٱبن, ٱمرؤ, ٱمرأ, ٱثن, ٱيم]
+wasl_damma_exceptions: [ٱمشو, ٱبنو, ٱقضو, ٱئتو]
+wasl_lam_verbs: [ٱلتق, ٱلتم]
+notes: Hamzat wasl vocalization tables (samāʿī kasra nouns, ʿāriḍa damma exceptions, iftaʿala verbs).
+source: embedder/secondary_embedder.py constants
+confidence: high

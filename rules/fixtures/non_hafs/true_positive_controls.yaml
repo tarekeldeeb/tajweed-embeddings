@@ -1,0 +1,122 @@
+# True-positive lexical controls (architecture §3.11 / research §5.1):
+# Ibn Dhakwan suffix-aware imala; Warsh taqlil words/hints; Hafs 83:14 ران;
+# Kisai qaf ishmam (سِيءَ / وَجِيءَ); Khalaf 7:143 ترىٰنى imala.
+schema: tajweed-fixture/1
+id: control.ibn_dhakwan_10_13_imala
+rule_id: imala.profile_word
+riwayat: ibn_dhakwan
+locator: {sura: 10, ayah: 13, word_key: "وجاءتهم", word_occurrence: 0, letter_offset: 2, letter: "ا"}
+expect: {flags: [imala]}
+source: "Ibn Dhakwan 10:13 جاءتهم imala via suffix-aware matching"
+---
+schema: tajweed-fixture/1
+id: control.ibn_dhakwan_10_47_imala
+rule_id: imala.profile_word
+riwayat: ibn_dhakwan
+locator: {sura: 10, ayah: 47, word_key: "جاء", word_occurrence: 0, letter_offset: 1, letter: "ا"}
+expect: {flags: [imala]}
+source: "Ibn Dhakwan 10:47 جاء imala"
+---
+schema: tajweed-fixture/1
+id: control.ibn_dhakwan_3_184_imala
+rule_id: imala.profile_word
+riwayat: ibn_dhakwan
+locator: {sura: 3, ayah: 184, word_key: "جاءو", word_occurrence: 0, letter_offset: 1, letter: "ا"}
+expect: {flags: [imala]}
+source: "Ibn Dhakwan 3:184 جاءو imala"
+---
+schema: tajweed-fixture/1
+id: control.ibn_dhakwan_4_62_imala
+rule_id: imala.profile_word
+riwayat: ibn_dhakwan
+locator: {sura: 4, ayah: 62, word_key: "جاءوك", word_occurrence: 0, letter_offset: 1, letter: "ا"}
+expect: {flags: [imala]}
+source: "Ibn Dhakwan 4:62 جاءوك imala"
+---
+schema: tajweed-fixture/1
+id: control.ibn_dhakwan_39_71_imala
+rule_id: imala.profile_word
+riwayat: ibn_dhakwan
+locator: {sura: 39, ayah: 71, word_key: "جاءوها", word_occurrence: 0, letter_offset: 1, letter: "ا"}
+expect: {flags: [imala]}
+source: "Ibn Dhakwan 39:71 جاءوها imala"
+---
+schema: tajweed-fixture/1
+id: control.ibn_dhakwan_19_43_imala
+rule_id: imala.profile_word
+riwayat: ibn_dhakwan
+locator: {sura: 19, ayah: 43, word_key: "جاءني", word_occurrence: 0, letter_offset: 1, letter: "ا"}
+expect: {flags: [imala]}
+source: "Ibn Dhakwan 19:43 جاءنى imala"
+---
+schema: tajweed-fixture/1
+id: control.warsh_11_41_taqlil
+rule_id: taqlil.carrier_hint
+riwayat: warsh
+locator: {sura: 11, ayah: 41, word_key: "مجرياها", word_occurrence: 0, letter_offset: 4, letter: "ٰ"}
+expect: {flags: [taqlil]}
+source: "Warsh 11:41 مجريٰها taqlil (hint carrier)"
+---
+schema: tajweed-fixture/1
+id: control.warsh_17_72_taqlil
+rule_id: taqlil.profile_word
+riwayat: warsh
+locator: {sura: 17, ayah: 72, word_key: "اعما", word_occurrence: 0, letter_offset: 4, letter: "ٰ"}
+expect: {flags: [taqlil]}
+source: "Warsh 17:72 أعمىٰ taqlil"
+---
+schema: tajweed-fixture/1
+id: control.warsh_9_109_taqlil
+rule_id: taqlil.carrier_hint
+riwayat: warsh
+locator: {sura: 9, ayah: 109, word_key: "تقوا", word_occurrence: 0, letter_offset: 3, letter: "ى"}
+expect: {flags: [taqlil]}
+source: "Warsh 9:109 تقوىٰ taqlil (hint carrier)"
+---
+schema: tajweed-fixture/1
+id: control.hafs_83_14_madd2
+rule_id: madd_2.natural
+riwayat: hafs
+locator: {sura: 83, ayah: 14, word_key: "ران", word_occurrence: 0, letter_offset: 1, letter: "ا"}
+expect: {flags: [madd_2]}
+source: "Hafs 83:14 ران natural madd"
+---
+schema: tajweed-fixture/1
+id: control.kisai_11_77_ishmam
+rule_id: ishmam.qaf_words
+riwayat: [abu_al_harith, duri_kisai]
+locator: {sura: 11, ayah: 77, word_key: "سيء", word_occurrence: 0, letter_offset: 0, letter: "س"}
+expect: {flags: [ishmam]}
+source: "Kisai qaf ishmam 11:77 سِيءَ"
+---
+schema: tajweed-fixture/1
+id: control.kisai_29_33_ishmam
+rule_id: ishmam.qaf_words
+riwayat: [abu_al_harith, duri_kisai]
+locator: {sura: 29, ayah: 33, word_key: "سيء", word_occurrence: 0, letter_offset: 0, letter: "س"}
+expect: {flags: [ishmam]}
+source: "Kisai qaf ishmam 29:33 سِيءَ"
+---
+schema: tajweed-fixture/1
+id: control.kisai_39_69_ishmam
+rule_id: ishmam.qaf_words
+riwayat: [abu_al_harith, duri_kisai]
+locator: {sura: 39, ayah: 69, word_key: "وجيء", word_occurrence: 0, letter_offset: 1, letter: "ج"}
+expect: {flags: [ishmam]}
+source: "Kisai qaf ishmam 39:69 وَجِيءَ"
+---
+schema: tajweed-fixture/1
+id: control.kisai_89_23_ishmam
+rule_id: ishmam.qaf_words
+riwayat: [abu_al_harith, duri_kisai]
+locator: {sura: 89, ayah: 23, word_key: "وجيء", word_occurrence: 0, letter_offset: 1, letter: "ج"}
+expect: {flags: [ishmam]}
+source: "Kisai qaf ishmam 89:23 وَجِيءَ"
+---
+schema: tajweed-fixture/1
+id: control.khalaf_7_143_imala
+rule_id: imala.profile_word
+riwayat: [khalaf_an_hamza, khallad]
+locator: {sura: 7, ayah: 143, word_key: "تراني", word_occurrence: 0, letter_offset: 3, letter: "ٰ"}
+expect: {flags: [imala]}
+source: "Khalaf/Hamza 7:143 ترىٰنى imala"

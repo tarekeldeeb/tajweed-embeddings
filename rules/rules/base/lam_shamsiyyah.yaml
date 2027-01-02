@@ -1,0 +1,37 @@
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: core_consonants
+id: lam_shamsiyyah.lam_after_wasl
+rule: lam_shamsiyyah
+priority: 100
+flag_scope: source
+when:
+  all:
+  - {letter: ل}
+  - prev: {same_word: true, offset: 1, skip_silent_seats: false, skip_tanwin_seats: false, skip_pause: false, letter: ٱ}
+  - next:
+      same_word: true
+      offset: 1
+      skip_silent_seats: false
+      skip_tanwin_seats: false
+      skip_pause: false
+      has_shadda: true
+      letter_in: [ت, ث, د, ذ, ر, ز, س, ش, ص, ض, ط, ظ, ل, ن]
+effects:
+- {set_flag: lam_shamsiyyah}
+provenance:
+  citations: [Shatibiyyah/Durrah; classical tajweed catalogue (docs/v3/research.md §2.2)]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+  source_data: [base/sun_letters]
+fixtures:
+  positive:
+  - locator: {sura: 112, ayah: 2, word_key: الصمد, letter_offset: 1, letter: ل}
+    riwayat: all
+    expect:
+      flags: [lam_shamsiyyah]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: all
+    expect:
+      no_flags: [lam_shamsiyyah]

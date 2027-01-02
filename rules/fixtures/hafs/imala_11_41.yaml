@@ -1,0 +1,47 @@
+# Hafs 11:41 imala kubra fixtures (H-06, H-12; D-8).
+---
+schema: tajweed-fixture/1
+id: hafs.imala_11_41.carrier
+rule_id: imala.hafs_11_41
+riwayat: [hafs]
+locator: {sura: 11, ayah: 41, word_key: "مجراها", word_occurrence: 0, letter_offset: 4, letter: "ٰ"}
+expect: {flags: [imala, madd_2], metadata: {imala_kind: kubra, carrier: true, r_imala: true}}
+description: "Imala kubra sits on the dagger-alif carrier ٰ of مَجْرَىٰهَا."
+source: "rules/tables/hafs/imala_11_41.yaml"
+---
+schema: tajweed-fixture/1
+id: hafs.imala_11_41.r_fatha
+rule_id: imala.hafs_11_41
+riwayat: [hafs]
+locator: {sura: 11, ayah: 41, word_key: "مجراها", word_occurrence: 0, letter_offset: 2, letter: "ر"}
+expect: {haraka: fatha, no_flags: [imala]}
+description: "Rāʾ of مَجْرَىٰهَا has fatha and is heavy via sifat (istiʿlāʾ=1)."
+source: "rules/tables/hafs/imala_11_41.yaml"
+---
+schema: tajweed-fixture/1
+id: hafs.imala_11_41.seat
+rule_id: madd_2.natural
+riwayat: [hafs]
+locator: {sura: 11, ayah: 41, word_key: "مجراها", word_occurrence: 0, letter_offset: 3, letter: "ى"}
+expect: {no_flags: [madd_2, imala]}
+description: "Single-carrier model H-12: ى seat before ٰ gets no madd_2/imala."
+source: "rules/tables/hafs/imala_11_41.yaml"
+---
+schema: tajweed-fixture/1
+id: hafs.imala_11_41.mursaha_negative
+rule_id: imala.hafs_11_41
+riwayat: [hafs]
+locator: {sura: 11, ayah: 41, word_key: "ومرساها", word_occurrence: 0, letter_offset: 5, letter: "ٰ"}
+expect: {no_flags: [imala]}
+description: "Negative: وَمُرْسَىٰهَا is not an imala locator."
+source: "rules/tables/hafs/imala_11_41.yaml"
+---
+schema: tajweed-fixture/1
+id: hafs.imala_11_41.taqlil_disabled
+rule_id: taqlil.carrier_hint
+riwayat: [hafs]
+expect_disabled: true
+locator: {sura: 11, ayah: 41, word_key: "مجراها", word_occurrence: 0, letter_offset: 4, letter: "ٰ"}
+expect: {no_flags: [taqlil]}
+description: "Hafs emits imala kubra, never taqlil (rule disabled for Hafs)."
+source: "rules/profiles/hafs.yaml"

@@ -1,0 +1,58 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "tajweed-v3-pack-1",
+  "title": "v3 effective-text pack document (tajweed-v3-pack-1)",
+  "type": "object",
+  "required": [
+    "schema",
+    "id"
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "schema": {
+      "const": "tajweed-v3-pack-1"
+    },
+    "id": {
+      "type": "string"
+    },
+    "rule_set_version": {
+      "type": "string"
+    },
+    "normalization_version": {
+      "type": "string"
+    },
+    "hints_version": {
+      "type": "string"
+    },
+    "surahs": {
+      "type": "object"
+    },
+    "text": {
+      "type": "object"
+    },
+    "hints": {
+      "type": "object"
+    },
+    "hafs_ayahs": {
+      "type": "object"
+    },
+    "ayah_count": {
+      "type": "integer"
+    },
+    "sura_count": {
+      "type": "integer"
+    },
+    "basmala_in_ayah": {
+      "type": "boolean"
+    },
+    "source": {
+      "type": "object"
+    },
+    "counts": {
+      "type": "object"
+    },
+    "sha256": {
+      "type": "string"
+    }
+  }
+}

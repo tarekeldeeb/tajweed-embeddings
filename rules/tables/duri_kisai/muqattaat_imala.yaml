@@ -1,0 +1,75 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: duri_kisai/muqattaat_imala
+kind: locator_set
+profiles: [duri_kisai]
+notes: duri_kisai muqattaat_imala locators resolved on the profile effective text (v3-norm-1).
+source: data/riwayat/profiles.json duri_kisai features + effective text scan
+confidence: high
+entries:
+- sura: 10
+  ayah: 1
+  word_key: الر
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 2
+  letter: ر
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 duri_kisai profile table (muqattaat_imala)
+  confidence: high
+- sura: 19
+  ayah: 1
+  word_key: كهيعص
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ه
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 duri_kisai profile table (muqattaat_imala)
+  confidence: high
+- sura: 19
+  ayah: 1
+  word_key: كهيعص
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 2
+  letter: ي
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 duri_kisai profile table (muqattaat_imala)
+  confidence: high
+- sura: 20
+  ayah: 1
+  word_key: طه
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ط
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 duri_kisai profile table (muqattaat_imala)
+  confidence: high
+- sura: 20
+  ayah: 1
+  word_key: طه
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ه
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 duri_kisai profile table (muqattaat_imala)
+  confidence: high
+- sura: 36
+  ayah: 1
+  word_key: يس
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ي
+  kind: imala
+  metadata: {imala_kind: kubra}
+  source: v2.3.1 duri_kisai profile table (muqattaat_imala)
+  confidence: high

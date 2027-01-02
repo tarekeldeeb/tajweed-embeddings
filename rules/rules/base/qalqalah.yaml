@@ -1,0 +1,30 @@
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: core_consonants
+id: qalqalah.primary
+rule: qalqalah
+priority: 100
+flag_scope: source
+when:
+  all:
+  - {letter_in_table: base/qalqalah_letters}
+  - haraka_in: [sukun, sukun_zero]
+effects:
+- {set_flag: qalqalah}
+- metadata: {qalqalah_kind: sughra}
+provenance:
+  citations: [Shatibiyyah/Durrah; classical tajweed catalogue (docs/v3/research.md §2.2)]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+  source_data: [base/qalqalah_letters]
+fixtures:
+  positive:
+  - locator: {sura: 112, ayah: 3, word_key: يلد, letter_offset: 2, letter: د}
+    riwayat: all
+    expect:
+      flags: [qalqalah]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: all
+    expect:
+      no_flags: [qalqalah]

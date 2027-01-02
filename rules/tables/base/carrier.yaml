@@ -1,0 +1,13 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: base/carrier
+kind: carrier
+metadata:
+  madd_letters: [ا, و, ي, ى, ٰ, ۥ, ۦ]
+  single_carrier: true
+  dagger_alif_primary: true
+  seat_before_dagger: [ى, ي]
+  silah_glyphs: [ۥ, ۦ]
+notes: Single-carrier model configuration (H-12 / D-9).
+source: docs/architecture.md §4.2; kernel/carrier.py
+confidence: high

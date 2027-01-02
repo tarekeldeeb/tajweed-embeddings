@@ -1,0 +1,200 @@
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: hints
+id: imala.carrier_hint
+rule: imala
+priority: 100
+flag_scope: source
+when:
+  hint: {kind: imala}
+effects:
+- {set_flag: imala}
+- metadata: {imala_kind: kubra, carrier: true}
+provenance:
+  citations: ['Imāla hints (shubah: 79 hints; duri_abu_amr hints)']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 10, ayah: 1, word_key: الر, letter_offset: 2, letter: ر}
+    riwayat: shubah
+    expect:
+      flags: [imala]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: shubah
+    expect:
+      no_flags: [imala]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: profile_usul
+id: imala.profile_word
+rule: imala
+priority: 100
+flag_scope: source
+when:
+  any:
+  - locator_in_table: {table: duri_abu_amr/imala_words}
+  - locator_in_table: {table: susi/imala_words}
+  - locator_in_table: {table: hisham/imala_words}
+  - locator_in_table: {table: ibn_dhakwan/imala_words}
+  - locator_in_table: {table: khalaf_an_hamza/imala_words}
+  - locator_in_table: {table: khallad/imala_words}
+  - locator_in_table: {table: abu_al_harith/imala_words}
+  - locator_in_table: {table: duri_kisai/imala_words}
+  - locator_in_table: {table: ruways/imala_words}
+  - locator_in_table: {table: ishaq/imala_words}
+  - locator_in_table: {table: idris/imala_words}
+effects:
+- {set_flag: imala}
+- metadata: {imala_kind: kubra, carrier: true}
+provenance:
+  citations: [Profile imala word rules (duri_abu_amr/susi/hisham/ibn_dhakwan/khalaf/khallad/abu al-harith/duri kisai/ruways/ishaq/idris) on single-carrier token]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 7, word_key: الناس, word_occurrence: 0, letter_offset: 3, letter: ا}
+    riwayat: [duri_abu_amr]
+    expect:
+      flags: [imala]
+      metadata: {imala_kind: kubra, carrier: true}
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: duri_abu_amr
+    expect:
+      no_flags: [imala]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: muqattaat
+id: imala.muqattaat
+rule: imala
+priority: 100
+flag_scope: source
+when:
+  any:
+  - locator_in_table: {table: duri_abu_amr/muqattaat_imala}
+  - locator_in_table: {table: susi/muqattaat_imala}
+  - locator_in_table: {table: hisham/muqattaat_imala}
+  - locator_in_table: {table: ibn_dhakwan/muqattaat_imala}
+  - locator_in_table: {table: khalaf_an_hamza/muqattaat_imala}
+  - locator_in_table: {table: khallad/muqattaat_imala}
+  - locator_in_table: {table: abu_al_harith/muqattaat_imala}
+  - locator_in_table: {table: duri_kisai/muqattaat_imala}
+  - locator_in_table: {table: rawh/muqattaat_imala}
+  - locator_in_table: {table: ishaq/muqattaat_imala}
+  - locator_in_table: {table: idris/muqattaat_imala}
+effects:
+- {set_flag: imala}
+- metadata: {imala_kind: kubra, carrier: true}
+provenance:
+  citations: ['Profile muqattaat imala table (10:1 ر; 19:1; 20:1; 36:1)']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 10, ayah: 1, word_key: الر, word_occurrence: 0, letter_offset: 2, letter: ر}
+    riwayat: [duri_abu_amr]
+    expect:
+      flags: [imala]
+      metadata: {imala_kind: kubra, carrier: true}
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: duri_abu_amr
+    expect:
+      no_flags: [imala]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: profile_usul
+id: imala.r_imala_word
+rule: null
+priority: 100
+when:
+  any:
+  - locator_in_table: {table: duri_abu_amr/r_imala_locators}
+  - locator_in_table: {table: susi/r_imala_locators}
+  - locator_in_table: {table: khalaf_an_hamza/r_imala_locators}
+  - locator_in_table: {table: khallad/r_imala_locators}
+  - locator_in_table: {table: abu_al_harith/r_imala_locators}
+  - locator_in_table: {table: duri_kisai/r_imala_locators}
+  - locator_in_table: {table: ishaq/r_imala_locators}
+  - locator_in_table: {table: idris/r_imala_locators}
+effects:
+- metadata: {r_imala: true}
+provenance:
+  citations: ['Rāʾ imāla metadata on special words (مجراها, ترى; 11:41, 67:3)']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 11, ayah: 41, word_key: مجراها, word_occurrence: 0, letter_offset: 4, letter: ٰ}
+    riwayat: [duri_abu_amr]
+    expect:
+      metadata: {r_imala: true}
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: [duri_abu_amr]
+    expect:
+      no_flags: [imala]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: hints
+id: imala.taqlil_as_imala
+rule: imala
+priority: 100
+flag_scope: source
+when:
+  any:
+  - locator_in_table: {table: susi/taqlil_as_imala_locators}
+effects:
+- {set_flag: imala}
+- metadata: {imala_kind: kubra, carrier: true, r_imala: true}
+provenance:
+  citations: ['Susi: taqlīl hints whose word is in taqlil_as_imala_words (ترى) are imāla kubrā with r_imala']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 5, ayah: 64, word_key: وترا, word_occurrence: 0, letter_offset: 3, letter: ى}
+    riwayat: [susi]
+    expect:
+      flags: [imala]
+      metadata: {imala_kind: kubra}
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: susi
+    expect:
+      no_flags: [imala]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: profile_usul
+id: imala.final_kasra_ra
+rule: imala
+priority: 100
+flag_scope: source
+when:
+  any:
+  - locator_in_table: {table: duri_kisai/final_kasra_ra_positions}
+effects:
+- {set_flag: imala}
+- metadata: {imala_kind: kubra, carrier: true}
+provenance:
+  citations: ['Duri al-Kisa''i: final-kasra rāʾ — long vowel before word-final rāʾ with kasra (closed suffix tail) → imāla kubrā']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 7, word_key: ابصارهم, word_occurrence: 0, letter_offset: 3, letter: ٰ}
+    riwayat: [duri_kisai]
+    expect:
+      flags: [imala]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: duri_kisai
+    expect:
+      no_flags: [imala]

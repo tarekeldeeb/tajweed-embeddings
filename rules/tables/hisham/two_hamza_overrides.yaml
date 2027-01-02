@@ -1,0 +1,20 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: hisham/two_hamza_overrides
+kind: locator_set
+profiles: [hisham]
+notes: hisham two_hamza_overrides locators resolved on the profile effective text (v3-norm-1).
+source: data/riwayat/profiles.json hisham features + effective text scan
+confidence: high
+entries:
+- sura: 41
+  ayah: 44
+  word_key: اعجميا
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 0
+  letter: أ
+  kind: single_hamza
+  metadata: {face: single_hamza}
+  source: v2.3.1 hisham profile table (two_hamza_overrides)
+  confidence: high

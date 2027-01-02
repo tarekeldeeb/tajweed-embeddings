@@ -1,0 +1,189 @@
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: idgham_detectors
+id: idghaam_mutaqaribayn.lam_ta
+rule: idghaam_mutaqaribayn
+priority: 100
+flag_scope: source
+when:
+  all:
+  - profile_flag: {path: features.idgham.lam_ta, eq: true}
+  - {letter: ل}
+  - {is_sakin: true}
+  - {has_shadda: false}
+  - not:
+      prev: {same_word: true, offset: 1, skip_silent_seats: false, skip_tanwin_seats: false, skip_pause: false, letter: ٱ}
+  - next_pronounced: {same_word: false, skip_silent_seats: true, skip_tanwin_seats: true, skip_pause: true, allow_next_ayah_context: true, letter: ت}
+  - not: {sakt_between: true}
+effects:
+- {set_flag: idghaam_mutaqaribayn}
+- metadata: {idgham_target: ت}
+- {haraka_override: null}
+- stop_restore_haraka: {from_token: base_haraka}
+- add_shadda: {target: next_pronounced}
+- {cross_stop: idghaam_mutaqaribayn}
+- {cross_start: idghaam_mutaqaribayn}
+on_stop:
+  clear_flag: [idghaam_mutaqaribayn]
+  clear_metadata: [idgham_target]
+on_start:
+  clear_flag: [idghaam_mutaqaribayn]
+provenance:
+  citations: [Extended/mutaqāribayn pair لْ→ت (features.idgham.lam_ta)]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 41, word_key: انزلت, word_occurrence: 0, letter_offset: 3, letter: ل}
+    riwayat: hisham
+    expect:
+      flags: [idghaam_mutaqaribayn]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: hisham
+    expect:
+      no_flags: [idghaam_mutaqaribayn]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: idgham_detectors
+id: idghaam_mutaqaribayn.dhal_jim
+rule: idghaam_mutaqaribayn
+priority: 100
+flag_scope: source
+when:
+  all:
+  - profile_flag: {path: features.idgham.dhal_jim, eq: true}
+  - {letter: ذ}
+  - {is_sakin: true}
+  - {has_shadda: false}
+  - next_pronounced: {same_word: false, skip_silent_seats: true, skip_tanwin_seats: true, skip_pause: true, allow_next_ayah_context: true, letter: ج}
+  - not: {sakt_between: true}
+effects:
+- {set_flag: idghaam_mutaqaribayn}
+- metadata: {idgham_target: ج}
+- {haraka_override: null}
+- stop_restore_haraka: {from_token: base_haraka}
+- add_shadda: {target: next_pronounced}
+- {cross_stop: idghaam_mutaqaribayn}
+- {cross_start: idghaam_mutaqaribayn}
+on_stop:
+  clear_flag: [idghaam_mutaqaribayn]
+  clear_metadata: [idgham_target]
+on_start:
+  clear_flag: [idghaam_mutaqaribayn]
+provenance:
+  citations: [Extended/mutaqāribayn pair ذْ→ج (features.idgham.dhal_jim)]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 125, word_key: واذ, word_occurrence: 0, letter_offset: 2, letter: ذ}
+    riwayat: hisham
+    expect:
+      flags: [idghaam_mutaqaribayn]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: hisham
+    expect:
+      no_flags: [idghaam_mutaqaribayn]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: idgham_detectors
+id: idghaam_mutaqaribayn.lam_dhal_phrase
+rule: idghaam_mutaqaribayn
+priority: 100
+flag_scope: source
+when:
+  all:
+  - profile_flag: {path: features.idgham.lam_dhal_phrase, eq: true}
+  - {letter: ل}
+  - {is_last_in_word: true}
+  - word_suffix: [يفعل]
+  - next:
+      same_word: false
+      offset: 1
+      skip_silent_seats: false
+      skip_tanwin_seats: false
+      skip_pause: false
+      letter: ذ
+      word_prefix: [ذلك, ذالك]
+effects:
+- {set_flag: idghaam_mutaqaribayn}
+- metadata: {idgham_target: ذ}
+- {haraka_override: null}
+- stop_restore_haraka: {from_token: base_haraka}
+- add_shadda: {target: next_pronounced}
+- {cross_stop: idghaam_mutaqaribayn}
+- {cross_start: idghaam_mutaqaribayn}
+on_stop:
+  clear_flag: [idghaam_mutaqaribayn]
+  clear_metadata: [idgham_target]
+on_start:
+  clear_flag: [idghaam_mutaqaribayn]
+provenance:
+  citations: ['Abu al-Harith: lam of يفعل → dhāl of ذلك/ذالك (lam_dhal_phrase)']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 231, word_key: يفعل, word_occurrence: 0, letter_offset: 3, letter: ل}
+    riwayat: abu_al_harith
+    expect:
+      flags: [idghaam_mutaqaribayn]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: abu_al_harith
+    expect:
+      no_flags: [idghaam_mutaqaribayn]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: idgham_detectors
+id: idghaam_mutaqaribayn.fixed_36_sin_waw
+rule: idghaam_mutaqaribayn
+priority: 100
+flag_scope: source
+when:
+  any:
+  - locator_in_table: {table: warsh/idgham_fixed_positions, kind: 36_sin_waw}
+  - locator_in_table: {table: hisham/idgham_fixed_positions, kind: 36_sin_waw}
+  - locator_in_table: {table: ibn_dhakwan/idgham_fixed_positions, kind: 36_sin_waw}
+  - locator_in_table: {table: shubah/idgham_fixed_positions, kind: 36_sin_waw}
+  - locator_in_table: {table: khalaf_an_hamza/idgham_fixed_positions, kind: 36_sin_waw}
+  - locator_in_table: {table: khallad/idgham_fixed_positions, kind: 36_sin_waw}
+  - locator_in_table: {table: abu_al_harith/idgham_fixed_positions, kind: 36_sin_waw}
+  - locator_in_table: {table: duri_kisai/idgham_fixed_positions, kind: 36_sin_waw}
+  - locator_in_table: {table: ruways/idgham_fixed_positions, kind: 36_sin_waw}
+  - locator_in_table: {table: rawh/idgham_fixed_positions, kind: 36_sin_waw}
+  - locator_in_table: {table: ishaq/idgham_fixed_positions, kind: 36_sin_waw}
+  - locator_in_table: {table: idris/idgham_fixed_positions, kind: 36_sin_waw}
+effects:
+- {set_flag: idghaam_mutaqaribayn}
+- metadata: {idgham_target: و}
+- {haraka_override: null}
+- {stop_restore_haraka: sukun}
+- add_shadda: {target: next_pronounced}
+- {cross_stop: idghaam_mutaqaribayn}
+- {cross_start: idghaam_mutaqaribayn}
+on_stop:
+  clear_flag: [idghaam_mutaqaribayn]
+  clear_metadata: [idgham_target]
+on_start:
+  clear_flag: [idghaam_mutaqaribayn]
+provenance:
+  citations: ['Fixed position 36:1 يسٓ → وَٱلْقُرْءَانِ (36_sin_waw) for profiles with fixed_positions']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 36, ayah: 1, word_key: يس, word_occurrence: 0, letter_offset: 1, letter: س}
+    riwayat: [warsh]
+    expect:
+      flags: [idghaam_mutaqaribayn]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: all
+    expect:
+      no_flags: [idghaam_mutaqaribayn]

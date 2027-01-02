@@ -1,0 +1,26 @@
+schema: tajweed-rule/1
+rule_set_version: "3.0.0"
+stage: core_consonants
+id: qalqalah.primary
+rule: qalqalah
+priority: 100
+flag_scope: source
+when:
+  all:
+    - letter_in_table: base/qalqalah_letters
+    - haraka_in: [sukun, sukun_zero]
+effects:
+  - set_flag: qalqalah
+  - metadata: {qalqalah_kind: sughra}
+provenance:
+  citations: ["Shatibiyyah/Durrah; classical tajweed: qalqalah on sakin ق ط ب ج د"]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+  source_data: ["data/sifat.json"]
+fixtures:
+  positive:
+    - {sura: 112, ayah: 3, word_key: "يلد", letter: "د", expect_flags: [qalqalah]}
+    - {sura: 112, ayah: 3, word_key: "يولد", letter: "د", expect_flags: [qalqalah]}
+  negative:
+    - {sura: 112, ayah: 1, word_key: "قل", letter: "ل", expect_flags: []}
+    - {sura: 112, ayah: 1, word_key: "احد", letter: "د", expect_flags: []}

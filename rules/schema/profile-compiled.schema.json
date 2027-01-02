@@ -1,0 +1,123 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "tajweed-profile-compiled/1",
+  "title": "Compiled riwayah profile (tajweed-profile-compiled/1)",
+  "type": "object",
+  "required": [
+    "schema",
+    "profile_version",
+    "rule_set_version",
+    "layout_version",
+    "id",
+    "metadata",
+    "madd_policy",
+    "features",
+    "tables",
+    "enabled_rule_ids",
+    "supported_rules",
+    "resolved_tables",
+    "hash"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "tajweed-profile-compiled/1"
+    },
+    "profile_version": {
+      "const": 2
+    },
+    "rule_set_version": {
+      "type": "string"
+    },
+    "layout_version": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string"
+    },
+    "metadata": {
+      "type": "object"
+    },
+    "madd_policy": {
+      "type": "object"
+    },
+    "features": {
+      "type": "object"
+    },
+    "rule_enablement": {
+      "type": "object"
+    },
+    "tables": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "resolved_tables": {
+      "type": "object"
+    },
+    "enabled_rule_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "supported_rules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "optional_faces": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "overlay": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "overlay_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "overlay_hash": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "rule_confidence": {
+      "type": "object"
+    },
+    "rule_citations": {
+      "type": "object"
+    },
+    "conflicts": {
+      "type": "array"
+    },
+    "deferred_rules": {
+      "type": "array"
+    },
+    "provenance": {
+      "type": "object"
+    },
+    "farsh_overlay_coverage": {
+      "type": "object"
+    },
+    "hash": {
+      "type": "string"
+    },
+    "source_hash": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

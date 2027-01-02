@@ -1,0 +1,101 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "tajweed-table/1",
+  "title": "Shared or per-riwayah table document (tajweed-table/1)",
+  "type": "object",
+  "required": [
+    "schema",
+    "id",
+    "kind"
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "schema": {
+      "const": "tajweed-table/1"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+(/[a-z0-9_.]+)+$|^[a-z][a-z0-9_.]*$"
+    },
+    "kind": {
+      "enum": [
+        "letter_set",
+        "letter_classes",
+        "lexical_set",
+        "locator_set",
+        "madd_table",
+        "word_rule_list",
+        "exception_list",
+        "sakt_positions",
+        "fixed_positions",
+        "optional_face_catalog",
+        "pause_precedence",
+        "wasl_tables",
+        "sifat_policy",
+        "small_seen",
+        "idgham_pairs",
+        "carrier"
+      ]
+    },
+    "rule_set_version": {
+      "type": "string"
+    },
+    "values": {
+      "type": "array"
+    },
+    "letters": {},
+    "classes": {
+      "type": "object"
+    },
+    "entries": {
+      "type": "array"
+    },
+    "words": {
+      "type": "array"
+    },
+    "pairs": {
+      "type": "array"
+    },
+    "surahs": {
+      "type": "array"
+    },
+    "profiles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notes": {
+      "type": "string"
+    },
+    "source": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "confidence": {
+      "enum": [
+        "high",
+        "medium",
+        "low",
+        null
+      ]
+    },
+    "metadata": {
+      "type": "object"
+    },
+    "citations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "layer": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

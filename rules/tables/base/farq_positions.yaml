@@ -1,0 +1,18 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: base/farq_positions
+kind: locator_set
+notes: 'Madd farq positions (D-5/H-07): 10:51 first long-ā carrier (ءَآلَْٰٔنَ in Hafs/bazzi/qunbul/duri/susi/shubah) → madd_6. The warsh/qalun spelling ءَالَٰنَ lives in their profile-scoped <id>/farq_positions tables.'
+source: docs/architecture.md D-5; legacy Hafs madd_6 data
+confidence: high
+entries:
+- sura: 10
+  ayah: 51
+  word_key: ءاليان
+  word_occurrence: 0
+  letter_offset: 1
+  letter: ا
+  kind: farq
+  metadata: {madd_kind: farq}
+  source: Hafs/bazzi/qunbul/duri/susi/shubah text ءَآلَْٰٔنَ
+  confidence: high

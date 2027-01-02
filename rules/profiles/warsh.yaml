@@ -1,0 +1,348 @@
+schema: tajweed-profile/1
+profile_version: 2
+rule_set_version: 3.0.0
+layout_version: riwayat-v3-97
+id: warsh
+metadata:
+  qiraah: nafi
+  qiraah_id: nafi
+  rawi: Warsh
+  display_name: Warsh ʿan Nafi (Azraq)
+  arabic: ورش عن نافع
+  tariq: shatibiyyah
+  tariq_detail: al-Azraq
+  support_level: full
+  ayah_count: 6214
+  ayah_numbering: riwayah
+  classical_ayah_count: 6214
+  numbering_school: madani_last
+  ayah_count_conflicts: []
+  text_source: Quranpedia normalized pack
+  license: see data/riwayat/NOTICE.md
+  source_version: 2026-12-29/30
+  text_sha256: fcb36280be592ffe1074b181e90c2943b4467bb3e8f355d4fea24902a6c2cd67
+  citations:
+  - {id: Q1, source: Quranpedia mushaf dumps, title: Quranpedia.net mushaf dumps (2026-12-29), url: 'https://quranpedia.net/dumps?lang=en', note: Normalized full Uthmani text packs for 7 non-Hafs riwayat (KFGQPC-derived).}
+  - {id: Q2, source: Quranpedia qiraat.json, title: Quranpedia qiraat annotation data (2026-12-26), url: 'https://quranpedia.net', note: 'Secondary cross-check/citation only, not bundled.'}
+  - {id: QD1, source: qiraat-dataset, title: mohcineelharras/qiraat-dataset Tier B farsh (CC BY 4.0), url: 'https://github.com/mohcineelharras/qiraat-dataset', note: Farsh overlay source and citations; modified normalized representation.}
+  - {id: RES, source: research.md, title: Multi-Riwayah Tajweed Support Research Report (2026-12-31), url: docs/riwayat/research.md, note: 'Requirements, rule matrices, confidence labels and conflicts.'}
+  - {id: ARCH, source: architecture.md, title: Multi-Riwayah Tajweed Support Architecture (2026-12-31), url: docs/riwayat/architecture.md, note: Authoritative implementation contract and adjusted locators.}
+  confidence: {overall: high, notes: Full normalized Uthmani pack with raw hints authoritative; see conflicts.}
+  limitations: [Full farsh parity is not implemented; see supported_rules/deferred_rules., Rawm and ishmam stop styles are not modeled; default sukun arid stop variants only., Scholarly review and legal review not completed., 'Known out-of-MVP limitation: madd farq at 10:51 is not modeled as madd_6; 19 non-Hafs riwayat use madd_2/madd_badal on the first alif (Hafs legacy retains its data-backed madd_6).', 'Lexical imala/taqlil word rules match exact attested word skeletons with limited clitics/pronoun suffixes; the scholarly-suspect تراءت (8:48-49) is intentionally not emitted pending review.']
+  conflicts: &id001 [Duri/Susi observed ayah count 6218 vs classical 6217 (Madani I) / 6204 (Basri); dump count not 'fixed', 'Duri/Susi Fatiha 1:1 unmapped and 1:7 maps to [6,7]; overlay numbering uses Hafs identity', 'Susi 11:41 raw marker 065C = taqlil base; Q2 reports imala (conflict; optional imala face)', 'Qunbul 1:6/1:7 raw small seen = sīn base; QD1 records khulf ṣād/sīn; optional ṣād face', 'Warsh 68:1 raw/khulf face conflict (idgham vs izhar); base per raw text,optional faces', 'Warsh 2:6 local 2:5 and 41:44 raw ibdāl single hamza base, optional tashil face (data adjustment)', 'Duri 17:72 raw imala; Susi 17:72 raw taqlil; Susi 11:41 base taqlil (live data adjustments)', 'Duri/Susi 3:75 raw hāʾ sukūn (ha_kinaya_sukun)', 'Duri 39:7 duplicate/khulf report (Q2); Khallad/Hisham 24:52 duplicate; Ibn Dhakwan 9:109 khulf', 'Hisham/Ibn Dhakwan classical ayah count 6,226 unverified; overlay uses Hafs numbering', 'Abu Ja''far classical count 6,217 vs alternate 6,214; overlay uses Hafs numbering',
+    'Ruways 2:24 imala Medium/verify; Ishaq/Idris base text may coincide and are distinguished via optional faces/sakt route metadata', QD1 snapshot lacks sources/PROVENANCE.json and separate LICENSE; local hashes pinned in sources.json, 'QD1 text_ar noise on 33:53 بيوت, 90:7 يحسب, 1:6/1:7 Khalaf ishmam, 2:13/75:27 ishmam qaf; curated ops fill gaps', Scholarly review not performed; legal review of KGFQPC/Quranpedia/QD1 terms recommended, 'Susi 67:3 raw 065C taqlil overridden to imala per M12 contract (profile taqlil_as_imala_words=[''ترى''])', 'Qalun 9:109 raw 065C taqlil base; Q2 reports imala (raw hint wins over profile fallback)', 'Susi 79:41 ٱلْمَأْوَىٰ: sākin-hamza ibdāl applied per Susi general rule (research Medium/verify); QD1/Tier B has no 79:41 entry and Q2 usul omits it (conflict; optional face)', '90:7 يَحْسَب: QD1 groups Abu Ja''far with fatḥa sīn entries (like Hafs) and does not encode the Q2-reported bāʾ shadda; overlay follows QD1 base and records the conflict (Abu Ja''far
+      bāʾ shadda question)', '8→9 (al-Anfal→at-Tawbah) surah juncture: all riwayat have three faces (waqf, sakt, wasl); metadata enumerates them explicitly and no single face is mandatory (not a vector rule)']
+  basmala_juncture:
+    between_surahs: [basmala, sakt, wasl]
+    8_to_9: [waqf, sakt, wasl]
+    no_single_mandatory_face_where_three: true
+madd_policy:
+  madd_munfasil:
+    counts: [6]
+    default: 6
+  madd_muttasil:
+    counts: [6]
+    default: 6
+  madd_badal:
+    counts: [2, 4, 6]
+    default: 2
+  madd_6:
+    counts: [6]
+    default: 6
+  madd_246:
+    counts: [2, 4, 6]
+    default: 2
+  silat:
+    counts: [6]
+    default: 6
+    note: before hamza only (6 counts)
+  farq:
+    counts: [6]
+    default: 6
+    note: Madd farq 10:51 uses madd_6 (D-5).
+features:
+  two_hamza:
+    policy: warsh_ibdal_base
+    exceptions: [ءَآمَن]
+    two_word: ibdal_waw
+    optional_faces: []
+    ayah_overrides: []
+  badal:
+    enabled: true
+    exceptions: [ٱلْقُرْءَانُ, يُؤَاخِذْكُمْ]
+  naql: {enabled: true}
+  ibdal:
+    sakin: warsh
+    moving_words: [مُؤَذِّن, مُؤَجَّلًا, مُؤَلَّفَة, يُؤَيِّد, يُؤَلِّف, يُؤَدِّه, يُؤَاخِذ, تَأْمَن]
+    exceptions: [ٱلْمَأْوَىٰ, مَأْوَىٰ, فَأْوَوْا, يُؤَاخِذْكُمْ]
+  sakt:
+    sakin_before_hamza: false
+    al: false
+    shay: false
+    muqattaat: false
+    four_hafs: false
+    khulf: {}
+    positions: []
+  ishmam:
+    qaf_words: []
+    qaf_enabled: false
+    sad_zay_words: []
+    sad_before_dal: false
+    word_12_11: false
+    stop: false
+  idgham:
+    nun_waw_ya_no_ghunnah: false
+    lam_ra: true
+    lam_ta: false
+    dhal_ta: true
+    dhal_jim: false
+    lam_dhal_phrase: false
+    general_kabeer: false
+    fixed_positions:
+    - {ayah: '68:1', rule: idghaam_ghunnah, event: 68_nun_waw, khulf: raw_base}
+    - {ayah: '36:1', rule: idghaam_mutaqaribayn, event: 36_sin_waw}
+    whitelist_word_idgham: []
+    ikhfa_ghayn_kha: false
+    ikhfa_ghayn_kha_exceptions: []
+  silat_mim:
+    mode: before_hamza
+    counts: [6]
+  ha_kinaya:
+    sukun_words: []
+    word_overrides: {}
+    silah_after_sakin: false
+    damma_policy: none
+    damma_exceptions: []
+    rawi_overrides: {}
+  imala:
+    enabled: true
+    kind: sughra
+    word_rules:
+    - {word: هار, kind: taqlil}
+    muqattaat:
+      '10:1':
+        taqlil: [ر]
+      '19:1':
+        taqlil: [ه, ي]
+      '20:1':
+        taqlil: [ه]
+    final_kasra_ra: false
+    r_imala_words: []
+    taqlil_word_rules: [هدى, الهوى, الدنيا, موسى, عيسى, يحيى, بلى, الهدى, الأولى, القرى, النصارى, يتامى, سوى, أعمى, الكافرين]
+  lam_taghliz:
+    enabled: true
+    exceptions: [سَيَصْلَىٰ, فَصَالًا, فَطَالَ]
+  ra_tarqiq:
+    enabled: true
+    exceptions: [إِبْرَاهِيم, إِسْمَاعِيل, إِسْحَاق, مِدْرَار, فِرَار, ذِكْرًا, سِتْرًا, حِجْرًا, أَمْرًا, وِزْرًا, صِهْرًا, حِيرَان]
+    disputed_words: [ذِكْرًا, سِتْرًا, حِجْرًا, أَمْرًا, وِزْرًا, صِهْرًا]
+  small_seen:
+    enabled: false
+    words: [صراط, المصيطرون]
+  pause_map: {ۖ: seli, ۗ: qeli, ۘ: lazem, ۚ: jaiz, ۛ: taanoq, ۜ: sakta, ۙ: mamnoo, ࣌: jaiz}
+  basmala_policy: three_faces
+  juncture_mode: three_faces
+  secondary_features: {waqf_hamza_deferred: true, ha_sakt_deferred: true, ha_tanith_deferred: true, rawm_ishmam_deferred: true}
+  juncture_faces: [basmala, sakt, wasl]
+  eight_to_nine_faces: [waqf, sakt, wasl]
+  basmala_juncture:
+    between_surahs: [basmala, sakt, wasl]
+    8_to_9: [waqf, sakt, wasl]
+    no_single_mandatory_face_where_three: true
+  muqattaat: {policy: canonical}
+  farq: {enabled: true}
+  ghunnah_tafkheem: {heavy_ikhfa: true, shadda_heavy: true}
+tables: [base/qalqalah_letters, base/ikhfa_letters, base/idgham_ghunnah_letters, base/idgham_no_ghunnah_letters, base/allah_words, base/muqattaat, base/farq_positions, base/pause_precedence, base/wasl, base/sifat_policy.base, base/carrier, base/idgham_pairs, warsh/sifat_policy, warsh/farq_positions, warsh/idgham_fixed_positions, warsh/silat_mim_positions, warsh/taqlil_words, warsh/muqattaat_taqlil, warsh/badal_exceptions, warsh/lam_taghliz]
+rule_enablement:
+  default: true
+  disable: [ha_kinaya_damma.after_sakin_ya, ha_kinaya_damma.three_words, ha_kinaya_sukun.group, ha_kinaya_sukun.word, idghaam_ghunnah.fixed_68_nun_waw, idghaam_kabeer.susi_general, idghaam_kabeer.susi_general_hint, idghaam_kabeer.susi_general_hint_sukun, idghaam_kabeer.whitelist_word, idghaam_mutaqaribayn.dhal_jim, idghaam_mutaqaribayn.lam_dhal_phrase, idghaam_mutaqaribayn.lam_ta, idghaam_no_ghunnah.khalaf_ya_waw, idkhal.two_hamza, ikhfa.abu_jafar_ghayn_kha, imala.carrier_hint, imala.final_kasra_ra, imala.hafs_11_41, imala.profile_word, imala.taqlil_as_imala, ishmam.qaf_words, ishmam.sad_before_dal, ishmam.sad_zay_words, ishmam.word_12_11, optional_seen.small_seen, sakt.al, sakt.four_hafs, sakt.ha_sakt, sakt.muqattaat, sakt.sakin_before_hamza, sakt.shay, silat_mim_jam.always_2, silat_mim_jam.optional, tas_heel.hafs_41_44, tas_heel.override_tashil, two_hamza.hisham_faces]
+optional_faces:
+- locator: {sura: 2, ayah: 5, word_key: ءانذرتهم, word_occurrence: 0, word_index: 5, letter_offset: 0, letter: ء, hafs_ayah: 6}
+  rule: two_hamza
+  faces:
+  - name: ibdal_single
+    madd: 6
+    flags: {hamza_ibdal: 1, madd_6: 1}
+  - name: tashil
+    madd: 0
+    flags: {tas_heel: 1}
+  default_face: ibdal_single
+  confidence: high
+  source: Q1 raw 2:6 + QD1 (base ibdal data adjustment)
+  layer: profile
+- locator: {sura: 17, ayah: 72, word_key: اعما, word_occurrence: 0, word_index: 4, letter_offset: 3, letter: ى, hafs_ayah: 72}
+  rule: taqlil
+  faces:
+  - name: taqlil
+    flags: {taqlil: 1}
+    metadata: {imala_kind: sughra}
+  - name: fath
+    flags: {}
+  default_face: taqlil
+  confidence: high
+  source: Q2 17:72 (two faces)
+  layer: profile
+- locator: {sura: 68, ayah: 1, word_key: ن, word_occurrence: 0, word_index: 0, letter_offset: 0, letter: ن, hafs_ayah: 1}
+  rule: idghaam_ghunnah
+  faces:
+  - name: idgham_ghunnah
+    flags: {idghaam_ghunnah: 1}
+  - name: izhar
+    flags: {}
+  default_face: idgham_ghunnah
+  confidence: medium
+  source: Q1 raw 68:1; Q2 khulf
+  layer: profile
+- locator: {sura: 5, ayah: 24, word_key: جبارين, word_occurrence: 0, word_index: 5, letter_offset: 3, letter: ر, hafs_ayah: 22}
+  rule: ra_tarqiq
+  faces:
+  - name: tarqiq
+    flags: {}
+    metadata: {ra_face: tarqiq}
+  - name: tafkhim
+    flags: {}
+    metadata: {ra_face: tafkhim}
+  default_face: tarqiq
+  confidence: medium
+  source: research 2.7.1
+  layer: profile
+- locator: {sura: 2, ayah: 199, word_key: ذكرا, word_occurrence: 0, word_index: 9, letter_offset: 2, letter: ر, hafs_ayah: 200}
+  rule: ra_tarqiq
+  faces:
+  - name: tarqiq
+    flags: {}
+    metadata: {ra_face: tarqiq}
+  - name: tafkhim
+    flags: {}
+    metadata: {ra_face: tafkhim}
+  default_face: tarqiq
+  confidence: medium
+  source: research 2.7.1
+  layer: profile
+- locator: {sura: 18, ayah: 87, word_key: سترا, word_occurrence: 0, word_index: 17, letter_offset: 2, letter: ر, hafs_ayah: 90}
+  rule: ra_tarqiq
+  faces:
+  - name: tarqiq
+    flags: {}
+    metadata: {ra_face: tarqiq}
+  - name: tafkhim
+    flags: {}
+    metadata: {ra_face: tafkhim}
+  default_face: tarqiq
+  confidence: medium
+  source: research 2.7.1
+  layer: profile
+- locator: {sura: 25, ayah: 22, word_key: حجرا, word_occurrence: 0, word_index: 8, letter_offset: 2, letter: ر, hafs_ayah: 22}
+  rule: ra_tarqiq
+  faces:
+  - name: tarqiq
+    flags: {}
+    metadata: {ra_face: tarqiq}
+  - name: tafkhim
+    flags: {}
+    metadata: {ra_face: tafkhim}
+  default_face: tarqiq
+  confidence: medium
+  source: research 2.7.1
+  layer: profile
+- locator: {sura: 2, ayah: 116, word_key: امرا, word_occurrence: 0, word_index: 5, letter_offset: 2, letter: ر, hafs_ayah: 117}
+  rule: ra_tarqiq
+  faces:
+  - name: tarqiq
+    flags: {}
+    metadata: {ra_face: tarqiq}
+  - name: tafkhim
+    flags: {}
+    metadata: {ra_face: tafkhim}
+  default_face: tarqiq
+  confidence: medium
+  source: research 2.7.1
+  layer: profile
+- locator: {sura: 20, ayah: 98, word_key: وزرا, word_occurrence: 0, word_index: 7, letter_offset: 2, letter: ر, hafs_ayah: 100}
+  rule: ra_tarqiq
+  faces:
+  - name: tarqiq
+    flags: {}
+    metadata: {ra_face: tarqiq}
+  - name: tafkhim
+    flags: {}
+    metadata: {ra_face: tafkhim}
+  default_face: tarqiq
+  confidence: medium
+  source: research 2.7.1
+  layer: profile
+- locator: {sura: 6, ayah: 71, word_key: حيران, word_occurrence: 0, word_index: 22, letter_offset: 2, letter: ر, hafs_ayah: 71}
+  rule: ra_tarqiq
+  faces:
+  - name: tarqiq
+    flags: {}
+    metadata: {ra_face: tarqiq}
+  - name: tafkhim
+    flags: {}
+    metadata: {ra_face: tafkhim}
+  default_face: tarqiq
+  confidence: medium
+  source: research 2.7.1
+  layer: profile
+- locator: {sura: 4, ayah: 36, word_key: والجار, word_occurrence: 0, word_index: 12, letter_offset: 5, letter: ر, hafs_ayah: 36}
+  rule: ra_tarqiq
+  faces:
+  - name: tarqiq
+    flags: {}
+    metadata: {sifat_isti_la: 0}
+  - name: tafkhim
+    flags: {}
+    metadata: {sifat_isti_la: 1}
+  default_face: tarqiq
+  confidence: medium
+  source: Q2; Warsh الجار two faces
+  layer: profile
+- locator: {sura: 25, ayah: 54, word_key: وصهرا, word_occurrence: 0, word_index: 8, letter_offset: 3, letter: ر, hafs_ayah: 54}
+  rule: ra_tarqiq
+  faces:
+  - name: tarqiq
+    flags: {}
+    metadata: {sifat_isti_la: 0}
+  - name: tafkhim
+    flags: {}
+    metadata: {sifat_isti_la: 1}
+  default_face: tarqiq
+  confidence: medium
+  source: Q2; Warsh disputed words (preferred tarqīq listed in profile)
+  layer: profile
+overlay: null
+rule_confidence: {ghunnah: high, ghunnah_tafkheem: high, hamzat_wasl: high, idghaam_ghunnah: high, idghaam_mutajanisayn: medium, idghaam_mutaqaribayn: high, idghaam_no_ghunnah: high, idghaam_shafawi: high, ikhfa: high, ikhfa_shafawi: high, iqlab: high, lam_shamsiyyah: high, madd_2: high, madd_246: high, madd_6: high, madd_munfasil: high, madd_muttasil: high, qalqalah: high, silent: high, tas_heel: high, madd_badal: high, silat_mim_jam: high, naql: high, hamza_ibdal: high, taqlil: high, lam_taghliz: high}
+rule_citations:
+  ghunnah: [RES, Q2, QD1, Q1]
+  ghunnah_tafkheem: [RES, Q2, QD1, Q1]
+  hamzat_wasl: [RES, Q2, QD1, Q1]
+  idghaam_ghunnah: [RES, Q2, QD1, Q1]
+  idghaam_mutajanisayn: [RES, Q2, QD1, Q1]
+  idghaam_mutaqaribayn: [RES, Q2, QD1, Q1]
+  idghaam_no_ghunnah: [RES, Q2, QD1, Q1]
+  idghaam_shafawi: [RES, Q2, QD1, Q1]
+  ikhfa: [RES, Q2, QD1, Q1]
+  ikhfa_shafawi: [RES, Q2, QD1, Q1]
+  iqlab: [RES, Q2, QD1, Q1]
+  lam_shamsiyyah: [RES, Q2, QD1, Q1]
+  madd_2: [RES, Q2, QD1, Q1]
+  madd_246: [RES, Q2, QD1, Q1]
+  madd_6: [RES, Q2, QD1, Q1]
+  madd_munfasil: [RES, Q2, QD1, Q1]
+  madd_muttasil: [RES, Q2, QD1, Q1]
+  qalqalah: [RES, Q2, QD1, Q1]
+  silent: [RES, Q2, QD1, Q1]
+  tas_heel: [RES, Q2, QD1, Q1]
+  madd_badal: [RES, Q2, QD1, Q1]
+  silat_mim_jam: [RES, Q2, QD1, Q1]
+  naql: [RES, Q2, QD1, Q1]
+  hamza_ibdal: [RES, Q2, QD1, Q1]
+  taqlil: [RES, Q2, QD1, Q1]
+  lam_taghliz: [RES, Q2, QD1, Q1]
+conflicts: *id001
+deferred_rules: [Full farsh parity beyond Tier B + curated ops, Full Hamza/Hisham waqf on hamza wajh, General rawm/ishmam stop styles and stop madd-count interactions, Full idgham catalogs/blockers beyond gated items, Full imala/taqlil/muqattaat idiom lists and muqattaat length tables, Full ya'at al-zawaid / ya'at al-idafa catalogs, Ha al-sakt stop additions (S-10/S-11/S-14/S-15), Kisa'i ha al-ta'nith stop (S-13), Basmala/juncture vector modes and scholarly ijaza review, Legal review of KFGQPC/Quranpedia/QD1 redistribution terms]
+provenance:
+  source_data: [src/tajweed_embeddings/data/riwayat/profiles.json, src/tajweed_embeddings/data/engine/text/warsh.json.gz]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+farsh_overlay_coverage: null

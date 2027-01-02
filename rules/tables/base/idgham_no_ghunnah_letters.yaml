@@ -1,0 +1,8 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: base/idgham_no_ghunnah_letters
+kind: letter_set
+values: [ل, ر]
+notes: Idgham without ghunnah letters (ل ر).
+source: riwayat/engine.py IDGHAM_NO_GHUNNAH_LETTERS
+confidence: high

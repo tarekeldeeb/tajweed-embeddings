@@ -1,0 +1,3369 @@
+{
+  "ayah": 25,
+  "level": "matched",
+  "profile": "hafs",
+  "schema": "tajweed-trace-golden/1",
+  "sura": 2,
+  "trace": {
+    "ayah": 25,
+    "engine_info": {
+      "engine_info_schema": "tajweed-engine-info/1",
+      "engine_version": "3.0.0",
+      "layout_version": "riwayat-v3-97",
+      "profile_id": "hafs",
+      "rule_set_version": "3.0.0",
+      "rulepack_sha256": "64717736227e57fb802c5fc14c35d82f6d514cba6567ca2ebeb89c84e50d41b3"
+    },
+    "events": [
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 7
+          }
+        ],
+        "letter": "ي",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": false
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 7,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 10
+          }
+        ],
+        "letter": "ا",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": false
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 10,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 13
+          }
+        ],
+        "letter": "و",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": false
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 13,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 19
+          }
+        ],
+        "letter": "و",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": false
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 19,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 24
+          }
+        ],
+        "letter": "ٰ",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": false
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 24,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 27
+          }
+        ],
+        "letter": "ٰ",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": false
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 27,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 36
+          }
+        ],
+        "letter": "ٰ",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": false
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 36,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 41
+          }
+        ],
+        "letter": "ى",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": false
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 41,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 48
+          }
+        ],
+        "letter": "ا",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": true
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 48,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 54
+          }
+        ],
+        "letter": "ٰ",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": true
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 54,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 59
+          }
+        ],
+        "letter": "ا",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": false
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 59,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 63
+          }
+        ],
+        "letter": "و",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": false
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 63,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 68
+          }
+        ],
+        "letter": "ا",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": true
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 68,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 80
+          }
+        ],
+        "letter": "ا",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": false
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 80,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 82
+          }
+        ],
+        "letter": "و",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": false
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 82,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 85
+          }
+        ],
+        "letter": "ٰ",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": true
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 85,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 87
+          }
+        ],
+        "letter": "ا",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": false
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 87,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 91
+          }
+        ],
+        "letter": "ى",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": false
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 91,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 96
+          }
+        ],
+        "letter": "ا",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": false
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 96,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 105
+          }
+        ],
+        "letter": "و",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": false
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 105,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 109
+          },
+          {
+            "applied": true,
+            "keys": [
+              "ha_kinaya_kind"
+            ],
+            "op": "metadata",
+            "target": 109
+          }
+        ],
+        "letter": "ۦ",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "letter_in": true,
+          "next_pronounced": false,
+          "prev": true
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.silah_sughra",
+        "rule_id": "madd_2.silah_sughra",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 109,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 113
+          }
+        ],
+        "letter": "ٰ",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": false
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 113,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 122
+          }
+        ],
+        "letter": "ي",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": false
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 122,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [],
+        "letter": "ا",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": true
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": "madd_munfasil.carrier",
+        "token_idx": 124,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_munfasil",
+            "status": "applied",
+            "target": 124
+          },
+          {
+            "applied": true,
+            "op": "cross_stop",
+            "rule": "madd_munfasil",
+            "target": 124
+          },
+          {
+            "applied": true,
+            "keys": [
+              "madd_kind"
+            ],
+            "op": "metadata",
+            "target": 124
+          }
+        ],
+        "letter": "ا",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "next_pronounced": true,
+          "prev": true,
+          "word_position": true
+        },
+        "priority": 80,
+        "provenance_ref": "rules/base/madd.yaml#madd_munfasil.carrier",
+        "rule_id": "madd_munfasil.carrier",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 124,
+        "vector_rule": "madd_munfasil"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 128
+          }
+        ],
+        "letter": "ٰ",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": false
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 128,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 139
+          }
+        ],
+        "letter": "ي",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": false
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 139,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 141
+          }
+        ],
+        "letter": "ا",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": true
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 141,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 143
+          }
+        ],
+        "letter": "ٰ",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": false
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 143,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "madd_2",
+            "status": "applied",
+            "target": 146
+          }
+        ],
+        "letter": "و",
+        "matched": true,
+        "order": 3,
+        "predicates": {
+          "in_muqattaat_surah": true,
+          "is_madd_carrier": true,
+          "letter_in": false,
+          "muqattaat_word": false,
+          "prev": false
+        },
+        "priority": 10,
+        "provenance_ref": "rules/base/madd.yaml#madd_2.natural",
+        "rule_id": "madd_2.natural",
+        "stage": "madd_classification",
+        "suppressed_by": null,
+        "token_idx": 146,
+        "vector_rule": "madd_2"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "hamzat_wasl",
+            "status": "applied",
+            "target": 4
+          }
+        ],
+        "letter": "ٱ",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "letter": true
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/hamzat_wasl.yaml#hamzat_wasl.every_wasl",
+        "rule_id": "hamzat_wasl.every_wasl",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 4,
+        "vector_rule": "hamzat_wasl"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "silent",
+            "status": "applied",
+            "target": 14
+          }
+        ],
+        "letter": "ا",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "is_silent_circle": true,
+          "letter_in": true
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/silent.yaml#silent.silent_circle",
+        "rule_id": "silent.silent_circle",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 14,
+        "vector_rule": "silent"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "silent",
+            "status": "applied",
+            "target": 20
+          }
+        ],
+        "letter": "ا",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "is_silent_circle": true,
+          "letter_in": true
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/silent.yaml#silent.silent_circle",
+        "rule_id": "silent.silent_circle",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 20,
+        "vector_rule": "silent"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "hamzat_wasl",
+            "status": "applied",
+            "target": 21
+          }
+        ],
+        "letter": "ٱ",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "letter": true
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/hamzat_wasl.yaml#hamzat_wasl.every_wasl",
+        "rule_id": "hamzat_wasl.every_wasl",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 21,
+        "vector_rule": "hamzat_wasl"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "lam_shamsiyyah",
+            "status": "applied",
+            "target": 22
+          }
+        ],
+        "letter": "ل",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "letter": true,
+          "next": true,
+          "prev": true
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/lam_shamsiyyah.yaml#lam_shamsiyyah.lam_after_wasl",
+        "rule_id": "lam_shamsiyyah.lam_after_wasl",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 22,
+        "vector_rule": "lam_shamsiyyah"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "ghunnah",
+            "status": "applied",
+            "target": 30
+          },
+          {
+            "applied": true,
+            "keys": [
+              "ghunnah_kind"
+            ],
+            "op": "metadata",
+            "target": 30
+          }
+        ],
+        "letter": "ن",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "has_shadda": true,
+          "letter_in": true,
+          "next": false
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/ghunnah.yaml#ghunnah.shadda",
+        "rule_id": "ghunnah.shadda",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 30,
+        "vector_rule": "ghunnah"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "ghunnah",
+            "status": "applied",
+            "target": 35
+          },
+          {
+            "applied": true,
+            "keys": [
+              "ghunnah_kind"
+            ],
+            "op": "metadata",
+            "target": 35
+          }
+        ],
+        "letter": "ن",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "has_shadda": true,
+          "letter_in": true,
+          "next": false
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/ghunnah.yaml#ghunnah.shadda",
+        "rule_id": "ghunnah.shadda",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 35,
+        "vector_rule": "ghunnah"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "ikhfa",
+            "status": "applied",
+            "target": 37
+          },
+          {
+            "applied": true,
+            "keys": [
+              "ikhfa_target"
+            ],
+            "op": "metadata",
+            "target": 37
+          }
+        ],
+        "letter": "ت",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "has_shadda": true,
+          "has_tanwin": true,
+          "is_sakin": false,
+          "letter": false,
+          "next_pronounced": false
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/ikhfa.yaml#ikhfa.nun_tanwin",
+        "rule_id": "ikhfa.nun_tanwin",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 37,
+        "vector_rule": "ikhfa"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "qalqalah",
+            "status": "applied",
+            "target": 39
+          },
+          {
+            "applied": true,
+            "keys": [
+              "qalqalah_kind"
+            ],
+            "op": "metadata",
+            "target": 39
+          }
+        ],
+        "letter": "ج",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "haraka_in": true,
+          "letter_in_table": true
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/qalqalah.yaml#qalqalah.primary",
+        "rule_id": "qalqalah.primary",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 39,
+        "vector_rule": "qalqalah"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "ikhfa",
+            "status": "applied",
+            "target": 43
+          },
+          {
+            "applied": true,
+            "keys": [
+              "ikhfa_target"
+            ],
+            "op": "metadata",
+            "target": 43
+          }
+        ],
+        "letter": "ن",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "has_shadda": true,
+          "has_tanwin": false,
+          "is_sakin": true,
+          "letter": true,
+          "next_pronounced": false
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/ikhfa.yaml#ikhfa.nun_tanwin",
+        "rule_id": "ikhfa.nun_tanwin",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 43,
+        "vector_rule": "ikhfa"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "silent",
+            "status": "applied",
+            "target": 48
+          },
+          {
+            "applied": true,
+            "op": "cross_stop",
+            "rule": "silent",
+            "target": 48
+          }
+        ],
+        "letter": "ا",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "haraka": true,
+          "is_tanwin_seat": false,
+          "is_word_seat_before_dagger": false,
+          "letter_in": true,
+          "next_pronounced": true
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/silent.yaml#silent.bare_long_vowel",
+        "rule_id": "silent.bare_long_vowel",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 48,
+        "vector_rule": "silent"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "hamzat_wasl",
+            "status": "applied",
+            "target": 49
+          }
+        ],
+        "letter": "ٱ",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "letter": true
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/hamzat_wasl.yaml#hamzat_wasl.every_wasl",
+        "rule_id": "hamzat_wasl.every_wasl",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 49,
+        "vector_rule": "hamzat_wasl"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "silent",
+            "status": "applied",
+            "target": 64
+          }
+        ],
+        "letter": "ا",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "is_silent_circle": true,
+          "letter_in": true
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/silent.yaml#silent.silent_circle",
+        "rule_id": "silent.silent_circle",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 64,
+        "vector_rule": "silent"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "ikhfa",
+            "status": "applied",
+            "target": 70
+          },
+          {
+            "applied": true,
+            "keys": [
+              "ikhfa_target"
+            ],
+            "op": "metadata",
+            "target": 70
+          }
+        ],
+        "letter": "ن",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "has_shadda": true,
+          "has_tanwin": false,
+          "is_sakin": true,
+          "letter": true,
+          "next_pronounced": false
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/ikhfa.yaml#ikhfa.nun_tanwin",
+        "rule_id": "ikhfa.nun_tanwin",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 70,
+        "vector_rule": "ikhfa"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "idghaam_no_ghunnah",
+            "status": "applied",
+            "target": 74
+          },
+          {
+            "applied": false,
+            "op": "add_shadda",
+            "status": "already_shadda",
+            "target": 75
+          },
+          {
+            "applied": true,
+            "op": "haraka_override",
+            "state": "kasratan",
+            "target": 74
+          },
+          {
+            "applied": true,
+            "keys": [
+              "idgham_target"
+            ],
+            "op": "metadata",
+            "target": 74
+          },
+          {
+            "applied": true,
+            "op": "cross_stop",
+            "rule": "idghaam_no_ghunnah",
+            "target": 74
+          },
+          {
+            "applied": true,
+            "op": "cross_start",
+            "rule": "idghaam_no_ghunnah",
+            "target": 75
+          }
+        ],
+        "letter": "ة",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "has_shadda": true,
+          "has_tanwin": true,
+          "is_sakin": false,
+          "letter": false,
+          "next_pronounced": true,
+          "sakt_between": false
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/idghaam_no_ghunnah.yaml#idghaam_no_ghunnah.nun_tanwin",
+        "rule_id": "idghaam_no_ghunnah.nun_tanwin",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 74,
+        "vector_rule": "idghaam_no_ghunnah"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "ghunnah_tafkheem",
+            "status": "applied",
+            "target": 77
+          },
+          {
+            "applied": true,
+            "keys": [
+              "ghunnah_kind"
+            ],
+            "op": "metadata",
+            "target": 77
+          }
+        ],
+        "letter": "ق",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "has_shadda": true,
+          "has_tanwin": true,
+          "is_sakin": false,
+          "letter": false,
+          "next_pronounced": true
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/ghunnah_tafkheem.yaml#ghunnah_tafkheem.heavy_ikhfa",
+        "rule_id": "ghunnah_tafkheem.heavy_ikhfa",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 77,
+        "vector_rule": "ghunnah_tafkheem"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "ikhfa",
+            "status": "applied",
+            "target": 77
+          },
+          {
+            "applied": true,
+            "keys": [
+              "ikhfa_target"
+            ],
+            "op": "metadata",
+            "target": 77
+          }
+        ],
+        "letter": "ق",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "has_shadda": true,
+          "has_tanwin": true,
+          "is_sakin": false,
+          "letter": false,
+          "next_pronounced": false
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/ikhfa.yaml#ikhfa.nun_tanwin",
+        "rule_id": "ikhfa.nun_tanwin",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 77,
+        "vector_rule": "ikhfa"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "silent",
+            "status": "applied",
+            "target": 78
+          }
+        ],
+        "letter": "ا",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "is_tanwin_seat": true
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/silent.yaml#silent.tanwin_seat",
+        "rule_id": "silent.tanwin_seat",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 78,
+        "vector_rule": "silent"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "silent",
+            "status": "applied",
+            "target": 83
+          }
+        ],
+        "letter": "ا",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "is_silent_circle": true,
+          "letter_in": true
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/silent.yaml#silent.silent_circle",
+        "rule_id": "silent.silent_circle",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 83,
+        "vector_rule": "silent"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "silent",
+            "status": "applied",
+            "target": 87
+          },
+          {
+            "applied": true,
+            "op": "cross_stop",
+            "rule": "silent",
+            "target": 87
+          }
+        ],
+        "letter": "ا",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "haraka": true,
+          "is_tanwin_seat": false,
+          "is_word_seat_before_dagger": false,
+          "letter_in": true,
+          "next_pronounced": true
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/silent.yaml#silent.bare_long_vowel",
+        "rule_id": "silent.bare_long_vowel",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 87,
+        "vector_rule": "silent"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "hamzat_wasl",
+            "status": "applied",
+            "target": 88
+          }
+        ],
+        "letter": "ٱ",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "letter": true
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/hamzat_wasl.yaml#hamzat_wasl.every_wasl",
+        "rule_id": "hamzat_wasl.every_wasl",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 88,
+        "vector_rule": "hamzat_wasl"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "qalqalah",
+            "status": "applied",
+            "target": 94
+          },
+          {
+            "applied": true,
+            "keys": [
+              "qalqalah_kind"
+            ],
+            "op": "metadata",
+            "target": 94
+          }
+        ],
+        "letter": "ق",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "haraka_in": true,
+          "letter_in_table": true
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/qalqalah.yaml#qalqalah.primary",
+        "rule_id": "qalqalah.primary",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 94,
+        "vector_rule": "qalqalah"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "ghunnah_tafkheem",
+            "status": "applied",
+            "target": 98
+          },
+          {
+            "applied": true,
+            "keys": [
+              "ghunnah_kind"
+            ],
+            "op": "metadata",
+            "target": 98
+          }
+        ],
+        "letter": "ن",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "has_shadda": true,
+          "has_tanwin": false,
+          "is_sakin": true,
+          "letter": true,
+          "next_pronounced": true
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/ghunnah_tafkheem.yaml#ghunnah_tafkheem.heavy_ikhfa",
+        "rule_id": "ghunnah_tafkheem.heavy_ikhfa",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 98,
+        "vector_rule": "ghunnah_tafkheem"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "ikhfa",
+            "status": "applied",
+            "target": 98
+          },
+          {
+            "applied": true,
+            "keys": [
+              "ikhfa_target"
+            ],
+            "op": "metadata",
+            "target": 98
+          }
+        ],
+        "letter": "ن",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "has_shadda": true,
+          "has_tanwin": false,
+          "is_sakin": true,
+          "letter": true,
+          "next_pronounced": false
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/ikhfa.yaml#ikhfa.nun_tanwin",
+        "rule_id": "ikhfa.nun_tanwin",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 98,
+        "vector_rule": "ikhfa"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "qalqalah",
+            "status": "applied",
+            "target": 100
+          },
+          {
+            "applied": true,
+            "keys": [
+              "qalqalah_kind"
+            ],
+            "op": "metadata",
+            "target": 100
+          }
+        ],
+        "letter": "ب",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "haraka_in": true,
+          "letter_in_table": true
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/qalqalah.yaml#qalqalah.primary",
+        "rule_id": "qalqalah.primary",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 100,
+        "vector_rule": "qalqalah"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "silent",
+            "status": "applied",
+            "target": 106
+          }
+        ],
+        "letter": "ا",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "is_silent_circle": true,
+          "letter_in": true
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/silent.yaml#silent.silent_circle",
+        "rule_id": "silent.silent_circle",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 106,
+        "vector_rule": "silent"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "idghaam_ghunnah",
+            "status": "applied",
+            "target": 115
+          },
+          {
+            "applied": true,
+            "op": "add_shadda",
+            "status": "applied",
+            "target": 117
+          },
+          {
+            "applied": true,
+            "op": "haraka_override",
+            "state": "fathatan",
+            "target": 115
+          },
+          {
+            "applied": true,
+            "keys": [
+              "idgham_target"
+            ],
+            "op": "metadata",
+            "target": 115
+          },
+          {
+            "applied": true,
+            "op": "cross_stop",
+            "rule": "idghaam_ghunnah",
+            "target": 115
+          },
+          {
+            "applied": true,
+            "op": "cross_start",
+            "rule": "idghaam_ghunnah",
+            "target": 117
+          }
+        ],
+        "letter": "ه",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "has_shadda": true,
+          "has_tanwin": true,
+          "is_sakin": false,
+          "letter": false,
+          "next_pronounced": true,
+          "profile_flag": false,
+          "sakt_between": false
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/idghaam_ghunnah.yaml#idghaam_ghunnah.nun_tanwin",
+        "rule_id": "idghaam_ghunnah.nun_tanwin",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 115,
+        "vector_rule": "idghaam_ghunnah"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "silent",
+            "status": "applied",
+            "target": 116
+          }
+        ],
+        "letter": "ا",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "is_tanwin_seat": true
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/silent.yaml#silent.tanwin_seat",
+        "rule_id": "silent.tanwin_seat",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 116,
+        "vector_rule": "silent"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "idghaam_ghunnah",
+            "status": "applied",
+            "target": 129
+          },
+          {
+            "applied": false,
+            "op": "add_shadda",
+            "status": "already_shadda",
+            "target": 130
+          },
+          {
+            "applied": true,
+            "op": "haraka_override",
+            "state": "dammatan",
+            "target": 129
+          },
+          {
+            "applied": true,
+            "keys": [
+              "idgham_target"
+            ],
+            "op": "metadata",
+            "target": 129
+          },
+          {
+            "applied": true,
+            "op": "cross_stop",
+            "rule": "idghaam_ghunnah",
+            "target": 129
+          },
+          {
+            "applied": true,
+            "op": "cross_start",
+            "rule": "idghaam_ghunnah",
+            "target": 130
+          }
+        ],
+        "letter": "ج",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "has_shadda": true,
+          "has_tanwin": true,
+          "is_sakin": false,
+          "letter": false,
+          "next_pronounced": false,
+          "profile_flag": false,
+          "sakt_between": false
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/idghaam_ghunnah.yaml#idghaam_ghunnah.nun_tanwin",
+        "rule_id": "idghaam_ghunnah.nun_tanwin",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 129,
+        "vector_rule": "idghaam_ghunnah"
+      },
+      {
+        "effects": [
+          {
+            "applied": true,
+            "op": "set_flag",
+            "rule": "idghaam_ghunnah",
+            "status": "applied",
+            "target": 134
+          },
+          {
+            "applied": true,
+            "op": "add_shadda",
+            "status": "applied",
+            "target": 135
+          },
+          {
+            "applied": true,
+            "op": "haraka_override",
+            "state": "dammatan",
+            "target": 134
+          },
+          {
+            "applied": true,
+            "keys": [
+              "idgham_target"
+            ],
+            "op": "metadata",
+            "target": 134
+          },
+          {
+            "applied": true,
+            "op": "cross_stop",
+            "rule": "idghaam_ghunnah",
+            "target": 134
+          },
+          {
+            "applied": true,
+            "op": "cross_start",
+            "rule": "idghaam_ghunnah",
+            "target": 135
+          }
+        ],
+        "letter": "ة",
+        "matched": true,
+        "order": 4,
+        "predicates": {
+          "has_shadda": true,
+          "has_tanwin": true,
+          "is_sakin": false,
+          "letter": false,
+          "next_pronounced": true,
+          "profile_flag": false,
+          "sakt_between": false
+        },
+        "priority": 100,
+        "provenance_ref": "rules/base/idghaam_ghunnah.yaml#idghaam_ghunnah.nun_tanwin",
+        "rule_id": "idghaam_ghunnah.nun_tanwin",
+        "stage": "core_consonants",
+        "suppressed_by": null,
+        "token_idx": 134,
+        "vector_rule": "idghaam_ghunnah"
+      }
+    ],
+    "level": "matched",
+    "result": {
+      "cross_start": {
+        "117": [
+          "idghaam_ghunnah"
+        ],
+        "130": [
+          "idghaam_ghunnah"
+        ],
+        "135": [
+          "idghaam_ghunnah"
+        ],
+        "75": [
+          "idghaam_no_ghunnah"
+        ]
+      },
+      "cross_stop": {
+        "115": [
+          "idghaam_ghunnah"
+        ],
+        "124": [
+          "madd_munfasil"
+        ],
+        "129": [
+          "idghaam_ghunnah"
+        ],
+        "134": [
+          "idghaam_ghunnah"
+        ],
+        "48": [
+          "silent"
+        ],
+        "74": [
+          "idghaam_no_ghunnah"
+        ],
+        "87": [
+          "silent"
+        ]
+      },
+      "flags": {
+        "10": [
+          "madd_2"
+        ],
+        "100": [
+          "qalqalah"
+        ],
+        "105": [
+          "madd_2"
+        ],
+        "106": [
+          "silent"
+        ],
+        "109": [
+          "madd_2"
+        ],
+        "113": [
+          "madd_2"
+        ],
+        "115": [
+          "idghaam_ghunnah"
+        ],
+        "116": [
+          "silent"
+        ],
+        "122": [
+          "madd_2"
+        ],
+        "124": [
+          "madd_munfasil"
+        ],
+        "128": [
+          "madd_2"
+        ],
+        "129": [
+          "idghaam_ghunnah"
+        ],
+        "13": [
+          "madd_2"
+        ],
+        "134": [
+          "idghaam_ghunnah"
+        ],
+        "139": [
+          "madd_2"
+        ],
+        "14": [
+          "silent"
+        ],
+        "141": [
+          "madd_2"
+        ],
+        "143": [
+          "madd_2"
+        ],
+        "146": [
+          "madd_2"
+        ],
+        "19": [
+          "madd_2"
+        ],
+        "20": [
+          "silent"
+        ],
+        "21": [
+          "hamzat_wasl"
+        ],
+        "22": [
+          "lam_shamsiyyah"
+        ],
+        "24": [
+          "madd_2"
+        ],
+        "27": [
+          "madd_2"
+        ],
+        "30": [
+          "ghunnah"
+        ],
+        "35": [
+          "ghunnah"
+        ],
+        "36": [
+          "madd_2"
+        ],
+        "37": [
+          "ikhfa"
+        ],
+        "39": [
+          "qalqalah"
+        ],
+        "4": [
+          "hamzat_wasl"
+        ],
+        "41": [
+          "madd_2"
+        ],
+        "43": [
+          "ikhfa"
+        ],
+        "48": [
+          "madd_2",
+          "silent"
+        ],
+        "49": [
+          "hamzat_wasl"
+        ],
+        "54": [
+          "madd_2"
+        ],
+        "59": [
+          "madd_2"
+        ],
+        "63": [
+          "madd_2"
+        ],
+        "64": [
+          "silent"
+        ],
+        "68": [
+          "madd_2"
+        ],
+        "7": [
+          "madd_2"
+        ],
+        "70": [
+          "ikhfa"
+        ],
+        "74": [
+          "idghaam_no_ghunnah"
+        ],
+        "77": [
+          "ghunnah_tafkheem",
+          "ikhfa"
+        ],
+        "78": [
+          "silent"
+        ],
+        "80": [
+          "madd_2"
+        ],
+        "82": [
+          "madd_2"
+        ],
+        "83": [
+          "silent"
+        ],
+        "85": [
+          "madd_2"
+        ],
+        "87": [
+          "madd_2",
+          "silent"
+        ],
+        "88": [
+          "hamzat_wasl"
+        ],
+        "91": [
+          "madd_2"
+        ],
+        "94": [
+          "qalqalah"
+        ],
+        "96": [
+          "madd_2"
+        ],
+        "98": [
+          "ghunnah_tafkheem",
+          "ikhfa"
+        ]
+      },
+      "haraka_overrides": {
+        "115": "fathatan",
+        "117": "fatha_shadda",
+        "129": "dammatan",
+        "134": "dammatan",
+        "135": "fatha_shadda",
+        "74": "kasratan"
+      },
+      "metadata": {
+        "100": {
+          "qalqalah_kind": "sughra"
+        },
+        "109": {
+          "ha_kinaya_kind": "silah"
+        },
+        "115": {
+          "idgham_target": "و"
+        },
+        "124": {
+          "madd_kind": "munfasil"
+        },
+        "129": {
+          "idgham_target": "م"
+        },
+        "134": {
+          "idgham_target": "و"
+        },
+        "30": {
+          "ghunnah_kind": "shadda"
+        },
+        "35": {
+          "ghunnah_kind": "shadda"
+        },
+        "37": {
+          "ikhfa_target": "ت"
+        },
+        "39": {
+          "qalqalah_kind": "sughra"
+        },
+        "43": {
+          "ikhfa_target": "ت"
+        },
+        "70": {
+          "ikhfa_target": "ث"
+        },
+        "74": {
+          "idgham_target": "ر"
+        },
+        "77": {
+          "ghunnah_kind": "heavy_ikhfa",
+          "ikhfa_target": "ق"
+        },
+        "94": {
+          "qalqalah_kind": "sughra"
+        },
+        "98": {
+          "ghunnah_kind": "heavy_ikhfa",
+          "ikhfa_target": "ق"
+        }
+      },
+      "optional_faces": {},
+      "start_restore_haraka": {},
+      "stop_restore_haraka": {}
+    },
+    "schema": "tajweed-trace/1",
+    "summary": {
+      "matched": 59,
+      "rules_evaluated": 5312,
+      "suppressed": 1,
+      "tokens": 148
+    },
+    "sura": 2,
+    "tokens": [
+      {
+        "haraka": "fatha",
+        "idx": 0,
+        "letter": "و",
+        "pos_in_word": 0,
+        "raw": "وَ",
+        "word_idx": 0
+      },
+      {
+        "haraka": "fatha",
+        "idx": 1,
+        "letter": "ب",
+        "pos_in_word": 1,
+        "raw": "بَ",
+        "word_idx": 0
+      },
+      {
+        "haraka": "kasra_shadda",
+        "idx": 2,
+        "letter": "ش",
+        "pos_in_word": 2,
+        "raw": "شِّ",
+        "word_idx": 0
+      },
+      {
+        "haraka": "kasra",
+        "idx": 3,
+        "letter": "ر",
+        "pos_in_word": 3,
+        "raw": "رِ",
+        "word_idx": 0
+      },
+      {
+        "haraka": null,
+        "idx": 4,
+        "letter": "ٱ",
+        "pos_in_word": 0,
+        "raw": "ٱ",
+        "word_idx": 1
+      },
+      {
+        "haraka": "fatha_shadda",
+        "idx": 5,
+        "letter": "ل",
+        "pos_in_word": 1,
+        "raw": "لَّ",
+        "word_idx": 1
+      },
+      {
+        "haraka": "kasra",
+        "idx": 6,
+        "letter": "ذ",
+        "pos_in_word": 2,
+        "raw": "ذِ",
+        "word_idx": 1
+      },
+      {
+        "haraka": null,
+        "idx": 7,
+        "letter": "ي",
+        "pos_in_word": 3,
+        "raw": "ي",
+        "word_idx": 1
+      },
+      {
+        "haraka": "fatha",
+        "idx": 8,
+        "letter": "ن",
+        "pos_in_word": 4,
+        "raw": "نَ",
+        "word_idx": 1
+      },
+      {
+        "haraka": "fatha",
+        "idx": 9,
+        "letter": "ء",
+        "pos_in_word": 0,
+        "raw": "ءَ",
+        "word_idx": 2
+      },
+      {
+        "haraka": null,
+        "idx": 10,
+        "letter": "ا",
+        "pos_in_word": 1,
+        "raw": "ا",
+        "word_idx": 2
+      },
+      {
+        "haraka": "fatha",
+        "idx": 11,
+        "letter": "م",
+        "pos_in_word": 2,
+        "raw": "مَ",
+        "word_idx": 2
+      },
+      {
+        "haraka": "damma",
+        "idx": 12,
+        "letter": "ن",
+        "pos_in_word": 3,
+        "raw": "نُ",
+        "word_idx": 2
+      },
+      {
+        "haraka": null,
+        "idx": 13,
+        "letter": "و",
+        "pos_in_word": 4,
+        "raw": "و",
+        "word_idx": 2
+      },
+      {
+        "haraka": "sukun",
+        "idx": 14,
+        "letter": "ا",
+        "pos_in_word": 5,
+        "raw": "ا۟",
+        "word_idx": 2
+      },
+      {
+        "haraka": "fatha",
+        "idx": 15,
+        "letter": "و",
+        "pos_in_word": 0,
+        "raw": "وَ",
+        "word_idx": 3
+      },
+      {
+        "haraka": "fatha",
+        "idx": 16,
+        "letter": "ع",
+        "pos_in_word": 1,
+        "raw": "عَ",
+        "word_idx": 3
+      },
+      {
+        "haraka": "kasra",
+        "idx": 17,
+        "letter": "م",
+        "pos_in_word": 2,
+        "raw": "مِ",
+        "word_idx": 3
+      },
+      {
+        "haraka": "damma",
+        "idx": 18,
+        "letter": "ل",
+        "pos_in_word": 3,
+        "raw": "لُ",
+        "word_idx": 3
+      },
+      {
+        "haraka": null,
+        "idx": 19,
+        "letter": "و",
+        "pos_in_word": 4,
+        "raw": "و",
+        "word_idx": 3
+      },
+      {
+        "haraka": "sukun",
+        "idx": 20,
+        "letter": "ا",
+        "pos_in_word": 5,
+        "raw": "ا۟",
+        "word_idx": 3
+      },
+      {
+        "haraka": null,
+        "idx": 21,
+        "letter": "ٱ",
+        "pos_in_word": 0,
+        "raw": "ٱ",
+        "word_idx": 4
+      },
+      {
+        "haraka": null,
+        "idx": 22,
+        "letter": "ل",
+        "pos_in_word": 1,
+        "raw": "ل",
+        "word_idx": 4
+      },
+      {
+        "haraka": "fatha_shadda",
+        "idx": 23,
+        "letter": "ص",
+        "pos_in_word": 2,
+        "raw": "صَّ",
+        "word_idx": 4
+      },
+      {
+        "haraka": null,
+        "idx": 24,
+        "letter": "ٰ",
+        "pos_in_word": 3,
+        "raw": "ٰ",
+        "word_idx": 4
+      },
+      {
+        "haraka": "kasra",
+        "idx": 25,
+        "letter": "ل",
+        "pos_in_word": 4,
+        "raw": "لِ",
+        "word_idx": 4
+      },
+      {
+        "haraka": "fatha",
+        "idx": 26,
+        "letter": "ح",
+        "pos_in_word": 5,
+        "raw": "حَ",
+        "word_idx": 4
+      },
+      {
+        "haraka": null,
+        "idx": 27,
+        "letter": "ٰ",
+        "pos_in_word": 6,
+        "raw": "ٰ",
+        "word_idx": 4
+      },
+      {
+        "haraka": "kasra",
+        "idx": 28,
+        "letter": "ت",
+        "pos_in_word": 7,
+        "raw": "تِ",
+        "word_idx": 4
+      },
+      {
+        "haraka": "fatha",
+        "idx": 29,
+        "letter": "أ",
+        "pos_in_word": 0,
+        "raw": "أَ",
+        "word_idx": 5
+      },
+      {
+        "haraka": "fatha_shadda",
+        "idx": 30,
+        "letter": "ن",
+        "pos_in_word": 1,
+        "raw": "نَّ",
+        "word_idx": 5
+      },
+      {
+        "haraka": "fatha",
+        "idx": 31,
+        "letter": "ل",
+        "pos_in_word": 0,
+        "raw": "لَ",
+        "word_idx": 6
+      },
+      {
+        "haraka": "damma",
+        "idx": 32,
+        "letter": "ه",
+        "pos_in_word": 1,
+        "raw": "هُ",
+        "word_idx": 6
+      },
+      {
+        "haraka": "sukun",
+        "idx": 33,
+        "letter": "م",
+        "pos_in_word": 2,
+        "raw": "مْ",
+        "word_idx": 6
+      },
+      {
+        "haraka": "fatha",
+        "idx": 34,
+        "letter": "ج",
+        "pos_in_word": 0,
+        "raw": "جَ",
+        "word_idx": 7
+      },
+      {
+        "haraka": "fatha_shadda",
+        "idx": 35,
+        "letter": "ن",
+        "pos_in_word": 1,
+        "raw": "نَّ",
+        "word_idx": 7
+      },
+      {
+        "haraka": null,
+        "idx": 36,
+        "letter": "ٰ",
+        "pos_in_word": 2,
+        "raw": "ٰ",
+        "word_idx": 7
+      },
+      {
+        "haraka": "kasratan",
+        "idx": 37,
+        "letter": "ت",
+        "pos_in_word": 3,
+        "raw": "تٍ",
+        "word_idx": 7
+      },
+      {
+        "haraka": "fatha",
+        "idx": 38,
+        "letter": "ت",
+        "pos_in_word": 0,
+        "raw": "تَ",
+        "word_idx": 8
+      },
+      {
+        "haraka": "sukun",
+        "idx": 39,
+        "letter": "ج",
+        "pos_in_word": 1,
+        "raw": "جْ",
+        "word_idx": 8
+      },
+      {
+        "haraka": "kasra",
+        "idx": 40,
+        "letter": "ر",
+        "pos_in_word": 2,
+        "raw": "رِ",
+        "word_idx": 8
+      },
+      {
+        "haraka": null,
+        "idx": 41,
+        "letter": "ى",
+        "pos_in_word": 3,
+        "raw": "ى",
+        "word_idx": 8
+      },
+      {
+        "haraka": "kasra",
+        "idx": 42,
+        "letter": "م",
+        "pos_in_word": 0,
+        "raw": "مِ",
+        "word_idx": 9
+      },
+      {
+        "haraka": null,
+        "idx": 43,
+        "letter": "ن",
+        "pos_in_word": 1,
+        "raw": "ن",
+        "word_idx": 9
+      },
+      {
+        "haraka": "fatha",
+        "idx": 44,
+        "letter": "ت",
+        "pos_in_word": 0,
+        "raw": "تَ",
+        "word_idx": 10
+      },
+      {
+        "haraka": "sukun",
+        "idx": 45,
+        "letter": "ح",
+        "pos_in_word": 1,
+        "raw": "حْ",
+        "word_idx": 10
+      },
+      {
+        "haraka": "kasra",
+        "idx": 46,
+        "letter": "ت",
+        "pos_in_word": 2,
+        "raw": "تِ",
+        "word_idx": 10
+      },
+      {
+        "haraka": "fatha",
+        "idx": 47,
+        "letter": "ه",
+        "pos_in_word": 3,
+        "raw": "هَ",
+        "word_idx": 10
+      },
+      {
+        "haraka": null,
+        "idx": 48,
+        "letter": "ا",
+        "pos_in_word": 4,
+        "raw": "ا",
+        "word_idx": 10
+      },
+      {
+        "haraka": null,
+        "idx": 49,
+        "letter": "ٱ",
+        "pos_in_word": 0,
+        "raw": "ٱ",
+        "word_idx": 11
+      },
+      {
+        "haraka": "sukun",
+        "idx": 50,
+        "letter": "ل",
+        "pos_in_word": 1,
+        "raw": "لْ",
+        "word_idx": 11
+      },
+      {
+        "haraka": "fatha",
+        "idx": 51,
+        "letter": "أ",
+        "pos_in_word": 2,
+        "raw": "أَ",
+        "word_idx": 11
+      },
+      {
+        "haraka": "sukun",
+        "idx": 52,
+        "letter": "ن",
+        "pos_in_word": 3,
+        "raw": "نْ",
+        "word_idx": 11
+      },
+      {
+        "haraka": "fatha",
+        "idx": 53,
+        "letter": "ه",
+        "pos_in_word": 4,
+        "raw": "هَ",
+        "word_idx": 11
+      },
+      {
+        "haraka": null,
+        "idx": 54,
+        "letter": "ٰ",
+        "pos_in_word": 5,
+        "raw": "ٰ",
+        "word_idx": 11
+      },
+      {
+        "haraka": "damma",
+        "idx": 55,
+        "letter": "ر",
+        "pos_in_word": 6,
+        "raw": "رُ",
+        "word_idx": 11
+      },
+      {
+        "haraka": "damma",
+        "idx": 56,
+        "letter": "ك",
+        "pos_in_word": 0,
+        "raw": "كُ",
+        "word_idx": 12
+      },
+      {
+        "haraka": "fatha_shadda",
+        "idx": 57,
+        "letter": "ل",
+        "pos_in_word": 1,
+        "raw": "لَّ",
+        "word_idx": 12
+      },
+      {
+        "haraka": "fatha",
+        "idx": 58,
+        "letter": "م",
+        "pos_in_word": 2,
+        "raw": "مَ",
+        "word_idx": 12
+      },
+      {
+        "haraka": null,
+        "idx": 59,
+        "letter": "ا",
+        "pos_in_word": 3,
+        "raw": "ا",
+        "word_idx": 12
+      },
+      {
+        "haraka": "damma",
+        "idx": 60,
+        "letter": "ر",
+        "pos_in_word": 0,
+        "raw": "رُ",
+        "word_idx": 13
+      },
+      {
+        "haraka": "kasra",
+        "idx": 61,
+        "letter": "ز",
+        "pos_in_word": 1,
+        "raw": "زِ",
+        "word_idx": 13
+      },
+      {
+        "haraka": "damma",
+        "idx": 62,
+        "letter": "ق",
+        "pos_in_word": 2,
+        "raw": "قُ",
+        "word_idx": 13
+      },
+      {
+        "haraka": null,
+        "idx": 63,
+        "letter": "و",
+        "pos_in_word": 3,
+        "raw": "و",
+        "word_idx": 13
+      },
+      {
+        "haraka": "sukun",
+        "idx": 64,
+        "letter": "ا",
+        "pos_in_word": 4,
+        "raw": "ا۟",
+        "word_idx": 13
+      },
+      {
+        "haraka": "kasra",
+        "idx": 65,
+        "letter": "م",
+        "pos_in_word": 0,
+        "raw": "مِ",
+        "word_idx": 14
+      },
+      {
+        "haraka": "sukun",
+        "idx": 66,
+        "letter": "ن",
+        "pos_in_word": 1,
+        "raw": "نْ",
+        "word_idx": 14
+      },
+      {
+        "haraka": "fatha",
+        "idx": 67,
+        "letter": "ه",
+        "pos_in_word": 2,
+        "raw": "هَ",
+        "word_idx": 14
+      },
+      {
+        "haraka": null,
+        "idx": 68,
+        "letter": "ا",
+        "pos_in_word": 3,
+        "raw": "ا",
+        "word_idx": 14
+      },
+      {
+        "haraka": "kasra",
+        "idx": 69,
+        "letter": "م",
+        "pos_in_word": 0,
+        "raw": "مِ",
+        "word_idx": 15
+      },
+      {
+        "haraka": null,
+        "idx": 70,
+        "letter": "ن",
+        "pos_in_word": 1,
+        "raw": "ن",
+        "word_idx": 15
+      },
+      {
+        "haraka": "fatha",
+        "idx": 71,
+        "letter": "ث",
+        "pos_in_word": 0,
+        "raw": "ثَ",
+        "word_idx": 16
+      },
+      {
+        "haraka": "fatha",
+        "idx": 72,
+        "letter": "م",
+        "pos_in_word": 1,
+        "raw": "مَ",
+        "word_idx": 16
+      },
+      {
+        "haraka": "fatha",
+        "idx": 73,
+        "letter": "ر",
+        "pos_in_word": 2,
+        "raw": "رَ",
+        "word_idx": 16
+      },
+      {
+        "haraka": "kasratan",
+        "idx": 74,
+        "letter": "ة",
+        "pos_in_word": 3,
+        "raw": "ةٍ",
+        "word_idx": 16
+      },
+      {
+        "haraka": "kasra_shadda",
+        "idx": 75,
+        "letter": "ر",
+        "pos_in_word": 0,
+        "raw": "رِّ",
+        "word_idx": 17
+      },
+      {
+        "haraka": "sukun",
+        "idx": 76,
+        "letter": "ز",
+        "pos_in_word": 1,
+        "raw": "زْ",
+        "word_idx": 17
+      },
+      {
+        "haraka": "fathatan",
+        "idx": 77,
+        "letter": "ق",
+        "pos_in_word": 2,
+        "raw": "قً",
+        "word_idx": 17
+      },
+      {
+        "haraka": null,
+        "idx": 78,
+        "letter": "ا",
+        "pos_in_word": 3,
+        "raw": "ا",
+        "word_idx": 17
+      },
+      {
+        "haraka": "fatha",
+        "idx": 79,
+        "letter": "ق",
+        "pos_in_word": 0,
+        "raw": "قَ",
+        "word_idx": 18
+      },
+      {
+        "haraka": null,
+        "idx": 80,
+        "letter": "ا",
+        "pos_in_word": 1,
+        "raw": "ا",
+        "word_idx": 18
+      },
+      {
+        "haraka": "damma",
+        "idx": 81,
+        "letter": "ل",
+        "pos_in_word": 2,
+        "raw": "لُ",
+        "word_idx": 18
+      },
+      {
+        "haraka": null,
+        "idx": 82,
+        "letter": "و",
+        "pos_in_word": 3,
+        "raw": "و",
+        "word_idx": 18
+      },
+      {
+        "haraka": "sukun",
+        "idx": 83,
+        "letter": "ا",
+        "pos_in_word": 4,
+        "raw": "ا۟",
+        "word_idx": 18
+      },
+      {
+        "haraka": "fatha",
+        "idx": 84,
+        "letter": "ه",
+        "pos_in_word": 0,
+        "raw": "هَ",
+        "word_idx": 19
+      },
+      {
+        "haraka": null,
+        "idx": 85,
+        "letter": "ٰ",
+        "pos_in_word": 1,
+        "raw": "ٰ",
+        "word_idx": 19
+      },
+      {
+        "haraka": "fatha",
+        "idx": 86,
+        "letter": "ذ",
+        "pos_in_word": 2,
+        "raw": "ذَ",
+        "word_idx": 19
+      },
+      {
+        "haraka": null,
+        "idx": 87,
+        "letter": "ا",
+        "pos_in_word": 3,
+        "raw": "ا",
+        "word_idx": 19
+      },
+      {
+        "haraka": null,
+        "idx": 88,
+        "letter": "ٱ",
+        "pos_in_word": 0,
+        "raw": "ٱ",
+        "word_idx": 20
+      },
+      {
+        "haraka": "fatha_shadda",
+        "idx": 89,
+        "letter": "ل",
+        "pos_in_word": 1,
+        "raw": "لَّ",
+        "word_idx": 20
+      },
+      {
+        "haraka": "kasra",
+        "idx": 90,
+        "letter": "ذ",
+        "pos_in_word": 2,
+        "raw": "ذِ",
+        "word_idx": 20
+      },
+      {
+        "haraka": null,
+        "idx": 91,
+        "letter": "ى",
+        "pos_in_word": 3,
+        "raw": "ى",
+        "word_idx": 20
+      },
+      {
+        "haraka": "damma",
+        "idx": 92,
+        "letter": "ر",
+        "pos_in_word": 0,
+        "raw": "رُ",
+        "word_idx": 21
+      },
+      {
+        "haraka": "kasra",
+        "idx": 93,
+        "letter": "ز",
+        "pos_in_word": 1,
+        "raw": "زِ",
+        "word_idx": 21
+      },
+      {
+        "haraka": "sukun",
+        "idx": 94,
+        "letter": "ق",
+        "pos_in_word": 2,
+        "raw": "قْ",
+        "word_idx": 21
+      },
+      {
+        "haraka": "fatha",
+        "idx": 95,
+        "letter": "ن",
+        "pos_in_word": 3,
+        "raw": "نَ",
+        "word_idx": 21
+      },
+      {
+        "haraka": null,
+        "idx": 96,
+        "letter": "ا",
+        "pos_in_word": 4,
+        "raw": "ا",
+        "word_idx": 21
+      },
+      {
+        "haraka": "kasra",
+        "idx": 97,
+        "letter": "م",
+        "pos_in_word": 0,
+        "raw": "مِ",
+        "word_idx": 22
+      },
+      {
+        "haraka": null,
+        "idx": 98,
+        "letter": "ن",
+        "pos_in_word": 1,
+        "raw": "ن",
+        "word_idx": 22
+      },
+      {
+        "haraka": "fatha",
+        "idx": 99,
+        "letter": "ق",
+        "pos_in_word": 0,
+        "raw": "قَ",
+        "word_idx": 23
+      },
+      {
+        "haraka": "sukun",
+        "idx": 100,
+        "letter": "ب",
+        "pos_in_word": 1,
+        "raw": "بْ",
+        "word_idx": 23
+      },
+      {
+        "haraka": "damma",
+        "idx": 101,
+        "letter": "ل",
+        "pos_in_word": 2,
+        "raw": "لُ",
+        "word_idx": 23
+      },
+      {
+        "haraka": "fatha",
+        "idx": 102,
+        "letter": "و",
+        "pos_in_word": 0,
+        "raw": "وَ",
+        "word_idx": 24
+      },
+      {
+        "haraka": "damma",
+        "idx": 103,
+        "letter": "أ",
+        "pos_in_word": 1,
+        "raw": "أُ",
+        "word_idx": 24
+      },
+      {
+        "haraka": "damma",
+        "idx": 104,
+        "letter": "ت",
+        "pos_in_word": 2,
+        "raw": "تُ",
+        "word_idx": 24
+      },
+      {
+        "haraka": null,
+        "idx": 105,
+        "letter": "و",
+        "pos_in_word": 3,
+        "raw": "و",
+        "word_idx": 24
+      },
+      {
+        "haraka": "sukun",
+        "idx": 106,
+        "letter": "ا",
+        "pos_in_word": 4,
+        "raw": "ا۟",
+        "word_idx": 24
+      },
+      {
+        "haraka": "kasra",
+        "idx": 107,
+        "letter": "ب",
+        "pos_in_word": 0,
+        "raw": "بِ",
+        "word_idx": 25
+      },
+      {
+        "haraka": "kasra",
+        "idx": 108,
+        "letter": "ه",
+        "pos_in_word": 1,
+        "raw": "هِ",
+        "word_idx": 25
+      },
+      {
+        "haraka": null,
+        "idx": 109,
+        "letter": "ۦ",
+        "pos_in_word": 2,
+        "raw": "ۦ",
+        "word_idx": 25
+      },
+      {
+        "haraka": "damma",
+        "idx": 110,
+        "letter": "م",
+        "pos_in_word": 0,
+        "raw": "مُ",
+        "word_idx": 26
+      },
+      {
+        "haraka": "fatha",
+        "idx": 111,
+        "letter": "ت",
+        "pos_in_word": 1,
+        "raw": "تَ",
+        "word_idx": 26
+      },
+      {
+        "haraka": "fatha",
+        "idx": 112,
+        "letter": "ش",
+        "pos_in_word": 2,
+        "raw": "شَ",
+        "word_idx": 26
+      },
+      {
+        "haraka": null,
+        "idx": 113,
+        "letter": "ٰ",
+        "pos_in_word": 3,
+        "raw": "ٰ",
+        "word_idx": 26
+      },
+      {
+        "haraka": "kasra",
+        "idx": 114,
+        "letter": "ب",
+        "pos_in_word": 4,
+        "raw": "بِ",
+        "word_idx": 26
+      },
+      {
+        "haraka": "fathatan",
+        "idx": 115,
+        "letter": "ه",
+        "pos_in_word": 5,
+        "raw": "هً",
+        "word_idx": 26
+      },
+      {
+        "haraka": null,
+        "idx": 116,
+        "letter": "ا",
+        "pos_in_word": 6,
+        "raw": "ا",
+        "word_idx": 26
+      },
+      {
+        "haraka": "fatha",
+        "idx": 117,
+        "letter": "و",
+        "pos_in_word": 0,
+        "raw": "وَ",
+        "word_idx": 27
+      },
+      {
+        "haraka": "fatha",
+        "idx": 118,
+        "letter": "ل",
+        "pos_in_word": 1,
+        "raw": "لَ",
+        "word_idx": 27
+      },
+      {
+        "haraka": "damma",
+        "idx": 119,
+        "letter": "ه",
+        "pos_in_word": 2,
+        "raw": "هُ",
+        "word_idx": 27
+      },
+      {
+        "haraka": "sukun",
+        "idx": 120,
+        "letter": "م",
+        "pos_in_word": 3,
+        "raw": "مْ",
+        "word_idx": 27
+      },
+      {
+        "haraka": "kasra",
+        "idx": 121,
+        "letter": "ف",
+        "pos_in_word": 0,
+        "raw": "فِ",
+        "word_idx": 28
+      },
+      {
+        "haraka": null,
+        "idx": 122,
+        "letter": "ي",
+        "pos_in_word": 1,
+        "raw": "ي",
+        "word_idx": 28
+      },
+      {
+        "haraka": "fatha",
+        "idx": 123,
+        "letter": "ه",
+        "pos_in_word": 2,
+        "raw": "هَ",
+        "word_idx": 28
+      },
+      {
+        "haraka": "madd",
+        "idx": 124,
+        "letter": "ا",
+        "pos_in_word": 3,
+        "raw": "آ",
+        "word_idx": 28
+      },
+      {
+        "haraka": "fatha",
+        "idx": 125,
+        "letter": "أ",
+        "pos_in_word": 0,
+        "raw": "أَ",
+        "word_idx": 29
+      },
+      {
+        "haraka": "sukun",
+        "idx": 126,
+        "letter": "ز",
+        "pos_in_word": 1,
+        "raw": "زْ",
+        "word_idx": 29
+      },
+      {
+        "haraka": "fatha",
+        "idx": 127,
+        "letter": "و",
+        "pos_in_word": 2,
+        "raw": "وَ",
+        "word_idx": 29
+      },
+      {
+        "haraka": null,
+        "idx": 128,
+        "letter": "ٰ",
+        "pos_in_word": 3,
+        "raw": "ٰ",
+        "word_idx": 29
+      },
+      {
+        "haraka": "dammatan",
+        "idx": 129,
+        "letter": "ج",
+        "pos_in_word": 4,
+        "raw": "جٌ",
+        "word_idx": 29
+      },
+      {
+        "haraka": "damma_shadda",
+        "idx": 130,
+        "letter": "م",
+        "pos_in_word": 0,
+        "raw": "مُّ",
+        "word_idx": 30
+      },
+      {
+        "haraka": "fatha",
+        "idx": 131,
+        "letter": "ط",
+        "pos_in_word": 1,
+        "raw": "طَ",
+        "word_idx": 30
+      },
+      {
+        "haraka": "fatha_shadda",
+        "idx": 132,
+        "letter": "ه",
+        "pos_in_word": 2,
+        "raw": "هَّ",
+        "word_idx": 30
+      },
+      {
+        "haraka": "fatha",
+        "idx": 133,
+        "letter": "ر",
+        "pos_in_word": 3,
+        "raw": "رَ",
+        "word_idx": 30
+      },
+      {
+        "haraka": "dammatan",
+        "idx": 134,
+        "letter": "ة",
+        "pos_in_word": 4,
+        "raw": "ةٌ",
+        "word_idx": 30
+      },
+      {
+        "haraka": "fatha",
+        "idx": 135,
+        "letter": "و",
+        "pos_in_word": 0,
+        "raw": "وَ",
+        "word_idx": 31
+      },
+      {
+        "haraka": "damma",
+        "idx": 136,
+        "letter": "ه",
+        "pos_in_word": 1,
+        "raw": "هُ",
+        "word_idx": 31
+      },
+      {
+        "haraka": "sukun",
+        "idx": 137,
+        "letter": "م",
+        "pos_in_word": 2,
+        "raw": "مْ",
+        "word_idx": 31
+      },
+      {
+        "haraka": "kasra",
+        "idx": 138,
+        "letter": "ف",
+        "pos_in_word": 0,
+        "raw": "فِ",
+        "word_idx": 32
+      },
+      {
+        "haraka": null,
+        "idx": 139,
+        "letter": "ي",
+        "pos_in_word": 1,
+        "raw": "ي",
+        "word_idx": 32
+      },
+      {
+        "haraka": "fatha",
+        "idx": 140,
+        "letter": "ه",
+        "pos_in_word": 2,
+        "raw": "هَ",
+        "word_idx": 32
+      },
+      {
+        "haraka": null,
+        "idx": 141,
+        "letter": "ا",
+        "pos_in_word": 3,
+        "raw": "ا",
+        "word_idx": 32
+      },
+      {
+        "haraka": "fatha",
+        "idx": 142,
+        "letter": "خ",
+        "pos_in_word": 0,
+        "raw": "خَ",
+        "word_idx": 33
+      },
+      {
+        "haraka": null,
+        "idx": 143,
+        "letter": "ٰ",
+        "pos_in_word": 1,
+        "raw": "ٰ",
+        "word_idx": 33
+      },
+      {
+        "haraka": "kasra",
+        "idx": 144,
+        "letter": "ل",
+        "pos_in_word": 2,
+        "raw": "لِ",
+        "word_idx": 33
+      },
+      {
+        "haraka": "damma",
+        "idx": 145,
+        "letter": "د",
+        "pos_in_word": 3,
+        "raw": "دُ",
+        "word_idx": 33
+      },
+      {
+        "haraka": null,
+        "idx": 146,
+        "letter": "و",
+        "pos_in_word": 4,
+        "raw": "و",
+        "word_idx": 33
+      },
+      {
+        "haraka": "fatha",
+        "idx": 147,
+        "letter": "ن",
+        "pos_in_word": 5,
+        "raw": "نَ",
+        "word_idx": 33
+      }
+    ]
+  }
+}

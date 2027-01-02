@@ -1,0 +1,30 @@
+schema: tajweed-rule/1
+rule_set_version: "3.0.0"
+stage: madd_classification
+id: madd_munfasil.carrier
+rule: madd_munfasil
+priority: 80
+exclusive_group: madd_class
+flag_scope: source
+when:
+  all:
+    - is_madd_carrier: true
+    - word_position: last
+    - next_pronounced:
+        same_word: false
+        letter_in_table: base/qat_hamza_letters
+        allow_next_ayah_context: true
+effects:
+  - set_flag: madd_munfasil
+  - cross_stop: madd_munfasil
+  - on_stop: {clear_flag: [madd_munfasil], set_flag: [madd_2]}
+  - metadata: {madd_kind: munfasil}
+provenance:
+  citations: ["All 20: madd munfaṣil; counts in profile madd_policy"]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+    - {sura: 2, ayah: 4, word_key: "بما", letter: "ا", expect_flags: [madd_munfasil]}
+  negative:
+    - {sura: 2, ayah: 2, word_key: "فيه", letter: "ي", expect_no_flags: [madd_munfasil]}

@@ -1,0 +1,119 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: shubah/ha_kinaya_sukun
+kind: locator_set
+profiles: [shubah]
+notes: shubah ha_kinaya_sukun locators resolved on the profile effective text (v3-norm-1).
+source: data/riwayat/profiles.json shubah features + effective text scan
+confidence: high
+entries:
+- sura: 3
+  ayah: 75
+  word_key: يوده
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ه
+  kind: group
+  metadata: {ha_kinaya_kind: sukun}
+  source: v2.3.1 shubah profile table (ha_kinaya_sukun)
+  confidence: high
+- sura: 3
+  ayah: 75
+  word_key: يوده
+  word_occurrence: 1
+  word_index: 15
+  letter_offset: 3
+  letter: ه
+  kind: group
+  metadata: {ha_kinaya_kind: sukun}
+  source: v2.3.1 shubah profile table (ha_kinaya_sukun)
+  confidence: high
+- sura: 3
+  ayah: 145
+  word_key: نوته
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 3
+  letter: ه
+  kind: group
+  metadata: {ha_kinaya_kind: sukun}
+  source: v2.3.1 shubah profile table (ha_kinaya_sukun)
+  confidence: high
+- sura: 3
+  ayah: 145
+  word_key: نوته
+  word_occurrence: 1
+  word_index: 20
+  letter_offset: 3
+  letter: ه
+  kind: group
+  metadata: {ha_kinaya_kind: sukun}
+  source: v2.3.1 shubah profile table (ha_kinaya_sukun)
+  confidence: high
+- sura: 4
+  ayah: 115
+  word_key: نوله
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ه
+  kind: group
+  metadata: {ha_kinaya_kind: sukun}
+  source: v2.3.1 shubah profile table (ha_kinaya_sukun)
+  confidence: high
+- sura: 4
+  ayah: 115
+  word_key: ونصله
+  word_occurrence: 0
+  word_index: 16
+  letter_offset: 4
+  letter: ه
+  kind: group
+  metadata: {ha_kinaya_kind: sukun}
+  source: v2.3.1 shubah profile table (ha_kinaya_sukun)
+  confidence: high
+- sura: 7
+  ayah: 111
+  word_key: ارجه
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: word
+  metadata: {ha_kinaya_kind: sukun}
+  source: v2.3.1 shubah profile table (ha_kinaya_sukun)
+  confidence: high
+- sura: 24
+  ayah: 52
+  word_key: ويتقه
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 4
+  letter: ه
+  kind: group
+  metadata: {ha_kinaya_kind: sukun}
+  source: v2.3.1 shubah profile table (ha_kinaya_sukun)
+  confidence: high
+- sura: 26
+  ayah: 36
+  word_key: ارجه
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ه
+  kind: word
+  metadata: {ha_kinaya_kind: sukun}
+  source: v2.3.1 shubah profile table (ha_kinaya_sukun)
+  confidence: high
+- sura: 42
+  ayah: 20
+  word_key: نوته
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 3
+  letter: ه
+  kind: group
+  metadata: {ha_kinaya_kind: sukun}
+  source: v2.3.1 shubah profile table (ha_kinaya_sukun)
+  confidence: high

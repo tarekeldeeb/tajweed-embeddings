@@ -1,0 +1,44 @@
+{
+  "ayat": [
+    "2_2",
+    "2_62",
+    "10_51",
+    "11_41",
+    "2_25",
+    "1_1"
+  ],
+  "engine_info": {
+    "data_sha256": "418ef5da9430e6923ca1763061ceb3ce02dcd667741c7174bb4f54107477645d",
+    "engine_version": "3.0.0",
+    "hints_version": "v3-hints-1",
+    "layout_version": "riwayat-v3-97",
+    "normalization_version": "v3-norm-1",
+    "profile_id": "hafs",
+    "profile_version": 2,
+    "rule_set_version": "3.0.0",
+    "rulepack_sha256": "64717736227e57fb802c5fc14c35d82f6d514cba6567ca2ebeb89c84e50d41b3",
+    "schema_version": "tajweed-rule/1"
+  },
+  "failures": [],
+  "files": {
+    "10_51.full.json": "e552047694f287769fb96b8573bdd8c8cb856c90191b10d2d05fd864ac8281c9",
+    "10_51.matched.json": "21e7356da800a21bb33ea2782dc7c2024b27c43bde7561577efabf4d25b6acba",
+    "11_41.full.json": "62b5ec0677867510efe8662d4d497be52b723c15e3590a59951405b5fa3c2e4c",
+    "11_41.matched.json": "80c76c045a7801deed6a6f0ed7e5bed8bb89cea525175589b6a948f0a8d735f0",
+    "1_1.full.json": "f8983bdf7c5cfef4918dd7d58715628404b860adc034b244dd616bb33a1f0bcd",
+    "1_1.matched.json": "303c1e366e1e0e8fc30cf755ba814fdfca764370cbd03339414c3573ba4fe650",
+    "2_2.full.json": "1b641d22a159549ba8031441fe93f845c67545406b44fbd6fbaef743b508fe6c",
+    "2_2.matched.json": "1e87560b14017d6b867eac38a7e6243c251317090335e1758b8a6f860a5c5ac9",
+    "2_25.full.json": "4b40a4342fe6a29af0a6cdef943b45badccd4448326e1083a2e866b3a557113c",
+    "2_25.matched.json": "a74423f8fd6275c7a092b1000fe7c4b4e9ad873615dfe5dcb9f3d99498bd6f0c",
+    "2_62.full.json": "615bf0fc32682853736adaf1839df39d82b873ed1f8123b3cbec78fb8382973d",
+    "2_62.matched.json": "a7835bc807e31003e0e93a230e0e09dc7c7eb6246bac3c781b67e445ce1b4deb"
+  },
+  "levels": [
+    "matched",
+    "full"
+  ],
+  "profile": "hafs",
+  "schema": "tajweed-v3-trace-golden/1",
+  "status": "PASS"
+}

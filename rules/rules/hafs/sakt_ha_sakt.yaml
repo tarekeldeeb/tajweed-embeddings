@@ -1,0 +1,26 @@
+schema: tajweed-rule/1
+rule_set_version: "3.0.0"
+stage: profile_usul
+id: sakt.ha_sakt
+rule: null
+priority: 90
+when:
+  all:
+    - profile_flag: {path: features.sakt.ha_sakt, eq: true}
+    - locator_in_table: {table: hafs/sakt_positions, kind: ha_sakt}
+effects:
+  - metadata: {ha_sakt: true}
+provenance:
+  citations: ["Hafs ʿan ʿĀṣim: hāʾ al-sakt at 69:28 (pause category 6, no sakt bit; D-7/H-10)"]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+  source_data: ["rules/tables/hafs/sakt_positions.yaml"]
+fixtures:
+  positive:
+    - locator: {sura: 69, ayah: 28, word_key: "ماليه", letter: "ه"}
+      riwayat: [hafs]
+      expect: {metadata: {ha_sakt: true}}
+  negative:
+    - locator: {sura: 2, ayah: 2, word_key: "هدى", letter: "ى"}
+      riwayat: [hafs]
+      expect: {no_flags: [sakt]}

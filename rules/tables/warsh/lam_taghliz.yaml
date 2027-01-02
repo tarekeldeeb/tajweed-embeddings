@@ -1,0 +1,3001 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: warsh/lam_taghliz
+kind: locator_set
+profiles: [warsh]
+notes: warsh lam_taghliz locators resolved on the profile effective text (v3-norm-1).
+source: data/riwayat/profiles.json warsh features + effective text scan
+confidence: high
+entries:
+- sura: 2
+  ayah: 2
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 19
+  word_key: اظلم
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 26
+  word_key: يوصل
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 42
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 44
+  word_key: والصلواة
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 4
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 53
+  word_key: ظلمتم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 56
+  word_key: وظللنا
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 56
+  word_key: ظلمونا
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 58
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 58
+  word_key: ظلموا
+  word_occurrence: 1
+  word_index: 11
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 82
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 19
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 109
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 113
+  word_key: اظلم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 124
+  word_key: مصلا
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 139
+  word_key: اظلم
+  word_occurrence: 0
+  word_index: 18
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 149
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 21
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 152
+  word_key: والصلواة
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 4
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 156
+  word_key: صلوات
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 159
+  word_key: واصلحوا
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 164
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 19
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 176
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 32
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 181
+  word_key: فاصلح
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 218
+  word_key: اصلاح
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 225
+  word_key: الطلاق
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 226
+  word_key: والمطلقات
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 5
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 226
+  word_key: اصلاحا
+  word_occurrence: 0
+  word_index: 28
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 227
+  word_key: الطلاق
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 228
+  word_key: طلقها
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 228
+  word_key: طلقها
+  word_occurrence: 1
+  word_index: 12
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 229
+  word_key: طلقتم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 229
+  word_key: ظلم
+  word_occurrence: 0
+  word_index: 18
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 230
+  word_key: طلقتم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 234
+  word_key: طلقتم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 235
+  word_key: طلقتموهن
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 236
+  word_key: الصلوات
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 236
+  word_key: والصلواة
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 4
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 239
+  word_key: وللمطلقات
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 5
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 247
+  word_key: فصل
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 271
+  word_key: تظلمون
+  word_occurrence: 0
+  word_index: 27
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 276
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 278
+  word_key: تظلمون
+  word_occurrence: 1
+  word_index: 16
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 2
+  ayah: 280
+  word_key: يظلمون
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 3
+  ayah: 25
+  word_key: يظلمون
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 3
+  ayah: 88
+  word_key: واصلحوا
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 3
+  ayah: 117
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 3
+  ayah: 117
+  word_key: ظلمهم
+  word_occurrence: 0
+  word_index: 18
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 3
+  ayah: 135
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 3
+  ayah: 161
+  word_key: يظلمون
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 3
+  ayah: 182
+  word_key: بظلام
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 4
+  ayah: 10
+  word_key: وسيصلون
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 4
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 4
+  ayah: 16
+  word_key: واصلحا
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 4
+  ayah: 23
+  word_key: اصلابكم
+  word_occurrence: 0
+  word_index: 40
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 4
+  ayah: 35
+  word_key: اصلاحا
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 4
+  ayah: 43
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 4
+  ayah: 48
+  word_key: يظلمون
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 4
+  ayah: 63
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 4
+  ayah: 76
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 4
+  ayah: 76
+  word_key: تظلمون
+  word_occurrence: 0
+  word_index: 46
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 4
+  ayah: 100
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 4
+  ayah: 101
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 4
+  ayah: 102
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 4
+  ayah: 102
+  word_key: الصلواة
+  word_occurrence: 1
+  word_index: 12
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 4
+  ayah: 102
+  word_key: الصلواة
+  word_occurrence: 2
+  word_index: 14
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 4
+  ayah: 113
+  word_key: اصلاح
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 4
+  ayah: 123
+  word_key: يظلمون
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 4
+  ayah: 141
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 4
+  ayah: 145
+  word_key: واصلحوا
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 4
+  ayah: 156
+  word_key: صلبوه
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 4
+  ayah: 161
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 4
+  ayah: 167
+  word_key: وظلموا
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 5
+  ayah: 7
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 5
+  ayah: 13
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 5
+  ayah: 35
+  word_key: يصلبوا
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 5
+  ayah: 41
+  word_key: واصلح
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 5
+  ayah: 57
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 5
+  ayah: 60
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 5
+  ayah: 93
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 16
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 5
+  ayah: 108
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 30
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 6
+  ayah: 22
+  word_key: اظلم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 6
+  ayah: 46
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 6
+  ayah: 49
+  word_key: واصلح
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 6
+  ayah: 55
+  word_key: واصلح
+  word_occurrence: 0
+  word_index: 23
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 6
+  ayah: 72
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 6
+  ayah: 93
+  word_key: صلاتهم
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 6
+  ayah: 94
+  word_key: اظلم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 6
+  ayah: 115
+  word_key: مفصلا
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 6
+  ayah: 120
+  word_key: فصل
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 6
+  ayah: 145
+  word_key: اظلم
+  word_occurrence: 0
+  word_index: 24
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 6
+  ayah: 158
+  word_key: اظلم
+  word_occurrence: 0
+  word_index: 18
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 6
+  ayah: 161
+  word_key: يظلمون
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 6
+  ayah: 164
+  word_key: صلاتي
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 7
+  ayah: 22
+  word_key: ظلمنا
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 7
+  ayah: 33
+  word_key: واصلح
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 7
+  ayah: 35
+  word_key: اظلم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 7
+  ayah: 55
+  word_key: اصلاحها
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 7
+  ayah: 84
+  word_key: اصلاحها
+  word_occurrence: 0
+  word_index: 30
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 7
+  ayah: 102
+  word_key: فظلموا
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 7
+  ayah: 117
+  word_key: وبطل
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 7
+  ayah: 132
+  word_key: مفصلات
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 7
+  ayah: 160
+  word_key: وظللنا
+  word_occurrence: 0
+  word_index: 25
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 7
+  ayah: 160
+  word_key: ظلمونا
+  word_occurrence: 0
+  word_index: 38
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 7
+  ayah: 162
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 7
+  ayah: 165
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 7
+  ayah: 170
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 8
+  ayah: 3
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 8
+  ayah: 25
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 8
+  ayah: 35
+  word_key: صلاتهم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 8
+  ayah: 52
+  word_key: بظلام
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 8
+  ayah: 61
+  word_key: تظلمون
+  word_occurrence: 0
+  word_index: 32
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 9
+  ayah: 5
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 9
+  ayah: 11
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 9
+  ayah: 18
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 9
+  ayah: 54
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 9
+  ayah: 72
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 9
+  ayah: 100
+  word_key: وصلوات
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 9
+  ayah: 104
+  word_key: صلواتك
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 10
+  ayah: 13
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 10
+  ayah: 17
+  word_key: اظلم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 10
+  ayah: 47
+  word_key: يظلمون
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 10
+  ayah: 52
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 10
+  ayah: 54
+  word_key: ظلمت
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 10
+  ayah: 54
+  word_key: يظلمون
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 10
+  ayah: 87
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 11
+  ayah: 18
+  word_key: اظلم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 11
+  ayah: 37
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 11
+  ayah: 66
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 11
+  ayah: 87
+  word_key: اصلواتك
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 11
+  ayah: 88
+  word_key: الاصلاح
+  word_occurrence: 0
+  word_index: 24
+  letter_offset: 4
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 11
+  ayah: 94
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 11
+  ayah: 101
+  word_key: ظلمناهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 11
+  ayah: 101
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 11
+  ayah: 113
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 11
+  ayah: 114
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 11
+  ayah: 116
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 12
+  ayah: 41
+  word_key: فيصلب
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 12
+  ayah: 94
+  word_key: فصلت
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 13
+  ayah: 23
+  word_key: يوصل
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 13
+  ayah: 24
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 13
+  ayah: 25
+  word_key: صلح
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 13
+  ayah: 26
+  word_key: يوصل
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 14
+  ayah: 31
+  word_key: يصلونها
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 14
+  ayah: 33
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 14
+  ayah: 39
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 14
+  ayah: 42
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 14
+  ayah: 46
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 14
+  ayah: 47
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 16
+  ayah: 33
+  word_key: ظلمهم
+  word_occurrence: 0
+  word_index: 16
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 16
+  ayah: 58
+  word_key: ظل
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 16
+  ayah: 85
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 16
+  ayah: 111
+  word_key: يظلمون
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 16
+  ayah: 118
+  word_key: ظلمناهم
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 16
+  ayah: 119
+  word_key: واصلحوا
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 17
+  ayah: 18
+  word_key: يصلياها
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 17
+  ayah: 59
+  word_key: فظلموا
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 17
+  ayah: 71
+  word_key: يظلمون
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 17
+  ayah: 78
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 17
+  ayah: 109
+  word_key: بصلاتك
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 18
+  ayah: 15
+  word_key: اظلم
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 18
+  ayah: 17
+  word_key: طلعت
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 18
+  ayah: 18
+  word_key: اطلعت
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 18
+  ayah: 40
+  word_key: طلبا
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 18
+  ayah: 56
+  word_key: اظلم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 18
+  ayah: 58
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 18
+  ayah: 70
+  word_key: فانطلقا
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 4
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 18
+  ayah: 73
+  word_key: فانطلقا
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 4
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 18
+  ayah: 76
+  word_key: فانطلقا
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 4
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 18
+  ayah: 85
+  word_key: ظلم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 19
+  ayah: 30
+  word_key: بالصلواة
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 4
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 19
+  ayah: 55
+  word_key: بالصلواة
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 4
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 19
+  ayah: 59
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 19
+  ayah: 60
+  word_key: يظلمون
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 19
+  ayah: 79
+  word_key: اطلع
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 20
+  ayah: 13
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 20
+  ayah: 131
+  word_key: بالصلواة
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 4
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 21
+  ayah: 3
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 21
+  ayah: 47
+  word_key: تظلم
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 21
+  ayah: 72
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 21
+  ayah: 89
+  word_key: واصلحنا
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 22
+  ayah: 10
+  word_key: بظلام
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 22
+  ayah: 33
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 22
+  ayah: 38
+  word_key: وصلوات
+  word_occurrence: 0
+  word_index: 20
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 22
+  ayah: 39
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 22
+  ayah: 43
+  word_key: معطلة
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 22
+  ayah: 76
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 33
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 23
+  ayah: 2
+  word_key: صلاتهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 23
+  ayah: 9
+  word_key: صلواتهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 23
+  ayah: 27
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 29
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 23
+  ayah: 63
+  word_key: يظلمون
+  word_occurrence: 0
+  word_index: 11
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 24
+  ayah: 5
+  word_key: واصلحوا
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 24
+  ayah: 36
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 24
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 24
+  ayah: 40
+  word_key: صلاته
+  word_occurrence: 0
+  word_index: 15
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 24
+  ayah: 54
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 24
+  ayah: 56
+  word_key: صلواة
+  word_occurrence: 0
+  word_index: 16
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 24
+  ayah: 56
+  word_key: صلواة
+  word_occurrence: 1
+  word_index: 25
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 26
+  ayah: 3
+  word_key: فظلت
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 26
+  ayah: 226
+  word_key: ظلموا
+  word_occurrence: 1
+  word_index: 15
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 27
+  ayah: 3
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 27
+  ayah: 11
+  word_key: ظلم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 27
+  ayah: 46
+  word_key: ظلمت
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 27
+  ayah: 54
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 27
+  ayah: 87
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 28
+  ayah: 15
+  word_key: ظلمت
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 29
+  ayah: 45
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 29
+  ayah: 45
+  word_key: الصلواة
+  word_occurrence: 1
+  word_index: 9
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 29
+  ayah: 46
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 29
+  ayah: 68
+  word_key: اظلم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 30
+  ayah: 28
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 30
+  ayah: 30
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 30
+  ayah: 56
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 31
+  ayah: 3
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 31
+  ayah: 16
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 32
+  ayah: 22
+  word_key: اظلم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 33
+  ayah: 33
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 33
+  ayah: 49
+  word_key: طلقتموهن
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 34
+  ayah: 19
+  word_key: وظلموا
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 34
+  ayah: 42
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 35
+  ayah: 18
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 25
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 35
+  ayah: 29
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 36
+  ayah: 53
+  word_key: تظلم
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 36
+  ayah: 63
+  word_key: اصلوها
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 37
+  ayah: 22
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 37
+  ayah: 55
+  word_key: فاطلع
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 38
+  ayah: 5
+  word_key: وانطلق
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 4
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 38
+  ayah: 19
+  word_key: وفصل
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 38
+  ayah: 23
+  word_key: ظلمك
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 38
+  ayah: 55
+  word_key: يصلونها
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 39
+  ayah: 31
+  word_key: اظلم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 39
+  ayah: 44
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 39
+  ayah: 48
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 39
+  ayah: 66
+  word_key: يظلمون
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 40
+  ayah: 7
+  word_key: صلح
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 41
+  ayah: 45
+  word_key: بظلام
+  word_occurrence: 0
+  word_index: 9
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 42
+  ayah: 30
+  word_key: فيظللن
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 42
+  ayah: 35
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 42
+  ayah: 37
+  word_key: واصلح
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 43
+  ayah: 16
+  word_key: ظل
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 43
+  ayah: 38
+  word_key: ظلمتم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 43
+  ayah: 65
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 43
+  ayah: 76
+  word_key: ظلمناهم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 45
+  ayah: 21
+  word_key: يظلمون
+  word_occurrence: 0
+  word_index: 12
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 46
+  ayah: 11
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 13
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 46
+  ayah: 18
+  word_key: يظلمون
+  word_occurrence: 0
+  word_index: 8
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 47
+  ayah: 2
+  word_key: واصلح
+  word_occurrence: 0
+  word_index: 16
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 48
+  ayah: 15
+  word_key: انطلقتم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 50
+  ayah: 29
+  word_key: بظلام
+  word_occurrence: 0
+  word_index: 6
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 51
+  ayah: 59
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 52
+  ayah: 14
+  word_key: اصلوها
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 52
+  ayah: 45
+  word_key: ظلموا
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 53
+  ayah: 51
+  word_key: اظلم
+  word_occurrence: 0
+  word_index: 7
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 58
+  ayah: 8
+  word_key: يصلونها
+  word_occurrence: 0
+  word_index: 35
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 58
+  ayah: 13
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 14
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 61
+  ayah: 7
+  word_key: اظلم
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 62
+  ayah: 9
+  word_key: للصلواة
+  word_occurrence: 0
+  word_index: 5
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 62
+  ayah: 10
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 65
+  ayah: 1
+  word_key: طلقتم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 65
+  ayah: 1
+  word_key: ظلم
+  word_occurrence: 0
+  word_index: 31
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 66
+  ayah: 5
+  word_key: طلقكن
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 68
+  ayah: 23
+  word_key: فانطلقوا
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 4
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 70
+  ayah: 23
+  word_key: صلاتهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 70
+  ayah: 34
+  word_key: صلاتهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 73
+  ayah: 18
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 53
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 75
+  ayah: 30
+  word_key: صلا
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 82
+  ayah: 15
+  word_key: يصلونها
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 84
+  ayah: 12
+  word_key: ويصلا
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 87
+  ayah: 12
+  word_key: يصلا
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 87
+  ayah: 15
+  word_key: فصلا
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 88
+  ayah: 4
+  word_key: تصلا
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 92
+  ayah: 15
+  word_key: يصلياها
+  word_occurrence: 0
+  word_index: 1
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 96
+  ayah: 10
+  word_key: صلا
+  word_occurrence: 0
+  word_index: 2
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 97
+  ayah: 5
+  word_key: مطلع
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 2
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 98
+  ayah: 5
+  word_key: الصلواة
+  word_occurrence: 0
+  word_index: 10
+  letter_offset: 3
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high
+- sura: 107
+  ayah: 5
+  word_key: صلاتهم
+  word_occurrence: 0
+  word_index: 3
+  letter_offset: 1
+  letter: ل
+  kind: lam_taghliz
+  metadata: {carrier: true}
+  source: v2.3.1 warsh profile table (lam_taghliz)
+  confidence: high

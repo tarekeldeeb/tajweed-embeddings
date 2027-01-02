@@ -1,0 +1,83 @@
+# Lexical false-positive controls (architecture §3.11 / research §5.1).
+# Each word below resembles a rule pattern lexically but must NOT emit the
+# named rule flag. Words are kept in their Hafs-corpus locator form so the
+# fixture runner resolves them through strict lex_key against effective text.
+schema: tajweed-fixture/1
+id: lexical_control.sajā_taqlil
+rule_id: imala.profile_word
+riwayat: warsh
+locator: {sura: 93, ayah: 2, word_key: "سجى", word_occurrence: 0, letter_offset: 2, letter: "ى"}
+expect: {no_flags: [imala]}
+notes: "False-positive control سجى (93:2): Warsh taqlīl word must not be imāla."
+---
+schema: tajweed-fixture/1
+id: lexical_control.lujjī_taqlil
+rule_id: taqlil.profile_word
+riwayat: warsh
+locator: {sura: 24, ayah: 40, word_key: "لُّجِّىٍّ", word_occurrence: 0, letter_offset: 2, letter: "ي"}
+expect: {no_flags: [taqlil]}
+notes: "False-positive control لجى (24:40): yāʾ mushaddada word must not be taqlīl."
+---
+schema: tajweed-fixture/1
+id: lexical_control.tarāʾat_taqlil
+rule_id: taqlil.profile_word
+riwayat: warsh
+locator: {sura: 8, ayah: 48, word_key: "تراءت", word_occurrence: 0, letter_offset: 2, letter: "ا"}
+expect: {no_flags: [taqlil]}
+notes: "False-positive control تراءت (8:48): deferred conflict, must not be taqlīl in any profile."
+---
+schema: tajweed-fixture/1
+id: lexical_control.sawāʾ_badal
+rule_id: madd_badal.warsh
+riwayat: warsh
+locator: {sura: 13, ayah: 10, word_key: "سواء", word_occurrence: 0, letter_offset: 2, letter: "ا"}
+expect: {no_flags: [madd_badal]}
+notes: "False-positive control سواء (13:10): muttasil carrier, not madd badal."
+---
+schema: tajweed-fixture/1
+id: lexical_control.sūʾan_badal
+rule_id: madd_badal.warsh
+riwayat: warsh
+locator: {sura: 12, ayah: 25, word_key: "سوءا", word_occurrence: 0, letter_offset: 1, letter: "و"}
+expect: {no_flags: [madd_badal]}
+notes: "False-positive control سوءا (12:25): not madd badal on the wāw carrier."
+---
+schema: tajweed-fixture/1
+id: lexical_control.wajīʾa_badal
+rule_id: madd_badal.warsh
+riwayat: warsh
+locator: {sura: 89, ayah: 23, word_key: "وجيء", word_occurrence: 0, letter_offset: 2, letter: "ي"}
+expect: {no_flags: [madd_badal]}
+notes: "False-positive control وجيء (89:23): muttasil carrier, not madd badal."
+---
+schema: tajweed-fixture/1
+id: lexical_control.balāʾū_badal
+rule_id: madd_badal.warsh
+riwayat: warsh
+locator: {sura: 37, ayah: 106, word_key: "ٱلْبَلَٰٓؤُاْ", word_occurrence: 0, letter_offset: 4, letter: "ٰ"}
+expect: {no_flags: [madd_badal]}
+notes: "False-positive control بلٰؤا (37:106): dagger-alif carrier is not madd badal."
+---
+schema: tajweed-fixture/1
+id: lexical_control.sitran_taghliz
+rule_id: lam_taghliz.warsh
+riwayat: warsh
+locator: {sura: 18, ayah: 90, word_key: "سترا", word_occurrence: 0, letter_offset: 0, letter: "س"}
+expect: {no_flags: [lam_taghliz]}
+notes: "False-positive control سترا (18:90): rāʾ exception word, no lām taghlīẓ context."
+---
+schema: tajweed-fixture/1
+id: lexical_control.subulan_badal
+rule_id: madd_badal.warsh
+riwayat: warsh
+locator: {sura: 16, ayah: 15, word_key: "وسبلا", word_occurrence: 0, letter_offset: 3, letter: "ل"}
+expect: {no_flags: [madd_badal]}
+notes: "False-positive control سبلا (16:15): no madd badal."
+---
+schema: tajweed-fixture/1
+id: lexical_control.hārūn_naql
+rule_id: naql.acceptor
+riwayat: warsh
+locator: {sura: 19, ayah: 28, word_key: "هارون", word_occurrence: 0, letter_offset: 2, letter: "ر"}
+expect: {no_flags: [naql]}
+notes: "False-positive control هارون (19:28): rāʾ is not a naql acceptor."

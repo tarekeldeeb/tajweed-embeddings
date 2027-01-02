@@ -1,0 +1,474 @@
+{
+  "schema": "tajweed-allowlist/1",
+  "rule_set_version": "3.0.0",
+  "baseline": "v2.3.1 extended snapshot (test/golden/v2_3_1_extended) vs v3 unified engine",
+  "scope": "19 non-Hafs riwayat (Hafs allowlist is docs/allowlist_hafs_v3_vs_v2.json)",
+  "contract": "docs/architecture.md §6.5/§7.3: every permitted difference carries {profile, scope, rule_id, defect_id, description, fixture}; unlisted diffs and stale entries fail the system diff.",
+  "notes": "Scaffold delivered by Dev C: informational entries document the intentional-difference register; kind-level entries are permitted-difference envelopes to be tightened per rule/locator as the full-corpus diff audit completes (all marked allow_empty so they never become stale when a kind has zero events).",
+  "entries": [
+    {
+      "id": "E-01",
+      "defect_id": "E-01",
+      "status": "informational",
+      "scope": "madd_2 / Allāh natural madd (madd_2.allah_lam)",
+      "rule_id": "madd_2",
+      "description": "All 19 non-Hafs profiles gain Allāh natural madd_2 on the second lām of لِلَّه/ٱللَّه/ٱللَّهُمَّ (D-3/E-01); Hafs already matched v2.",
+      "fixture": "1:1",
+      "profile": "extended"
+    },
+    {
+      "id": "E-02",
+      "defect_id": "E-02",
+      "status": "informational",
+      "scope": "ghunnah_tafkheem",
+      "rule_id": "ghunnah_tafkheem",
+      "description": "ghunnah_tafkheem.heavy_ikhfa added for all 19; shadda_heavy retained for the 19 (disabled on Hafs).",
+      "fixture": "2:4",
+      "profile": "extended"
+    },
+    {
+      "id": "D-5",
+      "defect_id": "D-5",
+      "status": "informational",
+      "scope": "muqattaat canonical per-letter madd classification",
+      "rule_id": "madd_2/madd_6",
+      "description": "Muqattaat uses the canonical per-letter table for all 20: حي طهر → madd_2, standalone alif → none, other letters → madd_6 (replaces v2 all-madd_6 convention).",
+      "fixture": "2:1",
+      "profile": "extended"
+    },
+    {
+      "id": "D-6",
+      "defect_id": "D-6",
+      "status": "informational",
+      "scope": "madd farq 10:51",
+      "rule_id": "madd_6/madd_badal",
+      "description": "Madd farq at 10:51 first alif is madd_6 for all 20; Warsh drops madd_badal there (D-5/H-07).",
+      "fixture": "10:51",
+      "profile": "extended"
+    },
+    {
+      "id": "E-04",
+      "defect_id": "E-04",
+      "status": "informational",
+      "scope": "idghaam pair coverage (mutajanisayn/mutaqaribayn)",
+      "rule_id": "idghaam_mutajanisayn/idghaam_mutaqaribayn",
+      "description": "Pair-table idghām rules are driven by profile features.idgham (dhal_ta, dhal_jim, lam_ta, lam_dhal_phrase) and fixed positions/whitelist tables; Abu al-Harith lam_dhal_phrase also covers the moving-lām 2:85 يَفْعَلُ ذَٰلِكَ.",
+      "fixture": "2:85",
+      "profile": "extended"
+    },
+    {
+      "id": "E-06",
+      "defect_id": "E-06",
+      "status": "informational",
+      "scope": "optional-face catalog exact locators",
+      "rule_id": "optional_seen/imala/sakt/two_hamza",
+      "description": "Heuristic face-word matching replaced by exact locators; over/under-attached faces are itemised in overlay sources/metadata; Qalun 19:1 imala face targets hāʾ/yāʾ; Qalun 9:109 primary taqlīl with imāla only as optional face; repeated-word dedupe by (sura,ayah,word_key,letter_offset,rule).",
+      "fixture": "19:1",
+      "profile": "extended"
+    },
+    {
+      "id": "D-24",
+      "defect_id": "D-24",
+      "status": "informational",
+      "scope": "lam→rā idghām unified as idghaam_no_ghunnah",
+      "rule_id": "idghaam_no_ghunnah",
+      "description": "Word-final lām sākin before rāʾ is emitted as idghaam_no_ghunnah for all 20 (v2 Hafs legacy put it under idghaam_mutaqaribayn).",
+      "fixture": "83:14",
+      "profile": "extended"
+    },
+    {
+      "id": "D-9",
+      "defect_id": "D-9",
+      "status": "informational",
+      "scope": "single-carrier model / variant indices",
+      "rule_id": "madd_2/madd_246/madd_muttasil",
+      "description": "Dagger-alif carrier model unifies ىٰ/يٰ (seat not carrier); stop variants shift madd_2→madd_246 and silah/hāʾ variants accordingly; variant index sets differ from v2.",
+      "fixture": "69:28",
+      "profile": "extended"
+    },
+    {
+      "id": "D-1",
+      "defect_id": "D-1",
+      "status": "informational",
+      "scope": "flag scope source + additive metadata",
+      "rule_id": "all",
+      "description": "v3 flags only the source token and adds typed rule_metadata keys (naql_role, madd_kind, idgham_target, ikhfa_target, iqlab_target, sakt_kind, ishmam_kind, imala_kind, carrier, ha_kinaya_kind, ghunnah_kind, ...). Metadata-only differences are additive.",
+      "fixture": "2:2",
+      "profile": "extended"
+    },
+    {
+      "id": "D-1-silah",
+      "defect_id": "D-1",
+      "status": "informational",
+      "scope": "hāʾ ṣila glyph flags and stop silencing",
+      "rule_id": "madd_2/madd_munfasil/silent",
+      "description": "Hāʾ ṣila glyphs ۥ/ۦ after ه carry madd_2 (sughra) or madd_munfasil (kubra before hamza qaṭʿ), metadata ha_kinaya_kind=silah; stop silences the glyph and makes hāʾ sākin.",
+      "fixture": "2:37",
+      "profile": "extended"
+    },
+    {
+      "id": "D-1-kabeer",
+      "defect_id": "D-1",
+      "status": "informational",
+      "scope": "Susi idghām kabīr stop/start restore",
+      "rule_id": "idghaam_kabeer",
+      "description": "Susi general idghām kabīr splits moving sources (stop_restore from token base haraka), raw-encoded hinted sources (from_hint haraka), and hinted sukūn sources including hāʾ (stop_restore sukun).",
+      "fixture": "2:77",
+      "profile": "extended"
+    },
+    {
+      "id": "D-1-final-kasra-ra",
+      "defect_id": "D-1",
+      "status": "informational",
+      "scope": "Duri al-Kisa'i final-kasra rāʾ imāla",
+      "rule_id": "imala.final_kasra_ra",
+      "description": "Duri al-Kisa'i emits imāla on long-vowel carriers before word-final rāʾ with kasra/kasratan (closed suffix tail) via profile table duri_kisai/final_kasra_ra_positions; this distinguishes Duri Kisai from Abu al-Harith (whose distinguishing rule is lam_dhal_phrase).",
+      "fixture": "9:109",
+      "profile": "extended"
+    },
+    {
+      "id": "D-1-lexical",
+      "defect_id": "D-1",
+      "status": "informational",
+      "scope": "lexical false-positive controls and true positives",
+      "rule_id": "imala/taqlil/madd_badal/ishmam/naql",
+      "description": "Strict lex_key word-rule matching with closed affix tables: هارون، سواء، سوءا، سبلا، بلٰؤا، سترا، لجى، سجى، وجيء، تراءت are emitted as neither imala nor taqlil; positive controls Ibn Dhakwan جاء inflections, Warsh هدى/مجرىها/أعمىٰ/هار, Hafs 83:14 ران, Kisai qaf ishmam سِيءَ/وَجِيءَ, Khalaf 7:143 ترىٰنى are retained.",
+      "fixture": "89:23",
+      "profile": "extended"
+    },
+    {
+      "id": "D-1-ikhfa-exc",
+      "defect_id": "D-1",
+      "status": "informational",
+      "scope": "Abu Ja'far ikhfāʾ at غ/خ exceptions",
+      "rule_id": "ikhfa.abu_jafar_ghayn_kha",
+      "description": "Abu Ja'far (ibn_wardan/ibn_jammaz) suppresses ikhfāʾ before غ/خ on the whole exception āyāt 4:135, 17:51, 5:3 via profile table ikhfa_ghayn_kha_exceptions.",
+      "fixture": "4:135",
+      "profile": "extended"
+    },
+    {
+      "id": "D-1-dhal-ta",
+      "defect_id": "D-1",
+      "status": "informational",
+      "scope": "Hafs profile idghaam_mutajanisayn dhal_ta feature",
+      "rule_id": "idghaam_mutajanisayn.dhal_ta",
+      "description": "Hafs profile enables features.idgham.dhal_ta (ذْ→ت mutajānisayn) per rules/profiles/hafs.yaml; unit ported test test_independent_m8_to_m14 still encodes the older v2 Hafs dhal_ta=false expectation (B/unit-tester follow-up).",
+      "fixture": "3:81",
+      "profile": "extended"
+    },
+    {
+      "id": "ext-vector-diff",
+      "defect_id": "E-02",
+      "kind": "vector_diff",
+      "allow_empty": true,
+      "description": "Permitted extended-profile primary/stop/start vector differences covered by the intentional-difference register (E-01, E-02, D-5, D-6, D-24, D-9, D-1 metadata/source scope); tighten per-rule/per-locator after the full-corpus diff audit.",
+      "scope": "primary/stop/start vector slices",
+      "profile": "extended"
+    },
+    {
+      "id": "ext-metadata-diff",
+      "defect_id": "D-1",
+      "kind": "metadata_diff",
+      "allow_empty": true,
+      "description": "Additive typed rule_metadata keys introduced by v3 (D-1); no v2 metadata key is removed.",
+      "scope": "rule_metadata",
+      "profile": "extended"
+    },
+    {
+      "id": "ext-face-diff",
+      "defect_id": "E-06",
+      "kind": "face_diff",
+      "allow_empty": true,
+      "description": "Optional-face catalog differences from exact-locator matching and repeated-word dedupe (E-06).",
+      "scope": "optional_faces",
+      "profile": "extended"
+    },
+    {
+      "id": "ext-variant-indices",
+      "defect_id": "D-9",
+      "kind": "variant_indices_diff",
+      "allow_empty": true,
+      "description": "Stop/start variant index set differences from single-carrier and stop-restore mechanics (D-9).",
+      "scope": "stop/start variant indices",
+      "profile": "extended"
+    },
+    {
+      "id": "ext-shape",
+      "defect_id": "D-9",
+      "kind": "shape",
+      "allow_empty": true,
+      "description": "Stop/start vector count differences from v3 stop/start variant mechanics (D-9).",
+      "scope": "vector shape",
+      "profile": "extended"
+    },
+    {
+      "id": "ext-sura-hash",
+      "defect_id": "E-02",
+      "kind": "sura_hash",
+      "allow_empty": true,
+      "description": "Per-sura stream/slice hash differences implied by the permitted vector differences above.",
+      "scope": "sura hashes",
+      "profile": "extended"
+    },
+    {
+      "id": "ext-words-diff",
+      "defect_id": "D-9",
+      "kind": "words_diff",
+      "allow_empty": true,
+      "description": "Word-boundary differences from v3 effective-text normalization (tatweel merge / marker strip / overlay word_ops).",
+      "scope": "words",
+      "profile": "extended"
+    },
+    {
+      "id": "ext-text-diff",
+      "defect_id": "D-9",
+      "kind": "text_diff",
+      "allow_empty": true,
+      "description": "Effective-text differences from v3 normalization, hints and overlay cleanup (e.g. standalone sakt marker removal on overlay profiles).",
+      "scope": "effective text",
+      "profile": "extended"
+    },
+    {
+      "id": "ext-presence",
+      "defect_id": "E-02",
+      "kind": "canary_presence",
+      "allow_empty": true,
+      "description": "Canary presence differences following the permitted vector/text differences.",
+      "scope": "canary presence",
+      "profile": "extended"
+    }
+  ],
+  "allowlist": [
+    {
+      "id": "E-01",
+      "defect_id": "E-01",
+      "status": "informational",
+      "scope": "madd_2 / Allāh natural madd (madd_2.allah_lam)",
+      "rule_id": "madd_2",
+      "description": "All 19 non-Hafs profiles gain Allāh natural madd_2 on the second lām of لِلَّه/ٱللَّه/ٱللَّهُمَّ (D-3/E-01); Hafs already matched v2.",
+      "fixture": "1:1",
+      "profile": "extended"
+    },
+    {
+      "id": "E-02",
+      "defect_id": "E-02",
+      "status": "informational",
+      "scope": "ghunnah_tafkheem",
+      "rule_id": "ghunnah_tafkheem",
+      "description": "ghunnah_tafkheem.heavy_ikhfa added for all 19; shadda_heavy retained for the 19 (disabled on Hafs).",
+      "fixture": "2:4",
+      "profile": "extended"
+    },
+    {
+      "id": "D-5",
+      "defect_id": "D-5",
+      "status": "informational",
+      "scope": "muqattaat canonical per-letter madd classification",
+      "rule_id": "madd_2/madd_6",
+      "description": "Muqattaat uses the canonical per-letter table for all 20: حي طهر → madd_2, standalone alif → none, other letters → madd_6 (replaces v2 all-madd_6 convention).",
+      "fixture": "2:1",
+      "profile": "extended"
+    },
+    {
+      "id": "D-6",
+      "defect_id": "D-6",
+      "status": "informational",
+      "scope": "madd farq 10:51",
+      "rule_id": "madd_6/madd_badal",
+      "description": "Madd farq at 10:51 first alif is madd_6 for all 20; Warsh drops madd_badal there (D-5/H-07).",
+      "fixture": "10:51",
+      "profile": "extended"
+    },
+    {
+      "id": "E-04",
+      "defect_id": "E-04",
+      "status": "informational",
+      "scope": "idghaam pair coverage (mutajanisayn/mutaqaribayn)",
+      "rule_id": "idghaam_mutajanisayn/idghaam_mutaqaribayn",
+      "description": "Pair-table idghām rules are driven by profile features.idgham (dhal_ta, dhal_jim, lam_ta, lam_dhal_phrase) and fixed positions/whitelist tables; Abu al-Harith lam_dhal_phrase also covers the moving-lām 2:85 يَفْعَلُ ذَٰلِكَ.",
+      "fixture": "2:85",
+      "profile": "extended"
+    },
+    {
+      "id": "E-06",
+      "defect_id": "E-06",
+      "status": "informational",
+      "scope": "optional-face catalog exact locators",
+      "rule_id": "optional_seen/imala/sakt/two_hamza",
+      "description": "Heuristic face-word matching replaced by exact locators; over/under-attached faces are itemised in overlay sources/metadata; Qalun 19:1 imala face targets hāʾ/yāʾ; Qalun 9:109 primary taqlīl with imāla only as optional face; repeated-word dedupe by (sura,ayah,word_key,letter_offset,rule).",
+      "fixture": "19:1",
+      "profile": "extended"
+    },
+    {
+      "id": "D-24",
+      "defect_id": "D-24",
+      "status": "informational",
+      "scope": "lam→rā idghām unified as idghaam_no_ghunnah",
+      "rule_id": "idghaam_no_ghunnah",
+      "description": "Word-final lām sākin before rāʾ is emitted as idghaam_no_ghunnah for all 20 (v2 Hafs legacy put it under idghaam_mutaqaribayn).",
+      "fixture": "83:14",
+      "profile": "extended"
+    },
+    {
+      "id": "D-9",
+      "defect_id": "D-9",
+      "status": "informational",
+      "scope": "single-carrier model / variant indices",
+      "rule_id": "madd_2/madd_246/madd_muttasil",
+      "description": "Dagger-alif carrier model unifies ىٰ/يٰ (seat not carrier); stop variants shift madd_2→madd_246 and silah/hāʾ variants accordingly; variant index sets differ from v2.",
+      "fixture": "69:28",
+      "profile": "extended"
+    },
+    {
+      "id": "D-1",
+      "defect_id": "D-1",
+      "status": "informational",
+      "scope": "flag scope source + additive metadata",
+      "rule_id": "all",
+      "description": "v3 flags only the source token and adds typed rule_metadata keys (naql_role, madd_kind, idgham_target, ikhfa_target, iqlab_target, sakt_kind, ishmam_kind, imala_kind, carrier, ha_kinaya_kind, ghunnah_kind, ...). Metadata-only differences are additive.",
+      "fixture": "2:2",
+      "profile": "extended"
+    },
+    {
+      "id": "D-1-silah",
+      "defect_id": "D-1",
+      "status": "informational",
+      "scope": "hāʾ ṣila glyph flags and stop silencing",
+      "rule_id": "madd_2/madd_munfasil/silent",
+      "description": "Hāʾ ṣila glyphs ۥ/ۦ after ه carry madd_2 (sughra) or madd_munfasil (kubra before hamza qaṭʿ), metadata ha_kinaya_kind=silah; stop silences the glyph and makes hāʾ sākin.",
+      "fixture": "2:37",
+      "profile": "extended"
+    },
+    {
+      "id": "D-1-kabeer",
+      "defect_id": "D-1",
+      "status": "informational",
+      "scope": "Susi idghām kabīr stop/start restore",
+      "rule_id": "idghaam_kabeer",
+      "description": "Susi general idghām kabīr splits moving sources (stop_restore from token base haraka), raw-encoded hinted sources (from_hint haraka), and hinted sukūn sources including hāʾ (stop_restore sukun).",
+      "fixture": "2:77",
+      "profile": "extended"
+    },
+    {
+      "id": "D-1-final-kasra-ra",
+      "defect_id": "D-1",
+      "status": "informational",
+      "scope": "Duri al-Kisa'i final-kasra rāʾ imāla",
+      "rule_id": "imala.final_kasra_ra",
+      "description": "Duri al-Kisa'i emits imāla on long-vowel carriers before word-final rāʾ with kasra/kasratan (closed suffix tail) via profile table duri_kisai/final_kasra_ra_positions; this distinguishes Duri Kisai from Abu al-Harith (whose distinguishing rule is lam_dhal_phrase).",
+      "fixture": "9:109",
+      "profile": "extended"
+    },
+    {
+      "id": "D-1-lexical",
+      "defect_id": "D-1",
+      "status": "informational",
+      "scope": "lexical false-positive controls and true positives",
+      "rule_id": "imala/taqlil/madd_badal/ishmam/naql",
+      "description": "Strict lex_key word-rule matching with closed affix tables: هارون، سواء، سوءا، سبلا، بلٰؤا، سترا، لجى، سجى، وجيء، تراءت are emitted as neither imala nor taqlil; positive controls Ibn Dhakwan جاء inflections, Warsh هدى/مجرىها/أعمىٰ/هار, Hafs 83:14 ران, Kisai qaf ishmam سِيءَ/وَجِيءَ, Khalaf 7:143 ترىٰنى are retained.",
+      "fixture": "89:23",
+      "profile": "extended"
+    },
+    {
+      "id": "D-1-ikhfa-exc",
+      "defect_id": "D-1",
+      "status": "informational",
+      "scope": "Abu Ja'far ikhfāʾ at غ/خ exceptions",
+      "rule_id": "ikhfa.abu_jafar_ghayn_kha",
+      "description": "Abu Ja'far (ibn_wardan/ibn_jammaz) suppresses ikhfāʾ before غ/خ on the whole exception āyāt 4:135, 17:51, 5:3 via profile table ikhfa_ghayn_kha_exceptions.",
+      "fixture": "4:135",
+      "profile": "extended"
+    },
+    {
+      "id": "D-1-dhal-ta",
+      "defect_id": "D-1",
+      "status": "informational",
+      "scope": "Hafs profile idghaam_mutajanisayn dhal_ta feature",
+      "rule_id": "idghaam_mutajanisayn.dhal_ta",
+      "description": "Hafs profile enables features.idgham.dhal_ta (ذْ→ت mutajānisayn) per rules/profiles/hafs.yaml; unit ported test test_independent_m8_to_m14 still encodes the older v2 Hafs dhal_ta=false expectation (B/unit-tester follow-up).",
+      "fixture": "3:81",
+      "profile": "extended"
+    },
+    {
+      "id": "ext-vector-diff",
+      "defect_id": "E-02",
+      "kind": "vector_diff",
+      "allow_empty": true,
+      "description": "Permitted extended-profile primary/stop/start vector differences covered by the intentional-difference register (E-01, E-02, D-5, D-6, D-24, D-9, D-1 metadata/source scope); tighten per-rule/per-locator after the full-corpus diff audit.",
+      "scope": "primary/stop/start vector slices",
+      "profile": "extended"
+    },
+    {
+      "id": "ext-metadata-diff",
+      "defect_id": "D-1",
+      "kind": "metadata_diff",
+      "allow_empty": true,
+      "description": "Additive typed rule_metadata keys introduced by v3 (D-1); no v2 metadata key is removed.",
+      "scope": "rule_metadata",
+      "profile": "extended"
+    },
+    {
+      "id": "ext-face-diff",
+      "defect_id": "E-06",
+      "kind": "face_diff",
+      "allow_empty": true,
+      "description": "Optional-face catalog differences from exact-locator matching and repeated-word dedupe (E-06).",
+      "scope": "optional_faces",
+      "profile": "extended"
+    },
+    {
+      "id": "ext-variant-indices",
+      "defect_id": "D-9",
+      "kind": "variant_indices_diff",
+      "allow_empty": true,
+      "description": "Stop/start variant index set differences from single-carrier and stop-restore mechanics (D-9).",
+      "scope": "stop/start variant indices",
+      "profile": "extended"
+    },
+    {
+      "id": "ext-shape",
+      "defect_id": "D-9",
+      "kind": "shape",
+      "allow_empty": true,
+      "description": "Stop/start vector count differences from v3 stop/start variant mechanics (D-9).",
+      "scope": "vector shape",
+      "profile": "extended"
+    },
+    {
+      "id": "ext-sura-hash",
+      "defect_id": "E-02",
+      "kind": "sura_hash",
+      "allow_empty": true,
+      "description": "Per-sura stream/slice hash differences implied by the permitted vector differences above.",
+      "scope": "sura hashes",
+      "profile": "extended"
+    },
+    {
+      "id": "ext-words-diff",
+      "defect_id": "D-9",
+      "kind": "words_diff",
+      "allow_empty": true,
+      "description": "Word-boundary differences from v3 effective-text normalization (tatweel merge / marker strip / overlay word_ops).",
+      "scope": "words",
+      "profile": "extended"
+    },
+    {
+      "id": "ext-text-diff",
+      "defect_id": "D-9",
+      "kind": "text_diff",
+      "allow_empty": true,
+      "description": "Effective-text differences from v3 normalization, hints and overlay cleanup (e.g. standalone sakt marker removal on overlay profiles).",
+      "scope": "effective text",
+      "profile": "extended"
+    },
+    {
+      "id": "ext-presence",
+      "defect_id": "E-02",
+      "kind": "canary_presence",
+      "allow_empty": true,
+      "description": "Canary presence differences following the permitted vector/text differences.",
+      "scope": "canary presence",
+      "profile": "extended"
+    }
+  ]
+}

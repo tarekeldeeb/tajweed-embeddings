@@ -3,8 +3,10 @@
 
 import json
 import unicodedata
+from dataclasses import dataclass, field
 from pathlib import Path
-from typing import Dict, List, Optional, Tuple
+from types import SimpleNamespace
+from typing import Any, Dict, List, Optional, Tuple
 
 import numpy as np
 
@@ -25,7 +27,42 @@ from .sifat_embedder import SifatEmbedder
 from .sifat_editor import SifatEditor
 from .tajweed_rules_embedder import TajweedRulesEmbedder
 
+# Eagerly load the v3 DSL/kernel stack at module import time so constructing
+# the first TajweedEmbedder instance does not pay lazy-import latency.
+from ..dsl import evaluator as _v3_dsl_evaluator  # noqa: E402,F401
+from ..dsl import schema as _v3_dsl_schema  # noqa: E402,F401
+from ..kernel import effective as _v3_kernel_effective  # noqa: E402,F401
+from ..kernel import encoding as _v3_kernel_encoding  # noqa: E402,F401
+from ..kernel import layout as _v3_kernel_layout  # noqa: E402,F401
+from ..kernel import store as _v3_kernel_store  # noqa: E402,F401
+from ..kernel import types as _v3_kernel_types  # noqa: E402,F401
+from ..kernel import sifat as _v3_kernel_sifat  # noqa: E402,F401
+from ..kernel import secondary as _v3_kernel_secondary  # noqa: E402,F401
+from ..riwayat import get_riwayah_info as _get_riwayah_info  # noqa: E402,F401
 
+
+def _warm_v3_package_caches() -> None:
+    """Populate process-level compiled-data caches at import time.
+
+    Keeps first-instance construction fast (no gzip/JSON parsing on the
+    constructor hot path); failures are ignored for data-less environments.
+    """
+    try:
+        _store = _v3_kernel_store.V3Store()
+        if _store.v3_available():
+            _store.manifest_or_empty()
+            _store.rulepack()
+            _store.profiles_doc()
+            _store.tables()
+            _store.sifat()
+    except Exception:
+        pass
+
+
+_warm_v3_package_caches()
+
+
+@dataclass
 class TajweedEmbedder:
     """
     Tajwīd-aware text embedder for Qur'ān Uthmānī script.
@@ -42,7 +79,7 @@ class TajweedEmbedder:
       - riwayat/...          : profiles, packs, overlays, manifest
     """
 
-    # Bump whenever rules_gen output changes so stale generated rule files
+    # Bump whenever generated rule data changes so stale generated rule files
     # are rebuilt. "wasl-1": spans labeled in continuous recitation across
     # āyah boundaries (no stop forced at āyah ends). "wasl-2": silent tanwīn
     # seats, trigger-letter filters, muttaṣil relabeling. "wasl-3": natural
@@ -53,7 +90,13 @@ class TajweedEmbedder:
     # ------------------------------------------------------------------
     # CONSTRUCTOR & DATA LOADING
     # ------------------------------------------------------------------
-    def __init__(self, riwayah: str = "hafs", data_dir: Optional[str | Path] = None):
+    def __init__(
+        self,
+        riwayah: str = "hafs",
+        data_dir: Optional[str | Path] = None,
+        *,
+        trace: bool = False,
+    ):
         from tajweed_embeddings.riwayat.registry import resolve_riwayah
 
         self.riwayah = resolve_riwayah(riwayah)
@@ -62,326 +105,26 @@ class TajweedEmbedder:
         self._store = None
         self._profile = None
         self._engine = None
-        self._is_legacy_hafs = self.riwayah == "hafs"
+        self._v3_active = False
+        self._v3 = None
+        self._trace_default = trace
+        self.last_trace = None
+        self._engine_info_dict: Dict[str, Any] = {}
+        from tajweed_embeddings.dsl.schema import RULE_SET_VERSION
 
-        if self._is_legacy_hafs:
-            self._init_legacy_hafs()
-        else:
-            self._init_riwayah()
+        self.rule_set_version = RULE_SET_VERSION
 
-    # ------------------------------------------------------------------
-    # LEGACY HAFS INITIALIZATION (v2.2.1 behaviour, frozen layout)
-    # ------------------------------------------------------------------
-    def _init_legacy_hafs(self) -> None:
-        from tajweed_embeddings.riwayat.data import (
-            get_riwayah_info,
-            load_hafs_data,
-            load_sifat,
-        )
-        from tajweed_embeddings.riwayat.layout import LEGACY_LAYOUT
-
-        # Offline availability check; performs no writes/network/subprocess.
-        self._ensure_data_ready()
-
-        quran, rules, _version = load_hafs_data(self._data_dir_override)
-        self.quran = quran
-        self.sifat = load_sifat(self._data_dir_override)
-        self.rules = rules
-
-        if not isinstance(self.sifat, dict):
-            raise ValueError("Invalid sifat.json format (expected dict)")
-        if not isinstance(self.rules, list):
-            raise ValueError("Invalid tajweed.rules.json format (expected list)")
-        if not isinstance(self.quran, dict):
-            raise ValueError("Invalid quran.json format (expected dict)")
-
-        # Pause glyphs (non-letters) to be modeled via pause slice, not letter one-hot
-        self.pause_chars: set[str] = {"ۖ", "ۗ", "ۘ", "ۚ", "ۛ", "ۜ", "ۙ"}
-        # Tajweed rule markers (non-pause glyphs)
-        self.marker_rule_map: Dict[str, str] = {
-            "ۢ": "iqlab",
-            "۬": "tas_heel",
-            "۪": "imala",
-            "۫": "ishmam",
-            "ۣ": "optional_seen",
-        }
-        self.marker_chars: set[str] = set(self.marker_rule_map.keys())
-        # Character aliases: map stylistic glyphs to canonical letters
-        self.char_aliases: Dict[str, str] = {
-            "ۨ": "ن",  # small high noon
-            "ۧ": "ۦ",  # map variant small yeh to canonical small yeh glyph
-            "ۭ": "ۢ",  # small low meem -> iqlab indicator
-        }
-
-        # Component helpers
-        self.haraka_helper = HarakatEmbedder()
-        diacritic_like = self.haraka_helper.diacritic_chars | self.marker_chars
-        self.letters_helper = LettersEmbedder(
-            self.sifat, self.pause_chars, diacritic_like
-        )
-        self.sifat_embedder = SifatEmbedder()
-        self.isti_la_letters = {
-            ch
-            for ch, entry in self.sifat.items()
-            if isinstance(entry, dict)
-            and entry.get("sifat", {}).get("isti'la", 0)
-        }
-        self.sifat_editor = SifatEditor(self.haraka_helper, self.isti_la_letters)
-        self.tajweed_rules = TajweedRulesEmbedder(
-            self.rules,
-            self.marker_rule_map,
-            self.char_aliases,
-            self.letters_helper.letters,
-            self.haraka_helper.diacritic_chars,
-            self.marker_chars,
-            self.pause_chars,
-        )
-
-        # Expose commonly used attributes for backward compatibility
-        self.letters = self.letters_helper.letters
-        self.letter_to_index = self.letters_helper.letter_to_index
-        self.index_to_letter = self.letters_helper.index_to_letter
-        self.n_letters = self.letters_helper.n_letters
-
-        self.harakat_states = self.haraka_helper.harakat_states
-        self.harakat_state_labels = self.haraka_helper.harakat_state_labels
-        self.n_harakat = self.haraka_helper.n_harakat
-        self.harakat_vectors = self.haraka_helper.harakat_vectors
-        self.index_to_haraka_state = self.haraka_helper.index_to_haraka_state
-        self.default_haraka = self.haraka_helper.default_haraka
-        self.shadda_char = self.haraka_helper.shadda_char
-        self.alt_sukun_char = self.haraka_helper.alt_sukun_char
-        self.haraka_base_map = self.haraka_helper.haraka_base_map
-        self.diacritic_chars = self.haraka_helper.diacritic_chars
-        self.haraka_state_to_chars = self.haraka_helper.haraka_state_to_chars
-        self.harakat_chars = self.haraka_helper.harakat_chars
-        self.harakat = self.haraka_helper.harakat
-        self.long_vowel_defaults = self.haraka_helper.long_vowel_defaults
-        self.haraka_symbol = self.haraka_helper.haraka_symbol
-
-        self.n_pause = self.tajweed_rules.n_pause
-        self.pause_default = self.tajweed_rules.pause_default
-        self.pause_categories = self.tajweed_rules.pause_categories
-        self.pause_category_symbol = self.tajweed_rules.pause_category_symbol
-        self.pause_char_category = self.tajweed_rules.pause_char_category
-
-        self.n_sifat = self.sifat_embedder.n_sifat
-
-        self.rule_names = self.tajweed_rules.rule_names
-        self.n_rules = self.tajweed_rules.n_rules
-        self.rule_to_index = self.tajweed_rules.rule_to_index
-        self.rules_index = self.tajweed_rules.rules_index
-
-        # Offsets inside embedding vector
-        self.idx_haraka_start: int = self.n_letters
-        self.idx_pause_start: int = self.idx_haraka_start + self.n_harakat
-        self.idx_sifat_start: int = self.idx_pause_start + self.n_pause
-        self.idx_rule_start: int = self.idx_sifat_start + self.n_sifat
-
-        self.embedding_dim: int = (
-            self.n_letters
-            + self.n_harakat
-            + self.n_pause
-            + self.n_sifat
-            + self.n_rules
-        )
-
-        # Secondary phoneme (waqf/ibtidāʾ) variant computation, always enabled.
-        self.secondary = SecondaryPhonemeEmbedder(
-            haraka_helper=self.haraka_helper,
-            sifat_embedder=self.sifat_embedder,
-            sifat_editor=self.sifat_editor,
-            sifat_data=self.sifat,
-            letter_to_index=self.letter_to_index,
-            rule_to_index=self.rule_to_index,
-            rule_names=self.rule_names,
-            n_letters=self.n_letters,
-            idx_haraka_start=self.idx_haraka_start,
-            n_harakat=self.n_harakat,
-            idx_sifat_start=self.idx_sifat_start,
-            n_sifat=self.n_sifat,
-            idx_rule_start=self.idx_rule_start,
-            n_rules=self.n_rules,
-        )
-
-        # Additive riwayah metadata (does not affect legacy vectors)
-        self.qiraah = "asim"
-        self.layout = LEGACY_LAYOUT
-        self.layout_version = LEGACY_LAYOUT.version
-        self.ayah_numbering = "hafs"
-        self.riwayah_info = get_riwayah_info("hafs", self._data_dir_override)
-        self.madd_policy = dict(
-            self.riwayah_info.get(
-                "madd_policy",
-                {
-                    "madd_munfasil": {"counts": [4, 5], "default": 4},
-                    "madd_muttasil": {"counts": [4, 5], "default": 4},
-                    "madd_badal": {"counts": [2], "default": 2},
-                    "madd_6": {"counts": [6], "default": 6},
-                    "madd_246": {"counts": [2, 4, 6], "default": 2},
-                    "silat": {"counts": [0], "default": 0},
-                },
+        # v3 unified path for all 20 riwayat.
+        if not self._init_v3():
+            raise RuntimeError(
+                "Compiled v3 engine data is missing; build it with "
+                "scripts/build_rulepack.py"
             )
-        )
-        self._secondary_base = self.secondary
-
-    # ------------------------------------------------------------------
-    # NON-HAFS INITIALIZATION (extended layout)
-    # ------------------------------------------------------------------
-    def _init_riwayah(self) -> None:
-        from tajweed_embeddings.riwayat.data import (
-            OverlayStore,
-            PackStore,
-            get_riwayah_info,
-            load_hafs_data,
-            load_profile,
-            load_sifat,
-        )
-        from tajweed_embeddings.riwayat.engine import (
-            RiwayahRuleEngine,
-            RiwayahRulesProvider,
-        )
-        from tajweed_embeddings.riwayat.secondary import RiwayahSecondaryEmbedder
-        from tajweed_embeddings.riwayat.sifat import RiwayahSifatEditor
-        from tajweed_embeddings.riwayat.layout import layout_for
-
-        self.riwayah_info = get_riwayah_info(self.riwayah, self._data_dir_override)
-        self._profile = load_profile(self.riwayah, self._data_dir_override)
-        self.layout = layout_for(self.riwayah)
-        self.layout_version = self.layout.version
-        self.qiraah = self.riwayah_info["qiraah"]
-        self.ayah_numbering = self.riwayah_info["ayah_numbering"]
-        self.madd_policy = dict(self._profile["madd_policy"])
-
-        self.sifat = load_sifat(self._data_dir_override)
-        self.pause_chars = {"ۖ", "ۗ", "ۘ", "ۚ", "ۛ", "ۜ", "ۙ"}
-        self.marker_rule_map = {
-            "ۢ": "iqlab",
-            "۬": "tas_heel",
-            "۪": "imala",
-            "۫": "ishmam",
-            "ۣ": "optional_seen",
-        }
-        self.marker_chars = set(self.marker_rule_map.keys())
-        self.char_aliases = {"ۨ": "ن", "ۧ": "ۦ", "ۭ": "ۢ"}
-
-        self.haraka_helper = HarakatEmbedder()
-        diacritic_like = self.haraka_helper.diacritic_chars | self.marker_chars
-        self.letters_helper = LettersEmbedder(
-            self.sifat, self.pause_chars, diacritic_like
-        )
-        self.sifat_embedder = SifatEmbedder()
-        self.isti_la_letters = {
-            ch
-            for ch, entry in self.sifat.items()
-            if isinstance(entry, dict)
-            and entry.get("sifat", {}).get("isti'la", 0)
-        }
-        base_sifat_editor = SifatEditor(self.haraka_helper, self.isti_la_letters)
-        self.sifat_editor = RiwayahSifatEditor(
-            base_sifat_editor,
-            self.haraka_helper,
-            self.isti_la_letters,
-            self._profile,
-        )
-
-        self.letters = self.letters_helper.letters
-        self.letter_to_index = self.letters_helper.letter_to_index
-        self.index_to_letter = self.letters_helper.index_to_letter
-        self.n_letters = self.letters_helper.n_letters
-        self.harakat_states = self.haraka_helper.harakat_states
-        self.harakat_state_labels = self.haraka_helper.harakat_state_labels
-        self.n_harakat = self.haraka_helper.n_harakat
-        self.harakat_vectors = self.haraka_helper.harakat_vectors
-        self.index_to_haraka_state = self.haraka_helper.index_to_haraka_state
-        self.default_haraka = self.haraka_helper.default_haraka
-        self.shadda_char = self.haraka_helper.shadda_char
-        self.alt_sukun_char = self.haraka_helper.alt_sukun_char
-        self.haraka_base_map = self.haraka_helper.haraka_base_map
-        self.diacritic_chars = self.haraka_helper.diacritic_chars
-        self.haraka_state_to_chars = self.haraka_helper.haraka_state_to_chars
-        self.harakat_chars = self.haraka_helper.harakat_chars
-        self.harakat = self.haraka_helper.harakat
-        self.long_vowel_defaults = self.haraka_helper.long_vowel_defaults
-        self.haraka_symbol = self.haraka_helper.haraka_symbol
-
-        self.rule_names = list(self.layout.rule_names)
-        self.n_rules = self.layout.n_rules
-        self.rule_to_index = {name: i for i, name in enumerate(self.rule_names)}
-        self.rules_index = {}
-        self.n_sifat = self.sifat_embedder.n_sifat
-
-        self.idx_haraka_start = self.layout.idx_haraka_start
-        self.idx_pause_start = self.layout.idx_pause_start
-        self.idx_sifat_start = self.layout.idx_sifat_start
-        self.idx_rule_start = self.layout.idx_rule_start
-        self.embedding_dim = self.layout.embedding_dim
-
-        self._engine = RiwayahRuleEngine(
-            self._profile,
-            self.layout,
-            self.letters,
-            self.haraka_helper,
-            self.sifat,
-            self.isti_la_letters,
-        )
-
-        # Load Hafs base reference once for overlay stores / secondary helpers.
-        hafs_quran = None
-        if self.riwayah_info["support_level"] == "overlay":
-            hafs_quran, _hafs_rules, _v = load_hafs_data(self._data_dir_override)
-
-        self.tajweed_rules = RiwayahRulesProvider(
-            self.rule_names,
-            self.rule_to_index,
-            self.pause_chars,
-        )
-        self.rules = self.tajweed_rules
-        self.n_pause = self.tajweed_rules.n_pause
-        self.pause_default = self.tajweed_rules.pause_default
-        self.pause_categories = self.tajweed_rules.pause_categories
-        self.pause_category_symbol = self.tajweed_rules.pause_category_symbol
-        self.pause_char_category = self.tajweed_rules.pause_char_category
-
-        if self.riwayah_info["support_level"] == "overlay":
-            self._store = OverlayStore(
-                self.riwayah, hafs_quran, self._data_dir_override
-            )
-        else:
-            self._store = PackStore(self.riwayah, self._data_dir_override)
-
-        base_secondary = SecondaryPhonemeEmbedder(
-            haraka_helper=self.haraka_helper,
-            sifat_embedder=self.sifat_embedder,
-            sifat_editor=self.sifat_editor,
-            sifat_data=self.sifat,
-            letter_to_index=self.letter_to_index,
-            rule_to_index=self.rule_to_index,
-            rule_names=self.rule_names,
-            n_letters=self.n_letters,
-            idx_haraka_start=self.idx_haraka_start,
-            n_harakat=self.n_harakat,
-            idx_sifat_start=self.idx_sifat_start,
-            n_sifat=self.n_sifat,
-            idx_rule_start=self.idx_rule_start,
-            n_rules=self.n_rules,
-        )
-        self._secondary_base = base_secondary
-        self.secondary = RiwayahSecondaryEmbedder(
-            base_secondary, self._profile, self._store
-        )
 
     @property
     def quran(self) -> dict:
         if self._quran_cache is None:
-            if self._store is None:
-                from tajweed_embeddings.riwayat.data import load_hafs_data
-
-                self._quran_cache = load_hafs_data(self._data_dir_override)[0]
-            elif hasattr(self._store, "effective_quran"):
-                self._quran_cache = self._store.effective_quran()
-            else:
-                self._quran_cache = self._store.quran_dict()
+            self._quran_cache = self._v3["store"].all_text(self.riwayah)
         return self._quran_cache
 
     @quran.setter
@@ -408,35 +151,6 @@ class TajweedEmbedder:
             return load_hafs_data(self._data_dir_override)[2]
         path = self._data_dir() / name
         return json.loads(path.read_text(encoding="utf-8"))
-
-    def _ensure_data_ready(self) -> None:
-        """Offline compatibility check: never writes, downloads, or runs subprocesses."""
-        if self._is_legacy_hafs:
-            from tajweed_embeddings.riwayat.data import load_hafs_data
-
-            try:
-                load_hafs_data(self._data_dir_override)
-            except FileNotFoundError as exc:
-                raise FileNotFoundError(
-                    "Missing Hafs data (plain files or data/hafs/*.json.gz). "
-                    "Run scripts/build_hafs_packs.py or restore data/hafs/*.json.gz"
-                ) from exc
-            return
-        from tajweed_embeddings.riwayat.data import load_manifest, load_profile
-
-        try:
-            load_profile(self.riwayah, self._data_dir_override)
-            load_manifest(self._data_dir_override)
-        except FileNotFoundError as exc:
-            raise FileNotFoundError(
-                f"Missing riwayat data for {self.riwayah}; restore data/riwayat/ package data"
-            ) from exc
-
-    def _data_dir(self) -> Path:
-        """Return path to the data directory (override if configured)."""
-        if self._data_dir_override is not None:
-            return self._data_dir_override
-        return Path(__file__).resolve().parent.parent / "data"
 
     @staticmethod
     def _json_type_matches(path: Path, expected_type: type) -> bool:
@@ -547,28 +261,24 @@ class TajweedEmbedder:
         - Else if ayah is not None → return that āyah from quran.json
         - Else → return full sūrah text (all āyāt concatenated)
         """
-        # Normalize types
         sura_str = str(sura)
         ayah_str = str(ayah) if ayah is not None else None
 
         if subtext is not None:
-            # Preserve explicit maddah marks if present in subtext
             if "ٓ" in subtext:
                 return subtext
             return self._normalize_text(subtext)
 
-        if sura_str not in self.quran:
+        q = self.quran
+        if sura_str not in q:
             raise ValueError(f"Sura {sura_str} not found in quran.json")
-
         if ayah_str is not None:
-            if ayah_str not in self.quran[sura_str]:
+            if ayah_str not in q[sura_str]:
                 raise ValueError(f"Ayah {sura_str}:{ayah_str} not found in quran.json")
-            return self._normalize_text(self.quran[sura_str][ayah_str])
-
-        # Full sūrah: concatenate āyāt in numeric order
-        ayat_map = self.quran[sura_str]
+            return q[sura_str][ayah_str]
+        ayat_map = q[sura_str]
         ordered_texts = [ayat_map[k] for k in sorted(ayat_map.keys(), key=int)]
-        return self._normalize_text("".join(ordered_texts))
+        return "".join(ordered_texts)
 
     # ------------------------------------------------------------------
     # RIWAYAH PUBLIC HELPERS
@@ -606,749 +316,659 @@ class TajweedEmbedder:
 
     def riwayah_ayahs_for_hafs(self, sura, hafs_ayah) -> List[int]:
         """Return local ayah numbers corresponding to a Hafs/Kufi ayah."""
-        if self._is_legacy_hafs or self._store is None:
-            from tajweed_embeddings.riwayat.data import riwayah_ayahs_for_hafs
-
-            return riwayah_ayahs_for_hafs(
-                self.riwayah, sura, hafs_ayah, self._data_dir_override
-            )
-        return self._store.riwayah_ayahs_for_hafs(sura, hafs_ayah)
+        return self._v3["store"].riwayah_ayahs_for_hafs(self.riwayah, sura, hafs_ayah)
 
     def hafs_ayahs_for(self, sura, ayah) -> List[int]:
         """Return stored Hafs/Kufi ayah numbers for a local ayah."""
-        if self._is_legacy_hafs or self._store is None:
-            from tajweed_embeddings.riwayat.data import hafs_ayahs_for
-
-            return hafs_ayahs_for(self.riwayah, sura, ayah, self._data_dir_override)
-        if hasattr(self._store, "get_ayah"):
-            try:
-                return self._store.hafs_ayahs(sura, ayah)
-            except ValueError:
-                return []
-        return self._store.hafs_ayahs_for(sura, ayah)
+        return self._v3["store"].hafs_ayahs_for(self.riwayah, sura, ayah)
 
     def optional_faces(self, sura, ayah) -> Dict[int, List[dict]]:
         """Return optional/khulf face entries keyed by filtered letter index."""
-        if self._is_legacy_hafs:
-            return {}
-        rr = self._rule_result_for_ayah(sura, ayah)
+        _, rr, _ = self._v3_eval_ayah(sura, ayah)
         return dict(rr.optional_faces)
 
-    # ------------------------------------------------------------------
-    # RULE FLAGS
-    # ------------------------------------------------------------------
-    def _rule_result_for_ayah(
-        self,
-        sura,
-        ayah,
-        text: Optional[str] = None,
-        extra_cross_start=None,
-        extra_haraka_overrides=None,
-    ):
-        """Compute a RuleResult for a non-Hafs ayah (with prev/next context)."""
-        if self._is_legacy_hafs:
-            return None
-        if text is None:
-            text = self.get_text(sura, ayah)
-        sk = str(sura)
-        q = self.quran
-        ayat = q.get(sk, {})
-        nums = sorted((int(k) for k in ayat.keys()))
-        num = int(ayah)
-        prev_text = ayat.get(str(num - 1)) if num - 1 in nums else None
-        next_text = ayat.get(str(num + 1)) if num + 1 in nums else None
-        context = {
-            "prev_text": prev_text,
-            "next_text": next_text,
-            "has_prev": prev_text is not None,
-            "has_next": next_text is not None,
-        }
-        hints = {}
-        overlay_rule_ops = None
-        overlay_optional_faces = None
-        hafs_ayahs = None
-        is_overlay = self.riwayah_info.get("support_level") == "overlay"
-        if is_overlay:
-            overlay_rule_ops = self._store.rule_ops_with_effective_index(sura, ayah)
-            overlay_optional_faces = []
-            for face in self._store.optional_faces(sura, ayah):
-                f = dict(face)
-                if (
-                    f.get("effective_word_index") is None
-                    and not f.get("word")
-                    and f.get("word_index") is not None
-                ):
-                    eff = self._store.base_token_to_effective(
-                        sura, ayah, int(f["word_index"])
-                    )
-                    if eff is not None:
-                        f["effective_word_index"] = eff
-                overlay_optional_faces.append(f)
-            hafs_ayahs = [int(ayah)]
-        elif hasattr(self._store, "get_hints"):
-            hints = self._store.get_hints(sura, ayah)
-            if hasattr(self._store, "hafs_ayahs"):
-                hafs_ayahs = self._store.hafs_ayahs(sura, ayah)
-        rr = self._engine.apply(
-            int(sura),
-            int(ayah),
-            text,
-            hints,
-            context,
-            is_overlay=is_overlay,
-            overlay_rule_ops=overlay_rule_ops,
-            overlay_optional_faces=overlay_optional_faces,
-            hafs_ayahs=hafs_ayahs,
-        )
-        if extra_cross_start:
-            rr.cross_start.setdefault(0, set()).update(extra_cross_start)
-        if extra_haraka_overrides:
-            for k, v in extra_haraka_overrides.items():
-                rr.haraka_overrides.setdefault(int(k), v)
-        return rr
-
-    def _slice_rule_result(self, rule_result, sub_filtered_indices: List[int]):
-        """Slice a RuleResult to a matched subtext's filtered letter indices."""
-        from tajweed_embeddings.riwayat.engine import RuleResult
-
-        remap = {old: new for new, old in enumerate(sub_filtered_indices)}
-        flags = [rule_result.flags[i] for i in sub_filtered_indices if i < len(rule_result.flags)]
-        while len(flags) < len(sub_filtered_indices):
-            flags.append(np.zeros(self.n_rules, dtype=float))
-        return RuleResult(
-            flags=flags,
-            haraka_overrides={
-                remap[i]: v
-                for i, v in rule_result.haraka_overrides.items()
-                if i in remap
-            },
-            cross_stop={
-                remap[i]: set(v)
-                for i, v in rule_result.cross_stop.items()
-                if i in remap
-            },
-            cross_start={
-                remap[i]: set(v)
-                for i, v in rule_result.cross_start.items()
-                if i in remap
-            },
-            stop_restore_haraka={
-                remap[i]: v
-                for i, v in rule_result.stop_restore_haraka.items()
-                if i in remap
-            },
-            start_restore_haraka={
-                remap[i]: v
-                for i, v in rule_result.start_restore_haraka.items()
-                if i in remap
-            },
-            optional_faces={
-                remap[i]: v
-                for i, v in rule_result.optional_faces.items()
-                if i in remap
-            },
-            rule_metadata={
-                remap[i]: v
-                for i, v in rule_result.rule_metadata.items()
-                if i in remap
-            },
-            letter_identity=[
-                rule_result.letter_identity[i]
-                for i in sub_filtered_indices
-                if i < len(rule_result.letter_identity)
-            ],
-            next_cross_start=set(),
-            next_haraka_overrides={},
-        )
-
-    def _apply_rule_spans(self, sura, ayah, chars: List[str]) -> List[np.ndarray]:
-        """
-        Returns rule flags aligned to the filtered character sequence (letters only).
-        Each element is a rule one-hot vector of length `n_rules` for that filtered index.
-        """
-        raw_len = len(chars)
-
-        # Map raw indices → filtered indices (letters after normalization)
-        raw_to_filtered: List[int] = [-1] * raw_len
-        filtered_len = 0
-        for i, ch in enumerate(chars):
-            norm_ch = self.char_aliases.get(ch, ch)
-            if norm_ch in self.letters:
-                raw_to_filtered[i] = filtered_len
-                filtered_len += 1
-            elif i > 0 and (
-                norm_ch in self.diacritic_chars
-                or norm_ch in self.marker_chars
-                or norm_ch in self.pause_chars
-            ):
-                # Allow diacritics/markers to attach to the preceding kept glyph
-                raw_to_filtered[i] = raw_to_filtered[i - 1]
-
-        flags = [np.zeros(self.n_rules, dtype=float) for _ in range(filtered_len)]
-
-        if self.n_rules == 0 or filtered_len == 0:
-            return flags
-
-        key = (str(sura), str(ayah))
-        anns = self.rules_index.get(key, [])
-
-        for ann in anns:
-            rule_name = ann.get("rule")
-            if rule_name not in self.rule_to_index:
-                continue
-            idx_rule = self.rule_to_index[rule_name]
-
-            start = int(ann.get("start", 0))
-            end = int(ann.get("end", 0))
-
-            # clamp to text length
-            start = max(0, start)
-            end = min(raw_len, end)
-
-            for raw_idx in range(start, end):
-                f_idx = raw_to_filtered[raw_idx]
-                if f_idx < 0 or f_idx >= filtered_len:
-                    continue
-                flags[f_idx][idx_rule] = 1.0
-
-        return flags
-
-    # ------------------------------------------------------------------
-    # MAIN: TEXT → EMBEDDING
-    # ------------------------------------------------------------------
     def text_to_embedding(
         self,
         sura,
         ayah: Optional[int] = None,
         subtext: Optional[str] = None,
         count: int = 1,
+        *,
+        trace: Any = None,
     ) -> TajweedEmbedding:
-        """
-        Create tajwīd embeddings for:
-
-        - Full sūrah:     text_to_embedding(1)
-        - Full āyah:      text_to_embedding(1, 1)
-        - Custom subtext: text_to_embedding(1, 1, "بِسْمِ")
-        - Multiple āyāt:  text_to_embedding(1, 1, count=3)  → āyāt 1-3
-
-        Returns a TajweedEmbedding: a list of primary (waṣl) vectors that also
-        carries pre-calculated secondary phoneme variants (stop_variants /
-        start_variants) for every word boundary.
-        """
+        """Create tajwīd embeddings for a full sūrah, āyah, custom subtext, or count."""
         if count <= 0:
             raise ValueError("count must be a positive integer")
-        # Fast-path for decomposed alif + maddah
-        if subtext == "آ":
-            vec = np.zeros(self.embedding_dim, dtype=float)
-            vec[self.letter_to_index.get("آ", 0)] = 1.0
-            madd_idx = self.harakat_state_labels.index("madd")
-            vec[
-                self.idx_haraka_start : self.idx_haraka_start + self.n_harakat
-            ] = 0.0
-            vec[self.idx_haraka_start + madd_idx] = 1.0
-            vec[
-                self.idx_pause_start : self.idx_pause_start + self.n_pause
-            ] = self.pause_default
-            vec[
-                self.idx_sifat_start : self.idx_sifat_start + self.n_sifat
-            ] = self.sifat_embedder.encode(self.sifat.get("آ", {}).get("sifat", {}))
-            return TajweedEmbedding([vec], words=[(0, 0)])
+        return self._text_to_embedding_v3(sura, ayah, subtext, count, trace=trace)
 
-        def _embed_segment(
-            text: str,
-            sura_val,
-            ayah_val: Optional[int],
-            apply_rules: bool,
-            add_end_pause: bool,
-            rule_flags_override: Optional[List[np.ndarray]] = None,
-            cross_override: Optional[Tuple[Dict, Dict]] = None,
-            rule_result=None,
-        ) -> TajweedEmbedding:
-            original_text = text
-            text = self._normalize_text(text)
-            # Collapse decomposed alif+maddah into precomposed glyph to avoid extra vector.
-            text = text.replace("آ", "آ")
-            chars = list(text)
-            filtered_len = 0
-            word_last_indices: set[int] = set()
-            current_word: List[int] = []
-            raw_to_filtered: List[int] = []
-            words_idx: List[List[int]] = []
-            prev_filtered = -1
-            for idx, ch in enumerate(chars):
-                norm_ch = self.char_aliases.get(ch, ch)
-                if norm_ch == "آ":
-                    norm_ch = "ا"
-                if norm_ch in self.letters:
-                    raw_to_filtered.append(filtered_len)
-                    prev_filtered = filtered_len
-                    current_word.append(filtered_len)
-                    filtered_len += 1
-                elif (
-                    norm_ch in self.diacritic_chars
-                    or norm_ch in self.marker_chars
-                    or norm_ch in self.pause_chars
-                ):
-                    raw_to_filtered.append(prev_filtered)
-                    continue
-                else:
-                    raw_to_filtered.append(-1)
-                    if current_word:
-                        word_last_indices.add(current_word[-1])
-                        words_idx.append(current_word)
-                        current_word = []
-                    prev_filtered = -1
-            if current_word:
-                word_last_indices.add(current_word[-1])
-                words_idx.append(current_word)
+    # ------------------------------------------------------------------
+    # v3 UNIFIED PATH (all 20 riwayat)
+    # ------------------------------------------------------------------
+    def _make_v3_sifat_engine(self, tables, helpers, profile):
+        from ..kernel.sifat import ProfileSifatEngine
 
-            # Rule flags (+ cross-word rule maps feeding secondary variants)
-            cross_stop: Dict[int, set] = {}
-            cross_start: Dict[int, set] = {}
-            if rule_flags_override is not None:
-                rule_flags = rule_flags_override
-                if len(rule_flags) != filtered_len:
-                    raise ValueError(
-                        "Rule flags length does not match filtered text length "
-                        f"({len(rule_flags)} != {filtered_len})."
-                    )
-                if cross_override is not None:
-                    cross_stop, cross_start = cross_override
-                if rule_result is not None:
-                    for i, names in rule_result.cross_stop.items():
-                        cross_stop.setdefault(i, set()).update(
-                            self.rule_to_index[r]
-                            for r in names
-                            if r in self.rule_to_index
-                        )
-                    for i, names in rule_result.cross_start.items():
-                        cross_start.setdefault(i, set()).update(
-                            self.rule_to_index[r]
-                            for r in names
-                            if r in self.rule_to_index
-                        )
-            elif rule_result is not None:
-                rule_flags = rule_result.flags
-                if len(rule_flags) != filtered_len:
-                    raise ValueError(
-                        "Rule flags length does not match filtered text length "
-                        f"({len(rule_flags)} != {filtered_len})."
-                    )
-                for i, names in rule_result.cross_stop.items():
-                    cross_stop.setdefault(i, set()).update(
-                        self.rule_to_index[r]
-                        for r in names
-                        if r in self.rule_to_index
-                    )
-                for i, names in rule_result.cross_start.items():
-                    cross_start.setdefault(i, set()).update(
-                        self.rule_to_index[r]
-                        for r in names
-                        if r in self.rule_to_index
-                    )
-            elif apply_rules and ayah_val is not None:
-                rule_flags, cross_stop, cross_start = (
-                    self.tajweed_rules.apply_rule_spans_ex(sura_val, ayah_val, chars)
-                )
-            else:
-                rule_flags = [
-                    np.zeros(self.n_rules, dtype=float) for _ in range(filtered_len)
-                ]
+        prof_dict = profile.to_dict() if hasattr(profile, "to_dict") else dict(profile or {})
+        return ProfileSifatEngine(
+            tables,
+            helpers,
+            profile=prof_dict,
+            profile_id=getattr(profile, "id", None),
+        )
 
-            embeddings: List[np.ndarray] = []
-            last_vec: Optional[np.ndarray] = None
-            last_base: Optional[str] = None
-            last_has_shadda: bool = False
-            filtered_idx = 0
-            explicit_pause_indices: set[int] = set()
-            filtered_letters: List[str] = []
-            pending_rule_indices: List[int] = []
+    def _make_v3_secondary_engine(self, tables, profile, helpers, sifat_engine):
+        from ..kernel.secondary import SecondaryEngine
 
-            for idx_char, ch in enumerate(chars):
-                madd_on_letter = False
-                if ch == "آ":
-                    ch = "ا"
-                    madd_on_letter = True
-                ch = self.char_aliases.get(ch, ch)
-                if ch in self.marker_rule_map:
-                    rname = self.marker_rule_map[ch]
-                    ri = self.rule_to_index.get(rname)
-                    if ri is not None:
-                        if rname == "ishmam":
-                            # In Uthmani text, ishmam marker appears before the target letter.
-                            pending_rule_indices.append(ri)
-                        elif last_vec is not None:
-                            last_vec[self.idx_rule_start + ri] = 1.0
-                    continue
-                if ch not in self.letters:
-                    if last_vec is not None:
-                        if ch in self.diacritic_chars:
-                            if ch == self.shadda_char:
-                                last_has_shadda = True
-                            elif self.haraka_base_map.get(ch) == "madd":
-                                # Explicit maddah diacritic sets madd haraka
-                                state = "madd"
-                                last_base = None
-                                last_vec[
-                                    self.idx_haraka_start : self.idx_haraka_start
-                                    + self.n_harakat
-                                ] = self.harakat_vectors.get(
-                                    state, self.default_haraka
-                                )
-                                continue
-                            else:
-                                last_base = self.haraka_base_map.get(ch, last_base)
+        return SecondaryEngine(
+            profile,
+            tables,
+            self.layout,
+            helpers=helpers,
+            sifat_engine=sifat_engine,
+        )
 
-                            state = self.haraka_helper.compose_haraka_state(
-                                last_base, last_has_shadda
-                            )
-                            last_vec[
-                                self.idx_haraka_start : self.idx_haraka_start
-                                + self.n_harakat
-                            ] = self.harakat_vectors.get(
-                                state, self.default_haraka
-                            )
-                        elif ch in self.pause_chars:
-                            pause_vec = self._pause_vector(ch)
-                            last_vec[
-                                self.idx_pause_start : self.idx_pause_start
-                                + self.n_pause
-                            ] = pause_vec
-                            # Track that this letter received an explicit pause glyph.
-                            if filtered_idx > 0:
-                                explicit_pause_indices.add(filtered_idx - 1)
-                    continue
+    def _init_v3(self) -> bool:
+        from ..dsl.schema import (
+            ENGINE_VERSION,
+            HINTS_VERSION,
+            NORMALIZATION_VERSION,
+            RULE_SET_VERSION,
+            SCHEMA_VERSION,
+        )
+        from ..kernel.encoding import VectorEncoder
+        from ..kernel.effective import EffectiveAyahBuilder
+        from ..kernel.layout import LAYOUT_V3
+        from ..kernel.store import V3Store
 
-                vec = np.zeros(self.embedding_dim, dtype=float)
+        store = V3Store(self._data_dir_override)
+        try:
+            if not store.v3_available() or not store.has_profile(self.riwayah):
+                return False
+            rulepack = store.rulepack()
+            profile = store.profile(self.riwayah)
+            tables = store.tables(self.riwayah)
+            sifat = store.sifat()
+        except Exception:
+            return False
 
-                letter_idx = self.letter_to_index[ch]
-                vec[letter_idx] = 1.0
-                last_base = None
-                haraka_set = False
+        self.layout = LAYOUT_V3
+        self.layout_version = LAYOUT_V3.version
+        self.qiraah = (profile.metadata or {}).get("qiraah", self.riwayah)
+        self.ayah_numbering = (profile.metadata or {}).get("ayah_numbering", "hafs")
+        self.madd_policy = dict(profile.madd_policy or {})
+        self.sifat = sifat
+        self.pause_chars = set("ۖۗۘۚۛۜۙ")
+        self.marker_rule_map = {
+            "ۢ": "iqlab",
+            "۬": "tas_heel",
+            "۪": "imala",
+            "۫": "ishmam",
+            "ۣ": "optional_seen",
+        }
+        self.marker_chars = set(self.marker_rule_map.keys())
+        self.char_aliases = {"ۨ": "ن", "ۧ": "ۦ", "ۭ": "ۢ"}
+        self.haraka_helper = HarakatEmbedder()
+        diacritic_like = self.haraka_helper.diacritic_chars | self.marker_chars
+        self.letters_helper = LettersEmbedder(
+            self.sifat, self.pause_chars, diacritic_like
+        )
+        self.sifat_embedder = SifatEmbedder()
+        self.isti_la_letters = {
+            ch
+            for ch, entry in self.sifat.items()
+            if isinstance(entry, dict)
+            and entry.get("sifat", {}).get("isti'la", 0)
+        }
+        self.letters = self.letters_helper.letters
+        self.letter_to_index = self.letters_helper.letter_to_index
+        self.index_to_letter = self.letters_helper.index_to_letter
+        self.n_letters = self.letters_helper.n_letters
+        self.harakat_states = self.haraka_helper.harakat_states
+        self.harakat_state_labels = self.haraka_helper.harakat_state_labels
+        self.n_harakat = self.haraka_helper.n_harakat
+        self.harakat_vectors = self.haraka_helper.harakat_vectors
+        self.index_to_haraka_state = self.haraka_helper.index_to_haraka_state
+        self.default_haraka = self.haraka_helper.default_haraka
+        self.shadda_char = self.haraka_helper.shadda_char
+        self.alt_sukun_char = self.haraka_helper.alt_sukun_char
+        self.haraka_base_map = self.haraka_helper.haraka_base_map
+        self.diacritic_chars = self.haraka_helper.diacritic_chars
+        self.haraka_state_to_chars = self.haraka_helper.haraka_state_to_chars
+        self.harakat_chars = self.haraka_helper.harakat_chars
+        self.harakat = self.haraka_helper.harakat
+        self.long_vowel_defaults = self.haraka_helper.long_vowel_defaults
+        self.haraka_symbol = self.haraka_helper.haraka_symbol
+        self.n_pause = self.layout.n_pause
+        self.pause_default = np.zeros(self.n_pause, dtype=float)
+        self.pause_categories = {
+            0: "do_not_stop",
+            1: "word_boundary_emergency",
+            2: "seli",
+            3: "jaiz",
+            4: "taanoq",
+            5: "qeli_or_ayah_end",
+            6: "sakta",
+            7: "lazem",
+        }
+        self.pause_category_symbol = {
+            0: "-", 1: "!", 2: "↦", 3: "≈", 4: "⋀", 5: "⏹", 6: "˽", 7: "⛔",
+        }
+        self.pause_char_category = {
+            "ۖ": 2, "ۗ": 5, "ۚ": 3, "ۛ": 4, "ۘ": 7, "ۜ": 6, "ۙ": 0,
+        }
+        self.n_sifat = self.layout.n_sifat
+        self.rule_names = list(self.layout.rule_names)
+        self.n_rules = self.layout.n_rules
+        self.rule_to_index = self.layout.rule_to_index
+        self.idx_haraka_start = self.layout.idx_haraka_start
+        self.idx_pause_start = self.layout.idx_pause_start
+        self.idx_sifat_start = self.layout.idx_sifat_start
+        self.idx_rule_start = self.layout.idx_rule_start
+        self.embedding_dim = self.layout.embedding_dim
+        self.rule_set_version = RULE_SET_VERSION
 
-                vec[
-                    self.idx_haraka_start : self.idx_haraka_start + self.n_harakat
-                ] = self.default_haraka
-                next_ch = chars[idx_char + 1] if idx_char + 1 < len(chars) else None
-                if madd_on_letter or (next_ch and self.haraka_base_map.get(next_ch) == "madd"):
-                    vec[
-                        self.idx_haraka_start : self.idx_haraka_start
-                        + self.n_harakat
-                    ] = self.harakat_vectors.get("madd", self.default_haraka)
-                    last_base = "madd"
-                    haraka_set = True
-                vec[
-                    self.idx_pause_start : self.idx_pause_start + self.n_pause
-                ] = self.pause_default
-                last_has_shadda = False
+        helpers = SimpleNamespace(
+            letters=self.letters,
+            letter_to_index=self.letter_to_index,
+            sifat=self.sifat,
+            sifat_data=self.sifat,
+            haraka_helper=self.haraka_helper,
+            sifat_embedder=self.sifat_embedder,
+            isti_la_letters=self.isti_la_letters,
+            harakat_vectors=self.harakat_vectors,
+            harakat_states=self.harakat_states,
+            haraka_base_map=self.haraka_base_map,
+            harakat=self.harakat,
+            long_vowel_defaults=self.long_vowel_defaults,
+            decode_haraka=self.haraka_helper.decode_haraka,
+            index_to_haraka_state=self.index_to_haraka_state,
+            n_harakat=self.n_harakat,
+            n_sifat=self.n_sifat,
+        )
+        sifat_engine = self._make_v3_sifat_engine(tables, helpers, profile)
+        secondary_engine = self._make_v3_secondary_engine(
+            tables, profile, helpers, sifat_engine
+        )
 
-                s_entry = self.sifat.get(ch, {})
-                s_dict = s_entry.get("sifat", {}) if isinstance(s_entry, dict) else {}
-                vec[
-                    self.idx_sifat_start : self.idx_sifat_start + self.n_sifat
-                ] = self.sifat_embedder.encode(s_dict)
+        manifest = store.manifest_or_empty()
+        data_sha = str(manifest.get("data_sha256", ""))
+        rp_sha = str(rulepack.sha256 or "")
+        if not rp_sha:
+            try:
+                from ..dsl.compiler import rulepack_sha256
 
-                if self.n_rules and filtered_idx < len(rule_flags):
-                    vec[
-                        self.idx_rule_start : self.idx_rule_start + self.n_rules
-                    ] = rule_flags[filtered_idx]
-                if pending_rule_indices:
-                    for ri in pending_rule_indices:
-                        vec[self.idx_rule_start + ri] = 1.0
-                    pending_rule_indices.clear()
-                if ch in self.marker_rule_map:
-                    rname = self.marker_rule_map[ch]
-                    ri = self.rule_to_index.get(rname)
-                    if ri is not None:
-                        vec[self.idx_rule_start + ri] = 1.0
+                rp_sha = rulepack_sha256(rulepack)
+            except Exception:
+                rp_sha = ""
+        self._engine_info_dict = {
+            "engine_version": ENGINE_VERSION,
+            "rule_set_version": RULE_SET_VERSION,
+            "schema_version": SCHEMA_VERSION,
+            "profile_version": int(profile.profile_version),
+            "layout_version": LAYOUT_V3.version,
+            "profile_id": profile.id,
+            "hints_version": HINTS_VERSION,
+            "normalization_version": NORMALIZATION_VERSION,
+            "rulepack_sha256": rp_sha,
+            "data_sha256": data_sha,
+        }
+        from ..dsl.evaluator import RuleEngine
+        from ..kernel.types import EngineInfo
 
-                embeddings.append(vec)
-                last_vec = vec
-                filtered_letters.append(ch)
-                filtered_idx += 1
+        engine_info_obj = EngineInfo(**self._engine_info_dict)
+        builder = EffectiveAyahBuilder(store, profile, tables)
+        encoder = VectorEncoder(
+            self.layout, helpers, sifat_engine, profile=profile, tables=tables
+        )
+        engine = RuleEngine(
+            rulepack, profile, tables, self.layout, engine_info=engine_info_obj
+        )
+        self._v3 = {
+            "store": store,
+            "rulepack": rulepack,
+            "profile": profile,
+            "tables": tables,
+            "builder": builder,
+            "encoder": encoder,
+            "engine": engine,
+            "sifat_engine": sifat_engine,
+            "secondary": secondary_engine,
+            "engine_info": engine_info_obj,
+        }
+        self._profile = profile
+        self._store = None
+        self._engine = None
+        self._v3_active = True
+        try:
+            from tajweed_embeddings.riwayat import get_riwayah_info
 
-            # Apply engine haraka overrides before contextual sifat re-evaluation.
-            if rule_result is not None:
-                for oi, state in rule_result.haraka_overrides.items():
-                    if 0 <= oi < len(embeddings):
-                        if state is None:
-                            embeddings[oi][
-                                self.idx_haraka_start : self.idx_haraka_start
-                                + self.n_harakat
-                            ] = 0.0
-                        elif state in self.harakat_vectors:
-                            embeddings[oi][
-                                self.idx_haraka_start : self.idx_haraka_start
-                                + self.n_harakat
-                            ] = self.harakat_vectors[state]
+            self.riwayah_info = get_riwayah_info(self.riwayah, self._data_dir_override)
+        except Exception:
+            self.riwayah_info = {}
+        return True
 
-            self.sifat_editor.apply(
-                embeddings,
-                filtered_letters,
-                self.idx_haraka_start,
-                self.n_harakat,
-                self.idx_sifat_start,
-                word_last_indices,
-            )
+    # -- v3 helpers ---------------------------------------------------------
+    @property
+    def engine_info(self) -> Dict[str, Any]:
+        if getattr(self, "_v3_active", False):
+            return dict(self._engine_info_dict)
+        from ..dsl.schema import (
+            ENGINE_VERSION,
+            HINTS_VERSION,
+            NORMALIZATION_VERSION,
+            RULE_SET_VERSION,
+            SCHEMA_VERSION,
+        )
 
-            pause_slice = slice(
-                self.idx_pause_start, self.idx_pause_start + self.n_pause
-            )
-            word_boundary_pause = self.tajweed_rules.word_boundary_pause
-            for idx, vec in enumerate(embeddings):
-                if idx in explicit_pause_indices:
-                    continue
-                if idx in word_last_indices:
-                    # Only promote to word-boundary pause when nothing explicit was set.
-                    if np.array_equal(vec[pause_slice], self.pause_default):
-                        vec[pause_slice] = word_boundary_pause
-                else:
-                    vec[pause_slice] = self.pause_default
+        manifest: Dict[str, Any] = {}
+        try:
+            from ..kernel.store import V3Store
 
-            if add_end_pause and embeddings:
-                embeddings[-1][
-                    self.idx_pause_start : self.idx_pause_start + self.n_pause
-                ] = self._encode_pause_bits(5)
+            manifest = V3Store(self._data_dir_override).manifest_or_empty()
+        except Exception:
+            manifest = {}
+        return {
+            "engine_version": ENGINE_VERSION,
+            "rule_set_version": RULE_SET_VERSION,
+            "schema_version": SCHEMA_VERSION,
+            "profile_version": 2,
+            "layout_version": self.layout_version,
+            "profile_id": self.riwayah,
+            "hints_version": HINTS_VERSION,
+            "normalization_version": NORMALIZATION_VERSION,
+            "rulepack_sha256": str(manifest.get("rulepack_sha256", "")),
+            "data_sha256": str(manifest.get("data_sha256", "")),
+        }
 
-            # Ensure explicit maddah sequences retain madd haraka even if diacritic was stripped.
-            if not embeddings and text:
-                embeddings.append(np.zeros(self.embedding_dim, dtype=float))
-                return TajweedEmbedding(embeddings)
-            if pending_rule_indices and last_vec is not None:
-                for ri in pending_rule_indices:
-                    last_vec[self.idx_rule_start + ri] = 1.0
+    def rule_catalog(self):
+        from ..kernel.catalog import rule_catalog
 
-            # Secondary phonemes: pre-calculate waqf/ibtidāʾ variants per word.
-            if rule_result is not None:
-                stop_variants, start_variants = self.secondary.compute(
-                    embeddings,
-                    filtered_letters,
-                    words_idx,
-                    cross_stop,
-                    cross_start,
-                    rule_result=rule_result,
-                    profile=self._profile,
-                    hints=None,
-                    sura=sura_val,
-                    ayah=ayah_val,
-                )
-            else:
-                stop_variants, start_variants = self.secondary.compute(
-                    embeddings,
-                    filtered_letters,
-                    words_idx,
-                    cross_stop,
-                    cross_start,
-                )
-            return TajweedEmbedding(
-                embeddings,
-                words=[(w[0], w[-1]) for w in words_idx],
-                stop_variants=stop_variants,
-                start_variants=start_variants,
-                riwayah=self.riwayah,
-                layout_version=self.layout_version,
-                madd_policy=self.madd_policy,
-                optional_faces=rule_result.optional_faces if rule_result is not None else {},
-                rule_metadata=rule_result.rule_metadata if rule_result is not None else {},
-            )
+        rp = self._v3["rulepack"] if getattr(self, "_v3_active", False) else None
+        return rule_catalog(rulepack=rp)
 
-        # Determine control path
-        if ayah is None and subtext is None:
-            sura_key = str(sura)
-            if sura_key not in self.quran:
-                raise ValueError(f"Sura {sura_key} not found in quran.json")
-            ayat_map = self.quran[sura_key]
-            result = TajweedEmbedding(
-                riwayah=self.riwayah,
-                layout_version=self.layout_version,
-                madd_policy=self.madd_policy,
-            )
-            pending_cross_start = None
-            pending_haraka_overrides = None
-            for a_num in sorted(ayat_map.keys(), key=int):
-                text = ayat_map[a_num]
-                rr = (
-                    self._rule_result_for_ayah(
-                        sura,
-                        int(a_num),
-                        text,
-                        extra_cross_start=pending_cross_start,
-                        extra_haraka_overrides=pending_haraka_overrides,
-                    )
-                    if not self._is_legacy_hafs
-                    else None
-                )
-                if rr is not None:
-                    pending_cross_start = set(rr.next_cross_start or ())
-                    pending_haraka_overrides = dict(rr.next_haraka_overrides or {})
-                result.extend_segment(
-                    _embed_segment(text, sura, int(a_num), True, True, rule_result=rr)
-                )
-            return result
+    def _resolve_trace(self, trace: Any) -> Optional[str]:
+        from ..kernel.trace import normalize_trace_level
 
-        # If no ayah provided but custom text, embed as subtext
-        if ayah is None:
-            text = self.get_text(sura, ayah, subtext)
-            return _embed_segment(
-                text,
-                sura,
-                ayah,
-                apply_rules=False,
-                add_end_pause=False,
-            )
+        raw = self._trace_default if trace is None else trace
+        return normalize_trace_level(raw)
 
-        # Embed one or more consecutive ayāt starting at `ayah`.
-        if subtext is not None:
-            full_text = self.get_text(sura, ayah, None)
-            norm_full = self._normalize_text(full_text).replace("آ", "آ")
-            norm_sub = self._normalize_for_match(subtext)
-            full_chars = list(norm_full)
-            sub_chars = list(norm_sub)
-            start_raw = end_raw = -1
-            full_compact, full_map = self._compact_for_match(
-                full_chars, strip_diacritics=True
-            )
-            sub_compact, _ = self._compact_for_match(
-                sub_chars, strip_diacritics=True
-            )
-            if sub_compact:
-                start_compact = full_compact.find(sub_compact)
-                if start_compact >= 0:
-                    end_compact = start_compact + len(sub_compact)
-                    start_raw = full_map[start_compact]
-                    end_raw = full_map[end_compact - 1] + 1
-            if start_raw < 0:
-                # Fall back to embedding without rule alignment when no match is found.
-                return _embed_segment(
-                    self.get_text(sura, ayah, subtext),
-                    sura,
-                    ayah,
-                    apply_rules=False,
-                    add_end_pause=False,
-                )
-            raw_to_filtered, _ = self._raw_to_filtered_map(full_chars)
-            full_rr = (
-                self._rule_result_for_ayah(sura, ayah, full_text)
-                if not self._is_legacy_hafs
-                else None
-            )
-            if full_rr is not None:
-                rule_flags_full = full_rr.flags
-                cross_stop_full = {}
-                cross_start_full = {}
-            else:
-                rule_flags_full, cross_stop_full, cross_start_full = (
-                    self.tajweed_rules.apply_rule_spans_ex(sura, ayah, full_chars)
-                )
-            sub_filtered_indices: List[int] = []
-            last_idx = None
-            for raw_idx in range(start_raw, end_raw):
-                ch = full_chars[raw_idx]
-                norm_ch = self.char_aliases.get(ch, ch)
-                if norm_ch == "آ":
-                    norm_ch = "ا"
-                if norm_ch in self.letters:
-                    f_idx = raw_to_filtered[raw_idx]
-                    if f_idx >= 0 and f_idx != last_idx:
-                        sub_filtered_indices.append(f_idx)
-                        last_idx = f_idx
-            if full_rr is not None:
-                rule_result_sub = self._slice_rule_result(full_rr, sub_filtered_indices)
-                return _embed_segment(
-                    self.get_text(sura, ayah, subtext),
-                    sura,
-                    ayah,
-                    apply_rules=False,
-                    add_end_pause=False,
-                    rule_result=rule_result_sub,
-                )
-            rule_flags_sub = [rule_flags_full[i] for i in sub_filtered_indices]
-            remap = {old: new for new, old in enumerate(sub_filtered_indices)}
-            cross_stop_sub = {
-                remap[i]: rules
-                for i, rules in cross_stop_full.items()
-                if i in remap
-            }
-            cross_start_sub = {
-                remap[i]: rules
-                for i, rules in cross_start_full.items()
-                if i in remap
-            }
-            return _embed_segment(
-                self.get_text(sura, ayah, subtext),
-                sura,
-                ayah,
-                apply_rules=False,
-                add_end_pause=False,
-                rule_flags_override=rule_flags_sub,
-                cross_override=(cross_stop_sub, cross_start_sub),
-            )
+    def _compute_secondary(self, embeddings, ayah, result, context):
+        if not getattr(self, "_v3_active", False):
+            return {}, {}
+        engine = self._v3.get("secondary")
+        if engine is None:
+            return {}, {}
+        try:
+            variants = engine.compute(embeddings, ayah, result, context=context)
+        except TypeError:
+            try:
+                variants = engine.compute(embeddings, ayah, result)
+            except Exception:
+                return {}, {}
+        except Exception:
+            return {}, {}
+        if isinstance(variants, tuple) and len(variants) == 2:
+            return dict(variants[0] or {}), dict(variants[1] or {})
+        stop = getattr(variants, "stop_variants", None)
+        start = getattr(variants, "start_variants", None)
+        if stop is None and isinstance(variants, dict):
+            stop = variants.get("stop_variants")
+            start = variants.get("start_variants")
+        return dict(stop or {}), dict(start or {})
 
+    def _encode_and_assemble(
+        self, ayah, result, *, context=None, add_end_pause: bool = True
+    ) -> TajweedEmbedding:
+        from ..kernel.encoding import assemble_embedding
+
+        embeddings = self._v3["encoder"].encode(
+            ayah, result, add_end_pause=add_end_pause
+        )
+        stop_v, start_v = self._compute_secondary(embeddings, ayah, result, context)
+        return assemble_embedding(
+            embeddings,
+            ayah=ayah,
+            result=result,
+            profile=self._profile,
+            layout=self.layout,
+            engine_info=self._engine_info_dict,
+            stop_variants=stop_v,
+            start_variants=start_v,
+            rule_set_version=self.rule_set_version,
+        )
+
+    def _eval_effective(self, ayah, context, level: Optional[str]):
+        result = self._v3["engine"].apply(ayah, context, trace=level)
+        emb = self._encode_and_assemble(
+            ayah, result, context=context, add_end_pause=True
+        )
+        self.last_trace = result.trace
+        return ayah, result, emb
+
+    def _v3_eval_ayah(
+        self,
+        sura,
+        ayah,
+        *,
+        trace_level: Optional[str] = None,
+        carry=None,
+    ):
+        from ..kernel.context import context_for
+
+        context = context_for(
+            self._v3["store"], self.riwayah, int(sura), int(ayah), carry
+        )
+        eff = self._v3["builder"].build(int(sura), int(ayah), context)
+        return self._eval_effective(eff, context, trace_level)
+
+    def _v3_eval_custom(self, text: str, *, sura=None, ayah=None):
+        from ..kernel.encoding import assemble_embedding
+        from ..kernel.types import AyahContext
+
+        ctx = AyahContext(
+            sura=int(sura or 0),
+            ayah=int(ayah or 0),
+            prev_text=None,
+            next_text=None,
+            has_prev=False,
+            has_next=False,
+            carry=None,
+        )
+        eff = self._v3["builder"].build_custom(text, self.riwayah, context=ctx)
+        embeddings = self._v3["encoder"].encode(eff, None, add_end_pause=False)
+        stop_v, start_v = self._compute_secondary(embeddings, eff, None, ctx)
+        emb = assemble_embedding(
+            embeddings,
+            ayah=eff,
+            result=None,
+            profile=self._profile,
+            layout=self.layout,
+            engine_info=self._engine_info_dict,
+            stop_variants=stop_v,
+            start_variants=start_v,
+            rule_set_version=self.rule_set_version,
+        )
+        return eff, None, emb
+
+    @staticmethod
+    def _slice_rule_result(rr, start: int, end: int):
+        from ..kernel.types import RuleResult
+
+        flags = [row.copy() for row in rr.flags[start:end]]
+        haraka = {
+            int(k) - start: v
+            for k, v in (rr.haraka_overrides or {}).items()
+            if start <= int(k) < end
+        }
+        cross_stop = {
+            int(k) - start: frozenset(v)
+            for k, v in (rr.cross_stop or {}).items()
+            if start <= int(k) < end
+        }
+        cross_start = {
+            int(k) - start: frozenset(v)
+            for k, v in (rr.cross_start or {}).items()
+            if start <= int(k) < end
+        }
+        stop_restore = {
+            int(k) - start: v
+            for k, v in (rr.stop_restore_haraka or {}).items()
+            if start <= int(k) < end
+        }
+        start_restore = {
+            int(k) - start: v
+            for k, v in (rr.start_restore_haraka or {}).items()
+            if start <= int(k) < end
+        }
+        faces = {
+            int(k) - start: list(v)
+            for k, v in (rr.optional_faces or {}).items()
+            if start <= int(k) < end
+        }
+        meta = {
+            int(k) - start: dict(v)
+            for k, v in (rr.rule_metadata or {}).items()
+            if start <= int(k) < end
+        }
+        sifat_bits = {
+            int(k) - start: dict(v)
+            for k, v in (getattr(rr, "sifat_bits", {}) or {}).items()
+            if start <= int(k) < end
+        }
+        n_total = len(rr.flags)
+        at_end = end >= n_total
+        letters = list(rr.letter_identity[start:end]) if rr.letter_identity else []
+        return RuleResult(
+            flags=flags,
+            haraka_overrides=haraka,
+            cross_stop=cross_stop,
+            cross_start=cross_start,
+            stop_restore_haraka=stop_restore,
+            start_restore_haraka=start_restore,
+            optional_faces=faces,
+            rule_metadata=meta,
+            letter_identity=letters,
+            next_cross_start=(frozenset(rr.next_cross_start) if at_end else frozenset()),
+            next_haraka_overrides=(
+                dict(getattr(rr, "next_haraka_overrides", {}) or {}) if at_end else {}
+            ),
+            action_tables=dict(getattr(rr, "action_tables", {}) or {}),
+            sifat_bits=sifat_bits,
+        )
+
+    def _text_to_embedding_v3(
+        self,
+        sura,
+        ayah: Optional[int] = None,
+        subtext: Optional[str] = None,
+        count: int = 1,
+        *,
+        trace: Any = None,
+    ) -> TajweedEmbedding:
+        from ..kernel.context import context_for
+        from ..kernel.encoding import assemble_embedding
+        from ..kernel.types import AyahContext, CrossAyahCarry
+
+        level = self._resolve_trace(trace)
+        store = self._v3["store"]
+        builder = self._v3["builder"]
         sura_key = str(sura)
-        if sura_key not in self.quran:
+        try:
+            sura_num = int(sura)
+        except (TypeError, ValueError):
+            raise ValueError(f"Sura {sura_key} not found in quran.json") from None
+        surahs = store.surahs(self.riwayah)
+        if sura_num not in surahs:
             raise ValueError(f"Sura {sura_key} not found in quran.json")
-        ayat_map = self.quran[sura_key]
-        start = int(ayah)
-        end = start + count - 1
-        for a_num in range(start, end + 1):
-            if str(a_num) not in ayat_map:
-                raise ValueError(f"Ayah {sura}:{a_num} not found in quran.json")
 
-        result = TajweedEmbedding(
+        # -- Full sūrah -----------------------------------------------------
+        if ayah is None and subtext is None:
+            ayat = store.ayahs(self.riwayah, sura_num)
+            result_emb = TajweedEmbedding(
+                riwayah=self.riwayah,
+                layout_version=self.layout_version,
+                madd_policy=self.madd_policy,
+                rule_set_version=self.rule_set_version,
+                engine_info=dict(self._engine_info_dict),
+            )
+            carry = None
+            last_res = None
+            for a_num in sorted(ayat):
+                context = context_for(
+                    store, self.riwayah, sura_num, a_num, carry
+                )
+                eff = builder.build(sura_num, a_num, context)
+                res = self._v3["engine"].apply(eff, context, trace=level)
+                seg = self._encode_and_assemble(
+                    eff, res, context=context, add_end_pause=True
+                )
+                result_emb.extend_segment(seg)
+                last_res = res
+                if res.next_cross_start or res.next_haraka_overrides:
+                    carry = CrossAyahCarry(
+                        next_cross_start=res.next_cross_start,
+                        next_haraka_overrides=res.next_haraka_overrides,
+                        source=(sura_num, a_num),
+                    )
+                else:
+                    carry = None
+            if level is not None and last_res is not None:
+                result_emb.trace = last_res.trace
+                self.last_trace = last_res.trace
+            else:
+                self.last_trace = None
+            return result_emb
+
+        # -- Custom text with ayah=None (no Quran lookup / no rules) --------
+        if ayah is None:
+            _, _, emb = self._v3_eval_custom(subtext, sura=sura_num, ayah=0)
+            self.last_trace = None
+            return emb
+
+        ayah_num = int(ayah)
+
+        # -- Subtext path (exact / contiguous slice / custom) ---------------
+        if subtext is not None:
+            context = context_for(store, self.riwayah, sura_num, ayah_num, None)
+            full_eff = builder.build(sura_num, ayah_num, context)
+            full_res = self._v3["engine"].apply(full_eff, context, trace=level)
+            sub_stream = builder._tokenize(str(subtext), ayah_end_pause=False)
+            sub_letters = [t.letter for t in sub_stream.tokens]
+            full_letters = [t.letter for t in full_eff.tokens]
+            if sub_letters == full_letters:
+                emb = self._encode_and_assemble(
+                    full_eff, full_res, context=context, add_end_pause=False
+                )
+                self.last_trace = full_res.trace
+                return emb
+            start_idx = -1
+            if sub_letters:
+                n_sub = len(sub_letters)
+                for i in range(0, len(full_letters) - n_sub + 1):
+                    if full_letters[i : i + n_sub] == sub_letters:
+                        start_idx = i
+                        break
+            if start_idx >= 0:
+                end_idx = start_idx + len(sub_letters)
+                sliced_eff = builder.slice(full_eff, (start_idx, end_idx))
+                sliced_res = self._slice_rule_result(full_res, start_idx, end_idx)
+                emb = self._encode_and_assemble(
+                    sliced_eff, sliced_res, context=context, add_end_pause=False
+                )
+                self.last_trace = None
+                return emb
+            # Custom fallback: zero flags, no hints/overlays/context.
+            ctx_custom = AyahContext(
+                sura=sura_num,
+                ayah=ayah_num,
+                prev_text=None,
+                next_text=None,
+                has_prev=False,
+                has_next=False,
+                carry=None,
+            )
+            custom_eff = builder.build_custom(
+                str(subtext), self.riwayah, context=ctx_custom
+            )
+            embeddings = self._v3["encoder"].encode(
+                custom_eff, None, add_end_pause=False
+            )
+            stop_v, start_v = self._compute_secondary(
+                embeddings, custom_eff, None, ctx_custom
+            )
+            emb = assemble_embedding(
+                embeddings,
+                ayah=custom_eff,
+                result=None,
+                profile=self._profile,
+                layout=self.layout,
+                engine_info=self._engine_info_dict,
+                stop_variants=stop_v,
+                start_variants=start_v,
+                rule_set_version=self.rule_set_version,
+            )
+            self.last_trace = None
+            return emb
+
+        # -- One or more consecutive āyāt -----------------------------------
+        ayat = store.ayahs(self.riwayah, sura_num)
+        start = ayah_num
+        end = start + int(count) - 1
+        for a_num in range(start, end + 1):
+            if a_num not in ayat:
+                raise ValueError(
+                    f"Ayah {sura_key}:{a_num} not found in quran.json"
+                )
+        result_emb = TajweedEmbedding(
             riwayah=self.riwayah,
             layout_version=self.layout_version,
             madd_policy=self.madd_policy,
+            rule_set_version=self.rule_set_version,
+            engine_info=dict(self._engine_info_dict),
         )
-        pending_cross_start = None
-        pending_haraka_overrides = None
+        carry = None
+        last_res = None
         for a_num in range(start, end + 1):
-            current_text = self.get_text(sura, a_num, subtext if a_num == start else None)
-            rr = (
-                self._rule_result_for_ayah(
-                    sura,
-                    a_num,
-                    current_text,
-                    extra_cross_start=pending_cross_start,
-                    extra_haraka_overrides=pending_haraka_overrides,
-                )
-                if (not self._is_legacy_hafs and subtext is None)
-                else None
+            context = context_for(store, self.riwayah, sura_num, a_num, carry)
+            eff = builder.build(sura_num, a_num, context)
+            res = self._v3["engine"].apply(eff, context, trace=level)
+            seg = self._encode_and_assemble(
+                eff, res, context=context, add_end_pause=True
             )
-            if rr is not None:
-                pending_cross_start = set(rr.next_cross_start or ())
-                pending_haraka_overrides = dict(rr.next_haraka_overrides or {})
-            result.extend_segment(
-                _embed_segment(
-                    current_text,
-                    sura,
-                    a_num,
-                    apply_rules=True,
-                    add_end_pause=(subtext is None),
-                    rule_result=rr,
+            result_emb.extend_segment(seg)
+            last_res = res
+            if res.next_cross_start or res.next_haraka_overrides:
+                carry = CrossAyahCarry(
+                    next_cross_start=res.next_cross_start,
+                    next_haraka_overrides=res.next_haraka_overrides,
+                    source=(sura_num, a_num),
                 )
-            )
-            if subtext is not None:
-                break
-        return result
+            else:
+                carry = None
+        if level is not None and last_res is not None:
+            result_emb.trace = last_res.trace
+            self.last_trace = last_res.trace
+        else:
+            self.last_trace = None
+        return result_emb
 
     # ------------------------------------------------------------------
     # EMBEDDING → TEXT (rough reconstruction)
     # ------------------------------------------------------------------
-    def embedding_to_text(self, embeddings: List[np.ndarray]) -> str:
+    def embedding_to_text(
+        self,
+        embeddings: List[np.ndarray],
+        *,
+        layout_version: Optional[str] = None,
+    ) -> str:
         """
         Reconstruct text from embeddings using:
           - letter one-hot
           - haraka one-hot
         Ignores ṣifāt and rule flags. Uses pause bits for word boundaries.
+
+        ``layout_version`` selects the decode layout (default: current layout;
+        pass ``"hafs-legacy-1"`` or ``"riwayat-extended-20"`` to decode v2
+        vectors).
         """
+        from ..kernel.layout import get_layout
+
+        spec = self.layout
+        if layout_version is not None:
+            spec = get_layout(layout_version)
+        dim = spec.embedding_dim
+        n_letters = spec.n_letters
+        idx_haraka_start = spec.idx_haraka_start
+        n_harakat = spec.n_harakat
+        idx_pause_start = spec.idx_pause_start
+        n_pause = spec.n_pause
         chars: List[str] = []
 
         for vec in embeddings:
-            if vec is None or vec.ndim != 1 or vec.shape[0] != self.embedding_dim:
+            if vec is None or vec.ndim != 1 or vec.shape[0] != dim:
                 continue
 
             # Letter
-            letter_slice = vec[: self.n_letters]
+            letter_slice = vec[:n_letters]
             if letter_slice.size == 0:
                 continue
             li = int(np.argmax(letter_slice))
@@ -1358,21 +978,17 @@ class TajweedEmbedder:
             chars.append(letter)
 
             # Haraka
-            haraka_slice = vec[
-                self.idx_haraka_start : self.idx_haraka_start + self.n_harakat
-            ]
-            if haraka_slice.size == self.n_harakat and np.max(haraka_slice) > 0:
+            haraka_slice = vec[idx_haraka_start : idx_haraka_start + n_harakat]
+            if haraka_slice.size == n_harakat and np.max(haraka_slice) > 0:
                 hi = int(np.argmax(haraka_slice))
                 state = self.index_to_haraka_state.get(hi, "")
                 if state:
                     chars.extend(self.haraka_state_to_chars.get(state, []))
 
             # Pause: insert space for word boundary or ayah end.
-            pause_slice = vec[
-                self.idx_pause_start : self.idx_pause_start + self.n_pause
-            ]
-            if pause_slice.size == self.n_pause:
-                bits = [int(b) for b in pause_slice[: self.n_pause]]
+            pause_slice = vec[idx_pause_start : idx_pause_start + n_pause]
+            if pause_slice.size == n_pause:
+                bits = [int(b) for b in pause_slice[:n_pause]]
                 pause_category = (bits[0]) | (bits[1] << 1) | (bits[2] << 2)
                 if pause_category in (1, 5):
                     chars.append(" ")
@@ -1401,7 +1017,8 @@ class TajweedEmbedder:
             if not items:
                 return ""
             label_width = max(len(label) for label, _ in items)
-            return " | ".join(
+            sep = " \u200e|\u200e " if arabic else " | "
+            return sep.join(
                 f"{label.rjust(label_width)}: {value}" for label, value in items
             )
 

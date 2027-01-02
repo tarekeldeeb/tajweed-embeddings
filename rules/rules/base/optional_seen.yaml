@@ -1,0 +1,33 @@
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: core_consonants
+id: optional_seen.small_seen
+rule: optional_seen
+priority: 100
+flag_scope: source
+when:
+  any:
+  - hint: {kind: small_seen}
+  - locator_in_table: {table: qunbul/small_seen_positions}
+  - locator_in_table: {table: duri_abu_amr/small_seen_positions}
+  - locator_in_table: {table: susi/small_seen_positions}
+  - locator_in_table: {table: hafs/small_seen}
+effects:
+- {set_flag: optional_seen}
+- metadata: {small_seen: true}
+provenance:
+  citations: ['H-09/H-14/H-16 (D-7): small-seen words carry optional_seen + metadata small_seen (Hafs 2:245/7:69/52:37; Qunbul/Susi/Duri hints)']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 52, ayah: 37, word_key: المصيطرون, letter_offset: 3, letter: ص}
+    riwayat: hafs
+    expect:
+      flags: [optional_seen]
+      metadata: {small_seen: true}
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: all
+    expect:
+      no_flags: [optional_seen]

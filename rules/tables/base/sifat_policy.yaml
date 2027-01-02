@@ -1,0 +1,16 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: base/sifat_policy.base
+kind: sifat_policy
+isti_la_letters: [خ, ص, ض, غ, ط, ق, ظ]
+waqf_tarqeeq_raa_words: [يسر]
+ra_tarqiq: {enabled: false}
+lam_taghliz: {enabled: false}
+metadata:
+  isti_la_letters: [خ, ص, ض, غ, ط, ق, ظ]
+  waqf_tarqeeq_raa_words: [يسر]
+  ra_tarqiq: {enabled: false}
+  lam_taghliz: {enabled: false}
+notes: Base contextual sifat policy (ra/lām chain + waqf tarqīq يسر); per-riwayah tables override ra_tarqiq/lam_taghliz.
+source: embedder/sifat_editor.py; secondary_embedder.py
+confidence: high

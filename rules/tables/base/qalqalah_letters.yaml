@@ -1,0 +1,8 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: base/qalqalah_letters
+kind: letter_set
+values: [ق, ط, ب, ج, د]
+notes: Qalqalah letters (qaf, ta, ba, jim, dal) — architecture §3.9.
+source: docs/architecture.md §3.9; classical tajweed
+confidence: high

@@ -1,0 +1,15 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: base/idgham_pairs
+kind: idgham_pairs
+pairs:
+- {source: ذ, target: ت, rule: idghaam_mutajanisayn, feature: dhal_ta, kind: mutajanisayn}
+- {source: ل, target: ت, rule: idghaam_mutaqaribayn, feature: lam_ta, kind: mutaqaribayn}
+- {source: ذ, target: ج, rule: idghaam_mutaqaribayn, feature: dhal_jim, kind: mutaqaribayn}
+- {source: ل, target: ذ, rule: idghaam_mutaqaribayn, feature: lam_dhal_phrase, kind: mutaqaribayn}
+- {source: ل, target: ر, rule: idghaam_no_ghunnah, feature: lam_ra, kind: mutaqaribayn, note: lam→rā unified to idghaam_no_ghunnah for all 20 (D24).}
+- {source: س, target: و, rule: idghaam_mutaqaribayn, feature: fixed_positions, kind: fixed_36_sin_waw}
+- {source: ن, target: و, rule: idghaam_ghunnah, feature: fixed_positions, kind: fixed_68_nun_waw}
+notes: Explicit idgham pair table (pair coverage aligned to v2.3.1 extended detectors; E-04).
+source: riwayat/engine.py extended idgham detectors
+confidence: high

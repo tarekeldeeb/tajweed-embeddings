@@ -1,0 +1,49 @@
+# Hafs small-seen fixtures (H-09, H-14, H-16; D-7).
+---
+schema: tajweed-fixture/1
+id: hafs.small_seen.2_245
+rule_id: optional_seen.small_seen
+riwayat: [hafs]
+locator: {sura: 2, ayah: 245, word_key: "ويبصط", word_occurrence: 0, letter_offset: 3, letter: "ص"}
+expect:
+  flags: [optional_seen]
+  no_flags: [silent]
+  metadata: {small_seen: true}
+  faces: [sin, sad]
+description: "2:245 وَيَبْصُطُ: ص + optional_seen + default sīn face; no silent, no pause 6."
+source: "rules/tables/hafs/small_seen.yaml"
+---
+schema: tajweed-fixture/1
+id: hafs.small_seen.7_69
+rule_id: optional_seen.small_seen
+riwayat: [hafs]
+locator: {sura: 7, ayah: 69, word_key: "بصطة", word_occurrence: 0, letter_offset: 1, letter: "ص"}
+expect:
+  flags: [optional_seen]
+  no_flags: [silent]
+  metadata: {small_seen: true}
+  faces: [sin, sad]
+description: "7:69 بَصْطَةً: ص + optional_seen + default sīn face; no silent, no pause 6."
+source: "rules/tables/hafs/small_seen.yaml"
+---
+schema: tajweed-fixture/1
+id: hafs.small_seen.52_37
+rule_id: optional_seen.small_seen
+riwayat: [hafs]
+locator: {sura: 52, ayah: 37, word_key: "المصيطرون", word_occurrence: 0, letter_offset: 3, letter: "ص"}
+expect:
+  flags: [optional_seen]
+  no_flags: [silent]
+  metadata: {small_seen: true}
+  faces: [sad, sin]
+description: "52:37 ٱلْمُصَيْطِرُونَ: ص + optional_seen + default ṣād face."
+source: "rules/tables/hafs/small_seen.yaml"
+---
+schema: tajweed-fixture/1
+id: hafs.small_seen.negative
+rule_id: optional_seen.small_seen
+riwayat: [hafs]
+locator: {sura: 2, ayah: 2, word_key: "هدا", word_occurrence: 0, letter_offset: 1, letter: "د"}
+expect: {no_flags: [optional_seen]}
+description: "Negative: ordinary consonant outside the three small-seen words."
+source: "rules/tables/hafs/small_seen.yaml"

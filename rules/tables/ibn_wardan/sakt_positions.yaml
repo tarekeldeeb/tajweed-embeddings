@@ -1,0 +1,867 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: ibn_wardan/sakt_positions
+kind: sakt_positions
+profiles: [ibn_wardan]
+notes: ibn_wardan sakt locators resolved on the profile effective text (v3-norm-1).
+source: data/riwayat/profiles.json ibn_wardan features + effective text scan
+confidence: high
+entries:
+- sura: 2
+  ayah: 1
+  word_key: الم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ا
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 2
+  ayah: 1
+  word_key: الم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ل
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 2
+  ayah: 1
+  word_key: الم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 2
+  letter: م
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 3
+  ayah: 1
+  word_key: الم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ا
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 3
+  ayah: 1
+  word_key: الم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ل
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 3
+  ayah: 1
+  word_key: الم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 2
+  letter: م
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 7
+  ayah: 1
+  word_key: المص
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ا
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 7
+  ayah: 1
+  word_key: المص
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ل
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 7
+  ayah: 1
+  word_key: المص
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 2
+  letter: م
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 7
+  ayah: 1
+  word_key: المص
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ص
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 10
+  ayah: 1
+  word_key: الر
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ا
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 10
+  ayah: 1
+  word_key: الر
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ل
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 10
+  ayah: 1
+  word_key: الر
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 2
+  letter: ر
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 11
+  ayah: 1
+  word_key: الر
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ا
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 11
+  ayah: 1
+  word_key: الر
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ل
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 11
+  ayah: 1
+  word_key: الر
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 2
+  letter: ر
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 12
+  ayah: 1
+  word_key: الر
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ا
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 12
+  ayah: 1
+  word_key: الر
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ل
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 12
+  ayah: 1
+  word_key: الر
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 2
+  letter: ر
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 13
+  ayah: 1
+  word_key: المر
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ا
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 13
+  ayah: 1
+  word_key: المر
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ل
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 13
+  ayah: 1
+  word_key: المر
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 2
+  letter: م
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 13
+  ayah: 1
+  word_key: المر
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ر
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 14
+  ayah: 1
+  word_key: الر
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ا
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 14
+  ayah: 1
+  word_key: الر
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ل
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 14
+  ayah: 1
+  word_key: الر
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 2
+  letter: ر
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 15
+  ayah: 1
+  word_key: الر
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ا
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 15
+  ayah: 1
+  word_key: الر
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ل
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 15
+  ayah: 1
+  word_key: الر
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 2
+  letter: ر
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 19
+  ayah: 1
+  word_key: كهيعص
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ك
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 19
+  ayah: 1
+  word_key: كهيعص
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ه
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 19
+  ayah: 1
+  word_key: كهيعص
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 2
+  letter: ي
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 19
+  ayah: 1
+  word_key: كهيعص
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 3
+  letter: ع
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 19
+  ayah: 1
+  word_key: كهيعص
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 4
+  letter: ص
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 20
+  ayah: 1
+  word_key: طه
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ط
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 20
+  ayah: 1
+  word_key: طه
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ه
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 26
+  ayah: 1
+  word_key: طسم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ط
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 26
+  ayah: 1
+  word_key: طسم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: س
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 26
+  ayah: 1
+  word_key: طسم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 2
+  letter: م
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 27
+  ayah: 1
+  word_key: طس
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ط
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 27
+  ayah: 1
+  word_key: طس
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: س
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 28
+  ayah: 1
+  word_key: طسم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ط
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 28
+  ayah: 1
+  word_key: طسم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: س
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 28
+  ayah: 1
+  word_key: طسم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 2
+  letter: م
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 29
+  ayah: 1
+  word_key: الم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ا
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 29
+  ayah: 1
+  word_key: الم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ل
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 29
+  ayah: 1
+  word_key: الم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 2
+  letter: م
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 30
+  ayah: 1
+  word_key: الم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ا
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 30
+  ayah: 1
+  word_key: الم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ل
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 30
+  ayah: 1
+  word_key: الم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 2
+  letter: م
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 31
+  ayah: 1
+  word_key: الم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ا
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 31
+  ayah: 1
+  word_key: الم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ل
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 31
+  ayah: 1
+  word_key: الم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 2
+  letter: م
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 32
+  ayah: 1
+  word_key: الم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ا
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 32
+  ayah: 1
+  word_key: الم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: ل
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 32
+  ayah: 1
+  word_key: الم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 2
+  letter: م
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 36
+  ayah: 1
+  word_key: يس
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ي
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 36
+  ayah: 1
+  word_key: يس
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: س
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 38
+  ayah: 1
+  word_key: ص
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ص
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 40
+  ayah: 1
+  word_key: حم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ح
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 40
+  ayah: 1
+  word_key: حم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: م
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 41
+  ayah: 1
+  word_key: حم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ح
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 41
+  ayah: 1
+  word_key: حم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: م
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 42
+  ayah: 1
+  word_key: حم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ح
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 42
+  ayah: 1
+  word_key: حم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: م
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 42
+  ayah: 2
+  word_key: عسق
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 0
+  letter: ع
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 42
+  ayah: 2
+  word_key: عسق
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 1
+  letter: س
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 42
+  ayah: 2
+  word_key: عسق
+  word_occurrence: 0
+  word_index: 0
+  letter_offset: 2
+  letter: ق
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 43
+  ayah: 1
+  word_key: حم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ح
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 43
+  ayah: 1
+  word_key: حم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: م
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 44
+  ayah: 1
+  word_key: حم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ح
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 44
+  ayah: 1
+  word_key: حم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: م
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 45
+  ayah: 1
+  word_key: حم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ح
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 45
+  ayah: 1
+  word_key: حم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: م
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 46
+  ayah: 1
+  word_key: حم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ح
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 46
+  ayah: 1
+  word_key: حم
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 1
+  letter: م
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 50
+  ayah: 1
+  word_key: ق
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ق
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high
+- sura: 68
+  ayah: 1
+  word_key: ن
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 0
+  letter: ن
+  kind: muqattaat
+  metadata: {sakt_kind: muqattaat}
+  source: v2.3.1 ibn_wardan profile table (sakt)
+  confidence: high

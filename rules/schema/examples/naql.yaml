@@ -1,0 +1,26 @@
+schema: tajweed-rule/1
+rule_set_version: "3.0.0"
+stage: hamza_transforms
+id: naql.acceptor
+rule: naql
+priority: 90
+flag_scope: source
+when:
+  all:
+    - hint: {kind: naql, field: role, eq: acceptor}
+effects:
+  - set_flag: naql
+  - haraka_override: {value: {from_hint: haraka}, target: source}
+  - cross_stop: naql
+  - stop_restore_haraka: sukun
+  - metadata: {naql_role: acceptor}
+  - on_stop: {clear_flag: [naql], clear_metadata: [naql_role]}
+provenance:
+  citations: ["Warsh ʿan Nāfiʿ (Azraq/Shatibiyyah): naql of hamza vowel to preceding sākin"]
+  confidence: medium
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+    - {sura: 23, ayah: 1, riwayat: [warsh], word_key: "قد", letter: "د", expect_flags: [naql], expect_haraka: "fatha"}
+  negative:
+    - {sura: 23, ayah: 1, riwayat: [hafs], word_key: "قد", letter: "د", expect_no_flags: [naql]}

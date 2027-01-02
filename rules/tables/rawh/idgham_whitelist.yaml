@@ -1,0 +1,31 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: rawh/idgham_whitelist
+kind: locator_set
+profiles: [rawh]
+notes: rawh idgham_whitelist locators resolved on the profile effective text (v3-norm-1).
+source: data/riwayat/profiles.json rawh features + effective text scan
+confidence: high
+entries:
+- sura: 4
+  ayah: 36
+  word_key: والصاحب
+  word_occurrence: 0
+  word_index: 17
+  letter_offset: 6
+  letter: ب
+  kind: whitelist_cross
+  metadata: {event: ba_ba}
+  source: v2.3.1 rawh profile table (idgham_whitelist)
+  confidence: high
+- sura: 27
+  ayah: 36
+  word_key: اتمدونن
+  word_occurrence: 0
+  word_index: 4
+  letter_offset: 5
+  letter: ن
+  kind: whitelist_within
+  metadata: {event: nun_nun}
+  source: v2.3.1 rawh profile table (idgham_whitelist)
+  confidence: high

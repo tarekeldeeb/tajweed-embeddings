@@ -1,0 +1,68 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "tajweed-v3-manifest-1",
+  "title": "Compiled v3 data manifest (tajweed-v3-manifest-1)",
+  "type": "object",
+  "required": [
+    "schema",
+    "package_version",
+    "engine_version",
+    "rule_set_version",
+    "layout_version",
+    "hints_version",
+    "normalization_version",
+    "files",
+    "counts"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "tajweed-v3-manifest-1"
+    },
+    "package_version": {
+      "type": "string"
+    },
+    "engine_version": {
+      "type": "string"
+    },
+    "rule_set_version": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "layout_version": {
+      "type": "string"
+    },
+    "hints_version": {
+      "type": "string"
+    },
+    "normalization_version": {
+      "type": "string"
+    },
+    "profile_version": {
+      "type": "integer"
+    },
+    "files": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object"
+      }
+    },
+    "counts": {
+      "type": "object"
+    },
+    "rulepack_sha256": {
+      "type": "string"
+    },
+    "provenance_digest": {
+      "type": "string"
+    },
+    "data_sha256": {
+      "type": "string"
+    },
+    "built_by": {
+      "type": "string"
+    }
+  }
+}

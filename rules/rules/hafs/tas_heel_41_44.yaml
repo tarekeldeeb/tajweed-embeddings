@@ -1,0 +1,28 @@
+schema: tajweed-rule/1
+rule_set_version: "3.0.0"
+stage: hamza_transforms
+id: tas_heel.hafs_41_44
+rule: tas_heel
+priority: 100
+flag_scope: source
+when:
+  all:
+    - profile_flag: {path: features.two_hamza.hafs_41_44, eq: true}
+    - locator_in_table: {table: hafs/tas_heel_41_44, kind: tas_heel}
+effects:
+  - set_flag: tas_heel
+  - metadata: {two_hamza_face: tashil}
+provenance:
+  citations: ["Hafs ʿan ʿĀṣim: 41:44 tashīl of the second hamza (Shatibiyyah)"]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+  source_data: ["rules/tables/hafs/tas_heel_41_44.yaml"]
+fixtures:
+  positive:
+    - locator: {sura: 41, ayah: 44, word_key: "ءاعجمي", letter: "ا"}
+      riwayat: [hafs]
+      expect: {flags: [tas_heel], metadata: {two_hamza_face: tashil}}
+  negative:
+    - locator: {sura: 41, ayah: 44, word_key: "ءاياته", letter: "ا"}
+      riwayat: [hafs]
+      expect: {no_flags: [tas_heel]}

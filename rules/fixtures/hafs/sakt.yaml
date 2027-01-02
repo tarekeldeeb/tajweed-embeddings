@@ -1,0 +1,55 @@
+# Hafs sakt and ha al-sakt fixtures (H-10, H-15; D-7).
+---
+schema: tajweed-fixture/1
+id: hafs.sakt.four_hafs_18_1
+rule_id: sakt.four_hafs
+riwayat: [hafs]
+locator: {sura: 18, ayah: 1, last_word: true, last_letter: true, letter: "ا"}
+expect: {flags: [sakt], metadata: {sakt_kind: four_hafs}}
+description: "18:1 عِوَجَا ۜ — sakt bit on the alif before the break; pause 6 preserved."
+source: "rules/tables/hafs/sakt_positions.yaml"
+---
+schema: tajweed-fixture/1
+id: hafs.sakt.four_hafs_36_52
+rule_id: sakt.four_hafs
+riwayat: [hafs]
+locator: {sura: 36, ayah: 52, word_key: "مرقدنا", word_occurrence: 0, letter_offset: 5, letter: "ا"}
+expect: {flags: [sakt], metadata: {sakt_kind: four_hafs}}
+description: "36:52 مَّرْقَدِنَا ۜ — sakt; ۜ wins over ۗ precedence."
+source: "rules/tables/hafs/sakt_positions.yaml"
+---
+schema: tajweed-fixture/1
+id: hafs.sakt.four_hafs_75_27
+rule_id: sakt.four_hafs
+riwayat: [hafs]
+locator: {sura: 75, ayah: 27, word_key: "من", word_occurrence: 0, letter_offset: 1, letter: "ن"}
+expect: {flags: [sakt], metadata: {sakt_kind: four_hafs}}
+description: "75:27 مَن ۜ — sakt."
+source: "rules/tables/hafs/sakt_positions.yaml"
+---
+schema: tajweed-fixture/1
+id: hafs.sakt.four_hafs_83_14
+rule_id: sakt.four_hafs
+riwayat: [hafs]
+locator: {sura: 83, ayah: 14, word_key: "بل", word_occurrence: 0, letter_offset: 1, letter: "ل"}
+expect: {flags: [sakt], no_flags: [idghaam_no_ghunnah, idghaam_mutaqaribayn], metadata: {sakt_kind: four_hafs}}
+description: "83:14 بَلْ ۜ — sakt blocks cross-word lām→rāʾ idghām."
+source: "rules/tables/hafs/sakt_positions.yaml"
+---
+schema: tajweed-fixture/1
+id: hafs.sakt.ha_sakt_69_28
+rule_id: sakt.ha_sakt
+riwayat: [hafs]
+locator: {sura: 69, ayah: 28, word_key: "ماليه", word_occurrence: 0, letter_offset: 4, letter: "ه"}
+expect: {no_flags: [sakt], metadata: {ha_sakt: true}}
+description: "69:28 مَالِيَهْ ۜ — hāʾ al-sakt metadata + pause 6, no sakt bit."
+source: "rules/tables/hafs/sakt_positions.yaml"
+---
+schema: tajweed-fixture/1
+id: hafs.sakt.negative
+rule_id: sakt.four_hafs
+riwayat: [hafs]
+locator: {sura: 2, ayah: 2, word_key: "هدا", word_occurrence: 0, letter_offset: 1, letter: "د"}
+expect: {no_flags: [sakt]}
+description: "Negative: no sakt outside the four locators."
+source: "rules/tables/hafs/sakt_positions.yaml"

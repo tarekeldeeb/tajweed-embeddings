@@ -1,0 +1,12 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: khallad/r_imala_locators
+kind: locator_set
+profiles: [khallad]
+notes: khallad r_imala locators resolved on the profile effective text (v3-norm-1).
+source: data/riwayat/profiles.json khallad features + effective text scan
+confidence: high
+entries:
+- {sura: 11, ayah: 41, word_key: مجراها, word_occurrence: 0, word_index: 5, letter_offset: 4, letter: ٰ, kind: r_imala, source: v2.3.1 khallad profile table (r_imala), confidence: high}
+- {sura: 67, ayah: 3, word_key: ترا, word_occurrence: 0, word_index: 6, letter_offset: 3, letter: ٰ, kind: r_imala, source: v2.3.1 khallad profile table (r_imala), confidence: high}
+- {sura: 67, ayah: 3, word_key: ترا, word_occurrence: 1, word_index: 15, letter_offset: 3, letter: ٰ, kind: r_imala, source: v2.3.1 khallad profile table (r_imala), confidence: high}

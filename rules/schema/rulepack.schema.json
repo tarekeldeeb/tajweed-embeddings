@@ -1,0 +1,85 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "tajweed-rulepack/1",
+  "title": "Compiled DSL rulepack (tajweed-rulepack/1)",
+  "type": "object",
+  "required": [
+    "schema",
+    "rule_set_version",
+    "schema_version",
+    "engine_version",
+    "stages",
+    "rules",
+    "predicate_index",
+    "rule_index",
+    "catalog",
+    "action_tables",
+    "sha256"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "tajweed-rulepack/1"
+    },
+    "rule_set_version": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "engine_version": {
+      "type": "string"
+    },
+    "compiler_version": {
+      "type": "string"
+    },
+    "layout_version": {
+      "type": "string"
+    },
+    "stages": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "exclusive_groups": {
+      "type": "object"
+    },
+    "rules": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "predicate_index": {
+      "type": "object"
+    },
+    "rule_index": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer"
+      }
+    },
+    "catalog": {
+      "type": "object"
+    },
+    "action_tables": {
+      "type": "object"
+    },
+    "provenance_digest": {
+      "type": "string"
+    },
+    "source_hashes": {
+      "type": "object"
+    },
+    "sha256": {
+      "type": "string"
+    },
+    "provenance_refs": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

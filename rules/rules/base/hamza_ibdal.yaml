@@ -1,0 +1,133 @@
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: hamza_transforms
+id: hamza_ibdal.overlay
+rule: hamza_ibdal
+priority: 100
+flag_scope: source
+when:
+  hint: {kind: two_hamza, field: face, eq: ibdal_single}
+effects:
+- {set_flag: hamza_ibdal}
+- metadata: {two_hamza_face: ibdal_single, carrier: true}
+- add_optional_face:
+    rule: two_hamza
+    faces:
+    - name: ibdal_single
+      madd: 6
+      flags: {hamza_ibdal: 1, madd_6: 1}
+    - name: tashil
+      madd: 0
+      flags: {tas_heel: 1}
+    default_face: ibdal_single
+    confidence: high
+    source: Q1 raw + QD1 (base ibdal; optional tashil)
+provenance:
+  citations: [Warsh two-hamza ibdāl single (raw hint) with optional tashīl face]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 12, ayah: 39, word_key: ءارباب, letter_offset: 1, letter: ا}
+    riwayat: warsh
+    expect:
+      flags: [hamza_ibdal]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: warsh
+    expect:
+      no_flags: [hamza_ibdal]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: hamza_transforms
+id: hamza_ibdal.sakin_hint
+rule: hamza_ibdal
+priority: 100
+flag_scope: source
+when:
+  all:
+  - hint: {kind: hamza_ibdal, field: ibdal_kind, eq: sakin}
+  - not:
+      hint: {kind: two_hamza, field: face, eq: ibdal_single}
+effects:
+- {set_flag: hamza_ibdal}
+- {haraka_override: madd}
+- {set_flag: madd_2}
+- metadata: {ibdal_kind: sakin}
+provenance:
+  citations: [Hamza ibdāl (sākin hamza → long vowel) hints; sets madd_2]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 10, ayah: 100, word_key: تومن, letter_offset: 1, letter: و}
+    riwayat: warsh
+    expect:
+      flags: [hamza_ibdal]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: warsh
+    expect:
+      no_flags: [hamza_ibdal]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: hamza_transforms
+id: hamza_ibdal.moving_hint
+rule: hamza_ibdal
+priority: 100
+flag_scope: source
+when:
+  hint: {kind: hamza_ibdal, field: ibdal_kind, eq: moving}
+effects:
+- {set_flag: hamza_ibdal}
+- metadata: {ibdal_kind: moving}
+provenance:
+  citations: [Hamza ibdāl (moving hamza) hints (Warsh/Qunbul/Abu Ja'far etc.)]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 12, word_key: ولا, letter_offset: 0, letter: و}
+    riwayat: qunbul
+    expect:
+      flags: [hamza_ibdal]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: qunbul
+    expect:
+      no_flags: [hamza_ibdal]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: hamza_transforms
+id: hamza_ibdal.two_word
+rule: hamza_ibdal
+priority: 100
+flag_scope: source
+when:
+  all:
+  - profile_flag: {path: features.two_hamza.two_word, eq: ibdal_waw}
+  - {locator: '2:13'}
+  - {letter: و}
+  - {word_position: first}
+  - word_prefix: [ولا]
+effects:
+- {set_flag: hamza_ibdal}
+- metadata: {two_word_hamza: ibdal_waw}
+provenance:
+  citations: ['Two-word hamza ibdāl at 2:13 (وَلَا → wāw ibdāl)']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 2, ayah: 13, word_key: ولاكن, letter_offset: 0, letter: و}
+    riwayat: ibn_wardan
+    expect:
+      flags: [hamza_ibdal]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: ibn_wardan
+    expect:
+      no_flags: [hamza_ibdal]

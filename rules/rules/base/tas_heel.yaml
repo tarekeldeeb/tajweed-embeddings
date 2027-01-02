@@ -1,0 +1,106 @@
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: hamza_transforms
+id: tas_heel.two_hamza_hint
+rule: tas_heel
+priority: 100
+flag_scope: source
+when:
+  hint: {kind: two_hamza, field: face, eq: tashil}
+effects:
+- {set_flag: tas_heel}
+- metadata: {two_hamza_face: tashil}
+provenance:
+  citations: [Two-hamza tashīl hints from raw orthography (qalun/bazzi/qunbul/duri/susi)]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 11, ayah: 71, word_key: ءالد, letter_offset: 1, letter: أ}
+    riwayat: qalun
+    expect:
+      flags: [tas_heel]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: qalun
+    expect:
+      no_flags: [tas_heel]
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: hamza_transforms
+id: tas_heel.two_hamza_policy
+rule: tas_heel
+priority: 100
+flag_scope: source
+when:
+  all:
+  - any:
+    - profile_flag: {path: features.two_hamza.policy, eq: tashil_idkhal}
+    - profile_flag: {path: features.two_hamza.policy, eq: tashil_no_idkhal}
+    - profile_flag: {path: features.two_hamza.policy, eq: tashil}
+    - profile_flag: {path: features.two_hamza.policy, eq: tashil_idkhal_except}
+    - profile_flag: {path: features.two_hamza.policy, eq: warsh_ibdal_base}
+  - any:
+    - all:
+      - {pos_in_word: 1}
+      - letter_in: [أ, إ, ؤ, ئ]
+      - prev: {same_word: true, offset: 1, skip_silent_seats: false, skip_tanwin_seats: false, skip_pause: false, letter: ء, haraka: fatha}
+    - all:
+      - {pos_in_word: 1}
+      - letter_in: [ء, ئ, ؤ]
+      - prev: {same_word: true, offset: 1, skip_silent_seats: false, skip_tanwin_seats: false, skip_pause: false, letter: أ, haraka: fatha}
+  - not:
+      hint: {kind: two_hamza}
+  - not:
+      any:
+      - locator_in_table: {table: hisham/two_hamza_overrides}
+      - locator_in_table: {table: ibn_dhakwan/two_hamza_overrides}
+effects:
+- {set_flag: tas_heel}
+- metadata: {two_hamza_face: tashil}
+provenance:
+  citations: [Two-hamza policy tashīl (qalun/bazzi/qunbul/duri/susi/warsh/ruways) on canonical ءَأ pattern without hint]
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 11, ayah: 71, word_key: ءالد, letter_offset: 1, letter: أ}
+    riwayat: bazzi
+    expect:
+      flags: [tas_heel]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: bazzi
+    expect:
+      no_flags: [tas_heel]
+notes: Fixture primary covers hint-free cases when they exist; bazzi 11:71 has hint (tas_heel.two_hamza_hint also fires).
+---
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: hamza_transforms
+id: tas_heel.override_tashil
+rule: tas_heel
+priority: 100
+flag_scope: source
+when:
+  any:
+  - locator_in_table: {table: ibn_dhakwan/two_hamza_overrides, kind: tashil_no_idkhal}
+effects:
+- {set_flag: tas_heel}
+- metadata: {two_hamza_face: tashil}
+provenance:
+  citations: ['Profile ayah overrides for two-hamza face (ibn_dhakwan 41:44 tashīl without idkhāl)']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 41, ayah: 44, word_key: ءاعجمي, word_occurrence: 0, letter_offset: 1, letter: أ}
+    riwayat: [ibn_dhakwan]
+    expect:
+      flags: [tas_heel]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: ibn_dhakwan
+    expect:
+      no_flags: [tas_heel]

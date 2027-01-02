@@ -1,0 +1,9 @@
+schema: tajweed-table/1
+rule_set_version: 3.0.0
+id: base/pause_precedence
+kind: pause_precedence
+values: [ۜ, ۗ, ۖ, ۚ, ۛ, ۘ, ۙ]
+categories: {ۖ: 2, ۗ: 5, ۚ: 3, ۛ: 4, ۘ: 7, ۜ: 6, ۙ: 0}
+notes: Pause precedence ۜ(6) > ۗ(5) > ۖ(2) > ۚ(3) > ۛ(4) > ۘ(7) > ۙ(0); word-boundary 1, ayah-end 5.
+source: docs/architecture.md §4.2; stages.yaml pause_precedence
+confidence: high

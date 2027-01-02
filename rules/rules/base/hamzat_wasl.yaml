@@ -1,0 +1,25 @@
+schema: tajweed-rule/1
+rule_set_version: 3.0.0
+stage: core_consonants
+id: hamzat_wasl.every_wasl
+rule: hamzat_wasl
+priority: 100
+flag_scope: source
+when: {letter: ٱ}
+effects:
+- {set_flag: hamzat_wasl}
+provenance:
+  citations: ['All 20: every hamzat waṣl ٱ flagged incl. āyah-initial (H-03)']
+  confidence: high
+  review: {status: ai_drafted, reviewer: null, date: null}
+fixtures:
+  positive:
+  - locator: {sura: 1, ayah: 1, word_key: الله, word_occurrence: 0, letter_offset: 0, letter: ٱ}
+    riwayat: hafs
+    expect:
+      flags: [hamzat_wasl]
+  negative:
+  - locator: {sura: 112, ayah: 1, word_key: قل, word_occurrence: 0, letter_offset: 0, letter: ق}
+    riwayat: all
+    expect:
+      no_flags: [hamzat_wasl]
