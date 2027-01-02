@@ -350,3 +350,25 @@ def test_h04_start_ra_re_eval(h):
     r_vec = emb.start_variants.get(r_idx, emb.vectors[r_idx])
     assert dec(h, first_vec)[1] == "damma"
     assert dec(h, r_vec)[2] == 1
+
+
+# ---------------------------------------------------------------------------
+# H-06 — 11:41 imala on carrier, rāʾ fatha + heavy (KI-07)
+# ---------------------------------------------------------------------------
+def test_h06_imala_carrier_representation(h):
+    emb = h.text_to_embedding(11, 41)
+    w = next(w for w in words_dec(h, emb) if w["chars"] == "مجرىٰها")
+    seg = {x[1]: x for x in w["seg"]}
+    ra = seg["ر"]
+    seat = seg["ى"]
+    carrier = seg["ٰ"]
+    # Imala sits on the dagger-alif carrier, not on the rāʾ or the seat.
+    assert "imala" in carrier[4], carrier
+    assert "imala" not in ra[4], ra
+    assert "imala" not in seat[4], seat
+    # Rāʾ has fatha and is heavy (istiʿlāʾ=1).
+    assert ra[2] == "fatha", ra
+    assert ra[3] == 1, ra
+    # Second word (وَمُرْسَىٰهَا) is not imala.
+    w2 = next(w for w in words_dec(h, emb) if w["chars"] == "ومرسىٰها")
+    assert all("imala" not in x[4] for x in w2["seg"]), w2

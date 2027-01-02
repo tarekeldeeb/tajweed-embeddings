@@ -45,6 +45,9 @@ class TajweedEmbedder:
     # ------------------------------------------------------------------
     def __init__(self):
 
+        # Hafs-only line: always the legacy Hafs rule path.
+        self._is_legacy_hafs = True
+
         # Auto-bootstrap missing data files if possible.
         self._ensure_data_ready()
 
@@ -484,6 +487,39 @@ class TajweedEmbedder:
                 embeddings[f_idx][self.idx_rule_start + sil] = 0.0
 
     # ------------------------------------------------------------------
+    # H-06: 11:41 imala on the long-ā carrier, rāʾ fatha/heavy (KI-07)
+    # ------------------------------------------------------------------
+    def _apply_hafs_imala_fix(
+        self,
+        embeddings: List[np.ndarray],
+        filtered_letters: Sequence[str],
+        words_idx: List[List[int]],
+    ) -> None:
+        imala_idx = self.rule_to_index.get("imala")
+        if imala_idx is None:
+            return
+        fatha_vec = self.harakat_vectors.get("fatha")
+        for idxs in words_idx:
+            for pos, ti in enumerate(idxs):
+                if filtered_letters[ti] != "ر":
+                    continue
+                if embeddings[ti][self.idx_rule_start + imala_idx] <= 0:
+                    continue
+                carrier = None
+                for tj in idxs[pos + 1 :]:
+                    if filtered_letters[tj] == "ٰ":
+                        carrier = tj
+                        break
+                if carrier is None:
+                    continue
+                embeddings[ti][self.idx_rule_start + imala_idx] = 0.0
+                embeddings[carrier][self.idx_rule_start + imala_idx] = 1.0
+                # Rāʾ takes fatha (sifat editor then marks it heavy istiʿlāʾ=1).
+                embeddings[ti][
+                    self.idx_haraka_start : self.idx_haraka_start + self.n_harakat
+                ] = fatha_vec
+
+    # ------------------------------------------------------------------
     # HARAKA HELPERS
     # ------------------------------------------------------------------
     def _decode_haraka(self, vec: np.ndarray) -> Tuple[Optional[str], bool]:
@@ -859,6 +895,10 @@ class TajweedEmbedder:
                 filtered_letters.append(ch)
                 filtered_idx += 1
 
+            # H-06: move 11:41 imala onto the dagger-alif carrier and give the
+            # rāʾ fatha before sifat re-evaluation (so rāʾ is heavy).
+            if self._is_legacy_hafs:
+                self._apply_hafs_imala_fix(embeddings, filtered_letters, words_idx)
             self.sifat_editor.apply(
                 embeddings,
                 filtered_letters,
