@@ -169,8 +169,8 @@ def test_h05_silent_circle_no_madd_2(h):
     # 2:62 ءَامَنُوا۟ also loses the spurious silent-circle madd_2.
     emb = h.text_to_embedding(2, 62)
     w = next(w for w in words_dec(h, emb) if w["chars"] == "ءامنوا")
-    alif = next(x for x in w["seg"] if x[1] == "ا")
-    assert "madd_2" not in alif[4], alif
+    alif = w["seg"][-1]
+    assert alif[1] == "ا" and "madd_2" not in alif[4], alif
     # Non-circle letters keep their madd_2 (2:2 هُدًى seat is silent only).
     emb = h.text_to_embedding(2, 2)
     assert any("madd_2" in dec(h, v)[3] for v in emb.vectors)
