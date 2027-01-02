@@ -150,3 +150,27 @@ def test_h03_ayah_initial_hamzat_wasl(h):
     sv = emb.start_variants.get(0, emb.vectors[0])
     assert dec(h, sv)[0] == "أ"
     assert "hamzat_wasl" not in dec(h, sv)[3]
+
+
+# ---------------------------------------------------------------------------
+# H-05 — silent-circle (۟) letters must not carry madd_2 (KI-06)
+# ---------------------------------------------------------------------------
+def test_h05_silent_circle_no_madd_2(h):
+    # 2:86 أُو۟لَٰٓئِكَ wāw (255 و۟ in corpus) and ٱشْتَرَوُا۟ alif.
+    emb = h.text_to_embedding(2, 86)
+    w = next(w for w in words_dec(h, emb) if w["chars"].startswith("أول"))
+    waw = next(x for x in w["seg"] if x[1] == "و")
+    assert "silent" in waw[4], waw
+    assert "madd_2" not in waw[4], waw
+    w = next(w for w in words_dec(h, emb) if w["chars"] == "ٱشتروا")
+    alif = next(x for x in w["seg"] if x[1] == "ا")
+    assert "silent" in alif[4], alif
+    assert "madd_2" not in alif[4], alif
+    # 2:62 ءَامَنُوا۟ also loses the spurious silent-circle madd_2.
+    emb = h.text_to_embedding(2, 62)
+    w = next(w for w in words_dec(h, emb) if w["chars"] == "ءامنوا")
+    alif = next(x for x in w["seg"] if x[1] == "ا")
+    assert "madd_2" not in alif[4], alif
+    # Non-circle letters keep their madd_2 (2:2 هُدًى seat is silent only).
+    emb = h.text_to_embedding(2, 2)
+    assert any("madd_2" in dec(h, v)[3] for v in emb.vectors)

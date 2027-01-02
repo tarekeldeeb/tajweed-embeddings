@@ -419,6 +419,21 @@ class TajweedEmbedder:
                 embeddings[i][self.idx_rule_start + wasl_idx] = 1.0
 
     # ------------------------------------------------------------------
+    # H-05: silent-circle (۟) letters carry silent only, no madd_2 (KI-06)
+    # ------------------------------------------------------------------
+    def _apply_hafs_silent_circle_fix(
+        self,
+        embeddings: List[np.ndarray],
+        silent_circle_indices: Set[int],
+    ) -> None:
+        madd2 = self.rule_to_index.get("madd_2")
+        if madd2 is None:
+            return
+        for i in silent_circle_indices:
+            if 0 <= i < len(embeddings):
+                embeddings[i][self.idx_rule_start + madd2] = 0.0
+
+    # ------------------------------------------------------------------
     # HARAKA HELPERS
     # ------------------------------------------------------------------
     def _decode_haraka(self, vec: np.ndarray) -> Tuple[Optional[str], bool]:
@@ -661,6 +676,7 @@ class TajweedEmbedder:
             last_base: Optional[str] = None
             last_has_shadda: bool = False
             filtered_idx = 0
+            silent_circle_indices: Set[int] = set()
             explicit_pause_indices: set[int] = set()
             filtered_letters: List[str] = []
             pending_rule_indices: List[int] = []
@@ -684,6 +700,8 @@ class TajweedEmbedder:
                 if ch not in self.letters:
                     if last_vec is not None:
                         if ch in self.diacritic_chars:
+                            if ch == "۟" and filtered_idx > 0:
+                                silent_circle_indices.add(filtered_idx - 1)
                             if ch == self.shadda_char:
                                 last_has_shadda = True
                             elif self.haraka_base_map.get(ch) == "madd":
@@ -815,6 +833,10 @@ class TajweedEmbedder:
                 )
                 # H-03: every hamzat waṣl (incl. āyah-initial) is flagged.
                 self._apply_hafs_wasl_flags(embeddings, filtered_letters)
+                # H-05: silent-circle letters carry silent only (no madd_2).
+                self._apply_hafs_silent_circle_fix(
+                    embeddings, silent_circle_indices
+                )
 
             # Secondary phonemes: pre-calculate waqf/ibtidāʾ variants per word.
             stop_variants, start_variants = self.secondary.compute(
