@@ -72,3 +72,58 @@ def test_h01_tatweel_word_merge(h):
     # 17:72 double-tatweel token merges into a single word (not three).
     emb = h.text_to_embedding(17, 72)
     assert any(w["chars"] == "ٱلٔاخرة" for w in words_dec(h, emb))
+
+
+# ---------------------------------------------------------------------------
+# H-02 — hāʾ-ṣila madd flags on primary vectors (KI-03)
+# ---------------------------------------------------------------------------
+def _sila_tokens(e, emb, word_sub):
+    """Return (idx, letter, state, flags) for ۥ/ۦ tokens in words containing sub."""
+    out = []
+    for w in words_dec(e, emb):
+        if word_sub in w["chars"]:
+            for idx, letter, state, _isti, flags in w["seg"]:
+                if letter in ("ۥ", "ۦ"):
+                    out.append((idx, letter, state, flags))
+    return out
+
+
+def test_h02_sila_sughra(h):
+    for sura, ayah, sub in ((2, 37, "ربه"), (2, 37, "إنه"), (11, 42, "بنه"), (25, 69, "فيه")):
+        emb = h.text_to_embedding(sura, ayah)
+        hits = _sila_tokens(h, emb, sub)
+        assert hits, (sura, ayah, sub)
+        idx, letter, _state, flags = hits[0]
+        assert "madd_2" in flags, (sura, ayah, sub, flags)
+        assert "madd_munfasil" not in flags, (sura, ayah, sub, flags)
+        # Stop variant silences glyph + clears madd (existing behaviour).
+        stop = emb.stop_variants.get(idx)
+        assert stop is not None
+        _l, _s, _i, stop_flags = dec(h, stop)
+        assert "silent" in stop_flags
+        assert "madd_2" not in stop_flags and "madd_munfasil" not in stop_flags
+
+
+def test_h02_sila_kubra(h):
+    # 10:51 first بِهِۦٓ before ءَآلَْٰٔنَ (across pause ۚ) is kubra.
+    emb = h.text_to_embedding(10, 51)
+    hits = _sila_tokens(h, emb, "به")
+    assert len(hits) == 2
+    first = hits[0]
+    second = hits[1]
+    assert first[0] < second[0]
+    assert "madd_munfasil" in first[3], first
+    assert "madd_2" not in first[3], first
+    assert "madd_2" in second[3] and "madd_munfasil" not in second[3], second
+    # 2:80 عَهْدَهُۥٓ before أَمْ (across pause ۖ) is kubra.
+    emb = h.text_to_embedding(2, 80)
+    hit = _sila_tokens(h, emb, "عهده")[0]
+    assert "madd_munfasil" in hit[3], hit
+    # 27:9 إِنَّهُۥٓ أَنَا before أَنَا is kubra.
+    emb = h.text_to_embedding(27, 9)
+    hit = _sila_tokens(h, emb, "إنه")[0]
+    assert "madd_munfasil" in hit[3], hit
+    # Orthographic non-final ۦ in إِبْرَٰهِۦمَ is not a ṣila glyph.
+    emb = h.text_to_embedding(2, 124)
+    hit = _sila_tokens(h, emb, "برٰه")[0]
+    assert not ({"madd_2", "madd_munfasil"} & hit[3]), hit

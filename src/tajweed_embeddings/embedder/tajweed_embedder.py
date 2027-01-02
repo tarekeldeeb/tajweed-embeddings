@@ -335,6 +335,75 @@ class TajweedEmbedder:
         return "".join(compact), mapping
 
     # ------------------------------------------------------------------
+    # H-02: Hafs hāʾ-ṣila madd flags (legacy 86-dim path)
+    # ------------------------------------------------------------------
+    HAMZA_QAT_LETTERS = {"ء", "أ", "إ", "ؤ", "ئ", "ٔ"}
+
+    def _first_letter_of_next_ayah(self, sura_val, ayah_val) -> Optional[str]:
+        """Return the first filtered letter of the next āyah in the same sūrah."""
+        try:
+            sura_map = self.quran[str(sura_val)]
+            nxt_key = str(int(ayah_val) + 1)
+        except (KeyError, TypeError, ValueError):
+            return None
+        if nxt_key not in sura_map:
+            return None
+        raw = self._normalize_text(sura_map[nxt_key]).replace("\u0640", "")
+        for ch in raw:
+            norm_ch = self.char_aliases.get(ch, ch)
+            if norm_ch == "آ":
+                norm_ch = "ا"
+            if norm_ch in self.letters:
+                return norm_ch
+        return None
+
+    def _apply_hafs_sila_flags(
+        self,
+        embeddings: List[np.ndarray],
+        filtered_letters: Sequence[str],
+        words_idx: List[List[int]],
+        sura_val,
+        ayah_val: Optional[int],
+    ) -> None:
+        """H-02: set madd flags on word-final ۥ/ۦ after hāʾ (ṣila).
+
+        Sughra (next pronounced letter not hamza qatʿ) → ``madd_2``;
+        kubra (before hamza qatʿ, across pause glyphs / next āyah) →
+        ``madd_munfasil``.  Stop variants silence the glyph separately.
+        """
+        madd2 = self.rule_to_index.get("madd_2")
+        munfasil = self.rule_to_index.get("madd_munfasil")
+        if madd2 is None or munfasil is None:
+            return
+        word_of: Dict[int, int] = {}
+        word_last: set[int] = set()
+        for wi, idxs in enumerate(words_idx):
+            for i in idxs:
+                word_of[i] = wi
+            if idxs:
+                word_last.add(idxs[-1])
+        n_tokens = len(filtered_letters)
+        for i, letter in enumerate(filtered_letters):
+            if letter not in ("ۥ", "ۦ"):
+                continue
+            if i == 0 or i not in word_last:
+                continue
+            if filtered_letters[i - 1] != "ه":
+                continue
+            if word_of.get(i - 1) != word_of.get(i):
+                continue
+            if i + 1 < n_tokens:
+                nxt_letter = filtered_letters[i + 1]
+            else:
+                nxt_letter = self._first_letter_of_next_ayah(sura_val, ayah_val)
+            if nxt_letter is None:
+                continue
+            rule_idx = (
+                munfasil if nxt_letter in self.HAMZA_QAT_LETTERS else madd2
+            )
+            embeddings[i][self.idx_rule_start + rule_idx] = 1.0
+
+    # ------------------------------------------------------------------
     # HARAKA HELPERS
     # ------------------------------------------------------------------
     def _decode_haraka(self, vec: np.ndarray) -> Tuple[Optional[str], bool]:
@@ -549,6 +618,7 @@ class TajweedEmbedder:
             # Rule flags (+ cross-word rule maps feeding secondary variants)
             cross_stop: Dict[int, set] = {}
             cross_start: Dict[int, set] = {}
+            used_legacy_spans = False
             if rule_flags_override is not None:
                 rule_flags = rule_flags_override
                 if len(rule_flags) != filtered_len:
@@ -564,10 +634,12 @@ class TajweedEmbedder:
                         sura_val, ayah_val, chars, source_text=original_text
                     )
                 )
+                used_legacy_spans = True
             else:
                 rule_flags = [
                     np.zeros(self.n_rules, dtype=float) for _ in range(filtered_len)
                 ]
+                used_legacy_spans = False
 
             embeddings: List[np.ndarray] = []
             last_vec: Optional[np.ndarray] = None
@@ -716,6 +788,16 @@ class TajweedEmbedder:
             if pending_rule_indices and last_vec is not None:
                 for ri in pending_rule_indices:
                     last_vec[self.idx_rule_start + ri] = 1.0
+
+            # H-02: Hafs hāʾ-ṣila madd flags (legacy span path only).
+            if used_legacy_spans and self._is_legacy_hafs:
+                self._apply_hafs_sila_flags(
+                    embeddings,
+                    filtered_letters,
+                    words_idx,
+                    sura_val,
+                    ayah_val,
+                )
 
             # Secondary phonemes: pre-calculate waqf/ibtidāʾ variants per word.
             stop_variants, start_variants = self.secondary.compute(
