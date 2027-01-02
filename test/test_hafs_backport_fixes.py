@@ -315,3 +315,38 @@ def test_h10_sakt_pause_code_preserved(h):
     emb = h.text_to_embedding(1, 1)
     assert _pause_bits(emb, h, emb.words[0][1]) == [1.0, 0.0, 0.0]
     assert _pause_bits(emb, h, len(emb) - 1) == [1.0, 0.0, 1.0]  # 5
+
+
+# ---------------------------------------------------------------------------
+# H-04 — start-variant sifat re-evaluation (KI-05)
+# ---------------------------------------------------------------------------
+def test_h04_start_ra_re_eval(h):
+    # 20/21 Hafs ٱر... words started with kasra: rāʾ must be light.
+    for sura, ayah, prefix in (
+        (11, 42, "ٱركب"),
+        (24, 28, "ٱرجع"),
+        (12, 81, "ٱرجع"),
+        (77, 48, "ٱركع"),
+        (89, 28, "ٱرجع"),
+    ):
+        emb = h.text_to_embedding(sura, ayah)
+        w = next(w for w in words_dec(h, emb) if w["chars"].startswith(prefix))
+        first_idx = w["range"][0]
+        r_idx = first_idx + 1
+        first_vec = emb.start_variants.get(first_idx, emb.vectors[first_idx])
+        r_vec = emb.start_variants.get(r_idx, emb.vectors[r_idx])
+        assert dec(h, first_vec)[0] == "أ" and dec(h, first_vec)[1] == "kasra", (
+            sura, ayah, w["chars"],
+        )
+        assert dec(h, r_vec)[0] == "ر" and dec(h, r_vec)[1] == "sukun"
+        assert dec(h, r_vec)[2] == 0, (sura, ayah, w["chars"], "r should be light")
+        # Primary (waṣl) stays heavy after elided hamzat waṣl.
+        assert dec(h, emb.vectors[r_idx])[2] == 1
+    # 38:42 ٱرْكُضْ: damma start keeps the rāʾ heavy.
+    emb = h.text_to_embedding(38, 42)
+    w = next(w for w in words_dec(h, emb) if w["chars"].startswith("ٱركض"))
+    first_idx, r_idx = w["range"][0], w["range"][0] + 1
+    first_vec = emb.start_variants.get(first_idx, emb.vectors[first_idx])
+    r_vec = emb.start_variants.get(r_idx, emb.vectors[r_idx])
+    assert dec(h, first_vec)[1] == "damma"
+    assert dec(h, r_vec)[2] == 1

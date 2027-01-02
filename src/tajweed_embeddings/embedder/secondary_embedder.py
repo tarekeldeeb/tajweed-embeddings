@@ -485,6 +485,15 @@ class SecondaryPhonemeEmbedder:
                     self._set_haraka(vec2, None)
                     self._set_flag(vec2, "madd_2", True)
 
+        # H-04: re-evaluate contextual ṣifāt after hamzat-waṣl vocalization
+        # (shared for all riwayat; e.g. ٱرْ... started with kasra → light
+        # rāʾ, 38:42 ٱرْكُضْ with damma stays heavy).
+        if pool:
+            self._reapply_sifat(embeddings, letters, idxs, pool)
+            for i in list(pool):
+                if i not in idxs or np.array_equal(pool[i], embeddings[i]):
+                    pool.pop(i, None)
+
         return pool
 
     def _hamzat_wasl_haraka(
