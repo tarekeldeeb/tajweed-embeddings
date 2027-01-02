@@ -280,3 +280,38 @@ def test_h16_small_seen_not_silent(h):
     w = next(w for w in words_dec(h, emb) if w["chars"] == "بصطة")
     sad = next(x for x in w["seg"] if x[1] == "ص")
     assert "silent" not in sad[4]
+
+
+# ---------------------------------------------------------------------------
+# H-10 (pause subset) — sakt pause codes preserved; ۜ outranks ۗ / ayah-end 5
+# ---------------------------------------------------------------------------
+def _pause_bits(emb, e, idx):
+    return list(emb.vectors[idx][e.idx_pause_start : e.idx_pause_start + e.n_pause])
+
+
+def test_h10_sakt_pause_code_preserved(h):
+    # 18:1 عِوَجَا ۜ (ayah-end ۜ stays 6, not overwritten by 5).
+    emb = h.text_to_embedding(18, 1)
+    w = next(w for w in words_dec(h, emb) if w["chars"] == "عوجا")
+    assert _pause_bits(emb, h, w["seg"][-1][0]) == [0.0, 1.0, 1.0]
+    # 36:52 مَّرْقَدِنَا ۜ ۗ: ۜ outranks ۗ → 6.
+    emb = h.text_to_embedding(36, 52)
+    w = next(w for w in words_dec(h, emb) if w["chars"] == "مرقدنا")
+    assert _pause_bits(emb, h, w["seg"][-1][0]) == [0.0, 1.0, 1.0]
+    # 69:28 مَالِيَهْ ۜ (ayah-end ۜ stays 6).
+    emb = h.text_to_embedding(69, 28)
+    w = next(w for w in words_dec(h, emb) if w["chars"] == "ماليه")
+    assert _pause_bits(emb, h, w["seg"][-1][0]) == [0.0, 1.0, 1.0]
+    # 75:27 مَن ۜ and 83:14 بَلْ ۜ keep 6; 83:14 كَلَّا ۖ keeps 2.
+    emb = h.text_to_embedding(75, 27)
+    w = next(w for w in words_dec(h, emb) if w["chars"] == "من")
+    assert _pause_bits(emb, h, w["seg"][-1][0]) == [0.0, 1.0, 1.0]
+    emb = h.text_to_embedding(83, 14)
+    w = next(w for w in words_dec(h, emb) if w["chars"] == "بل")
+    assert _pause_bits(emb, h, w["seg"][-1][0]) == [0.0, 1.0, 1.0]
+    w = next(w for w in words_dec(h, emb) if w["chars"] == "كلا")
+    assert _pause_bits(emb, h, w["seg"][-1][0]) == [0.0, 1.0, 0.0]  # 2
+    # Defaults unchanged: non-final word ends 1, ayah end 5 without glyph.
+    emb = h.text_to_embedding(1, 1)
+    assert _pause_bits(emb, h, emb.words[0][1]) == [1.0, 0.0, 0.0]
+    assert _pause_bits(emb, h, len(emb) - 1) == [1.0, 0.0, 1.0]  # 5

@@ -739,6 +739,8 @@ class TajweedEmbedder:
             filtered_idx = 0
             silent_circle_indices: Set[int] = set()
             explicit_pause_indices: set[int] = set()
+            explicit_pause_glyph: Dict[int, str] = {}
+            pause_rank = {g: i for i, g in enumerate(("ۜ", "ۗ", "ۖ", "ۚ", "ۛ", "ۘ", "ۙ"))}
             filtered_letters: List[str] = []
             pending_rule_indices: List[int] = []
 
@@ -791,14 +793,22 @@ class TajweedEmbedder:
                         elif ch in self.pause_chars:
                             if ch == "ۜ" and idx_char in intra_word_sakin:
                                 continue
-                            pause_vec = self._pause_vector(ch)
-                            last_vec[
-                                self.idx_pause_start : self.idx_pause_start
-                                + self.n_pause
-                            ] = pause_vec
-                            # Track that this letter received an explicit pause glyph.
-                            if filtered_idx > 0:
-                                explicit_pause_indices.add(filtered_idx - 1)
+                            p_idx = filtered_idx - 1
+                            prev_glyph = explicit_pause_glyph.get(p_idx)
+                            # H-10: merge multiple pause glyphs by precedence
+                            # (ۜ highest → ۗ → ۖ → ۚ → ۛ → ۘ → ۙ).
+                            if prev_glyph is None or pause_rank.get(
+                                ch, 99
+                            ) < pause_rank.get(prev_glyph, 99):
+                                explicit_pause_glyph[p_idx] = ch
+                                pause_vec = self._pause_vector(ch)
+                                last_vec[
+                                    self.idx_pause_start : self.idx_pause_start
+                                    + self.n_pause
+                                ] = pause_vec
+                                # Track that this letter received an explicit pause glyph.
+                                if filtered_idx > 0:
+                                    explicit_pause_indices.add(p_idx)
                     continue
 
                 vec = np.zeros(self.embedding_dim, dtype=float)
@@ -872,7 +882,13 @@ class TajweedEmbedder:
                 else:
                     vec[pause_slice] = self.pause_default
 
-            if add_end_pause and embeddings:
+            if (
+                add_end_pause
+                and embeddings
+                and (len(embeddings) - 1) not in explicit_pause_indices
+            ):
+                # H-10: ayah-end default 5 only when no explicit pause glyph
+                # is attached (ۜ at 18:1/69:28 keeps category 6).
                 embeddings[-1][
                     self.idx_pause_start : self.idx_pause_start + self.n_pause
                 ] = self._encode_pause_bits(5)
