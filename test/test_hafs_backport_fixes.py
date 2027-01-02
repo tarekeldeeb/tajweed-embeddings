@@ -372,3 +372,40 @@ def test_h06_imala_carrier_representation(h):
     # Second word (وَمُرْسَىٰهَا) is not imala.
     w2 = next(w for w in words_dec(h, emb) if w["chars"] == "ومرسىٰها")
     assert all("imala" not in x[4] for x in w2["seg"]), w2
+
+
+# ---------------------------------------------------------------------------
+# H-12 — single-carrier model: seat ى/ي before ٰ carries no madd_2
+# ---------------------------------------------------------------------------
+def test_h12_single_carrier_seat_drop(h):
+    for sura, ayah, word_chars in ((11, 41, "مجرىٰها"), (2, 5, "علىٰ"), (69, 28, "أغنىٰ")):
+        emb = h.text_to_embedding(sura, ayah)
+        w = next(w for w in words_dec(h, emb) if w["chars"] == word_chars)
+        seg = w["seg"]
+        seat = next(x for x in seg if x[1] == "ى")
+        carrier = next(x for x in seg if x[1] == "ٰ")
+        assert "madd_2" not in seat[4], (sura, ayah, seat)
+        assert "madd_2" in carrier[4], (sura, ayah, carrier)
+    # 11:41 carrier keeps imala (H-06).
+    emb = h.text_to_embedding(11, 41)
+    w = next(w for w in words_dec(h, emb) if w["chars"] == "مجرىٰها")
+    carrier = next(x for x in w["seg"] if x[1] == "ٰ")
+    assert "imala" in carrier[4]
+    # 2:7 word 6 وَعَلَىٰٓ (word-final before hamza): seat and carrier stop
+    # variants carry no seat madd_2/madd_246.
+    emb = h.text_to_embedding(2, 7)
+    w = next(w for w in words_dec(h, emb) if w["chars"] == "وعلىٰ")
+    seat_idx = next(x[0] for x in w["seg"] if x[1] == "ى")
+    assert "madd_2" not in dec(h, emb.vectors[seat_idx])[3]
+    sv = emb.stop_variants.get(seat_idx)
+    if sv is not None:
+        flags = dec(h, sv)[3]
+        assert "madd_2" not in flags and "madd_246" not in flags, flags
+    # A bare ى NOT followed by ٰ stays a carrier with madd_2 (2:11 فِى).
+    emb = h.text_to_embedding(2, 11)
+    w = next(w for w in words_dec(h, emb) if w["chars"] == "فى")
+    assert "madd_2" in w["seg"][-1][4]
+    # 11:41 word رَبِّى ends ى without dagger → keeps madd_2.
+    emb = h.text_to_embedding(11, 41)
+    w = next(w for w in words_dec(h, emb) if w["chars"] == "ربى")
+    assert "madd_2" in w["seg"][-1][4]

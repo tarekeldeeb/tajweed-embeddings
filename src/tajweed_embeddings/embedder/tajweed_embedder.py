@@ -520,6 +520,54 @@ class TajweedEmbedder:
                 ] = fatha_vec
 
     # ------------------------------------------------------------------
+    # H-12: single-carrier model — ى/ي before ٰ is a seat, not a carrier
+    # ------------------------------------------------------------------
+    @staticmethod
+    def _hafs_seat_indices(
+        filtered_letters: Sequence[str], words_idx: List[List[int]]
+    ) -> List[int]:
+        seats: List[int] = []
+        for idxs in words_idx:
+            for a, b in zip(idxs, idxs[1:]):
+                if filtered_letters[a] in ("ى", "ي") and filtered_letters[b] == "ٰ":
+                    seats.append(a)
+        return seats
+
+    def _apply_hafs_single_carrier_primary(
+        self,
+        embeddings: List[np.ndarray],
+        filtered_letters: Sequence[str],
+        words_idx: List[List[int]],
+    ) -> None:
+        madd2 = self.rule_to_index.get("madd_2")
+        if madd2 is None:
+            return
+        for s in self._hafs_seat_indices(filtered_letters, words_idx):
+            if 0 <= s < len(embeddings):
+                embeddings[s][self.idx_rule_start + madd2] = 0.0
+
+    def _apply_hafs_single_carrier_stop(
+        self,
+        embeddings: Sequence[np.ndarray],
+        filtered_letters: Sequence[str],
+        words_idx: List[List[int]],
+        stop_variants: Dict[int, np.ndarray],
+    ) -> Dict[int, np.ndarray]:
+        madd2 = self.rule_to_index.get("madd_2")
+        madd246 = self.rule_to_index.get("madd_246")
+        for s in self._hafs_seat_indices(filtered_letters, words_idx):
+            vec = stop_variants.get(s)
+            if vec is None:
+                continue
+            if madd2 is not None:
+                vec[self.idx_rule_start + madd2] = 0.0
+            if madd246 is not None:
+                vec[self.idx_rule_start + madd246] = 0.0
+            if np.array_equal(vec, embeddings[s]):
+                stop_variants.pop(s, None)
+        return stop_variants
+
+    # ------------------------------------------------------------------
     # HARAKA HELPERS
     # ------------------------------------------------------------------
     def _decode_haraka(self, vec: np.ndarray) -> Tuple[Optional[str], bool]:
@@ -962,6 +1010,10 @@ class TajweedEmbedder:
                     self._apply_hafs_small_seen_fix(
                         embeddings, raw_to_filtered, intra_word_sakin
                     )
+                # H-12: drop seat madd_2 before stop variants are computed.
+                self._apply_hafs_single_carrier_primary(
+                    embeddings, filtered_letters, words_idx
+                )
 
             # Secondary phonemes: pre-calculate waqf/ibtidāʾ variants per word.
             stop_variants, start_variants = self.secondary.compute(
@@ -971,6 +1023,10 @@ class TajweedEmbedder:
                 cross_stop,
                 cross_start,
             )
+            if self._is_legacy_hafs:
+                stop_variants = self._apply_hafs_single_carrier_stop(
+                    embeddings, filtered_letters, words_idx, stop_variants
+                )
             return TajweedEmbedding(
                 embeddings,
                 words=[(w[0], w[-1]) for w in words_idx],
