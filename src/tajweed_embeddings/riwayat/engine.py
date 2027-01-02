@@ -1125,8 +1125,8 @@ class RiwayahRuleEngine:
                 nxt = tokens[ti + 1] if ti + 1 < n and tokens[ti + 1].word_idx == t.word_idx else None
                 if nxt is not None and nxt.shadda and nxt.letter in SUN_LETTERS:
                     set_flag(ti, "lam_shamsiyyah")
-            # silent: alif/ى/final long-vowel ya before hamzat wasl or tanwin seat
-            if t.letter in ("ا", "ى", "ي"):
+            # silent: alif/ى/final long-vowel ya/dagger alif before hamzat wasl
+            if t.letter in ("ا", "ى", "ي", "ٰ"):
                 nxt_silent = tokens[ti + 1] if ti + 1 < n else None
                 if nxt_silent is None and t.pos_in_word == len(words[t.word_idx]) - 1:
                     nxt_silent = self._next_token_after_word(stream, t.word_idx, next_ctx)

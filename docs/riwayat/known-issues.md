@@ -1,15 +1,15 @@
 # Known Issues and Limitations — v2.3.0 (20 Riwayat)
 
 - **Scope:** `tajweed-embeddings` v2.3.0 on branch `twenty-rewaya` — 20 canonical riwayat of the 10 qira'at (8 full text packs + 12 rule-profile/farsh-overlay riwayat), Hafs legacy frozen at `hafs-legacy-1`.
-- **Status:** independent tester final verdict **PASS WITH ISSUES — SHIP v2.3.0** (`docs/riwayat/test-report.md` §11). Full suite: **316 passed, 1 xfailed** (the strict xfail marks the one active low-severity defect below). No High or Medium defects remain.
+- **Status:** independent tester final verdict **PASS WITH ISSUES — SHIP v2.3.0** (`docs/riwayat/test-report.md` §11). KI-01 has since been fixed: full suite: **320 passed, 0 xfailed**. No active defects, and no High or Medium defects remain.
 - **Purpose:** single consolidated register of every remaining defect, known limitation, frozen legacy behavior, deferred feature, and review/licensing caveat — including low-priority items. Details and reproduction evidence live in the linked reports.
 - **Authoritative reports:** `docs/riwayat/test-report.md` (§11 final sign-off), `docs/riwayat/implementation-report.md` (§9–§10), `docs/riwayat/hafs-defect-review.md` (Hafs 14-item review), `docs/riwayat/research.md`, `docs/riwayat/architecture.md`.
 
 ---
 
-## 1. Active defects (not deferred)
+## 1. Resolved follow-up defects
 
-### KI-01 — Low: cross-ayah `silent` missing on final dagger alif `ٰ` in four overlays
+### KI-01 — Fixed: cross-ayah `silent` missing on final dagger alif `ٰ` in four overlays
 
 | Field | Detail |
 |---|---|
@@ -22,6 +22,7 @@
 | **Evidence / repro** | `test/test_riwayat_independent_acceptance.py::test_unresolved_cross_ayah_silent_dagger_overlays` (strict xfail); `docs/riwayat/test-report.md` §11.4. |
 | **Next patch** | Include `ٰ` (and review dagger-alif carrier/tanwin context) in the silent rule and target enumeration; update the `implementation-report.md` §10 count; remove/promote the strict xfail and re-run the full suite/sweep. |
 | **Impact** | Rule-bit omission on 4 cross-ayah vectors; letters, harakat, madd flags, and stop variants are correct. Not a core release blocker per tester. |
+| **Resolution** | `riwayat/engine.py` silent rule now includes `ٰ` (`t.letter in ("ا", "ى", "ي", "ٰ")`); strict xfail promoted to `test_riwayat_independent_acceptance.py::test_cross_ayah_silent_dagger_overlays`; all four overlays now carry `silent` + `madd_2` at 79:16→17; full suite 320 passed. |
 
 ---
 
@@ -85,7 +86,7 @@ All items below are recorded in profile `deferred_rules`/`limitations`, README, 
 
 ## 6. Verification / process notes
 
-- **Current test state:** `.venv/bin/pytest -q` → **316 passed, 1 xfailed** (317 tests); the single xfail is `test/test_riwayat_independent_acceptance.py::test_unresolved_cross_ayah_silent_dagger_overlays` (KI-01). `--runxfail` → 45 passed, 1 failed (that same assertion).
+- **Current test state:** `.venv/bin/pytest -q` → **320 passed, 0 xfailed**; KI-01 was fixed and its strict xfail promoted to `test/test_riwayat_independent_acceptance.py::test_cross_ayah_silent_dagger_overlays`.
 - **Final independent metrics:** golden 4 passed; verifier OK (6.90 MB new packaged data, 17.71 MB total); all three deterministic rebuild `--check` scripts RC 0; full 20×114 sweep 124,608 ayahs / 6,803,151 vectors / 0 errors; emitted-rule audit 20/20 exact; lexical imala/taqlil audit 5,237 vectors / 0 false-class; optional-face audit 0 mismatches/duplicates/default mismatches/invalid flags; cross-ayah silent audit 691/695 (4 dagger-alif targets = KI-01).
 - **Historical report errata:** `docs/riwayat/implementation-report.md` §10 originally reported "691 targets, 0 missing" and needs correction to 695 targets / 4 missing (KI-01); tester's `test-report.md` §11 supersedes with the independent audit.
 - **Hafs defect review:** full 14-item mapping and reproduction snippets are in `docs/riwayat/hafs-defect-review.md`; frozen Hafs items above are intentional versioned-contract decisions, not regressions.
@@ -94,7 +95,7 @@ All items below are recorded in profile `deferred_rules`/`limitations`, README, 
 
 ## 7. Quick follow-up checklist
 
-1. Fix KI-01: include `ٰ` in cross-ayah `silent` rule/target audit for the four overlays; remove strict xfail; update §10 count; rerun full suite, verifier, rebuild checks, and sweep.
+1. ~~Fix KI-01: include `ٰ` in cross-ayah `silent` rule/target audit for the four overlays; remove strict xfail; update §10 count; rerun full suite, verifier, rebuild checks, and sweep.~~ Done: silent rule now includes `ٰ`; strict xfail promoted; full suite 320 passed.
 2. Complete legal review of data redistribution (Quranpedia/KFGQPC/QD1) and record decision in `NOTICE.md`/manifest.
 3. Complete scholarly review of Medium/Low confidence items and `تراءت`; sign off or correct profiles/catalogs.
 4. Optionally promote `overlay` riwayat to `full` if licensed texts/API access are obtained; expand deferred rule catalogs/stop styles as future work.

@@ -14,11 +14,13 @@ def run_cli(*args):
 
 
 def test_list_riwayat():
+    import re
+
     r = run_cli("--list-riwayat")
     assert r.returncode == 0
     lines = [ln for ln in r.stdout.splitlines() if ln.strip()]
     assert len(lines) == 20
-    rows = [ln.split("\t") for ln in lines]
+    rows = [[c.strip() for c in re.split(r" {2,}", ln)] for ln in lines]
     ids = [row[0] for row in rows]
     assert ids[0] == "qalun" and "hafs" in ids and ids[-1] == "idris"
     assert sum(row[2] == "full" for row in rows) == 8

@@ -12,6 +12,13 @@ from tajweed_embeddings.util.normalization import normalize_superscript_alef
 
 from .embedding import TajweedEmbedding
 from .harakat_embedder import HarakatEmbedder
+from .labels_ar import (
+    haraka_label,
+    long_label,
+    pause_label,
+    rule_label,
+    sifat_label,
+)
 from .letters_embedder import LettersEmbedder
 from .secondary_embedder import SecondaryPhonemeEmbedder
 from .sifat_embedder import SifatEmbedder
@@ -1373,7 +1380,11 @@ class TajweedEmbedder:
         return "".join(chars).rstrip()
 
     def encoding_to_string(
-        self, encoding, style: str = "short", secondary: bool = False
+        self,
+        encoding,
+        style: str = "short",
+        secondary: bool = False,
+        arabic: bool = False,
     ) -> str:
         """
         Render embeddings in either compact ("short") or descriptive ("long") form.
@@ -1492,8 +1503,9 @@ class TajweedEmbedder:
             decoded = _extract_values(enc)
             letter_val = decoded["letter"] or "-"
             if letter_val and unicodedata.combining(letter_val):
-                # Prefix a tatweel to give combining marks display width
-                letter_val = f"ـ{letter_val}"
+                # Use a blank cell as the combining-mark carrier: keeps the
+                # column width without drawing a tatweel underline.
+                letter_val = f" {letter_val}"
             haraka_state = decoded["haraka_state"]
             haraka_name = decoded["haraka_name"]
             if haraka_state or haraka_name:
@@ -1508,7 +1520,8 @@ class TajweedEmbedder:
             else:
                 sifat_val = ""
             rules = decoded["rules"]
-            rules_val = ", ".join(rules) if rules else ""
+            sep_rules = "، " if arabic else ", "
+            rules_val = sep_rules.join(rule_label(r, arabic) for r in rules) if rules else ""
             # Always return fixed columns: Letter, Haraka, Pause, Sifat, Rules
             haraka_missing = not (haraka_state or haraka_name)
             has_dim_rule = any(
@@ -1518,26 +1531,48 @@ class TajweedEmbedder:
 
         def _render_long(enc) -> str:
             decoded = _extract_values(enc)
-            parts: List[tuple[str, str]] = []
-            parts.append(("Letter", decoded["letter"] or "(unknown)"))
+            is_ar = arabic
+            lri, pdi = "\u2066", "\u2069"
 
-            haraka_display = decoded["haraka_name"] or decoded["haraka_state"] or "(none)"
-            parts.append(("Haraka", haraka_display))
+            def _lbl(name: str) -> str:
+                txt = long_label(name, is_ar)
+                return f"{lri}{txt}{pdi}" if is_ar else txt
+
+            def _val(txt: str) -> str:
+                return f"{lri}{txt}{pdi}" if is_ar else txt
+
+            parts: List[tuple[str, str]] = []
+            parts.append((_lbl("Letter"), _val(decoded["letter"] or long_label("(unknown)", is_ar))))
+
+            if decoded["haraka_name"] or decoded["haraka_state"]:
+                haraka_raw = decoded["haraka_name"] or decoded["haraka_state"]
+                haraka_display = haraka_label(haraka_raw, is_ar)
+            else:
+                haraka_display = long_label("(none)", is_ar)
+            parts.append((_lbl("Haraka"), _val(haraka_display)))
 
             # If silent, skip remaining details for long style
             if not decoded["haraka_state"] and not decoded["haraka_name"]:
                 return _format_parts(parts)
 
-            pause_desc = decoded["pause_value"] or "(none)"
-            parts.append(("Pause", pause_desc))
+            pause_desc = decoded["pause_value"] or long_label("(none)", is_ar)
+            if decoded["pause_value"]:
+                pause_desc = pause_label(decoded["pause_value"], is_ar)
+            parts.append((_lbl("Pause"), _val(pause_desc)))
 
             sifat_vals = decoded["sifat_values"]
             if sifat_vals:
-                parts.append(("Sifat", ", ".join(sifat_vals)))
+                sep = "، " if is_ar else ", "
+                parts.append(
+                    (_lbl("Sifat"), _val(sep.join(sifat_label(s, is_ar) for s in sifat_vals)))
+                )
 
             rules = decoded["rules"]
             if rules:
-                parts.append(("Rules", ", ".join(rules)))
+                sep = "، " if is_ar else ", "
+                parts.append(
+                    (_lbl("Rules"), _val(sep.join(rule_label(r, is_ar) for r in rules)))
+                )
 
             if not decoded["haraka_state"] and not decoded["haraka_name"]:
                 parts = [
@@ -1591,14 +1626,18 @@ class TajweedEmbedder:
 
             formatted = []
             for idx, item in enumerate(encoding):
-                formatted.append(f"[{idx}] {self.encoding_to_string(item, style=style)}")
+                formatted.append(
+                    f"[{idx}] {self.encoding_to_string(item, style=style, arabic=arabic)}"
+                )
                 if idx in start_v:
                     formatted.append(
-                        f"[{idx}▶] {self.encoding_to_string(start_v[idx], style=style)}"
+                        f"[{idx}▶] "
+                        f"{self.encoding_to_string(start_v[idx], style=style, arabic=arabic)}"
                     )
                 if idx in stop_v:
                     formatted.append(
-                        f"[{idx}⏹] {self.encoding_to_string(stop_v[idx], style=style)}"
+                        f"[{idx}⏹] "
+                        f"{self.encoding_to_string(stop_v[idx], style=style, arabic=arabic)}"
                     )
             return "\n".join(formatted)
 

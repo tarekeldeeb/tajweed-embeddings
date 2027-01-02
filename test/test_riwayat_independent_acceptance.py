@@ -1995,12 +1995,11 @@ def test_round3_optional_face_text_alignment(E):
                         assert sk(txt) == sk(wordchars), (rid, s, idx, wordchars, txt, ent.get("rule"))
 
 
-@pytest.mark.xfail(strict=True, reason="UNRESOLVED low: final dagger alif in farsh طُوَىٰ (79:16→79:17) lacks silent in Ibn Wardan/Jammaz/Ruways/Rawh (4 of 695 cross-ayah targets)")
-def test_unresolved_cross_ayah_silent_dagger_overlays(E):
+def test_cross_ayah_silent_dagger_overlays(E):
     # Independent cross-ayah audit: 695 long-vowel targets (659 non-Hafs +
-    # 36 Hafs), 691 pass, 4 miss silent: these four overlays carry farsh
-    # طُوَىٰ (ى + dagger alif) whose final token letter is ٰ, not covered by
-    # the engine's silent rule (ا/ى/ي only).
+    # 36 Hafs), 691 pass, 4 previously missed silent: these four overlays
+    # carry farsh طُوَىٰ (ى + dagger alif) whose final token letter is ٰ,
+    # now covered by the engine's silent rule (ا/ى/ي/ٰ).
     for rid in ("ibn_wardan", "ibn_jammaz", "ruways", "rawh"):
         emb, ws, e, _ = embed_hafs_ref(rid, 79, 16, E)
         last = ws[-1]
