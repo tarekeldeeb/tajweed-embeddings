@@ -424,7 +424,10 @@ def test_supported_rules_computed_and_honest():
             problems.append((rid, "empty supported_rules"))
         if v2 and rid in v2:
             baseline = set(v2[rid].get("supported_rules") or [])
-            dropped = baseline - supported
+            # D-24: Hafs unifies lam→rā idghām under idghaam_no_ghunnah, so
+            # idghaam_mutaqaribayn is intentionally dropped from Hafs v3.
+            allowed_dropped = {"idghaam_mutaqaribayn"} if rid == "hafs" else set()
+            dropped = baseline - supported - allowed_dropped
             if dropped:
                 problems.append((rid, f"dropped vs v2: {sorted(dropped)}"))
             extras = supported - baseline
