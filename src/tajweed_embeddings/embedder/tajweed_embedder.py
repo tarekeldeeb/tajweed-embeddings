@@ -399,10 +399,11 @@ class TajweedEmbedder:
                 nxt_letter = filtered_letters[i + 1]
             else:
                 nxt_letter = self._first_letter_of_next_ayah(sura_val, ayah_val)
-            if nxt_letter is None:
-                continue
+            # No following pronounced letter (surah end) → sughra (madd_2).
             rule_idx = (
-                munfasil if nxt_letter in self.HAMZA_QAT_LETTERS else madd2
+                munfasil
+                if nxt_letter is not None and nxt_letter in self.HAMZA_QAT_LETTERS
+                else madd2
             )
             embeddings[i][self.idx_rule_start + rule_idx] = 1.0
 

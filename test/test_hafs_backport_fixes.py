@@ -127,6 +127,11 @@ def test_h02_sila_kubra(h):
     emb = h.text_to_embedding(2, 124)
     hit = _sila_tokens(h, emb, "برٰه")[0]
     assert not ({"madd_2", "madd_munfasil"} & hit[3]), hit
+    # Surah-end ṣila glyph with no following letter defaults to sughra.
+    emb = h.text_to_embedding(98, 8)
+    last = len(emb) - 1
+    assert dec(h, emb.vectors[last])[0] in ("ۥ", "ۦ")
+    assert "madd_2" in dec(h, emb.vectors[last])[3]
 
 
 # ---------------------------------------------------------------------------
