@@ -507,6 +507,9 @@ class TajweedEmbedder:
         ) -> TajweedEmbedding:
             original_text = text
             text = self._normalize_text(text)
+            # H-01: tatweel is always ignored inside words (never splits a word,
+            # never emits a token or a word-boundary pause).
+            text = text.replace("\u0640", "")
             # Collapse decomposed alif+maddah into precomposed glyph to avoid extra vector.
             text = text.replace("آ", "آ")
             chars = list(text)
@@ -557,7 +560,9 @@ class TajweedEmbedder:
                     cross_stop, cross_start = cross_override
             elif apply_rules and ayah_val is not None:
                 rule_flags, cross_stop, cross_start = (
-                    self.tajweed_rules.apply_rule_spans_ex(sura_val, ayah_val, chars)
+                    self.tajweed_rules.apply_rule_spans_ex(
+                        sura_val, ayah_val, chars, source_text=original_text
+                    )
                 )
             else:
                 rule_flags = [
@@ -755,7 +760,11 @@ class TajweedEmbedder:
         # Embed one or more consecutive ayāt starting at `ayah`.
         if subtext is not None:
             full_text = self.get_text(sura, ayah, None)
-            norm_full = self._normalize_text(full_text).replace("آ", "آ")
+            norm_full = (
+                self._normalize_text(full_text)
+                .replace("\u0640", "")
+                .replace("آ", "آ")
+            )
             norm_sub = self._normalize_for_match(subtext)
             full_chars = list(norm_full)
             sub_chars = list(norm_sub)
@@ -783,7 +792,9 @@ class TajweedEmbedder:
                 )
             raw_to_filtered, _ = self._raw_to_filtered_map(full_chars)
             rule_flags_full, cross_stop_full, cross_start_full = (
-                self.tajweed_rules.apply_rule_spans_ex(sura, ayah, full_chars)
+                self.tajweed_rules.apply_rule_spans_ex(
+                    sura, ayah, full_chars, source_text=full_text
+                )
             )
             sub_filtered_indices: List[int] = []
             last_idx = None

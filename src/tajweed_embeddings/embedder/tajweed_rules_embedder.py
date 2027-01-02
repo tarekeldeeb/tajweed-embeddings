@@ -2,7 +2,7 @@
 # pylint: disable=too-many-instance-attributes,too-many-arguments,too-many-positional-arguments,too-many-locals,duplicate-code
 from __future__ import annotations
 
-from typing import Dict, List, Tuple
+from typing import Dict, List, Optional, Tuple
 
 import numpy as np
 
@@ -132,7 +132,7 @@ class TajweedRulesEmbedder:
         return flags
 
     def apply_rule_spans_ex(
-        self, sura, ayah, chars: List[str]
+        self, sura, ayah, chars: List[str], source_text: Optional[str] = None
     ) -> Tuple[List[np.ndarray], Dict[int, set], Dict[int, set]]:
         """
         Returns rule flags aligned to the filtered character sequence (letters only),
@@ -176,14 +176,45 @@ class TajweedRulesEmbedder:
                     emitted_in_word = 0
 
         # Build a mapping for the original classifier indices (which were produced
-        # before collapsing the decomposed maddah sequence \"آ\" into \"آ\").
-        # Each \"آ\" contributes two original codepoints, both of which should map
-        # to the same filtered index.
-        orig_to_norm: List[int] = []
-        for norm_idx, ch in enumerate(chars):
-            orig_to_norm.append(norm_idx)
-            if ch == "آ":
+        # over the raw source text). When ``source_text`` is given, account for
+        # tatweel removal (H-01: tatweel never splits a word and emits no token)
+        # and for collapsing decomposed "آ" into "آ" (two codepoints → one).
+        # Otherwise keep the frozen v2.2.1 behaviour (each "آ" duplicated).
+        if source_text is not None:
+            orig_to_norm: List[int] = []
+            out_idx = 0
+            src = source_text or ""
+            k = 0
+            src_len = len(src)
+            while k < src_len:
+                s_ch = src[k]
+                if s_ch == "\u0640":  # tatweel stripped from chars
+                    orig_to_norm.append(-1)
+                    k += 1
+                    continue
+                if s_ch == "\u0627" and k + 1 < src_len and src[k + 1] == "\u0653":
+                    # decomposed alif + maddah collapsed to one "آ"
+                    orig_to_norm.append(out_idx)
+                    orig_to_norm.append(out_idx)
+                    out_idx += 1
+                    k += 2
+                    continue
+                orig_to_norm.append(out_idx)
+                out_idx += 1
+                k += 1
+            if out_idx != norm_len:
+                # Fall back to the frozen mapping if normalization differed.
+                orig_to_norm = []
+                for norm_idx, ch in enumerate(chars):
+                    orig_to_norm.append(norm_idx)
+                    if ch == "آ":
+                        orig_to_norm.append(norm_idx)
+        else:
+            orig_to_norm = []
+            for norm_idx, ch in enumerate(chars):
                 orig_to_norm.append(norm_idx)
+                if ch == "آ":
+                    orig_to_norm.append(norm_idx)
 
         raw_to_filtered: List[int] = [
             norm_to_filtered[norm_idx] if 0 <= norm_idx < norm_len else -1
