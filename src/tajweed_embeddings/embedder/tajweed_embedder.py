@@ -440,7 +440,12 @@ class TajweedEmbedder:
     # H-09 / H-16: intra-word small-seen (ۜ) is not a pause and not silent
     # ------------------------------------------------------------------
     def _intra_word_sakin_indices(self, chars: Sequence[str]) -> Set[int]:
-        """Indices of ۜ inside a whitespace token that contains a letter."""
+        """Indices of ۜ that have a following letter in the same token.
+
+        Matches the kernel ``looks_intra_word_pause`` rule: 2:245
+        وَيَبْصُۜطُ and 7:69 بَصْۜطَةً are intra-word; a trailing/standalone
+        ۜ (e.g. 18:1, 36:52, or subtext بِۜ) remains a pause glyph.
+        """
         out: Set[int] = set()
         i = 0
         n = len(chars)
@@ -449,18 +454,18 @@ class TajweedEmbedder:
                 i += 1
                 continue
             j = i
-            has_letter = False
             while j < n and not chars[j].isspace():
-                c = self.char_aliases.get(chars[j], chars[j])
-                if c == "آ":
-                    c = "ا"
-                if c in self.letters:
-                    has_letter = True
                 j += 1
-            if has_letter:
-                for k in range(i, j):
-                    if chars[k] == "ۜ":
+            for k in range(i, j):
+                if chars[k] != "ۜ":
+                    continue
+                for m in range(k + 1, j):
+                    c = self.char_aliases.get(chars[m], chars[m])
+                    if c == "آ":
+                        c = "ا"
+                    if c in self.letters:
                         out.add(k)
+                        break
             i = j
         return out
 
