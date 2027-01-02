@@ -1,0 +1,1328 @@
+{
+  "schema": "tajweed-v2-backport-manifest/1",
+  "base_tag": "v2.2.1",
+  "target_tag": "v2.4.0",
+  "golden": {
+    "path": "test/golden/hafs_golden.json",
+    "version": "2.4.0",
+    "old_copy": "test/golden/v2_2_1/"
+  },
+  "items": [
+    {
+      "item": "H-01",
+      "commit": "5606e9ebccb589340d048b916bf7b6b0f9831a68",
+      "status": "done",
+      "vector_fields": [
+        "pause",
+        "words",
+        "stop_variants",
+        "start_variants"
+      ],
+      "fixtures": [
+        "2_62",
+        "2_86",
+        "10_51",
+        "17_72",
+        "2_124",
+        "2_125",
+        "3_75",
+        "3_81"
+      ],
+      "rule_counts": {
+        "primary": {},
+        "stop": {
+          "idghaam_no_ghunnah": {
+            "before": 1,
+            "after": 0
+          },
+          "madd_246": {
+            "before": 24772,
+            "after": 24741
+          },
+          "madd_6": {
+            "before": 23,
+            "after": 21
+          },
+          "qalqalah": {
+            "before": 4098,
+            "after": 3958
+          }
+        },
+        "start": {}
+      },
+      "vector_count_delta": {
+        "stop_vectors": [
+          84838,
+          84436
+        ],
+        "start_vectors": [
+          18528,
+          18528
+        ],
+        "primary_vectors": [
+          340378,
+          340378
+        ]
+      },
+      "suras": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        82,
+        87,
+        90,
+        92,
+        93,
+        102,
+        104
+      ],
+      "units": [
+        {
+          "sura": 2,
+          "ayah": 62,
+          "kind": "primary",
+          "detail": "tatweel merge 26->24 words; no internal pause 1"
+        },
+        {
+          "sura": 2,
+          "ayah": 86,
+          "kind": "primary",
+          "detail": "tatweel merge 14->13 words"
+        },
+        {
+          "sura": 10,
+          "ayah": 51,
+          "kind": "primary",
+          "detail": "tatweel merge 12->11 words; farq madd_6 preserved"
+        },
+        {
+          "sura": 17,
+          "ayah": 72,
+          "kind": "primary",
+          "detail": "double-tatweel token merges into one word"
+        }
+      ],
+      "tests": [
+        "test/test_hafs_backport_fixes.py::test_h01_tatweel_word_merge"
+      ],
+      "reviewer": "TBD"
+    },
+    {
+      "item": "H-02",
+      "commit": "03a31017213ccb59143ff050b4968177598b5bef",
+      "status": "done",
+      "vector_fields": [
+        "rules"
+      ],
+      "fixtures": [
+        "2_37",
+        "11_42",
+        "25_69",
+        "10_51",
+        "2_80",
+        "27_9",
+        "98_8",
+        "4_35",
+        "12_11",
+        "39_7",
+        "41_44"
+      ],
+      "rule_counts": {
+        "primary": {
+          "madd_2": {
+            "before": 52723,
+            "after": 54563
+          },
+          "madd_munfasil": {
+            "before": 3446,
+            "after": 3523
+          }
+        },
+        "stop": {},
+        "start": {}
+      },
+      "suras": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        83,
+        84,
+        85,
+        86,
+        87,
+        89,
+        90,
+        92,
+        96,
+        98,
+        99,
+        100,
+        101,
+        104,
+        110,
+        111,
+        112
+      ],
+      "units": [
+        {
+          "sura": 2,
+          "ayah": 37,
+          "kind": "primary",
+          "detail": "madd_2 on ۦ of رَّبِّهِۦ / ۥ of إِنَّهُۥ"
+        },
+        {
+          "sura": 11,
+          "ayah": 42,
+          "kind": "primary",
+          "detail": "madd_2 on ۥ of ٱبْنَهُۥ"
+        },
+        {
+          "sura": 25,
+          "ayah": 69,
+          "kind": "primary",
+          "detail": "madd_2 on ۦ of فِيهِۦ (golden 25_69)"
+        },
+        {
+          "sura": 10,
+          "ayah": 51,
+          "kind": "primary",
+          "detail": "madd_munfasil on first ۦ; madd_2 on second"
+        },
+        {
+          "sura": 2,
+          "ayah": 80,
+          "kind": "primary",
+          "detail": "madd_munfasil on ۥ of عَهْدَهُۥٓ"
+        },
+        {
+          "sura": 27,
+          "ayah": 9,
+          "kind": "primary",
+          "detail": "madd_munfasil on ۥ of إِنَّهُۥٓ"
+        },
+        {
+          "sura": 98,
+          "ayah": 8,
+          "kind": "primary",
+          "detail": "surah-end ṣila glyph defaults to sughra madd_2"
+        }
+      ],
+      "tests": [
+        "test/test_hafs_backport_fixes.py::test_h02_sila_sughra",
+        "test/test_hafs_backport_fixes.py::test_h02_sila_kubra"
+      ],
+      "reviewer": "TBD",
+      "followup_commit": "67e495fc17d1a1116b4fa9ba85d68b1d9d381c56"
+    },
+    {
+      "item": "H-03",
+      "commit": "7b9b35226918bd19fdc067d9d79cac5dcf13f3d3",
+      "status": "done",
+      "vector_fields": [
+        "rules"
+      ],
+      "fixtures": [
+        "1_2",
+        "1_3",
+        "1_6",
+        "2_3",
+        "67_3"
+      ],
+      "rule_counts": {
+        "primary": {
+          "hamzat_wasl": {
+            "before": 13599,
+            "after": 13819
+          }
+        },
+        "stop": {},
+        "start": {}
+      },
+      "suras": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        45,
+        50,
+        51,
+        52,
+        53,
+        55,
+        57,
+        58,
+        63,
+        64,
+        65,
+        67,
+        70,
+        73,
+        77,
+        78,
+        79,
+        81,
+        82,
+        83,
+        85,
+        86,
+        87,
+        89,
+        92,
+        94,
+        96,
+        104,
+        106,
+        107,
+        112,
+        114
+      ],
+      "units": [
+        {
+          "sura": 1,
+          "ayah": 2,
+          "kind": "primary",
+          "detail": "ayah-initial ٱ flagged hamzat_wasl"
+        },
+        {
+          "sura": 1,
+          "ayah": 6,
+          "kind": "primary",
+          "detail": "ayah-initial ٱ and word-initial ٱ flagged"
+        }
+      ],
+      "tests": [
+        "test/test_hafs_backport_fixes.py::test_h03_ayah_initial_hamzat_wasl"
+      ],
+      "reviewer": "TBD"
+    },
+    {
+      "item": "H-05",
+      "commit": "a9173568f951b2d23eca331793d242319e3a08b9",
+      "status": "done",
+      "vector_fields": [
+        "rules"
+      ],
+      "fixtures": [
+        "2_86",
+        "2_62",
+        "2_5",
+        "2_6",
+        "2_9",
+        "2_13",
+        "2_14",
+        "4_35",
+        "7_44",
+        "12_11",
+        "39_7",
+        "41_44",
+        "83_14"
+      ],
+      "rule_counts": {
+        "primary": {
+          "madd_2": {
+            "before": 54563,
+            "after": 50575
+          }
+        },
+        "stop": {
+          "madd_2": {
+            "before": 8650,
+            "after": 8649
+          }
+        },
+        "start": {}
+      },
+      "suras": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        83,
+        84,
+        85,
+        89,
+        90,
+        95,
+        98,
+        99,
+        103,
+        106
+      ],
+      "units": [
+        {
+          "sura": 2,
+          "ayah": 86,
+          "kind": "primary",
+          "detail": "silent-circle و ۟ loses madd_2 (255 و۟ audited)"
+        },
+        {
+          "sura": 2,
+          "ayah": 86,
+          "kind": "primary",
+          "detail": "silent-circle alif of ٱشتروا loses madd_2"
+        },
+        {
+          "sura": 2,
+          "ayah": 62,
+          "kind": "primary",
+          "detail": "silent-circle alif of ءامنوا loses madd_2"
+        }
+      ],
+      "tests": [
+        "test/test_hafs_backport_fixes.py::test_h05_silent_circle_no_madd_2"
+      ],
+      "reviewer": "TBD"
+    },
+    {
+      "item": "H-13",
+      "commit": "8797c0c927600e3c71873c42c86682c29a94af6f",
+      "status": "done",
+      "vector_fields": [
+        "rules"
+      ],
+      "fixtures": [
+        "2_11",
+        "7_92",
+        "20_4",
+        "2_2"
+      ],
+      "rule_counts": {
+        "primary": {
+          "silent": {
+            "before": 9496,
+            "after": 9499
+          }
+        },
+        "stop": {
+          "madd_2": {
+            "before": 8649,
+            "after": 8652
+          }
+        },
+        "start": {}
+      },
+      "vector_count_delta": {
+        "stop_vectors": [
+          84436,
+          84439
+        ]
+      },
+      "suras": [
+        2,
+        7,
+        47
+      ],
+      "units": [
+        {
+          "sura": 2,
+          "ayah": 178,
+          "kind": "primary",
+          "detail": "bare ى across pause ۖ before ٱ flagged silent (+1)"
+        },
+        {
+          "sura": 7,
+          "ayah": 92,
+          "kind": "primary",
+          "detail": "bare ا across pause ۚ before ٱ flagged silent (+1)"
+        },
+        {
+          "sura": 47,
+          "ayah": 25,
+          "kind": "primary",
+          "detail": "bare ى across pause ۙ before ٱ flagged silent (+1)"
+        },
+        {
+          "sura": 20,
+          "ayah": 4,
+          "kind": "primary",
+          "detail": "cross-ayah silent fixture already satisfied by spans"
+        }
+      ],
+      "tests": [
+        "test/test_hafs_backport_fixes.py::test_h13_silent_scope_extended"
+      ],
+      "reviewer": "TBD"
+    },
+    {
+      "item": "H-09",
+      "commit": "2fcf13549d3668208f0b7a352abb5c7524829e6a",
+      "status": "done",
+      "vector_fields": [
+        "pause",
+        "rules"
+      ],
+      "fixtures": [
+        "2_245",
+        "7_69",
+        "52_37"
+      ],
+      "rule_counts": {
+        "primary": {
+          "optional_seen": {
+            "before": 1,
+            "after": 3
+          },
+          "silent": {
+            "before": 9499,
+            "after": 9497
+          }
+        },
+        "stop": {},
+        "start": {}
+      },
+      "suras": [
+        2,
+        7
+      ],
+      "units": [
+        {
+          "sura": 2,
+          "ayah": 245,
+          "kind": "primary",
+          "detail": "intra-word ۜ pause 6->0; silent cleared; optional_seen added on ص"
+        },
+        {
+          "sura": 7,
+          "ayah": 69,
+          "kind": "primary",
+          "detail": "intra-word ۜ pause 6->0; silent cleared; optional_seen added on ص"
+        }
+      ],
+      "tests": [
+        "test/test_hafs_backport_fixes.py::test_h09_small_seen_no_pause_no_silent"
+      ],
+      "reviewer": "TBD",
+      "followup_commit": "245d9e9586e7a32119a40099224e6d4e8dd58445"
+    },
+    {
+      "item": "H-14",
+      "commit": "2fcf13549d3668208f0b7a352abb5c7524829e6a",
+      "status": "done",
+      "vector_fields": [
+        "rules"
+      ],
+      "fixtures": [
+        "2_245",
+        "7_69",
+        "52_37"
+      ],
+      "rule_counts": {
+        "primary": {
+          "optional_seen": {
+            "before": 1,
+            "after": 3
+          }
+        },
+        "stop": {},
+        "start": {}
+      },
+      "suras": [
+        2,
+        7
+      ],
+      "units": [
+        {
+          "sura": 2,
+          "ayah": 245,
+          "kind": "primary",
+          "detail": "optional_seen added via H-09 (52:37 already had it)"
+        }
+      ],
+      "tests": [
+        "test/test_hafs_backport_fixes.py::test_h09_small_seen_no_pause_no_silent"
+      ],
+      "reviewer": "TBD",
+      "followup_commit": "245d9e9586e7a32119a40099224e6d4e8dd58445"
+    },
+    {
+      "item": "H-16",
+      "commit": "2fcf13549d3668208f0b7a352abb5c7524829e6a",
+      "status": "done",
+      "vector_fields": [
+        "rules"
+      ],
+      "fixtures": [
+        "2_245",
+        "7_69"
+      ],
+      "rule_counts": {
+        "primary": {
+          "silent": {
+            "before": 9499,
+            "after": 9497
+          }
+        },
+        "stop": {},
+        "start": {}
+      },
+      "suras": [
+        2,
+        7
+      ],
+      "units": [
+        {
+          "sura": 2,
+          "ayah": 245,
+          "kind": "primary",
+          "detail": "silent cleared on small-seen ص (2:245, 7:69) via H-09"
+        }
+      ],
+      "tests": [
+        "test/test_hafs_backport_fixes.py::test_h16_small_seen_not_silent"
+      ],
+      "reviewer": "TBD",
+      "followup_commit": "245d9e9586e7a32119a40099224e6d4e8dd58445"
+    },
+    {
+      "item": "H-10",
+      "commit": "f2cdf3a2543acc47988cf6495987f14ff8453634",
+      "status": "done",
+      "vector_fields": [
+        "pause"
+      ],
+      "fixtures": [
+        "18_1",
+        "36_52",
+        "69_28",
+        "75_27",
+        "83_14"
+      ],
+      "rule_counts": {
+        "primary": {},
+        "stop": {},
+        "start": {}
+      },
+      "suras": [
+        18,
+        36,
+        69,
+        75,
+        83
+      ],
+      "units": [
+        {
+          "sura": 18,
+          "ayah": 1,
+          "kind": "primary",
+          "detail": "pause code 5->6 on final ا (ۜ preserved)"
+        },
+        {
+          "sura": 36,
+          "ayah": 52,
+          "kind": "primary",
+          "detail": "pause code 5->6 on final ا (ۜ beats ۗ)"
+        },
+        {
+          "sura": 69,
+          "ayah": 28,
+          "kind": "primary",
+          "detail": "pause code 5->6 on ه (ۜ preserved)"
+        }
+      ],
+      "tests": [
+        "test/test_hafs_backport_fixes.py::test_h10_sakt_pause_code_preserved"
+      ],
+      "reviewer": "TBD",
+      "followup_commit": "245d9e9586e7a32119a40099224e6d4e8dd58445"
+    },
+    {
+      "item": "H-04",
+      "commit": "11941962b7ceb325a11cb558e1aabd4e729b4c24",
+      "status": "done",
+      "vector_fields": [
+        "sifat_start"
+      ],
+      "fixtures": [
+        "11_41",
+        "11_42",
+        "24_28",
+        "12_81",
+        "77_48",
+        "89_28",
+        "38_42",
+        "1_1",
+        "4_35",
+        "18_1",
+        "23_1",
+        "68_1",
+        "114_1"
+      ],
+      "rule_counts": {
+        "primary": {},
+        "stop": {},
+        "start": {
+          "madd_2": {
+            "before": 16,
+            "after": 585
+          }
+        }
+      },
+      "vector_count_delta": {
+        "start_vectors": [
+          18528,
+          19117
+        ]
+      },
+      "suras": [
+        11,
+        12,
+        24,
+        38,
+        77,
+        89
+      ],
+      "units": [
+        {
+          "sura": 11,
+          "ayah": 42,
+          "kind": "start",
+          "detail": "r isti'la 1->0 after kasra start (golden 11_41 start row)"
+        },
+        {
+          "sura": 24,
+          "ayah": 28,
+          "kind": "start",
+          "detail": "r isti'la 1->0"
+        },
+        {
+          "sura": 12,
+          "ayah": 81,
+          "kind": "start",
+          "detail": "r isti'la 1->0"
+        },
+        {
+          "sura": 77,
+          "ayah": 48,
+          "kind": "start",
+          "detail": "r isti'la 1->0"
+        },
+        {
+          "sura": 89,
+          "ayah": 28,
+          "kind": "start",
+          "detail": "r isti'la 1->0"
+        },
+        {
+          "sura": 38,
+          "ayah": 42,
+          "kind": "start",
+          "detail": "damma start r stays heavy (unchanged)"
+        }
+      ],
+      "tests": [
+        "test/test_hafs_backport_fixes.py::test_h04_start_ra_re_eval"
+      ],
+      "reviewer": "TBD"
+    },
+    {
+      "item": "H-06",
+      "commit": "d84e6c4039c89cbf9e9b13e1b88f7ddd5a566f7c",
+      "status": "done",
+      "vector_fields": [
+        "rules",
+        "haraka",
+        "sifat"
+      ],
+      "fixtures": [
+        "11_41"
+      ],
+      "rule_counts": {
+        "primary": {},
+        "stop": {},
+        "start": {}
+      },
+      "suras": [
+        11
+      ],
+      "units": [
+        {
+          "sura": 11,
+          "ayah": 41,
+          "kind": "primary",
+          "detail": "imala ر->ٰ; r haraka None->fatha; r isti'la 0->1 (golden 11_41)"
+        }
+      ],
+      "tests": [
+        "test/test_hafs_backport_fixes.py::test_h06_imala_carrier_representation"
+      ],
+      "reviewer": "TBD"
+    },
+    {
+      "item": "H-12",
+      "commit": "f68dd9129ecd60024f89a8abffe52f3a2501ba87",
+      "status": "done",
+      "vector_fields": [
+        "rules",
+        "stop_variants"
+      ],
+      "fixtures": [
+        "11_41",
+        "2_5",
+        "69_28",
+        "2_7",
+        "2_14",
+        "7_44",
+        "12_11",
+        "39_7",
+        "41_44",
+        "67_3",
+        "79_41",
+        "83_14"
+      ],
+      "rule_counts": {
+        "primary": {
+          "madd_2": {
+            "before": 50575,
+            "after": 48333
+          }
+        },
+        "stop": {
+          "madd_2": {
+            "before": 8652,
+            "after": 8260
+          }
+        },
+        "start": {}
+      },
+      "suras": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        104,
+        107,
+        111
+      ],
+      "units": [
+        {
+          "sura": 11,
+          "ayah": 41,
+          "kind": "primary",
+          "detail": "seat ى loses madd_2; carrier ٰ keeps madd_2+imala"
+        },
+        {
+          "sura": 2,
+          "ayah": 5,
+          "kind": "primary",
+          "detail": "علىٰ seat ى loses madd_2"
+        },
+        {
+          "sura": 69,
+          "ayah": 28,
+          "kind": "primary",
+          "detail": "أغنىٰ seat ى loses madd_2"
+        },
+        {
+          "sura": 2,
+          "ayah": 7,
+          "kind": "stop",
+          "detail": "stop variant seat madd_2/madd_246 stripped"
+        }
+      ],
+      "tests": [
+        "test/test_hafs_backport_fixes.py::test_h12_single_carrier_seat_drop"
+      ],
+      "reviewer": "TBD"
+    },
+    {
+      "item": "H-07",
+      "commit": null,
+      "status": "v3_only",
+      "golden_impact": "none",
+      "vector_fields": [],
+      "fixtures": [
+        "10_51"
+      ],
+      "rule_counts": {},
+      "suras": [],
+      "units": [],
+      "notes": "Hafs 10:51 already has farq madd_6; documented policy only (v3 farq table all 20; before-wasl silent+madd_2).",
+      "tests": [],
+      "reviewer": "TBD"
+    },
+    {
+      "item": "H-08",
+      "commit": null,
+      "status": "v3_only",
+      "golden_impact": "none",
+      "vector_fields": [],
+      "fixtures": [
+        "10_51"
+      ],
+      "rule_counts": {},
+      "suras": [],
+      "units": [],
+      "notes": "Covered by H-01 + H-07.",
+      "tests": [],
+      "reviewer": "TBD"
+    },
+    {
+      "item": "H-11",
+      "commit": null,
+      "status": "v3_only",
+      "golden_impact": "none",
+      "vector_fields": [],
+      "fixtures": [
+        "2_4",
+        "2_25"
+      ],
+      "rule_counts": {},
+      "suras": [],
+      "units": [],
+      "notes": "Hafs classical ghunnah_tafkheem definition unchanged; shadda_heavy split is v3 E-02.",
+      "tests": [],
+      "reviewer": "TBD"
+    },
+    {
+      "item": "H-15",
+      "commit": null,
+      "status": "v3_only",
+      "golden_impact": "none",
+      "vector_fields": [],
+      "fixtures": [
+        "18_1",
+        "36_52",
+        "75_27",
+        "83_14"
+      ],
+      "rule_counts": {},
+      "suras": [],
+      "units": [],
+      "notes": "sakt rule bit absent from the 23-rule layout; pause-code subset landed in H-10.",
+      "tests": [],
+      "reviewer": "TBD"
+    }
+  ],
+  "final_rule_counts": {
+    "primary": {
+      "hamzat_wasl": {
+        "before": 13599,
+        "after": 13819
+      },
+      "madd_2": {
+        "before": 52723,
+        "after": 48333
+      },
+      "madd_munfasil": {
+        "before": 3446,
+        "after": 3523
+      },
+      "optional_seen": {
+        "before": 1,
+        "after": 3
+      },
+      "silent": {
+        "before": 9496,
+        "after": 9497
+      }
+    },
+    "stop": {
+      "ghunnah": {
+        "before": 1857,
+        "after": 1857
+      },
+      "idghaam_no_ghunnah": {
+        "before": 1,
+        "after": 0
+      },
+      "madd_2": {
+        "before": 8650,
+        "after": 8260
+      },
+      "madd_246": {
+        "before": 24772,
+        "after": 24741
+      },
+      "madd_6": {
+        "before": 23,
+        "after": 21
+      },
+      "madd_muttasil": {
+        "before": 925,
+        "after": 925
+      },
+      "qalqalah": {
+        "before": 4098,
+        "after": 3958
+      },
+      "silent": {
+        "before": 2164,
+        "after": 2164
+      }
+    },
+    "start": {
+      "madd_2": {
+        "before": 16,
+        "after": 585
+      }
+    },
+    "vector_counts": {
+      "primary": 340378,
+      "stop": [
+        84838,
+        84439
+      ],
+      "start": [
+        18528,
+        19117
+      ]
+    }
+  }
+}

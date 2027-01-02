@@ -152,7 +152,7 @@ def test_stop_final_small_ya_becomes_madd(emb):
 
 def test_stop_final_ya_or_waw_becomes_madd(emb):
     """Final yāʾ after kasra / wāw after ḍamma becomes a madd carrier at stop."""
-    for sura, ayah, word_i in ((2, 29, 0), (2, 68, 7), (2, 258, 17)):
+    for sura, ayah, word_i in ((2, 29, 0), (2, 68, 7), (2, 258, 15)):
         out = emb.text_to_embedding(sura, ayah)
         last = out.words[word_i][1]
         var = out.stop_variants[last]
@@ -424,13 +424,20 @@ def test_madd_leen_at_stop(emb):
 
 
 def test_munfasil_on_trailing_madd_run_cleared_at_stop(emb):
-    """لِتَشْقَىٰٓ ending 20:2: munfaṣil on both ى and ـٰ drops at stop."""
+    """لِتَشْقَىٰٓ ending 20:2: munfaṣil on both ى and ـٰ drops at stop.
+
+    v2.4 H-12: the ى seat before the dagger alif ٰ is not a carrier, so the
+    stopped seat carries neither madd_munfasil nor madd_2; the carrier ٰ
+    keeps madd_2.
+    """
     out = emb.text_to_embedding(20, 2)
     stopped = out.realize(stop_words=[len(out.words) - 1])
-    for i in (len(out) - 2, len(out) - 1):
+    seat_i, carrier_i = len(out) - 2, len(out) - 1
+    for i in (seat_i, carrier_i):
         assert "madd_munfasil" in _rules(emb, out[i])
         assert "madd_munfasil" not in _rules(emb, stopped[i])
-        assert "madd_2" in _rules(emb, stopped[i])
+    assert "madd_2" not in _rules(emb, stopped[seat_i])
+    assert "madd_2" in _rules(emb, stopped[carrier_i])
 
 
 def test_word_internal_munfasil_kept_at_stop(emb):

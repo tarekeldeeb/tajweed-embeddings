@@ -79,20 +79,24 @@ def test_secondary_rule_counts_are_stable(emb):
         stop_vectors.extend(out.stop_variants.values())
         start_vectors.extend(out.start_variants.values())
 
+    # v2.4.0 Hafs backport changes (see docs/v3/v2_4_backport_manifest.json):
+    # H-01 word merges remove artificial tatweel-boundary stop/start variants;
+    # H-04 start-variant sifat re-evaluation adds re-evaluated variant rows
+    # (incl. lām/Allāh madd_2 rows); H-12 strips seat madd_2/madd_246 stop
+    # flags; H-02/H-03/H-05 update primary-only flags copied into variants.
     expected_stop = {
         "ghunnah": 1857,
-        "idghaam_no_ghunnah": 1,
-        "madd_2": 8650,
-        "madd_246": 24772,
-        "madd_6": 23,
+        "madd_2": 8260,
+        "madd_246": 24741,
+        "madd_6": 21,
         "madd_muttasil": 925,
-        "qalqalah": 4098,
+        "qalqalah": 3958,
         "silent": 2164,
     }
     expected_start = {
-        "madd_2": 16,
+        "madd_2": 585,
     }
 
-    assert (len(stop_vectors), len(start_vectors)) == (84838, 18528)
+    assert (len(stop_vectors), len(start_vectors)) == (84439, 19117)
     assert _rule_counts(emb, stop_vectors) == expected_stop
     assert _rule_counts(emb, start_vectors) == expected_start
