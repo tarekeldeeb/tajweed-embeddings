@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 GOLDEN_DIR = ROOT / "test" / "golden"
 BASE_DIR = GOLDEN_DIR / "v2_2_1"
 CURRENT_PREFIX = GOLDEN_DIR / "hafs_golden"
-MANIFEST_PATH = ROOT / "docs" / "v3" / "v2_4_backport_manifest.json"
+MANIFEST_PATH = ROOT / "docs" / "v2_4_backport_manifest.json"
 
 V2_2_1_JSON_SHA256 = "05155ff484babb046756d1fd550c0929b0c16c05cd1fa65aa2e914e6ffd2bf06"
 V2_2_1_NPZ_SHA256 = "67f4bdf82cc1f597c64716d535b53e2030264bae7a4315dec27e29095dfa4c2a"

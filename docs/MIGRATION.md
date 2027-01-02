@@ -1,7 +1,7 @@
 # Tajweed Embeddings v3 — Migration Guide (Hafs v3 profile, v3 pack, v2.4 backport)
 
 - **Repository:** `/Users/tarek/repo/tajweed-embeddings`
-- **Contract:** `docs/v3/architecture.md` (§1.3, §5, §7, §8), `docs/v3/research.md` (§3 H-01..H-16).
+- **Contract:** `docs/architecture.md` (§1.3, §5, §7, §8), `docs/research.md` (§3 H-01..H-16).
 - **Owner:** Dev B (Hafs v3 profile + tables + rules + fixtures + pack + v2.4 backport).
 - **Status:** v3 Hafs pack, profile, tables, rule documents and fixtures authored in the v3 tree; **v2.4 backport executed on `hafs-only` (rebased on v2.2.1, no 19-riwayat code)** (all 10 backport commits + golden refresh + manifest; see §2 for exact commit hashes and per-item rule-count deltas).
 
@@ -66,7 +66,7 @@ Notes on intentional v3 Hafs changes (allowlist entries for system tester, not b
 
 ---
 
-## 2. v2.4 Hafs backport (branch `release/v2.4`)
+## 2. v2.4 Hafs backport (branch `hafs-only`)
 
 ### 2.1 Branch & commit plan (§7.1–§7.3)
 
@@ -104,7 +104,7 @@ legacy-path fixes only. One commit per H-item in the order:
 | `f68dd91` | H-12 | Single-carrier seat drop (primary `madd_2` 50,575→48,333; stop `madd_2` 8,652→8,260) |
 
 Final corpus rule counts (primary/stop/start) are recorded in
-`docs/v3/v2_4_backport_manifest.json` (`items[].rule_counts` +
+`docs/v2_4_backport_manifest.json` (`items[].rule_counts` +
 `final_rule_counts`).  Vector counts: primary 340,378 (unchanged);
 stop variants 84,838→84,439; start variants 18,528→19,117.  The refreshed
 2.4.0 golden lives at `test/golden/hafs_golden.{json,npz}` and is diffed
@@ -125,10 +125,10 @@ H-10). `H-14` lands through H-09 (`optional_seen` on 2:245/7:69; 52:37 already f
 
 1. **Preserve v2.2.1 reference:** byte-identical copy of `test/golden/hafs_golden.{json,npz}`
    → `test/golden/v2_2_1/` (sha pinned in the manifest). Never modify `v2.2.1`/`v2.2.1-frozen`.
-2. **Per-item diffing:** `scripts/diff_hafs_golden.py --base test/golden/v2_2_1 --current test/golden/hafs_golden --allowlist docs/v3/v2_4_backport_manifest.json`
+2. **Per-item diffing:** `scripts/diff_hafs_golden.py --base test/golden/v2_2_1 --current test/golden/hafs_golden --allowlist docs/v2_4_backport_manifest.json`
    attributes every changed fixture key/field and every changed `sura_primary_sha256` to a
    manifest item; unexplained diffs error out.
-3. **Refresh:** `scripts/capture_hafs_golden.py --update --golden-version 2.4.0 --change-manifest docs/v3/v2_4_backport_manifest.json`
+3. **Refresh:** `scripts/capture_hafs_golden.py --update --golden-version 2.4.0 --change-manifest docs/v2_4_backport_manifest.json`
    regenerates `hafs_golden.json` (`version: "2.4.0"`, `base_reference: "v2.2.1"`,
    `change_manifest_sha256`) and `.npz`; recompute stop/start counts.
 4. **Flip frozen tests to fix assertions:** `test/test_riwayat_hafs_review_fixes.py::test_hafs_legacy_frozen_characterization`,
@@ -137,14 +137,14 @@ H-10). `H-14` lands through H-09 (`optional_seen` on 2:245/7:69; 52:37 already f
    stop-start counts, README "Frozen Hafs legacy observations", `docs/riwayat/known-issues.md` §2.
 5. **New tests:** `test/test_hafs_backport_fixes.py` (per H-item) plus
    `test/test_hafs_golden_diff_allowlist.py`.
-6. **Manifest:** `docs/v3/v2_4_backport_manifest.json` (`tajweed-v2-backport-manifest/1`,
+6. **Manifest:** `docs/v2_4_backport_manifest.json` (`tajweed-v2-backport-manifest/1`,
    §1.5/§7.3) with per-item commit sha, vector fields, fixtures, rule-count before/after,
    units/suras, tests, reviewer `TBD`; golden block with base copy path and manifest sha.
 
 ### 2.3 Backport notes / blockers
 
 - Phase 0 (commit v2.3.1, tag, branch creation) was completed by the repo owner; the backport
-  has been executed on `release/v2.4` in its own worktree
+  has been executed on `hafs-only` in its own worktree
   (`/Users/tarek/repo/tajweed-embeddings-v2.4`).
 - The v2 legacy Hafs path does not emit `rule_metadata` (86-dim Hafs vectors stay metadata-free
   in v2.4); metadata additions (`ha_kinaya_kind`, `imala_kind`, `r_imala`, `sakt_kind`,

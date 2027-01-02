@@ -79,7 +79,7 @@ def test_secondary_rule_counts_are_stable(emb):
         stop_vectors.extend(out.stop_variants.values())
         start_vectors.extend(out.start_variants.values())
 
-    # v2.4.0 Hafs backport changes (see docs/v3/v2_4_backport_manifest.json):
+    # v2.4.0 Hafs backport changes (see docs/v2_4_backport_manifest.json):
     # H-01 word merges remove artificial tatweel-boundary stop/start variants;
     # H-04 start-variant sifat re-evaluation adds re-evaluated variant rows
     # (incl. lām/Allāh madd_2 rows); H-12 strips seat madd_2/madd_246 stop

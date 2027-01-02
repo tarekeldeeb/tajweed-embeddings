@@ -5,7 +5,7 @@ Usage:
   python scripts/diff_hafs_golden.py \
       --base test/golden/v2_2_1 \
       --current test/golden/hafs_golden \
-      --allowlist docs/v3/v2_4_backport_manifest.json
+      --allowlist docs/v2_4_backport_manifest.json
 
 The base is the immutable v2.2.1 golden copy (directory with
 ``hafs_golden.json``/``hafs_golden.npz``); ``--current`` is a path prefix

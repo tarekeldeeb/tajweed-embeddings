@@ -60,7 +60,7 @@ def main() -> int:
     parser.add_argument(
         "--change-manifest",
         default=None,
-        help="path to docs/v3/v2_4_backport_manifest.json",
+        help="path to docs/v2_4_backport_manifest.json",
     )
     args = parser.parse_args()
 
