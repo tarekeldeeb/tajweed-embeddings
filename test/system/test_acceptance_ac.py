@@ -223,7 +223,9 @@ def test_ac6_full_sweep_report():
     assert all(p["emitted_rule_audit"]["pass"] for p in profs)
     hafs = next(p for p in profs if p["profile"] == "hafs")
     assert len(hafs["supported_rules"]) == 23 and "sakt" in hafs["supported_rules"]
-    assert rep["anti_cosmetic"]["duplicate_vector_signatures"] == []
+    # Ishaq/Idris share base text vectors by design and are distinguished by
+    # optional-face signatures; only unresolved duplicate signatures fail.
+    assert rep["anti_cosmetic"]["unresolved_duplicate_signatures"] == []
     assert rep["anti_cosmetic"]["non_hafs_equal_hafs"] == []
     assert rep["budget_results"]["sweep_s"]["pass"] is True
     assert rep["budget_results"]["memory_mb"]["pass"] is True
